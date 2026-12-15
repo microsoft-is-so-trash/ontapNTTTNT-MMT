@@ -1,0 +1,1301 @@
+[
+ {
+  "id": "fastapi-001",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "Which statements about the client-server model are true?",
+  "o": [
+   "The client initiates the request",
+   "The server processes the request and returns a response",
+   "A Python script can be a client",
+   "The server always initiates the communication"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.4"
+ },
+ {
+  "id": "fastapi-002",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "Which parts belong to an HTTP request or response?",
+  "o": [
+   "Header (method, URL, status code, auth info)",
+   "Body (often JSON)",
+   "A Dockerfile",
+   "A commit SHA"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.5"
+ },
+ {
+  "id": "fastapi-003",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "What does a 4xx status code mean?",
+  "o": [
+   "A client-side error",
+   "Success",
+   "A server-side error",
+   "A redirect"
+  ],
+  "a": [
+   0
+  ],
+  "e": "2xx thành công, 4xx lỗi client, 5xx lỗi server.",
+  "s": "fastapi_llm tr.6"
+ },
+ {
+  "id": "fastapi-004",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "Which status codes match their meaning?",
+  "o": [
+   "401 Unauthorized (wrong API key)",
+   "404 Not Found",
+   "500 Internal Server Error (code crash)",
+   "200 Server crashed"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.6"
+ },
+ {
+  "id": "fastapi-005",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "When calling Gemini you receive 429. What does it mean?",
+  "o": [
+   "Rate limit exceeded",
+   "Wrong API key",
+   "Timeout",
+   "Success"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chờ, giảm tần suất hoặc đổi provider (Groq).",
+  "s": "fastapi_llm tr.16"
+ },
+ {
+  "id": "fastapi-006",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "Which actions match the LLM errors in the lesson?",
+  "o": [
+   "401 → check the key in .env",
+   "Timeout → set a reasonable timeout and retry",
+   "429 → wait or switch provider",
+   "429 → delete the database"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.16"
+ },
+ {
+  "id": "fastapi-007",
+  "topic": "fastapi",
+  "st": "rest",
+  "q": "What is an endpoint in a REST API?",
+  "o": [
+   "An address of a resource operated with HTTP methods",
+   "A Python virtual environment",
+   "A database table",
+   "A Docker container"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.7"
+ },
+ {
+  "id": "fastapi-008",
+  "topic": "fastapi",
+  "st": "rest",
+  "q": "Which body is a valid JSON request for POST /chat in the lesson?",
+  "o": [
+   "{\"message\": \"Xin chào\"}",
+   "message=Xin chào",
+   "<message>Xin chào</message>",
+   "{message: Xin chào}"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.8"
+ },
+ {
+  "id": "fastapi-009",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which features of FastAPI are mentioned in the lesson?",
+  "o": [
+   "High performance with async support",
+   "Automatic API docs at /docs",
+   "Built-in PostgreSQL server",
+   "Automatic HTTPS certificates"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.9"
+ },
+ {
+  "id": "fastapi-010",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "What does response_model=ChatResponse do?",
+  "o": [
+   "Standardizes the response to the declared format",
+   "Validates the request body",
+   "Sets the HTTP method",
+   "Encrypts the response"
+  ],
+  "a": [
+   0
+  ],
+  "e": "BaseModel cho request kiểm tra dữ liệu vào.",
+  "s": "fastapi_llm tr.10-11"
+ },
+ {
+  "id": "fastapi-011",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "In the route below, what validates the incoming JSON?",
+  "o": [
+   "The Pydantic model ChatRequest",
+   "response_model",
+   "The decorator name",
+   "uvicorn"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.11",
+  "c": "class ChatRequest(BaseModel):\n    message: str\n\n@app.post(\"/chat\", response_model=ChatResponse)\ndef chat(req: ChatRequest):\n    return ChatResponse(reply=call_llm(req.message))"
+ },
+ {
+  "id": "fastapi-012",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "A client sends {} to the /chat endpoint above (message is required). What is the response?",
+  "o": [
+   "422 Unprocessable Entity",
+   "200 OK with empty reply",
+   "404 Not Found",
+   "500 Internal Server Error"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Pydantic từ chối dữ liệu thiếu trường bắt buộc → 422.",
+  "s": "MidTerm Q6/Q28 (dạng); week4 tr.13"
+ },
+ {
+  "id": "fastapi-013",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which statements about Pydantic models are true?",
+  "o": [
+   "They validate types of incoming data",
+   "Field(min_length=1) rejects empty strings",
+   "Invalid data returns 422 automatically",
+   "They connect to PostgreSQL"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.13"
+ },
+ {
+  "id": "fastapi-014",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "How do you try the API in the browser with Swagger UI?",
+  "o": [
+   "Open localhost:8000/docs, choose the endpoint, Try it out, Execute",
+   "Open localhost:8000/swagger.json and edit it",
+   "Run git log",
+   "Open /health only"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.19"
+ },
+ {
+  "id": "fastapi-015",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which curl command posts JSON correctly?",
+  "o": [
+   "curl -X POST http://localhost:8000/chat -H \"Content-Type: application/json\" -d '{\"message\": \"hi\"}'",
+   "curl -GET /chat message=hi",
+   "curl -X POST -d message=hi",
+   "curl --json-file chat"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.18"
+ },
+ {
+  "id": "fastapi-016",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "In the LLM flow, which roles does the FastAPI app play?",
+  "o": [
+   "Server for the client",
+   "Client for the Gemini API",
+   "Database server",
+   "Reverse proxy with TLS"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.15"
+ },
+ {
+  "id": "fastapi-017",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "What is Uvicorn?",
+  "o": [
+   "An ASGI server that runs the FastAPI app",
+   "A database driver",
+   "A Docker registry",
+   "A testing framework"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.7-9"
+ },
+ {
+  "id": "fastapi-018",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "The app object is named app in file app/main.py. Which command starts it?",
+  "o": [
+   "uvicorn app.main:app --reload --port 8000",
+   "uvicorn main.app:app",
+   "uvicorn app.app:main",
+   "uvicorn app/main.py"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dạng module:biến.",
+  "s": "MidTerm Q25 (dạng); week4 tr.9"
+ },
+ {
+  "id": "fastapi-019",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "The FastAPI object is named api in app/main.py. Which target is correct?",
+  "o": [
+   "app.main:api",
+   "main.app:api",
+   "app.api:main",
+   "api:app.main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Bẫy đảo vị trí.",
+  "s": "week4 tr.9"
+ },
+ {
+  "id": "fastapi-020",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "Why ASGI rather than WSGI for FastAPI?",
+  "o": [
+   "ASGI supports asynchronous handling of many concurrent requests",
+   "WSGI cannot return JSON",
+   "ASGI is required by PostgreSQL",
+   "WSGI is only for Docker"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.8"
+ },
+ {
+  "id": "fastapi-021",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "What does --reload do?",
+  "o": [
+   "Restarts the server when code changes (development)",
+   "Reloads the database",
+   "Clears the cache in production",
+   "Rebuilds the Docker image"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.9"
+ },
+ {
+  "id": "fastapi-022",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "What does APIRouter(prefix=\"/chat\", tags=[\"chat\"]) do?",
+  "o": [
+   "Groups endpoints under the /chat prefix",
+   "Tags them in /docs",
+   "Creates a database table chat",
+   "Starts a second server"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Cần app.include_router(router).",
+  "s": "week4 tr.11"
+ },
+ {
+  "id": "fastapi-023",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "A router has prefix=\"/users\" and @router.get(\"/{id}\"). What is the full path?",
+  "o": [
+   "/users/{id}",
+   "/{id}",
+   "/users",
+   "/id/users"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.11"
+ },
+ {
+  "id": "fastapi-024",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "What does Depends(get_conn) do?",
+  "o": [
+   "FastAPI calls get_conn and injects the result into the endpoint",
+   "It imports a library",
+   "It creates a new table",
+   "It validates JSON"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.15-16"
+ },
+ {
+  "id": "fastapi-025",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "Why separate code into routers/, schemas/, db/, core/?",
+  "o": [
+   "Easier to maintain and test as the app grows",
+   "Uvicorn requires it",
+   "It makes the code run faster",
+   "Docker cannot copy a single file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.6"
+ },
+ {
+  "id": "fastapi-026",
+  "topic": "fastapi",
+  "st": "env",
+  "q": "Which statements about API keys are true?",
+  "o": [
+   "Never hard-code API keys in source code",
+   "Put them in .env locally",
+   ".gitignore should block .env",
+   "Commit .env so teammates have it"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.12-13"
+ },
+ {
+  "id": "fastapi-027",
+  "topic": "fastapi",
+  "st": "env",
+  "q": "Which code loads DATABASE_URL from .env?",
+  "o": [
+   "load_dotenv(); os.getenv(\"DATABASE_URL\")",
+   "open('.env').execute()",
+   "import .env",
+   "os.env.load()"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.23"
+ },
+ {
+  "id": "fastapi-028",
+  "topic": "fastapi",
+  "st": "env",
+  "q": "What does Pydantic BaseSettings provide?",
+  "o": [
+   "Typed settings loaded from environment variables / .env",
+   "Database migrations",
+   "HTTP routing",
+   "Container orchestration"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.24"
+ },
+ {
+  "id": "fastapi-029",
+  "topic": "fastapi",
+  "st": "env",
+  "q": "The Buổi 3 grader checks that .env 'lists variable names'. Which content passes?",
+  "o": [
+   "GEMINI_API_KEY=",
+   "GEMINI_API_KEY=sk-123",
+   "export KEY",
+   "# no variables"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chỉ tên biến, không có giá trị.",
+  "s": "Buổi 3"
+ },
+ {
+  "id": "fastapi-030",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "In postgresql://user:secret@localhost:5432/chatdb, which mapping is correct?",
+  "o": [
+   "user = username, secret = password",
+   "localhost:5432 = host and port",
+   "chatdb = database name",
+   "5432 = database name"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.20-21"
+ },
+ {
+  "id": "fastapi-031",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which DATABASE_URL is written correctly?",
+  "o": [
+   "postgresql://admin:pw@db:5432/app",
+   "postgresql:/admin@pw:db/5432",
+   "postgres://5432:db@admin",
+   "http://admin:pw@db:5432/app"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q9 (dạng)"
+ },
+ {
+  "id": "fastapi-032",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Column name is VARCHAR NOT NULL. INSERT INTO users(name) VALUES ('') — what happens?",
+  "o": [
+   "The row is inserted with an empty string",
+   "Error: NOT NULL violation",
+   "The value becomes NULL",
+   "The table is dropped"
+  ],
+  "a": [
+   0
+  ],
+  "e": "NOT NULL chỉ cấm NULL, không cấm ''.",
+  "s": "MidTerm Q13"
+ },
+ {
+  "id": "fastapi-033",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which column definitions are typical for the messages table?",
+  "o": [
+   "id SERIAL PRIMARY KEY",
+   "role VARCHAR(20) NOT NULL",
+   "created_at TIMESTAMP DEFAULT now()",
+   "content DOCKERFILE"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.26"
+ },
+ {
+  "id": "fastapi-034",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which SQL statements form CRUD?",
+  "o": [
+   "INSERT",
+   "SELECT",
+   "UPDATE and DELETE",
+   "GRANT"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.27"
+ },
+ {
+  "id": "fastapi-035",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which statements about JOIN are true?",
+  "o": [
+   "It combines rows from related tables",
+   "It usually matches a foreign key to a primary key with ON",
+   "REFERENCES declares the foreign key",
+   "JOIN deletes duplicate tables"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.28-29"
+ },
+ {
+  "id": "fastapi-036",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "What does this query return?",
+  "o": [
+   "Each message content with its conversation title",
+   "Only conversations without messages",
+   "The number of tables",
+   "An error"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.29",
+  "c": "SELECT c.title, m.content\nFROM messages m\nJOIN conversations c ON m.conversation_id = c.id;"
+ },
+ {
+  "id": "fastapi-037",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Why use a connection pool?",
+  "o": [
+   "Reuse connections instead of opening one per request",
+   "To store secrets",
+   "To validate JSON",
+   "To replace SQL"
+  ],
+  "a": [
+   0
+  ],
+  "e": "asyncpg.create_pool(min_size, max_size).",
+  "s": "week4 tr.30-31"
+ },
+ {
+  "id": "fastapi-038",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which statements about parameters $1 $2 in asyncpg are true?",
+  "o": [
+   "Values are passed separately from the SQL text",
+   "It prevents SQL injection",
+   "$1 means the first column of the table",
+   "They are Docker variables"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week4 tr.31"
+ },
+ {
+  "id": "fastapi-039",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "What does INSERT ... RETURNING id do?",
+  "o": [
+   "Returns the id of the inserted row",
+   "Inserts a column named RETURNING",
+   "Rolls back the insert",
+   "Selects all ids"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.31"
+ },
+ {
+  "id": "fastapi-040",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "The Buổi 4 grader requires the save function to 'end the transaction'. What must the code call?",
+  "o": [
+   "conn.commit()",
+   "conn.close() only",
+   "print()",
+   "conn.rollback()"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Buổi 4"
+ },
+ {
+  "id": "fastapi-041",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which log messages match their cause?",
+  "o": [
+   "connection refused → database is not running / wrong host or port",
+   "relation \"messages\" does not exist → table not created",
+   "invalid input syntax for type integer → wrong data type",
+   "connection refused → wrong column name"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.32"
+ },
+ {
+  "id": "fastapi-042",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Why use schema migrations (Alembic) instead of running CREATE TABLE by hand?",
+  "o": [
+   "Track schema changes in version control",
+   "Apply the same changes on every environment",
+   "Avoid writing any SQL ever",
+   "Speed up queries"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "alembic revision --autogenerate; alembic upgrade head.",
+  "s": "week4 tr.33-34"
+ },
+ {
+  "id": "fastapi-043",
+  "topic": "fastapi",
+  "st": "test",
+  "q": "What does this test check?",
+  "o": [
+   "/health returns status code 200",
+   "/health returns JSON {\"status\": \"ok\"}",
+   "The database is running",
+   "The Docker image builds"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.19",
+  "c": "from fastapi.testclient import TestClient\nfrom main import app\nclient = TestClient(app)\n\ndef test_health():\n    response = client.get(\"/health\")\n    assert response.status_code == 200"
+ },
+ {
+  "id": "fastapi-044",
+  "topic": "fastapi",
+  "st": "test",
+  "q": "Why is /health a good first test?",
+  "o": [
+   "It does not depend on the LLM call, so it is fast and stable",
+   "It tests the database schema",
+   "It is required by Docker",
+   "It checks HTTPS"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.19"
+ },
+ {
+  "id": "fastapi-045",
+  "topic": "fastapi",
+  "st": "predict",
+  "q": "What does GET /items/abc return?",
+  "o": [
+   "422, because item_id must be an integer",
+   "200 with item_id abc",
+   "404",
+   "500"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q19/Q29 (dạng)",
+  "c": "@app.get(\"/items/{item_id}\")\ndef read(item_id: int):\n    return {\"item_id\": item_id}"
+ },
+ {
+  "id": "fastapi-046",
+  "topic": "fastapi",
+  "st": "predict",
+  "q": "What does POST /chat with {\"message\": \"hi\", \"extra\": 1} return?",
+  "o": [
+   "200; the extra field is ignored by default",
+   "422",
+   "400",
+   "500"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Pydantic mặc định bỏ qua trường thừa.",
+  "s": "week4 tr.14",
+  "c": "class ChatRequest(BaseModel):\n    message: str\n\n@app.post(\"/chat\")\ndef chat(req: ChatRequest):\n    return {\"reply\": req.message}"
+ },
+ {
+  "id": "fastapi-047",
+  "topic": "fastapi",
+  "st": "predict",
+  "q": "Which URL serves the endpoint below?",
+  "o": [
+   "POST /api/chat",
+   "POST /chat",
+   "GET /api/chat",
+   "POST /api"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.11",
+  "c": "router = APIRouter(prefix=\"/api\")\n\n@router.post(\"/chat\")\ndef chat(): ...\n\napp.include_router(router)"
+ },
+ {
+  "id": "fastapi-048",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which three parts form an endpoint in the lesson's pipeline?",
+  "o": [
+   "Request model → Route → Response model",
+   "Router → Database → Docker",
+   "Header → Footer → Body",
+   "Client → Caddy → Registry"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.10"
+ },
+ {
+  "id": "fastapi-049",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "What is the fallback plan when Gemini returns 5xx or rate limit?",
+  "o": [
+   "Switch API key and endpoint to Groq",
+   "Restart the database",
+   "Return 200 with an empty body",
+   "Disable HTTPS"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.17"
+ },
+ {
+  "id": "fastapi-050",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "Why is Depends() useful for database connections?",
+  "o": [
+   "Endpoints get a connection without creating it themselves",
+   "It is easy to replace in tests",
+   "It removes the need for SQL",
+   "It makes the API public"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week4 tr.16"
+ },
+ {
+  "id": "fastapi-051",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Why does the chatbot need a database?",
+  "o": [
+   "To keep chat history after the server restarts",
+   "To share data between requests and instances",
+   "To render HTML",
+   "To store Docker layers"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week4 tr.19"
+ },
+ {
+  "id": "fastapi-052",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Why must secrets and code never mix?",
+  "o": [
+   "Code is pushed to Git and the history keeps secrets forever",
+   "Secrets make Python slower",
+   "Docker cannot read secrets",
+   "SQL forbids passwords"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.22"
+ },
+ {
+  "id": "fastapi-053",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "File src/api/server.py defines app = FastAPI(). Which command is correct (run from the project root)?",
+  "o": [
+   "uvicorn src.api.server:app",
+   "uvicorn src/api/server.py:app",
+   "uvicorn server:src.api",
+   "uvicorn app:src.api.server"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.9"
+ },
+ {
+  "id": "fastapi-054",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "Which statements about 'uvicorn main:app --reload --port 8000' are true?",
+  "o": [
+   "main is the module (main.py)",
+   "app is the FastAPI variable",
+   "--reload is for development",
+   "--port sets the database port"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week4 tr.9"
+ },
+ {
+  "id": "fastapi-055",
+  "topic": "fastapi",
+  "st": "uvicorn",
+  "q": "Inside Docker, why add --host 0.0.0.0 to uvicorn?",
+  "o": [
+   "Default 127.0.0.1 only accepts connections from inside the container",
+   "It enables HTTPS",
+   "It sets the database host",
+   "It is required by Pydantic"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "llm_app"
+ },
+ {
+  "id": "fastapi-056",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which requests to the model below are rejected with 422?",
+  "o": [
+   "{\"message\": \"\"}",
+   "{}",
+   "{\"message\": \"hi\"}",
+   "{\"message\": \"hi\", \"x\": 1}"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week4 tr.13",
+  "c": "class ChatRequest(BaseModel):\n    message: str = Field(min_length=1)"
+ },
+ {
+  "id": "fastapi-057",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "A model has age: int. The client sends {\"age\": \"5\"}. What happens by default?",
+  "o": [
+   "It is converted to 5 and accepted",
+   "422",
+   "500",
+   "The string is kept"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Pydantic ép kiểu chuỗi số hợp lệ.",
+  "s": "week4 tr.13"
+ },
+ {
+  "id": "fastapi-058",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "A model has age: int. The client sends {\"age\": \"five\"}. What happens?",
+  "o": [
+   "422",
+   "200 with age 0",
+   "500",
+   "404"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.13"
+ },
+ {
+  "id": "fastapi-059",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "The endpoint returns ChatResponse(reply=...) but response_model=ChatResponse declares a field model too (required). What happens?",
+  "o": [
+   "A server error (response validation fails)",
+   "422 to the client",
+   "The field is silently added",
+   "200 with model null"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Lỗi ở dữ liệu trả về là lỗi server.",
+  "s": "fastapi_llm tr.11"
+ },
+ {
+  "id": "fastapi-060",
+  "topic": "fastapi",
+  "st": "fastapi",
+  "q": "Which decorator declares GET /health?",
+  "o": [
+   "@app.get(\"/health\")",
+   "@app.route(\"/health\", GET)",
+   "@get(\"/health\")",
+   "@app.health()"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.11"
+ },
+ {
+  "id": "fastapi-061",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "routers/chat.py defines router but main.py never calls include_router. What does POST /chat return?",
+  "o": [
+   "404 Not Found",
+   "200",
+   "422",
+   "500"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.11"
+ },
+ {
+  "id": "fastapi-062",
+  "topic": "fastapi",
+  "st": "structure",
+  "q": "router = APIRouter(prefix=\"/chat\") and @router.post(\"/\"). Which path matches?",
+  "o": [
+   "/chat/",
+   "/",
+   "/chat/chat",
+   "/post"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Muốn đúng /chat thì dùng @router.post(\"\").",
+  "s": "week4 tr.11"
+ },
+ {
+  "id": "fastapi-063",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "Which codes are server-side errors?",
+  "o": [
+   "500",
+   "502",
+   "404",
+   "422"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.6"
+ },
+ {
+  "id": "fastapi-064",
+  "topic": "fastapi",
+  "st": "http",
+  "q": "The app calls Gemini with a wrong key. Which code does Gemini return per the lesson?",
+  "o": [
+   "401",
+   "429",
+   "422",
+   "200"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "fastapi_llm tr.16"
+ },
+ {
+  "id": "fastapi-065",
+  "topic": "fastapi",
+  "st": "env",
+  "q": "load_dotenv() runs but os.getenv(\"DATABASE_URL\") returns None. Likely causes?",
+  "o": [
+   ".env is not in the working directory",
+   "The variable name differs",
+   ".gitignore contains .env",
+   "uvicorn uses --reload"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": ".gitignore không ảnh hưởng việc đọc.",
+  "s": "week4 tr.23"
+ },
+ {
+  "id": "fastapi-066",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Which INSERT fails for: role VARCHAR(20) NOT NULL, content TEXT NOT NULL?",
+  "o": [
+   "INSERT INTO messages(role) VALUES ('user')",
+   "INSERT INTO messages(role, content) VALUES ('user', '')",
+   "INSERT INTO messages(role, content) VALUES ('user', 'hi')",
+   "All succeed"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Thiếu content → NULL → vi phạm NOT NULL.",
+  "s": "week4 tr.26"
+ },
+ {
+  "id": "fastapi-067",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "A column is VARCHAR(20). You insert a 25-character string. What happens?",
+  "o": [
+   "Error: value too long",
+   "It is truncated silently",
+   "It is stored fully",
+   "It becomes NULL"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.26"
+ },
+ {
+  "id": "fastapi-068",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "id SERIAL PRIMARY KEY. Which statements are true?",
+  "o": [
+   "The id is generated automatically",
+   "Values must be unique",
+   "You must always provide id",
+   "It may be NULL"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week4 tr.26"
+ },
+ {
+  "id": "fastapi-069",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "UPDATE messages SET role = 'bot'; (no WHERE). What happens?",
+  "o": [
+   "Every row is updated",
+   "Only the first row",
+   "Error",
+   "Nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.27"
+ },
+ {
+  "id": "fastapi-070",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "messages has 3 rows, 1 of them with conversation_id NULL. How many rows does an INNER JOIN on conversations return?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "a": [
+   0
+  ],
+  "e": "INNER JOIN bỏ dòng không khớp.",
+  "s": "week4 tr.29"
+ },
+ {
+  "id": "fastapi-071",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Inside docker compose, api connects to service db. Which DATABASE_URL host is correct?",
+  "o": [
+   "db",
+   "localhost",
+   "127.0.0.1",
+   "the EC2 public IP"
+  ],
+  "a": [
+   0
+  ],
+  "e": "localhost trong container là chính container api.",
+  "s": "week4 tr.20"
+ },
+ {
+  "id": "fastapi-072",
+  "topic": "fastapi",
+  "st": "pg",
+  "q": "Log: 'password authentication failed for user'. What is wrong?",
+  "o": [
+   "The user/password in DATABASE_URL",
+   "The table name",
+   "The port of uvicorn",
+   "Pydantic model"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week4 tr.32"
+ },
+ {
+  "id": "fastapi-073",
+  "topic": "fastapi",
+  "st": "test",
+  "q": "Why does 'from main import app' in the test matter?",
+  "o": [
+   "TestClient needs the FastAPI app object",
+   "It starts PostgreSQL",
+   "It deploys the app",
+   "It is optional"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.19"
+ },
+ {
+  "id": "fastapi-074",
+  "topic": "fastapi",
+  "st": "test",
+  "q": "assert response.status_code == 200 fails because /health returns 404. What is the effect in CI?",
+  "o": [
+   "pytest fails and the workflow turns red",
+   "Only a warning",
+   "The image is still pushed",
+   "GitHub fixes the route"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.18"
+ }
+]

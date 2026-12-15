@@ -1,0 +1,19 @@
+services:
+  web:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8000:8000"   # chỉ máy mình truy cập
+    volumes:
+      - ./web:/web:ro
+      - /var/run/docker.sock:/var/run/docker.sock   # để chạy sandbox chấm bài
+    environment:
+      WEB_DIR: /web
+      RUNNER_IMAGE: aiptit-runner:latest
+    depends_on:
+      runner:
+        condition: service_completed_successfully
+
+  runner:                        # chỉ build image sandbox rồi thoát
+    build: ./runner
+    image: aiptit-runner:latest
+    command: ["true"]

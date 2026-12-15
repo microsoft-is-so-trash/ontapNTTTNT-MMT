@@ -1,0 +1,45 @@
+"""Sinh data/questions/*.json từ tools/bank/*.py và kiểm tra dữ liệu."""
+import importlib.util, json, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "web" / "data" / "questions"
+LETTERS = "abcdefgh"
+
+
+def load(path):
+    spec = importlib.util.spec_from_file_location(path.stem, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def convert(mod):
+    items = []
+    for i, row in enumerate(mod.Q, 1):
+        st, src, q, opts, ans, expl, *rest = row
+        idx = [LETTERS.index(ch) for ch in ans]
+        if not src or not opts or any(j >= len(opts) for j in idx) or not idx:
+            raise ValueError(f"{mod.TOPIC} câu {i} lỗi dữ liệu: {q[:50]}")
+        item = {"id": f"{mod.TOPIC}-{i:03d}", "topic": mod.TOPIC, "st": st, "q": q,
+                "o": opts, "a": idx, "e": expl, "s": src}
+        if rest and rest[0]:
+            item["c"] = rest[0]
+        items.append(item)
+    return items
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    meta = []
+    for path in sorted((ROOT / "tools" / "bank").glob("*.py")):
+        mod = load(path)
+        items = convert(mod)
+        (OUT / f"{mod.TOPIC}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+        meta.append({"topic": mod.TOPIC, "title": mod.TITLE, "count": len(items)})
+        print(f"{mod.TOPIC:8} {len(items)}")
+    (ROOT / "web" / "data" / "topics.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

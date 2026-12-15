@@ -1,0 +1,926 @@
+[
+ {
+  "id": "linux-1",
+  "group": "linux",
+  "mode": "script",
+  "title": "Practice_Linux (đề gốc)",
+  "prompt": "In your current directory: create directory ex3 and enter it. Create dir1 and dir2. Create an empty file HelloWorld.txt and copy it into dir1. Rename HelloWorld.txt (in ex3) to Hi.txt, then move Hi.txt into dir2.",
+  "checks": [
+   {
+    "name": "Tạo thư mục ex3",
+    "kind": "sh",
+    "cmd": "test -d ex3"
+   },
+   {
+    "name": "Tạo dir1 và dir2",
+    "kind": "sh",
+    "cmd": "test -d ex3/dir1 && test -d ex3/dir2"
+   },
+   {
+    "name": "Có lệnh sao chép",
+    "kind": "regex",
+    "pattern": "^\\s*cp\\s"
+   },
+   {
+    "name": "dir1 chứa bản sao HelloWorld.txt rỗng",
+    "kind": "sh",
+    "cmd": "test -f ex3/dir1/HelloWorld.txt && ! test -s ex3/dir1/HelloWorld.txt"
+   },
+   {
+    "name": "Hi.txt nằm trong dir2",
+    "kind": "sh",
+    "cmd": "test -f ex3/dir2/Hi.txt"
+   },
+   {
+    "name": "Không còn tệp nguồn ở gốc ex3",
+    "kind": "sh",
+    "cmd": "! test -e ex3/HelloWorld.txt && ! test -e ex3/Hi.txt"
+   }
+  ],
+  "solution": "mkdir ex3\ncd ex3\nmkdir dir1 dir2\ntouch HelloWorld.txt\ncp HelloWorld.txt dir1/\nmv HelloWorld.txt Hi.txt\nmv Hi.txt dir2/\n"
+ },
+ {
+  "id": "linux-2",
+  "group": "linux",
+  "mode": "script",
+  "title": "Cây thư mục dự án + liên kết",
+  "prompt": "In your current directory: create project/src, project/docs and project/backup in one mkdir command (use -p). Create project/src/main.py containing the single line print(\"hi\"). Copy the whole src directory recursively to project/backup/src. Create a symbolic link project/latest pointing to src (relative target). Create a hard link project/docs/main_hard.py of project/src/main.py.",
+  "checks": [
+   {
+    "name": "Dùng mkdir -p",
+    "kind": "regex",
+    "pattern": "mkdir\\s+-p"
+   },
+   {
+    "name": "Có 3 thư mục",
+    "kind": "sh",
+    "cmd": "test -d project/src && test -d project/docs && test -d project/backup"
+   },
+   {
+    "name": "main.py đúng nội dung",
+    "kind": "sh",
+    "cmd": "grep -qx 'print(\"hi\")' project/src/main.py"
+   },
+   {
+    "name": "Sao chép đệ quy (cp -r)",
+    "kind": "regex",
+    "pattern": "cp\\s+-[a-zA-Z]*[rRa]"
+   },
+   {
+    "name": "backup/src/main.py tồn tại",
+    "kind": "sh",
+    "cmd": "test -f project/backup/src/main.py"
+   },
+   {
+    "name": "latest là symlink trỏ tới src",
+    "kind": "sh",
+    "cmd": "test -L project/latest && [ \"$(readlink project/latest)\" = src ]"
+   },
+   {
+    "name": "main_hard.py là hard link (cùng inode)",
+    "kind": "sh",
+    "cmd": "[ \"$(stat -c %i project/src/main.py)\" = \"$(stat -c %i project/docs/main_hard.py)\" ]"
+   }
+  ],
+  "solution": "mkdir -p project/src project/docs project/backup\necho 'print(\"hi\")' > project/src/main.py\ncp -r project/src project/backup/src\nln -s src project/latest\nln project/src/main.py project/docs/main_hard.py\n"
+ },
+ {
+  "id": "linux-3",
+  "group": "linux",
+  "mode": "script",
+  "title": "Pipe, chuyển hướng, đếm dòng",
+  "prompt": "In your current directory a file is NOT provided: first create logs/app.log with these 6 lines (in order): INFO start, ERROR db, INFO ok, ERROR db, WARN slow, ERROR auth. Then: (1) write all lines containing ERROR into logs/errors.txt using grep and >; (2) write the number of ERROR lines into logs/count.txt using a pipe to wc -l; (3) write the unique sorted ERROR lines into logs/unique.txt using sort and uniq; (4) append the line DONE to logs/errors.txt with >>.",
+  "checks": [
+   {
+    "name": "app.log có đủ 6 dòng",
+    "kind": "sh",
+    "cmd": "[ $(wc -l < logs/app.log) -eq 6 ]"
+   },
+   {
+    "name": "Dùng grep",
+    "kind": "regex",
+    "pattern": "grep\\s"
+   },
+   {
+    "name": "Dùng pipe vào wc -l",
+    "kind": "regex",
+    "pattern": "\\|\\s*wc\\s+-l"
+   },
+   {
+    "name": "Dùng sort | uniq",
+    "kind": "regex",
+    "pattern": "sort[^\\n]*\\|\\s*uniq"
+   },
+   {
+    "name": "errors.txt: 3 dòng ERROR rồi DONE",
+    "kind": "sh",
+    "cmd": "[ $(grep -c ERROR logs/errors.txt) -eq 3 ] && [ \"$(tail -n1 logs/errors.txt)\" = DONE ]"
+   },
+   {
+    "name": "count.txt là 3",
+    "kind": "sh",
+    "cmd": "[ $(tr -d ' \\n' < logs/count.txt) = 3 ]"
+   },
+   {
+    "name": "unique.txt có 2 dòng",
+    "kind": "sh",
+    "cmd": "[ $(wc -l < logs/unique.txt) -eq 2 ]"
+   }
+  ],
+  "solution": "mkdir -p logs\nprintf 'INFO start\\nERROR db\\nINFO ok\\nERROR db\\nWARN slow\\nERROR auth\\n' > logs/app.log\ngrep ERROR logs/app.log > logs/errors.txt\ngrep ERROR logs/app.log | wc -l > logs/count.txt\ngrep ERROR logs/app.log | sort | uniq > logs/unique.txt\necho DONE >> logs/errors.txt\n"
+ },
+ {
+  "id": "linux-4",
+  "group": "linux",
+  "mode": "script",
+  "title": "Quyền file: chmod số và chữ",
+  "prompt": "In your current directory: create directory secure. Inside it create run.sh, notes.txt and key.pem (empty files are fine). Set run.sh to rwxr-xr-x using octal notation, notes.txt to rw-r----- using octal notation, key.pem to 400. Then use symbolic notation to add write permission for the group on notes.txt. Finally set directory secure to 750.",
+  "checks": [
+   {
+    "name": "run.sh là 755",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a secure/run.sh) = 755 ]"
+   },
+   {
+    "name": "key.pem là 400",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a secure/key.pem) = 400 ]"
+   },
+   {
+    "name": "notes.txt cuối cùng là 660",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a secure/notes.txt) = 660 ]"
+   },
+   {
+    "name": "Có chmod dạng chữ g+w",
+    "kind": "regex",
+    "pattern": "chmod\\s+g\\+w"
+   },
+   {
+    "name": "Có chmod dạng số 640",
+    "kind": "regex",
+    "pattern": "chmod\\s+0?640"
+   },
+   {
+    "name": "Thư mục secure là 750",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a secure) = 750 ]"
+   }
+  ],
+  "solution": "mkdir secure\ntouch secure/run.sh secure/notes.txt secure/key.pem\nchmod 755 secure/run.sh\nchmod 640 secure/notes.txt\nchmod 400 secure/key.pem\nchmod g+w secure/notes.txt\nchmod 750 secure\n"
+ },
+ {
+  "id": "users-1",
+  "group": "users",
+  "mode": "script",
+  "title": "Buổi 2 (đề gốc): user deploy và /srv/app",
+  "prompt": "Create user deploy. Create directory /srv/app owned by deploy:deploy with permission 0750. Create file /srv/app/trien-khai.txt containing exactly the line MOI_TRUONG=staging. The script runs as root in a clean container (no sudo needed).",
+  "checks": [
+   {
+    "name": "Tạo user deploy",
+    "kind": "sh",
+    "cmd": "id deploy"
+   },
+   {
+    "name": "Tạo thư mục /srv/app",
+    "kind": "sh",
+    "cmd": "test -d /srv/app"
+   },
+   {
+    "name": "Owner và group là deploy",
+    "kind": "sh",
+    "cmd": "[ \"$(stat -c %U:%G /srv/app)\" = deploy:deploy ]"
+   },
+   {
+    "name": "Quyền 0750",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a /srv/app) = 750 ]"
+   },
+   {
+    "name": "File có đúng dòng cấu hình",
+    "kind": "sh",
+    "cmd": "grep -qx 'MOI_TRUONG=staging' /srv/app/trien-khai.txt"
+   }
+  ],
+  "solution": "useradd -m deploy\nmkdir -p /srv/app\nchown deploy:deploy /srv/app\nchmod 0750 /srv/app\necho \"MOI_TRUONG=staging\" > /srv/app/trien-khai.txt\n"
+ },
+ {
+  "id": "users-2",
+  "group": "users",
+  "mode": "script",
+  "title": "Nhóm dùng chung + setgid",
+  "prompt": "Create group music. Create users alice and bob and add both to group music as a supplementary group using usermod -a -G. Create directory /srv/music with group music and permission 2775 (setgid), owner root. Create /srv/music/playlist.txt; it must end up with group music.",
+  "checks": [
+   {
+    "name": "Tạo nhóm music",
+    "kind": "sh",
+    "cmd": "getent group music"
+   },
+   {
+    "name": "alice, bob thuộc music",
+    "kind": "sh",
+    "cmd": "id -nG alice | grep -qw music && id -nG bob | grep -qw music"
+   },
+   {
+    "name": "Dùng usermod -a -G",
+    "kind": "regex",
+    "pattern": "usermod\\s+(-a\\s+-G|-aG)"
+   },
+   {
+    "name": "/srv/music thuộc nhóm music",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %G /srv/music) = music ]"
+   },
+   {
+    "name": "Quyền 2775",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %a /srv/music) = 2775 ]"
+   },
+   {
+    "name": "playlist.txt nhận group music",
+    "kind": "sh",
+    "cmd": "[ $(stat -c %G /srv/music/playlist.txt) = music ]"
+   }
+  ],
+  "solution": "groupadd music\nuseradd -m alice\nuseradd -m bob\nusermod -a -G music alice\nusermod -a -G music bob\nmkdir -p /srv/music\nchown root:music /srv/music\nchmod 2775 /srv/music\ntouch /srv/music/playlist.txt\n"
+ },
+ {
+  "id": "users-3",
+  "group": "users",
+  "mode": "script",
+  "title": "User webapp + thư mục log",
+  "prompt": "Create user webapp with a home directory (useradd -m). Create /var/log/webapp owned by webapp:webapp with permission 0700. Create /opt/webapp/.env containing PORT=8000 and set that file to 600, owner webapp.",
+  "checks": [
+   {
+    "name": "Có user webapp và home",
+    "kind": "sh",
+    "cmd": "id webapp && test -d /home/webapp"
+   },
+   {
+    "name": "/var/log/webapp: webapp:webapp 700",
+    "kind": "sh",
+    "cmd": "[ \"$(stat -c %U:%G:%a /var/log/webapp)\" = webapp:webapp:700 ]"
+   },
+   {
+    "name": ".env có PORT=8000",
+    "kind": "sh",
+    "cmd": "grep -qx 'PORT=8000' /opt/webapp/.env"
+   },
+   {
+    "name": ".env quyền 600, owner webapp",
+    "kind": "sh",
+    "cmd": "[ \"$(stat -c %U:%a /opt/webapp/.env)\" = webapp:600 ]"
+   }
+  ],
+  "solution": "useradd -m webapp\nmkdir -p /var/log/webapp /opt/webapp\nchown webapp:webapp /var/log/webapp\nchmod 0700 /var/log/webapp\necho 'PORT=8000' > /opt/webapp/.env\nchown webapp /opt/webapp/.env\nchmod 600 /opt/webapp/.env\n"
+ },
+ {
+  "id": "git-1",
+  "group": "git",
+  "mode": "script",
+  "title": "Practice_Git (đề gốc)",
+  "prompt": "mkdir ex4 and cd into it. git init with the -b flag for branch main. Configure user.name and user.email for this repository only. Create src and docs. Create HelloWorld.txt, copy it into src. Stage HelloWorld.txt. Use a Git command to rename HelloWorld.txt to Hi.txt, then a Git command to move Hi.txt into docs. Commit \"Initial commit\" (include everything). Create and switch to branch feature with a single command. Create src/app.txt containing \"version 1\", commit \"Add app.txt\". Switch to main. Create src/app.txt containing \"main version\", commit \"Add app.txt on main\". Merge feature (conflict). Resolve by keeping both lines (version 1 then main version), stage, and finish with git commit --no-edit. Delete branch feature.",
+  "checks": [
+   {
+    "name": "ex4 là repo, nhánh main",
+    "kind": "sh",
+    "cmd": "cd ex4 && [ \"$(git branch --show-current)\" = main ]"
+   },
+   {
+    "name": "git init -b main",
+    "kind": "regex",
+    "pattern": "git\\s+init\\s+-b\\s+main"
+   },
+   {
+    "name": "Config cấp repo (không --global)",
+    "kind": "sh",
+    "cmd": "cd ex4 && git config --local user.name && git config --local user.email"
+   },
+   {
+    "name": "Không dùng --global",
+    "kind": "absent_regex",
+    "pattern": "git\\s+config\\s+--global"
+   },
+   {
+    "name": "Dùng git mv",
+    "kind": "regex",
+    "pattern": "git\\s+mv\\s"
+   },
+   {
+    "name": "docs/Hi.txt được track",
+    "kind": "sh",
+    "cmd": "cd ex4 && git ls-files --error-unmatch docs/Hi.txt"
+   },
+   {
+    "name": "switch -c / checkout -b",
+    "kind": "regex",
+    "pattern": "git\\s+(switch\\s+-c|checkout\\s+-b)\\s+feature"
+   },
+   {
+    "name": "Merge commit có 2 parent",
+    "kind": "sh",
+    "cmd": "cd ex4 && [ $(git rev-list --parents -n1 HEAD | wc -w) -eq 3 ]"
+   },
+   {
+    "name": "Giữ cả hai dòng",
+    "kind": "sh",
+    "cmd": "cd ex4 && grep -qx 'version 1' src/app.txt && grep -qx 'main version' src/app.txt && ! grep -q '<<<<<<<' src/app.txt"
+   },
+   {
+    "name": "commit --no-edit",
+    "kind": "regex",
+    "pattern": "git\\s+commit\\s+--no-edit"
+   },
+   {
+    "name": "Xoá nhánh feature",
+    "kind": "sh",
+    "cmd": "cd ex4 && ! git show-ref --verify --quiet refs/heads/feature"
+   },
+   {
+    "name": "Dùng git branch -d",
+    "kind": "regex",
+    "pattern": "git\\s+branch\\s+-[dD]\\s+feature"
+   },
+   {
+    "name": "Working tree sạch",
+    "kind": "sh",
+    "cmd": "cd ex4 && [ -z \"$(git status --porcelain)\" ]"
+   }
+  ],
+  "solution": "mkdir ex4\ncd ex4\ngit init -b main\ngit config user.name \"user\"\ngit config user.email \"user@example.com\"\nmkdir src docs\ntouch HelloWorld.txt\ncp HelloWorld.txt src/\ngit add HelloWorld.txt\ngit mv HelloWorld.txt Hi.txt\ngit mv Hi.txt docs/\ngit add -A\ngit commit -m \"Initial commit\"\ngit switch -c feature\necho \"version 1\" > src/app.txt\ngit add src/app.txt\ngit commit -m \"Add app.txt\"\ngit switch main\necho \"main version\" > src/app.txt\ngit add src/app.txt\ngit commit -m \"Add app.txt on main\"\ngit merge feature || true\nprintf 'version 1\\nmain version\\n' > src/app.txt\ngit add src/app.txt\ngit commit --no-edit\ngit branch -d feature\n"
+ },
+ {
+  "id": "git-2",
+  "group": "git",
+  "mode": "script",
+  "title": "Fast-forward, tag và .gitignore",
+  "prompt": "mkdir repo and cd into it. git init -b main; config user.name/email locally. Create .gitignore that ignores .env and the directory __pycache__/. Create README.md (\"demo\") and .env (\"KEY=1\"). Stage everything with git add . and commit \"init\". Create branch hotfix with switch -c, add line \"fix\" to README.md, commit with git commit -am \"fix readme\". Switch to main and merge hotfix (it must be a fast-forward). Create an annotated tag v1.0 with message \"release 1.0\". Delete hotfix.",
+  "checks": [
+   {
+    "name": ".env không được track",
+    "kind": "sh",
+    "cmd": "cd repo && ! git ls-files --error-unmatch .env"
+   },
+   {
+    "name": ".gitignore có .env và __pycache__/",
+    "kind": "sh",
+    "cmd": "cd repo && grep -qx '.env' .gitignore && grep -qx '__pycache__/' .gitignore"
+   },
+   {
+    "name": "Dùng commit -am",
+    "kind": "regex",
+    "pattern": "git\\s+commit\\s+-am"
+   },
+   {
+    "name": "Lịch sử thẳng (fast-forward, 2 commit)",
+    "kind": "sh",
+    "cmd": "cd repo && [ $(git rev-list --count HEAD) -eq 2 ] && [ $(git rev-list --merges --count HEAD) -eq 0 ]"
+   },
+   {
+    "name": "Tag v1.0 là annotated",
+    "kind": "sh",
+    "cmd": "cd repo && [ $(git cat-file -t v1.0) = tag ]"
+   },
+   {
+    "name": "Dùng git tag -a",
+    "kind": "regex",
+    "pattern": "git\\s+tag\\s+-a\\s+v1\\.0"
+   },
+   {
+    "name": "Đã xoá hotfix",
+    "kind": "sh",
+    "cmd": "cd repo && ! git show-ref --verify --quiet refs/heads/hotfix"
+   }
+  ],
+  "solution": "mkdir repo\ncd repo\ngit init -b main\ngit config user.name u\ngit config user.email u@example.com\nprintf '.env\\n__pycache__/\\n' > .gitignore\necho demo > README.md\necho KEY=1 > .env\ngit add .\ngit commit -m \"init\"\ngit switch -c hotfix\necho fix >> README.md\ngit commit -am \"fix readme\"\ngit switch main\ngit merge hotfix\ngit tag -a v1.0 -m \"release 1.0\"\ngit branch -d hotfix\n"
+ },
+ {
+  "id": "git-3",
+  "group": "git",
+  "mode": "script",
+  "title": "Hoàn tác: rm --cached, restore, amend",
+  "prompt": "mkdir undo and cd into it. git init -b main; local config. Create app.py (\"v1\") and secret.txt (\"s\"). Stage both and commit \"init\". Stop tracking secret.txt WITHOUT deleting it from disk (git rm --cached), add secret.txt to .gitignore, stage .gitignore and amend the last commit (keep message, use --no-edit). Then change app.py to \"v2\" and discard that change with git restore.",
+  "checks": [
+   {
+    "name": "Dùng git rm --cached",
+    "kind": "regex",
+    "pattern": "git\\s+rm\\s+--cached"
+   },
+   {
+    "name": "secret.txt còn trên đĩa nhưng không track",
+    "kind": "sh",
+    "cmd": "cd undo && test -f secret.txt && ! git ls-files --error-unmatch secret.txt"
+   },
+   {
+    "name": "Chỉ có 1 commit (đã amend)",
+    "kind": "sh",
+    "cmd": "cd undo && [ $(git rev-list --count HEAD) -eq 1 ]"
+   },
+   {
+    "name": "Dùng --amend",
+    "kind": "regex",
+    "pattern": "git\\s+commit\\s+--amend"
+   },
+   {
+    "name": ".gitignore trong commit",
+    "kind": "sh",
+    "cmd": "cd undo && git ls-files --error-unmatch .gitignore"
+   },
+   {
+    "name": "app.py quay về v1",
+    "kind": "sh",
+    "cmd": "cd undo && grep -qx v1 app.py"
+   },
+   {
+    "name": "Dùng git restore",
+    "kind": "regex",
+    "pattern": "git\\s+restore\\s+app\\.py"
+   }
+  ],
+  "solution": "mkdir undo\ncd undo\ngit init -b main\ngit config user.name u\ngit config user.email u@example.com\necho v1 > app.py\necho s > secret.txt\ngit add app.py secret.txt\ngit commit -m init\ngit rm --cached secret.txt\necho secret.txt > .gitignore\ngit add .gitignore\ngit commit --amend --no-edit\necho v2 > app.py\ngit restore app.py\n"
+ },
+ {
+  "id": "git-4",
+  "group": "git",
+  "mode": "script",
+  "title": "Remote cục bộ: push, fetch, upstream",
+  "prompt": "Create a bare repository server.git (git init --bare -b main). Create repo dev (git init -b main, local config), add file a.txt (\"1\"), commit \"a\". Add remote origin pointing to ../server.git and push main with upstream set (-u). Then clone server.git into teammate, inside teammate add b.txt, commit \"b\" (local config needed) and push. Back in dev: git fetch (do NOT merge), so dev's main still has 1 commit while origin/main has 2.",
+  "checks": [
+   {
+    "name": "server.git là bare",
+    "kind": "sh",
+    "cmd": "[ \"$(git -C server.git rev-parse --is-bare-repository)\" = true ]"
+   },
+   {
+    "name": "Dùng push -u",
+    "kind": "regex",
+    "pattern": "git\\s+push\\s+(-u|--set-upstream)\\s+origin\\s+main"
+   },
+   {
+    "name": "dev có upstream origin/main",
+    "kind": "sh",
+    "cmd": "[ \"$(git -C dev rev-parse --abbrev-ref main@{u})\" = origin/main ]"
+   },
+   {
+    "name": "dev/main vẫn 1 commit",
+    "kind": "sh",
+    "cmd": "[ $(git -C dev rev-list --count main) -eq 1 ]"
+   },
+   {
+    "name": "origin/main trong dev có 2 commit",
+    "kind": "sh",
+    "cmd": "[ $(git -C dev rev-list --count origin/main) -eq 2 ]"
+   },
+   {
+    "name": "Dùng git fetch",
+    "kind": "regex",
+    "pattern": "git\\s+fetch"
+   }
+  ],
+  "solution": "git init --bare -b main server.git\nmkdir dev && cd dev\ngit init -b main\ngit config user.name u\ngit config user.email u@example.com\necho 1 > a.txt\ngit add a.txt\ngit commit -m a\ngit remote add origin ../server.git\ngit push -u origin main\ncd ..\ngit clone server.git teammate\ncd teammate\ngit config user.name t\ngit config user.email t@example.com\necho 2 > b.txt\ngit add b.txt\ngit commit -m b\ngit push\ncd ../dev\ngit fetch\n"
+ },
+ {
+  "id": "github-1",
+  "group": "github",
+  "mode": "script",
+  "title": "Buổi 1: repo chuẩn để nộp GitHub",
+  "prompt": "Buổi 1 nộp link repo GitHub + mã commit. Ở đây mô phỏng bằng script: tạo repo myrepo (git init -b main, config local) sao cho: có README.md ít nhất 5 từ; có .gitignore loại trừ .env; lịch sử có ít nhất 5 commit; có file .env nhưng KHÔNG được commit. In ra mã commit 40 ký tự cuối cùng bằng git rev-parse HEAD.",
+  "checks": [
+   {
+    "name": "Có README.md",
+    "kind": "sh",
+    "cmd": "cd myrepo && git ls-files --error-unmatch README.md"
+   },
+   {
+    "name": "README ≥ 5 từ",
+    "kind": "sh",
+    "cmd": "cd myrepo && [ $(git show HEAD:README.md | wc -w) -ge 5 ]"
+   },
+   {
+    "name": "Có .gitignore",
+    "kind": "sh",
+    "cmd": "cd myrepo && git ls-files --error-unmatch .gitignore"
+   },
+   {
+    "name": ".gitignore loại trừ .env",
+    "kind": "sh",
+    "cmd": "cd myrepo && git check-ignore -q .env"
+   },
+   {
+    "name": ".env không nằm trong commit",
+    "kind": "sh",
+    "cmd": "cd myrepo && ! git ls-files --error-unmatch .env"
+   },
+   {
+    "name": "≥ 5 commit",
+    "kind": "sh",
+    "cmd": "cd myrepo && [ $(git rev-list --count HEAD) -ge 5 ]"
+   },
+   {
+    "name": "In mã commit (rev-parse HEAD)",
+    "kind": "regex",
+    "pattern": "git\\s+rev-parse\\s+HEAD"
+   }
+  ],
+  "solution": "mkdir myrepo && cd myrepo\ngit init -b main\ngit config user.name u\ngit config user.email u@example.com\necho \"Demo project for AI1308 course\" > README.md\ngit add README.md && git commit -m \"Add README\"\necho .env > .gitignore\ngit add .gitignore && git commit -m \"Add gitignore\"\necho KEY=1 > .env\necho \"print('hi')\" > main.py\ngit add main.py && git commit -m \"Add main\"\necho \"fastapi\" > requirements.txt\ngit add requirements.txt && git commit -m \"Add requirements\"\necho \"Run: python main.py\" >> README.md\ngit commit -am \"Update README\"\ngit rev-parse HEAD\n"
+ },
+ {
+  "id": "fastapi-1",
+  "group": "fastapi",
+  "mode": "files",
+  "title": "Buổi 3 (đề gốc): POST /chat và GET /health",
+  "prompt": "Nộp dự án (mô phỏng ZIP) gồm: main.py có app FastAPI với GET /health trả {\"status\": \"ok\"} và POST /chat nhận JSON {\"message\": str} trả {\"reply\": str} (không cần gọi LLM thật, trả lời giả lập); requirements.txt có dòng fastapi; .env chỉ liệt kê tên biến dạng TEN_BIEN= (không có giá trị), ví dụ GEMINI_API_KEY=. Bộ chấm còn chạy thử uvicorn main:app và gọi 2 endpoint.",
+  "files_template": {
+   "main.py": "",
+   "requirements.txt": "",
+   ".env": ""
+  },
+  "checks": [
+   {
+    "name": "Có main.py",
+    "kind": "sh",
+    "cmd": "test -f main.py"
+   },
+   {
+    "name": "Khai báo POST /chat",
+    "kind": "regex",
+    "file": "main.py",
+    "pattern": "@\\w+\\.post\\(\\s*[\"']/chat[\"']"
+   },
+   {
+    "name": "Khai báo GET /health",
+    "kind": "regex",
+    "file": "main.py",
+    "pattern": "@\\w+\\.get\\(\\s*[\"']/health[\"']"
+   },
+   {
+    "name": "requirements.txt có fastapi",
+    "kind": "regex",
+    "file": "requirements.txt",
+    "pattern": "^fastapi",
+    "flags": "i"
+   },
+   {
+    "name": ".env liệt kê tên biến không có giá trị",
+    "kind": "sh",
+    "cmd": "test -s .env && ! grep -Eq '^[A-Z_][A-Z0-9_]*=.+' .env && grep -Eq '^[A-Z_][A-Z0-9_]*=$' .env"
+   },
+   {
+    "name": "Chạy được: /health trả status ok",
+    "kind": "sh",
+    "cmd": "(uvicorn main:app --port 8000 >/tmp/uv.log 2>&1 &) ; for i in $(seq 20); do curl -s localhost:8000/health && break; sleep 0.3; done | grep -Eq '\"status\": ?\"ok\"'"
+   },
+   {
+    "name": "POST /chat trả trường reply",
+    "kind": "sh",
+    "cmd": "(uvicorn main:app --port 8001 >/tmp/uv2.log 2>&1 &) ; for i in $(seq 20); do curl -s -X POST localhost:8001/chat -H 'Content-Type: application/json' -d '{\"message\":\"hi\"}' && break; sleep 0.3; done | grep -q '\"reply\"'"
+   }
+  ],
+  "solution": {
+   "main.py": "from fastapi import FastAPI\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\n\nclass ChatRequest(BaseModel):\n    message: str\n\n\nclass ChatResponse(BaseModel):\n    reply: str\n\n\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}\n\n\n@app.post(\"/chat\", response_model=ChatResponse)\ndef chat(req: ChatRequest):\n    return ChatResponse(reply=f\"Bạn nói: {req.message}\")\n",
+   "requirements.txt": "fastapi\nuvicorn[standard]\npython-dotenv\n",
+   ".env": "GEMINI_API_KEY=\nGEMINI_MODEL=\n"
+  }
+ },
+ {
+  "id": "fastapi-2",
+  "group": "fastapi",
+  "mode": "files",
+  "title": "APIRouter + Pydantic validate (422)",
+  "prompt": "Tạo routers/chat.py có router = APIRouter(prefix=\"/chat\", tags=[\"chat\"]) với POST \"\" (tức /chat) nhận ChatRequest(message: str = Field(min_length=1)) trả {\"reply\": ...}. main.py tạo app, include_router(chat.router) và có GET /health. Gửi message rỗng phải nhận 422. Cần routers/__init__.py (có thể rỗng).",
+  "files_template": {
+   "main.py": "",
+   "routers/__init__.py": "",
+   "routers/chat.py": ""
+  },
+  "checks": [
+   {
+    "name": "APIRouter có prefix /chat",
+    "kind": "regex",
+    "file": "routers/chat.py",
+    "pattern": "APIRouter\\([^)]*prefix\\s*=\\s*[\"']/chat[\"']"
+   },
+   {
+    "name": "Field(min_length=1)",
+    "kind": "regex",
+    "file": "routers/chat.py",
+    "pattern": "Field\\([^)]*min_length\\s*=\\s*1"
+   },
+   {
+    "name": "main.py gọi include_router",
+    "kind": "regex",
+    "file": "main.py",
+    "pattern": "include_router\\("
+   },
+   {
+    "name": "message rỗng → 422",
+    "kind": "sh",
+    "cmd": "(uvicorn main:app --port 8002 >/tmp/a.log 2>&1 &) ; for i in $(seq 20); do c=$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8002/chat -H 'Content-Type: application/json' -d '{\"message\":\"\"}'); [ \"$c\" != 000 ] && break; sleep 0.3; done; [ \"$c\" = 422 ]"
+   },
+   {
+    "name": "message hợp lệ → 200",
+    "kind": "sh",
+    "cmd": "(uvicorn main:app --port 8003 >/tmp/b.log 2>&1 &) ; for i in $(seq 20); do c=$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8003/chat -H 'Content-Type: application/json' -d '{\"message\":\"hi\"}'); [ \"$c\" != 000 ] && break; sleep 0.3; done; [ \"$c\" = 200 ]"
+   }
+  ],
+  "solution": {
+   "main.py": "from fastapi import FastAPI\nfrom routers import chat\n\napp = FastAPI()\napp.include_router(chat.router)\n\n\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}\n",
+   "routers/__init__.py": "",
+   "routers/chat.py": "from fastapi import APIRouter\nfrom pydantic import BaseModel, Field\n\nrouter = APIRouter(prefix=\"/chat\", tags=[\"chat\"])\n\n\nclass ChatRequest(BaseModel):\n    message: str = Field(min_length=1)\n\n\n@router.post(\"\")\ndef chat(req: ChatRequest):\n    return {\"reply\": req.message.upper()}\n"
+  }
+ },
+ {
+  "id": "postgres-1",
+  "group": "postgres",
+  "mode": "files",
+  "title": "Buổi 4 (đề gốc): bảng messages + lưu/đọc lịch sử",
+  "prompt": "Bộ chấm đọc mã nguồn (chấm tĩnh). db.py: có câu CREATE TABLE messages với cột role và content; hàm luu_tin_nhan(role, content) dùng INSERT và kết thúc giao dịch (conn.commit()); hàm doc_lich_su() dùng SELECT. main.py: POST /chat gọi luu_tin_nhan, GET /history gọi doc_lich_su. .env.example khai báo DATABASE_URL=.",
+  "files_template": {
+   "db.py": "",
+   "main.py": "",
+   ".env.example": ""
+  },
+  "checks": [
+   {
+    "name": "CREATE TABLE messages",
+    "kind": "regex",
+    "file": "db.py",
+    "pattern": "CREATE\\s+TABLE\\s+(IF\\s+NOT\\s+EXISTS\\s+)?messages",
+    "flags": "i"
+   },
+   {
+    "name": "Có cột role và content",
+    "kind": "regex",
+    "file": "db.py",
+    "pattern": "role[\\s\\S]*content|content[\\s\\S]*role"
+   },
+   {
+    "name": "Hàm lưu có INSERT",
+    "kind": "regex",
+    "file": "db.py",
+    "pattern": "def\\s+luu_tin_nhan[\\s\\S]*INSERT\\s+INTO\\s+messages",
+    "flags": "i"
+   },
+   {
+    "name": "Kết thúc giao dịch (commit)",
+    "kind": "regex",
+    "file": "db.py",
+    "pattern": "\\.commit\\(\\)"
+   },
+   {
+    "name": "Hàm đọc có SELECT",
+    "kind": "regex",
+    "file": "db.py",
+    "pattern": "def\\s+doc_lich_su[\\s\\S]*SELECT",
+    "flags": "i"
+   },
+   {
+    "name": "/chat gọi luu_tin_nhan",
+    "kind": "regex",
+    "file": "main.py",
+    "pattern": "[\"']/chat[\"'][\\s\\S]*luu_tin_nhan\\("
+   },
+   {
+    "name": "/history gọi doc_lich_su",
+    "kind": "regex",
+    "file": "main.py",
+    "pattern": "[\"']/history[\"'][\\s\\S]*doc_lich_su\\("
+   },
+   {
+    "name": ".env.example có DATABASE_URL=",
+    "kind": "regex",
+    "file": ".env.example",
+    "pattern": "^DATABASE_URL="
+   },
+   {
+    "name": "Python hợp lệ cú pháp",
+    "kind": "sh",
+    "cmd": "python -m py_compile db.py main.py"
+   }
+  ],
+  "solution": {
+   "db.py": "import os\n\nimport psycopg\n\nDATABASE_URL = os.getenv(\"DATABASE_URL\")\n\nSCHEMA = \"\"\"\nCREATE TABLE IF NOT EXISTS messages (\n    id SERIAL PRIMARY KEY,\n    role VARCHAR(20) NOT NULL,\n    content TEXT NOT NULL,\n    created_at TIMESTAMP DEFAULT now()\n)\n\"\"\"\n\n\ndef ket_noi():\n    return psycopg.connect(DATABASE_URL)\n\n\ndef tao_bang():\n    with ket_noi() as conn:\n        conn.execute(SCHEMA)\n        conn.commit()\n\n\ndef luu_tin_nhan(role, content):\n    with ket_noi() as conn:\n        conn.execute(\"INSERT INTO messages (role, content) VALUES (%s, %s)\", (role, content))\n        conn.commit()\n\n\ndef doc_lich_su():\n    with ket_noi() as conn:\n        rows = conn.execute(\"SELECT role, content FROM messages ORDER BY id\").fetchall()\n    return [{\"role\": r, \"content\": c} for r, c in rows]\n",
+   "main.py": "from fastapi import FastAPI\nfrom pydantic import BaseModel\n\nfrom db import doc_lich_su, luu_tin_nhan\n\napp = FastAPI()\n\n\nclass ChatRequest(BaseModel):\n    message: str\n\n\n@app.post(\"/chat\")\ndef chat(req: ChatRequest):\n    luu_tin_nhan(\"user\", req.message)\n    reply = \"(giả lập) \" + req.message\n    luu_tin_nhan(\"assistant\", reply)\n    return {\"reply\": reply}\n\n\n@app.get(\"/history\")\ndef history():\n    return doc_lich_su()\n",
+   ".env.example": "DATABASE_URL=postgresql://user:secret@localhost:5432/chatdb\n"
+  }
+ },
+ {
+  "id": "postgres-2",
+  "group": "postgres",
+  "mode": "files",
+  "title": "SQL viết tay: 2 bảng + JOIN",
+  "prompt": "Viết schema.sql gồm: bảng conversations (id SERIAL PRIMARY KEY, title TEXT NOT NULL); bảng messages (id SERIAL PRIMARY KEY, conversation_id INTEGER REFERENCES conversations(id), role VARCHAR(20) NOT NULL, content TEXT NOT NULL, created_at TIMESTAMP DEFAULT now()). Viết queries.sql gồm: 1 câu INSERT vào conversations có RETURNING id; 1 câu SELECT dùng JOIN ... ON để lấy title cùng content, sắp theo created_at; 1 câu UPDATE và 1 câu DELETE có WHERE.",
+  "files_template": {
+   "schema.sql": "",
+   "queries.sql": ""
+  },
+  "checks": [
+   {
+    "name": "Bảng conversations",
+    "kind": "regex",
+    "file": "schema.sql",
+    "pattern": "CREATE\\s+TABLE\\s+conversations",
+    "flags": "i"
+   },
+   {
+    "name": "SERIAL PRIMARY KEY",
+    "kind": "regex",
+    "file": "schema.sql",
+    "pattern": "SERIAL\\s+PRIMARY\\s+KEY",
+    "flags": "i"
+   },
+   {
+    "name": "Khoá ngoại REFERENCES conversations",
+    "kind": "regex",
+    "file": "schema.sql",
+    "pattern": "REFERENCES\\s+conversations\\s*\\(\\s*id\\s*\\)",
+    "flags": "i"
+   },
+   {
+    "name": "DEFAULT now()",
+    "kind": "regex",
+    "file": "schema.sql",
+    "pattern": "DEFAULT\\s+now\\(\\)",
+    "flags": "i"
+   },
+   {
+    "name": "INSERT ... RETURNING id",
+    "kind": "regex",
+    "file": "queries.sql",
+    "pattern": "INSERT\\s+INTO\\s+conversations[\\s\\S]*?RETURNING\\s+id",
+    "flags": "i"
+   },
+   {
+    "name": "JOIN ... ON",
+    "kind": "regex",
+    "file": "queries.sql",
+    "pattern": "JOIN\\s+\\w+(\\s+\\w+)?\\s+ON\\s",
+    "flags": "i"
+   },
+   {
+    "name": "ORDER BY created_at",
+    "kind": "regex",
+    "file": "queries.sql",
+    "pattern": "ORDER\\s+BY\\s+[\\w.]*created_at",
+    "flags": "i"
+   },
+   {
+    "name": "UPDATE có WHERE",
+    "kind": "regex",
+    "file": "queries.sql",
+    "pattern": "UPDATE\\s+\\w+\\s+SET[^;]*WHERE",
+    "flags": "i"
+   },
+   {
+    "name": "DELETE có WHERE",
+    "kind": "regex",
+    "file": "queries.sql",
+    "pattern": "DELETE\\s+FROM\\s+\\w+\\s+WHERE",
+    "flags": "i"
+   }
+  ],
+  "solution": {
+   "schema.sql": "CREATE TABLE conversations (\n    id SERIAL PRIMARY KEY,\n    title TEXT NOT NULL\n);\n\nCREATE TABLE messages (\n    id SERIAL PRIMARY KEY,\n    conversation_id INTEGER REFERENCES conversations(id),\n    role VARCHAR(20) NOT NULL,\n    content TEXT NOT NULL,\n    created_at TIMESTAMP DEFAULT now()\n);\n",
+   "queries.sql": "INSERT INTO conversations (title) VALUES ('Ôn thi') RETURNING id;\n\nSELECT c.title, m.content\nFROM messages m\nJOIN conversations c ON m.conversation_id = c.id\nORDER BY m.created_at;\n\nUPDATE conversations SET title = 'Ôn thi AI1308' WHERE id = 1;\n\nDELETE FROM messages WHERE id = 3;\n"
+  }
+ },
+ {
+  "id": "docker-1",
+  "group": "docker",
+  "mode": "files",
+  "title": "Buổi 5 (đề gốc): Dockerfile multi-stage",
+  "prompt": "Nộp app FastAPI có GET /health trả {\"status\": \"ok\"} kèm Dockerfile multi-stage (≥ 2 lệnh FROM đầu dòng; stage sau có COPY --from=...) và .dockerignore có nội dung thật, loại trừ .env. CMD chạy uvicorn với --host 0.0.0.0. Bộ chấm chạy app và gọi /health (mô phỏng chạy container).",
+  "files_template": {
+   "main.py": "",
+   "requirements.txt": "",
+   "Dockerfile": "",
+   ".dockerignore": ""
+  },
+  "checks": [
+   {
+    "name": "≥ 2 lệnh FROM (multi-stage)",
+    "kind": "sh",
+    "cmd": "[ $(grep -Eic '^FROM\\s' Dockerfile) -ge 2 ]"
+   },
+   {
+    "name": "COPY --from= ở stage sau",
+    "kind": "regex",
+    "file": "Dockerfile",
+    "pattern": "^COPY\\s+--from=",
+    "flags": "i"
+   },
+   {
+    "name": "Stage đầu đặt tên bằng AS",
+    "kind": "regex",
+    "file": "Dockerfile",
+    "pattern": "^FROM\\s+\\S+\\s+AS\\s+\\w+",
+    "flags": "i"
+   },
+   {
+    "name": "CMD có --host 0.0.0.0",
+    "kind": "regex",
+    "file": "Dockerfile",
+    "pattern": "^CMD[^\\n]*0\\.0\\.0\\.0",
+    "flags": "i"
+   },
+   {
+    "name": ".dockerignore có nội dung thật",
+    "kind": "sh",
+    "cmd": "[ $(grep -Evc '^\\s*(#|$)' .dockerignore) -ge 2 ]"
+   },
+   {
+    "name": ".dockerignore loại trừ .env",
+    "kind": "regex",
+    "file": ".dockerignore",
+    "pattern": "^\\.env\\s*$"
+   },
+   {
+    "name": "Container trả lời /health",
+    "kind": "sh",
+    "cmd": "(uvicorn main:app --host 0.0.0.0 --port 8004 >/tmp/d.log 2>&1 &) ; for i in $(seq 20); do curl -s localhost:8004/health && break; sleep 0.3; done | grep -Eq '\"status\": ?\"ok\"'"
+   }
+  ],
+  "solution": {
+   "main.py": "from fastapi import FastAPI\n\napp = FastAPI()\n\n\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}\n",
+   "requirements.txt": "fastapi\nuvicorn[standard]\n",
+   "Dockerfile": "FROM python:3.12-slim AS build\nWORKDIR /build\nCOPY requirements.txt .\nRUN pip install --no-cache-dir --prefix=/install -r requirements.txt\n\nFROM python:3.12-slim\nWORKDIR /app\nCOPY --from=build /install /usr/local\nCOPY . .\nEXPOSE 8000\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n",
+   ".dockerignore": ".env\n.git\n__pycache__/\n*.pyc\n.venv/\n"
+  }
+ },
+ {
+  "id": "docker-2",
+  "group": "docker",
+  "mode": "files",
+  "title": "Dockerfile tối ưu cache + compose api/db",
+  "prompt": "Viết Dockerfile (một stage là đủ) theo thứ tự tối ưu cache: FROM python:3.12-slim, WORKDIR /app, COPY requirements.txt . TRƯỚC, RUN pip install -r requirements.txt, rồi mới COPY . ., tạo user không phải root (useradd) và USER, EXPOSE 8000, CMD dạng JSON array. Viết compose.yaml với 2 service: api (build: ., ports \"8000:8000\", env_file: .env, depends_on: db) và db (image postgres:16, environment POSTGRES_PASSWORD, volumes named volume pgdata:/var/lib/postgresql/data); khai báo volumes: pgdata ở cuối.",
+  "files_template": {
+   "Dockerfile": "",
+   "compose.yaml": ""
+  },
+  "checks": [
+   {
+    "name": "COPY requirements.txt trước COPY . .",
+    "kind": "sh",
+    "cmd": "a=$(grep -n -Ei '^COPY\\s+requirements.txt' Dockerfile | head -1 | cut -d: -f1); b=$(grep -n -Ei '^COPY\\s+\\.\\s+\\.' Dockerfile | head -1 | cut -d: -f1); [ -n \"$a\" ] && [ -n \"$b\" ] && [ $a -lt $b ]"
+   },
+   {
+    "name": "RUN pip install giữa hai COPY",
+    "kind": "sh",
+    "cmd": "a=$(grep -n -Ei '^COPY\\s+requirements.txt' Dockerfile | cut -d: -f1); r=$(grep -n -Ei '^RUN\\s+pip' Dockerfile | head -1 | cut -d: -f1); b=$(grep -n -Ei '^COPY\\s+\\.\\s+\\.' Dockerfile | cut -d: -f1); [ $a -lt $r ] && [ $r -lt $b ]"
+   },
+   {
+    "name": "Chạy bằng user không phải root",
+    "kind": "regex",
+    "file": "Dockerfile",
+    "pattern": "^USER\\s+(?!root)\\w+",
+    "flags": "i"
+   },
+   {
+    "name": "CMD dạng JSON array",
+    "kind": "regex",
+    "file": "Dockerfile",
+    "pattern": "^CMD\\s*\\[",
+    "flags": "i"
+   },
+   {
+    "name": "compose.yaml là YAML hợp lệ, có api và db",
+    "kind": "sh",
+    "cmd": "python -c \"import yaml,sys; d=yaml.safe_load(open('compose.yaml')); s=d['services']; assert 'api' in s and 'db' in s\" 2>/dev/null || python -c \"import re;t=open('compose.yaml').read();assert re.search(r'^\\s+api:',t,re.M) and re.search(r'^\\s+db:',t,re.M)\""
+   },
+   {
+    "name": "api mở cổng 8000:8000",
+    "kind": "regex",
+    "file": "compose.yaml",
+    "pattern": "8000:8000"
+   },
+   {
+    "name": "api có env_file",
+    "kind": "regex",
+    "file": "compose.yaml",
+    "pattern": "env_file:"
+   },
+   {
+    "name": "api depends_on db",
+    "kind": "regex",
+    "file": "compose.yaml",
+    "pattern": "depends_on:[\\s\\S]{0,40}db"
+   },
+   {
+    "name": "Named volume pgdata",
+    "kind": "regex",
+    "file": "compose.yaml",
+    "pattern": "pgdata:/var/lib/postgresql/data"
+   },
+   {
+    "name": "Khai báo volumes: pgdata ở cấp cao nhất",
+    "kind": "regex",
+    "file": "compose.yaml",
+    "pattern": "^volumes:\\s*\\n\\s+pgdata:"
+   }
+  ],
+  "solution": {
+   "Dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY . .\nRUN useradd --create-home appuser\nUSER appuser\nEXPOSE 8000\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n",
+   "compose.yaml": "services:\n  api:\n    build: .\n    ports:\n      - \"8000:8000\"\n    env_file: .env\n    depends_on:\n      - db\n  db:\n    image: postgres:16\n    environment:\n      POSTGRES_PASSWORD: secret\n    volumes:\n      - pgdata:/var/lib/postgresql/data\n\nvolumes:\n  pgdata:\n"
+  }
+ }
+]

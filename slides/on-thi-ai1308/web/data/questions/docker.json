@@ -1,0 +1,1433 @@
+[
+ {
+  "id": "docker-001",
+  "topic": "docker",
+  "st": "basics",
+  "q": "Which problems does Docker address?",
+  "o": [
+   "'Works on my machine' but fails on the server",
+   "Missing dependencies on another computer",
+   "Conflicting runtime versions",
+   "Slow internet connections"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.3"
+ },
+ {
+  "id": "docker-002",
+  "topic": "docker",
+  "st": "basics",
+  "q": "What is the correct flow in Docker?",
+  "o": [
+   "Dockerfile → Image → Container",
+   "Container → Image → Dockerfile",
+   "Image → Dockerfile → Container",
+   "Registry → Dockerfile → Container"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.4"
+ },
+ {
+  "id": "docker-003",
+  "topic": "docker",
+  "st": "basics",
+  "q": "Which statements about containers vs virtual machines are true?",
+  "o": [
+   "Containers share the host operating-system kernel",
+   "Containers usually need fewer resources than full VMs",
+   "Each container includes its own kernel",
+   "Containers cannot run on Linux"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.5"
+ },
+ {
+  "id": "docker-004",
+  "topic": "docker",
+  "st": "arch",
+  "q": "Which statements about the Docker architecture are true?",
+  "o": [
+   "The client sends commands to the Docker daemon",
+   "The daemon creates and manages images, containers, networks and volumes",
+   "A registry provides images that can be pulled",
+   "The client runs containers without a daemon"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.6"
+ },
+ {
+  "id": "docker-005",
+  "topic": "docker",
+  "st": "arch",
+  "q": "docker version shows the client but an error for Server. What are likely causes?",
+  "o": [
+   "The daemon is not running",
+   "Your user is not in the docker group",
+   "The image tag is wrong",
+   "The container port is closed"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.40"
+ },
+ {
+  "id": "docker-006",
+  "topic": "docker",
+  "st": "arch",
+  "q": "Which components are part of the Docker engine?",
+  "o": [
+   "containerd",
+   "runc",
+   "shim",
+   "Caddy"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "daemon → containerd → runc (+shim).",
+  "s": "Docker Deep Dive tr.54-63"
+ },
+ {
+  "id": "docker-007",
+  "topic": "docker",
+  "st": "hello",
+  "q": "What happens when you run docker run --rm hello-world for the first time?",
+  "o": [
+   "Docker pulls the image if it is not local",
+   "A new container is created from the image",
+   "The container is removed after it exits",
+   "The image is deleted after it exits"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "--rm xoá container, không xoá image.",
+  "s": "week5 tr.7"
+ },
+ {
+  "id": "docker-008",
+  "topic": "docker",
+  "st": "image",
+  "q": "In nginx:alpine, what are nginx and alpine?",
+  "o": [
+   "Repository and tag",
+   "Tag and repository",
+   "Registry and image ID",
+   "Container and image"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.8"
+ },
+ {
+  "id": "docker-009",
+  "topic": "docker",
+  "st": "image",
+  "q": "Which statements about a Docker image are true?",
+  "o": [
+   "It is built from read-only layers",
+   "One image can create many containers",
+   "It is immutable",
+   "It runs processes by itself"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.8"
+ },
+ {
+  "id": "docker-010",
+  "topic": "docker",
+  "st": "image",
+  "q": "Which statements about images and containers are true?",
+  "o": [
+   "An image is a template; a container has a writable layer",
+   "One image can be used to create many containers",
+   "Stopping a container turns it into a new image",
+   "A container can exist without any image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "MidTerm Q20"
+ },
+ {
+  "id": "docker-011",
+  "topic": "docker",
+  "st": "layers",
+  "q": "Why are image layers useful?",
+  "o": [
+   "They reduce duplicated storage",
+   "They reduce re-downloading of shared layers",
+   "They make containers writable",
+   "They encrypt the image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "MidTerm Q22"
+ },
+ {
+  "id": "docker-012",
+  "topic": "docker",
+  "st": "layers",
+  "q": "Which commands inspect an image's layers or history?",
+  "o": [
+   "docker image history nginx:alpine",
+   "docker image inspect nginx:alpine",
+   "docker logs nginx:alpine",
+   "docker ps -a"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.9"
+ },
+ {
+  "id": "docker-013",
+  "topic": "docker",
+  "st": "layers",
+  "q": "Which Dockerfile instructions create layers with content (not just metadata)?",
+  "o": [
+   "RUN",
+   "COPY",
+   "ENV",
+   "EXPOSE"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "FROM/RUN/COPY tạo layer; ENV, WORKDIR, EXPOSE, CMD chỉ metadata.",
+  "s": "Docker Deep Dive tr.115"
+ },
+ {
+  "id": "docker-014",
+  "topic": "docker",
+  "st": "layers",
+  "q": "When pulling, a layer shows 'Already exists'. Why?",
+  "o": [
+   "The layer is shared and already present locally",
+   "The pull failed",
+   "The image is corrupted",
+   "The tag was reused"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.78"
+ },
+ {
+  "id": "docker-015",
+  "topic": "docker",
+  "st": "layers",
+  "q": "Which identifier of an image is immutable?",
+  "o": [
+   "The digest (sha256 of content)",
+   "The tag",
+   "The repository name",
+   "latest"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.81"
+ },
+ {
+  "id": "docker-016",
+  "topic": "docker",
+  "st": "image",
+  "q": "What is true about the latest tag?",
+  "o": [
+   "It is used if no tag is given",
+   "It does not guarantee the newest version",
+   "It is always the newest build",
+   "It cannot be overwritten"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.70"
+ },
+ {
+  "id": "docker-017",
+  "topic": "docker",
+  "st": "image",
+  "q": "Can you remove an image while an exited container still uses it?",
+  "o": [
+   "No, the container must be removed first (or force)",
+   "Yes, always",
+   "Yes, and the container keeps running",
+   "Only for latest"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.84"
+ },
+ {
+  "id": "docker-018",
+  "topic": "docker",
+  "st": "container",
+  "q": "When does a container normally stop?",
+  "o": [
+   "When its main process exits",
+   "When the image is deleted",
+   "After 10 minutes",
+   "When the host disk is full only"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.10"
+ },
+ {
+  "id": "docker-019",
+  "topic": "docker",
+  "st": "container",
+  "q": "Which commands are correct?",
+  "o": [
+   "docker run -it --name ubuntu-lab ubuntu:24.04 bash",
+   "docker ps -a",
+   "docker start -ai ubuntu-lab",
+   "docker run -d -it bash ubuntu"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.11"
+ },
+ {
+  "id": "docker-020",
+  "topic": "docker",
+  "st": "container",
+  "q": "Which command lists all containers including stopped ones?",
+  "o": [
+   "docker ps -a",
+   "docker ps",
+   "docker images",
+   "docker container prune"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Practice P21"
+ },
+ {
+  "id": "docker-021",
+  "topic": "docker",
+  "st": "container",
+  "q": "After docker run -d --name web nginx:alpine; docker stop web; docker rm web — which statements are true?",
+  "o": [
+   "The image nginx:alpine is still present",
+   "The container and its writable layer were deleted",
+   "docker stop created a new image",
+   "The image was deleted too"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Practice P39"
+ },
+ {
+  "id": "docker-022",
+  "topic": "docker",
+  "st": "container",
+  "q": "A container is stopped (docker stop). What happens to the data in its writable layer?",
+  "o": [
+   "It is kept until the container is removed",
+   "It is lost immediately",
+   "It is saved into the image",
+   "It is moved to a volume"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.96"
+ },
+ {
+  "id": "docker-023",
+  "topic": "docker",
+  "st": "container",
+  "q": "What does docker stop do?",
+  "o": [
+   "Sends SIGTERM, then SIGKILL after a grace period",
+   "Sends SIGKILL immediately",
+   "Deletes the container",
+   "Pauses the container"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Exit code 137 = 128+9.",
+  "s": "Docker Deep Dive tr.98"
+ },
+ {
+  "id": "docker-024",
+  "topic": "docker",
+  "st": "container",
+  "q": "You exit the bash process that is PID 1 of a container. What happens?",
+  "o": [
+   "The container stops",
+   "The container keeps running",
+   "The image is deleted",
+   "Docker restarts it automatically"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Ctrl-PQ để tách ra mà không dừng.",
+  "s": "Docker Deep Dive tr.93"
+ },
+ {
+  "id": "docker-025",
+  "topic": "docker",
+  "st": "container",
+  "q": "You open a shell with docker exec -it web bash and type exit. What happens?",
+  "o": [
+   "Only that new shell ends; the container keeps running",
+   "The container stops",
+   "The container is removed",
+   "The image is rebuilt"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.94"
+ },
+ {
+  "id": "docker-026",
+  "topic": "docker",
+  "st": "run",
+  "q": "In docker run -d --name web -p 8080:80 nginx:alpine, which statements are true?",
+  "o": [
+   "Host port 8080 is mapped to container port 80",
+   "-d runs the container in the background",
+   "--name sets the container name to web",
+   "Container port 8080 is mapped to host port 80"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "-p HOST:CONTAINER.",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "docker-027",
+  "topic": "docker",
+  "st": "run",
+  "q": "Which option passes variables from a .env file to a container?",
+  "o": [
+   "--env-file .env",
+   "--volume .env",
+   "-p .env",
+   "--name .env"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "docker-028",
+  "topic": "docker",
+  "st": "run",
+  "q": "Which commands show the output of the container web?",
+  "o": [
+   "docker logs web",
+   "docker ps",
+   "docker images",
+   "docker rm web"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "docker-029",
+  "topic": "docker",
+  "st": "run",
+  "q": "Which statements about docker run --rm are true?",
+  "o": [
+   "The container is removed automatically after it exits",
+   "It is useful for short-lived containers",
+   "It removes the image after exit",
+   "It keeps the container in docker ps -a"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "MidTerm Q12/14 (dạng)"
+ },
+ {
+  "id": "docker-030",
+  "topic": "docker",
+  "st": "build",
+  "q": "What does the final '.' mean in docker build -t chatbot-api:1.0 . ?",
+  "o": [
+   "The build context (current directory)",
+   "The output directory",
+   "The image tag",
+   "The Dockerfile name"
+  ],
+  "a": [
+   0
+  ],
+  "e": "-f để chọn Dockerfile khác tên.",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "docker-031",
+  "topic": "docker",
+  "st": "build",
+  "q": "Which command checks that the image chatbot-api exists?",
+  "o": [
+   "docker image ls chatbot-api",
+   "docker ps chatbot-api",
+   "docker logs chatbot-api",
+   "docker inspect --container chatbot-api"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "docker-032",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Why copy requirements.txt and install dependencies BEFORE copying the rest of the code?",
+  "o": [
+   "To reuse the cached dependency layer when only code changes",
+   "Because COPY . . cannot copy requirements.txt",
+   "To make the image larger",
+   "Because pip needs the code first"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "llm_app/Dockerfile"
+ },
+ {
+  "id": "docker-033",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Why does CMD use --host 0.0.0.0 for uvicorn?",
+  "o": [
+   "So the app listens on all interfaces and is reachable through the published port",
+   "To enable HTTPS",
+   "To bind only to localhost",
+   "To use port 0"
+  ],
+  "a": [
+   0
+  ],
+  "e": "127.0.0.1 trong container thì từ ngoài không truy cập được.",
+  "s": "llm_app/Dockerfile"
+ },
+ {
+  "id": "docker-034",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which statements about USER appuser in the Dockerfile are true?",
+  "o": [
+   "The app does not run as root",
+   "It reduces the impact of a compromise",
+   "It creates the user automatically",
+   "It changes the base image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Phải RUN useradd trước.",
+  "s": "llm_app/Dockerfile"
+ },
+ {
+  "id": "docker-035",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which statements about Dockerfile syntax are true?",
+  "o": [
+   "Every Dockerfile starts with FROM (after optional ARG/comments)",
+   "Instruction names are not case-sensitive but written in uppercase by convention",
+   "Each RUN creates a new layer",
+   "CMD runs at build time"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "CMD chạy khi start container.",
+  "s": "Docker Deep Dive tr.123"
+ },
+ {
+  "id": "docker-036",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "How can you reduce the number of layers from many RUN instructions?",
+  "o": [
+   "Combine commands with && and line continuation \\",
+   "Use more COPY instructions",
+   "Use EXPOSE",
+   "Use several FROM lines"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.117"
+ },
+ {
+  "id": "docker-037",
+  "topic": "docker",
+  "st": "dockerignore",
+  "q": "Why must the image NOT contain .env?",
+  "o": [
+   "Secrets would leak to anyone who can pull the image",
+   ".env makes the image fail to build",
+   "Docker cannot read .env files",
+   ".env is required to be in /etc"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Tạo .env trên máy chạy.",
+  "s": "Buổi 5; week5 tr.15"
+ },
+ {
+  "id": "docker-038",
+  "topic": "docker",
+  "st": "dockerignore",
+  "q": "Which statements about .dockerignore are true?",
+  "o": [
+   "It excludes files from the build context",
+   "It should exclude .env",
+   "It is the same file as .gitignore",
+   "It deletes files from the host"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Buổi 5"
+ },
+ {
+  "id": "docker-039",
+  "topic": "docker",
+  "st": "multistage",
+  "q": "Which statements about multi-stage builds are true?",
+  "o": [
+   "A Dockerfile has several FROM instructions",
+   "COPY --from=<stage> copies only what is needed into the final image",
+   "The final image is usually smaller",
+   "Every stage ends up in the final image"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.118-123"
+ },
+ {
+  "id": "docker-040",
+  "topic": "docker",
+  "st": "multistage",
+  "q": "How do you name a build stage?",
+  "o": [
+   "FROM python:3.12-slim AS build",
+   "STAGE build",
+   "FROM build",
+   "LABEL stage=build"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.120"
+ },
+ {
+  "id": "docker-041",
+  "topic": "docker",
+  "st": "registry",
+  "q": "Which order pushes a local image to Docker Hub?",
+  "o": [
+   "docker login → docker tag → docker push",
+   "docker push → docker tag → docker login",
+   "docker build → docker pull → docker push",
+   "docker tag → docker run → docker logs"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "docker-042",
+  "topic": "docker",
+  "st": "registry",
+  "q": "Which command tags chatbot-api:1.0 for user alice on Docker Hub?",
+  "o": [
+   "docker tag chatbot-api:1.0 alice/chatbot-api:1.0",
+   "docker tag alice chatbot-api",
+   "docker push chatbot-api:1.0 alice",
+   "docker rename chatbot-api alice"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "docker-043",
+  "topic": "docker",
+  "st": "registry",
+  "q": "Which image names are valid?",
+  "o": [
+   "nginx:alpine (official repository)",
+   "alice/chatbot-api:1.0",
+   "gcr.io/project/app:v1",
+   "chatbot-api::1.0"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.71"
+ },
+ {
+  "id": "docker-044",
+  "topic": "docker",
+  "st": "registry",
+  "q": "The Docker Hub repository is private. What must you do before pulling on another computer?",
+  "o": [
+   "docker login",
+   "docker build",
+   "docker rm",
+   "Nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "docker-045",
+  "topic": "docker",
+  "st": "compose",
+  "q": "In docker compose, how does service api connect to service db?",
+  "o": [
+   "Using the service name db as the hostname",
+   "Using localhost",
+   "Using the host's public IP only",
+   "It cannot"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (Compose)"
+ },
+ {
+  "id": "docker-046",
+  "topic": "docker",
+  "st": "compose",
+  "q": "What does docker compose down -v do?",
+  "o": [
+   "Stops and removes containers and named volumes",
+   "Only stops containers",
+   "Removes images",
+   "Pulls new images"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (Compose)"
+ },
+ {
+  "id": "docker-047",
+  "topic": "docker",
+  "st": "compose",
+  "q": "Which commands update a running compose stack to new images?",
+  "o": [
+   "docker compose pull",
+   "docker compose up -d",
+   "docker compose down -v",
+   "docker compose logs -f"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.20"
+ },
+ {
+  "id": "docker-048",
+  "topic": "docker",
+  "st": "compose",
+  "q": "Which statements compare named volumes and bind mounts correctly?",
+  "o": [
+   "A named volume is managed by Docker",
+   "A bind mount maps a host path into the container",
+   "Both are deleted when the container stops",
+   "Data in a named volume survives container removal"
+  ],
+  "a": [
+   0,
+   1,
+   3
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (Compose)"
+ },
+ {
+  "id": "docker-049",
+  "topic": "docker",
+  "st": "predict",
+  "q": "What does docker ps -a show after these commands?",
+  "o": [
+   "The container web in Exited state",
+   "Nothing",
+   "web Running",
+   "An image named web"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q35 (dạng)",
+  "c": "docker run -d --name web nginx:alpine\ndocker stop web"
+ },
+ {
+  "id": "docker-050",
+  "topic": "docker",
+  "st": "predict",
+  "q": "After these commands, what does docker images nginx show?",
+  "o": [
+   "nginx:alpine is still listed",
+   "Nothing",
+   "An error",
+   "web"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Xoá container không xoá image.",
+  "s": "week5 tr.13",
+  "c": "docker run -d --name web -p 8080:80 nginx:alpine\ndocker stop web\ndocker rm web"
+ },
+ {
+  "id": "docker-051",
+  "topic": "docker",
+  "st": "predict",
+  "q": "How many layers with content does this Dockerfile produce (excluding the base)?",
+  "o": [
+   "2",
+   "5",
+   "6",
+   "1"
+  ],
+  "a": [
+   0
+  ],
+  "e": "RUN và COPY; WORKDIR/ENV/EXPOSE/CMD là metadata.",
+  "s": "Docker Deep Dive tr.115",
+  "c": "FROM python:3.12-slim\nWORKDIR /app\nENV A=1\nCOPY . .\nRUN pip install -r requirements.txt\nEXPOSE 8000\nCMD [\"python\",\"main.py\"]"
+ },
+ {
+  "id": "docker-052",
+  "topic": "docker",
+  "st": "container",
+  "q": "Which lifecycle operations belong to containers (not images)?",
+  "o": [
+   "start, stop, restart",
+   "create and remove",
+   "build and tag",
+   "pull and push"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.12"
+ },
+ {
+  "id": "docker-053",
+  "topic": "docker",
+  "st": "basics",
+  "q": "Which benefits of Docker are listed in the lesson?",
+  "o": [
+   "Consistency",
+   "Portability",
+   "Isolation",
+   "Automatic bug fixing"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.5"
+ },
+ {
+  "id": "docker-054",
+  "topic": "docker",
+  "st": "run",
+  "q": "Can you use -d and -it together for an interactive foreground session?",
+  "o": [
+   "No; -d runs detached while -it is for interactive use",
+   "Yes, it is required",
+   "Only on Windows",
+   "Only with --rm"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.101"
+ },
+ {
+  "id": "docker-055",
+  "topic": "docker",
+  "st": "image",
+  "q": "In alice/chatbot-api:1.0, which statements are true?",
+  "o": [
+   "alice is the user namespace on Docker Hub",
+   "chatbot-api is the repository",
+   "1.0 is the tag",
+   "1.0 is the image digest"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.8"
+ },
+ {
+  "id": "docker-056",
+  "topic": "docker",
+  "st": "image",
+  "q": "Two tags show the same IMAGE ID. What does it mean?",
+  "o": [
+   "They are the same image",
+   "Two copies use double the disk space",
+   "One of them is corrupted",
+   "They are two containers"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.72"
+ },
+ {
+  "id": "docker-057",
+  "topic": "docker",
+  "st": "image",
+  "q": "Which statements about images are FALSE?",
+  "o": [
+   "An image runs processes by itself",
+   "An image has a writable layer",
+   "An image can be pushed to a registry",
+   "An image is built from read-only layers"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu hỏi đảo: chọn phát biểu SAI.",
+  "s": "week5 tr.12"
+ },
+ {
+  "id": "docker-058",
+  "topic": "docker",
+  "st": "layers",
+  "q": "A file exists in a lower layer and a file with the same path is added in a higher layer. Which is visible?",
+  "o": [
+   "The higher layer's file",
+   "The lower layer's file",
+   "Both merged line by line",
+   "Neither"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.76"
+ },
+ {
+  "id": "docker-059",
+  "topic": "docker",
+  "st": "layers",
+  "q": "Which statements about layers and containers are true?",
+  "o": [
+   "Containers from the same image share the read-only layers",
+   "Each container gets its own thin writable layer",
+   "Writing inside a container changes the image",
+   "Removing the container removes the image layers"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.9"
+ },
+ {
+  "id": "docker-060",
+  "topic": "docker",
+  "st": "container",
+  "q": "Which commands keep the container (it still appears in docker ps -a)?",
+  "o": [
+   "docker stop web",
+   "docker run without --rm, after the process exits",
+   "docker rm web",
+   "docker run --rm, after exit"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.10"
+ },
+ {
+  "id": "docker-061",
+  "topic": "docker",
+  "st": "container",
+  "q": "You ran docker run -it --name lab ubuntu bash and typed exit. How do you get back into the same container?",
+  "o": [
+   "docker start -ai lab",
+   "docker run -it --name lab ubuntu bash",
+   "docker attach ubuntu",
+   "docker exec lab"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chạy lại run --name lab sẽ báo trùng tên.",
+  "s": "week5 tr.11"
+ },
+ {
+  "id": "docker-062",
+  "topic": "docker",
+  "st": "container",
+  "q": "You run docker run --name web nginx twice. What happens the second time?",
+  "o": [
+   "Error: the container name web is already in use",
+   "A second container named web is created",
+   "The first container is replaced",
+   "The image is rebuilt"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.104"
+ },
+ {
+  "id": "docker-063",
+  "topic": "docker",
+  "st": "run",
+  "q": "With -p 8080:80, which URL reaches nginx from the host?",
+  "o": [
+   "http://localhost:8080",
+   "http://localhost:80",
+   "http://localhost:8080:80",
+   "http://nginx"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "docker-064",
+  "topic": "docker",
+  "st": "run",
+  "q": "Which mappings publish the FastAPI app (port 8000 inside) on host port 5000?",
+  "o": [
+   "-p 5000:8000",
+   "-p 8000:5000",
+   "-p 5000",
+   "--expose 5000"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "docker-065",
+  "topic": "docker",
+  "st": "run",
+  "q": "Inside a container uvicorn runs with --host 127.0.0.1 and -p 8000:8000 is set. What happens?",
+  "o": [
+   "The app is not reachable from the host",
+   "It works normally",
+   "Docker changes it to 0.0.0.0",
+   "The build fails"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "llm_app"
+ },
+ {
+  "id": "docker-066",
+  "topic": "docker",
+  "st": "run",
+  "q": "Which statements about --env-file .env are true?",
+  "o": [
+   "Variables are passed at run time",
+   ".env does not need to be in the image",
+   "It copies .env into the image",
+   "It requires .env in .dockerignore to be removed"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "docker-067",
+  "topic": "docker",
+  "st": "run",
+  "q": "docker run ubuntu ls /. What happens to the default CMD of the image?",
+  "o": [
+   "It is replaced by ls /",
+   "It runs before ls /",
+   "It runs after ls /",
+   "An error occurs"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.103"
+ },
+ {
+  "id": "docker-068",
+  "topic": "docker",
+  "st": "build",
+  "q": "The Dockerfile is named Dockerfile.prod. Which command builds it?",
+  "o": [
+   "docker build -f Dockerfile.prod -t app .",
+   "docker build Dockerfile.prod",
+   "docker build -t Dockerfile.prod .",
+   "docker run -f Dockerfile.prod"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.112"
+ },
+ {
+  "id": "docker-069",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which statements about RUN instructions are true?",
+  "o": [
+   "Each RUN creates a layer",
+   "Commands run at build time",
+   "They run each time a container starts",
+   "Combining with && reduces layers"
+  ],
+  "a": [
+   0,
+   1,
+   3
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.117"
+ },
+ {
+  "id": "docker-070",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which order gives the best cache reuse when only main.py changes?",
+  "o": [
+   "COPY requirements.txt . → RUN pip install → COPY . .",
+   "COPY . . → RUN pip install",
+   "RUN pip install → COPY requirements.txt .",
+   "COPY . . → COPY requirements.txt ."
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "llm_app/Dockerfile"
+ },
+ {
+  "id": "docker-071",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which instruction sets the working directory for following instructions?",
+  "o": [
+   "WORKDIR /app",
+   "CD /app",
+   "RUN cd /app (persists)",
+   "ENV PWD=/app"
+  ],
+  "a": [
+   0
+  ],
+  "e": "RUN cd không giữ sang lệnh sau.",
+  "s": "llm_app/Dockerfile"
+ },
+ {
+  "id": "docker-072",
+  "topic": "docker",
+  "st": "dockerfile",
+  "q": "Which CMD forms are correct for uvicorn?",
+  "o": [
+   "CMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\"]",
+   "CMD uvicorn main:app --host 0.0.0.0",
+   "CMD [uvicorn main:app]",
+   "CMD ('uvicorn', 'main:app')"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Dạng exec (JSON) hoặc dạng shell.",
+  "s": "Docker Deep Dive"
+ },
+ {
+  "id": "docker-073",
+  "topic": "docker",
+  "st": "dockerignore",
+  "q": "Which .dockerignore content passes the Buổi 5 grader?",
+  "o": [
+   ".env\n__pycache__/\n.git",
+   "# empty",
+   "Dockerfile only",
+   ".gitignore content copied but missing .env"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Cần nội dung thật và loại trừ .env.",
+  "s": "Buổi 5"
+ },
+ {
+  "id": "docker-074",
+  "topic": "docker",
+  "st": "multistage",
+  "q": "Which Dockerfile passes 'multi-stage' in the Buổi 5 grader?",
+  "o": [
+   "Two FROM lines and COPY --from=build in the second stage",
+   "One FROM and two RUN",
+   "Two FROM lines but no COPY --from",
+   "FROM with AS but only one stage"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Buổi 5"
+ },
+ {
+  "id": "docker-075",
+  "topic": "docker",
+  "st": "multistage",
+  "q": "Which statements are true about COPY --from=build /install /usr/local?",
+  "o": [
+   "It copies files from stage named build",
+   "It copies from the host's /install",
+   "It is executed in the final stage",
+   "It downloads from Docker Hub"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.121"
+ },
+ {
+  "id": "docker-076",
+  "topic": "docker",
+  "st": "registry",
+  "q": "docker push chatbot-api:1.0 fails with 'denied: requested access to the resource is denied'. Likely cause?",
+  "o": [
+   "The image is not tagged with your Docker Hub username",
+   "The container is running",
+   "The Dockerfile has no EXPOSE",
+   "Port 443 is closed"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "docker-077",
+  "topic": "docker",
+  "st": "compose",
+  "q": "In compose, depends_on: [db] guarantees what?",
+  "o": [
+   "db is started before api",
+   "db is ready to accept connections",
+   "api retries forever",
+   "db uses the same port"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chỉ thứ tự khởi động, không đảm bảo sẵn sàng.",
+  "s": "Kế hoạch ôn (Compose)"
+ },
+ {
+  "id": "docker-078",
+  "topic": "docker",
+  "st": "compose",
+  "q": "Which compose keys are correct?",
+  "o": [
+   "ports",
+   "env_file",
+   "volumes",
+   "expose_secret"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (Compose)"
+ },
+ {
+  "id": "docker-079",
+  "topic": "docker",
+  "st": "predict",
+  "q": "What does docker ps -a show after docker run --rm hello-world finishes?",
+  "o": [
+   "No hello-world container",
+   "hello-world Exited (0)",
+   "hello-world Up",
+   "An error"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.7"
+ },
+ {
+  "id": "docker-080",
+  "topic": "docker",
+  "st": "predict",
+  "q": "What does cat /data.txt print after docker start -ai lab?",
+  "o": [
+   "hi",
+   "nothing; data was lost at stop",
+   "an error",
+   "the image's default file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "stop giữ writable layer.",
+  "s": "Docker Deep Dive tr.97",
+  "c": "docker run -it --name lab ubuntu bash\n# inside: echo hi > /data.txt; exit\ndocker start -ai lab"
+ },
+ {
+  "id": "docker-081",
+  "topic": "docker",
+  "st": "predict",
+  "q": "What is the result of the last command?",
+  "o": [
+   "Error: image is being used by a stopped container",
+   "The image is removed",
+   "The container is removed",
+   "Nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Docker Deep Dive tr.84",
+  "c": "docker run --name t alpine echo hi\ndocker rmi alpine"
+ }
+]

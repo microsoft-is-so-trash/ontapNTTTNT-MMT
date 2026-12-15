@@ -1,0 +1,1854 @@
+[
+ {
+  "id": "git-001",
+  "topic": "git",
+  "st": "staging",
+  "q": "What is the role of the staging area in Git?",
+  "o": [
+   "It defines the snapshot of the next commit",
+   "It stores the full history of the project",
+   "It is the copy of the files on the remote server",
+   "It automatically backs up every saved file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Staging area (index) chỉ là 'bản chụp sẽ vào commit kế tiếp'. Lịch sử nằm trong Git directory.",
+  "s": "MidTerm Q21; week01 tr.30"
+ },
+ {
+  "id": "git-002",
+  "topic": "git",
+  "st": "staging",
+  "q": "A file is staged with content V2, then edited to V3 and committed without another git add. Which statements are true?",
+  "o": [
+   "The commit contains V2",
+   "The working tree contains V3",
+   "The commit contains V3",
+   "git status shows the file as modified after the commit"
+  ],
+  "a": [
+   0,
+   1,
+   3
+  ],
+  "e": "git add chụp nội dung lúc chạy lệnh. Sau commit, working tree (V3) khác HEAD (V2) nên vẫn là modified.",
+  "s": "Practice P48; Pro Git tr.35",
+  "c": "echo V2 > a.txt\ngit add a.txt\necho V3 > a.txt\ngit commit -m 'x'"
+ },
+ {
+  "id": "git-003",
+  "topic": "git",
+  "st": "states",
+  "q": "Which are the three main states of a file in Git?",
+  "o": [
+   "Modified",
+   "Staged",
+   "Committed",
+   "Compiled"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Ba trạng thái: modified, staged, committed.",
+  "s": "week01 tr.27"
+ },
+ {
+  "id": "git-004",
+  "topic": "git",
+  "st": "states",
+  "q": "Which are the three sections of a Git project?",
+  "o": [
+   "Working tree",
+   "Staging area",
+   "Git directory",
+   "Docker registry"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Working tree, staging area (index), Git directory (.git).",
+  "s": "week01 tr.28"
+ },
+ {
+  "id": "git-005",
+  "topic": "git",
+  "st": "states",
+  "q": "What does the Git directory (.git) store?",
+  "o": [
+   "The metadata and object database of the project",
+   "Only the files currently being edited",
+   "The remote server's configuration only",
+   "A compiled binary of the project"
+  ],
+  "a": [
+   0
+  ],
+  "e": ".git chứa metadata và object database; đây là thứ được sao chép khi clone.",
+  "s": "week01 tr.31"
+ },
+ {
+  "id": "git-006",
+  "topic": "git",
+  "st": "concepts",
+  "q": "How does Git store data compared to many other VCSs?",
+  "o": [
+   "As snapshots of the whole project",
+   "As a list of file-based differences (deltas) only",
+   "Unchanged files are stored as a link to the previous identical file",
+   "Every commit re-copies all files even if unchanged"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "Git lưu snapshot; file không đổi chỉ là liên kết tới bản cũ.",
+  "s": "week01 tr.18"
+ },
+ {
+  "id": "git-007",
+  "topic": "git",
+  "st": "concepts",
+  "q": "Why are most Git operations fast?",
+  "o": [
+   "Nearly every operation is local",
+   "Git always contacts the central server first",
+   "The whole history is on the local disk",
+   "Git compresses data only on the server"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "Gần như mọi thao tác chạy local vì cả lịch sử nằm trên máy.",
+  "s": "week01 tr.22"
+ },
+ {
+  "id": "git-008",
+  "topic": "git",
+  "st": "concepts",
+  "q": "Which statements about Git integrity are true?",
+  "o": [
+   "Everything is checksummed with SHA-1 before it is stored",
+   "A SHA-1 hash is a 40-character hexadecimal string",
+   "Git refers to objects by file name only",
+   "Changing a file without Git noticing is easy"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Mọi thứ được băm SHA-1 (40 ký tự hex) và tham chiếu bằng hash.",
+  "s": "week01 tr.25-26"
+ },
+ {
+  "id": "git-009",
+  "topic": "git",
+  "st": "concepts",
+  "q": "What is a key advantage of a DVCS (such as Git) over a CVCS?",
+  "o": [
+   "Every clone is a full backup of the repository",
+   "There is a single point of failure on the server",
+   "You cannot work offline",
+   "Only one person may commit at a time"
+  ],
+  "a": [
+   0
+  ],
+  "e": "DVCS: mỗi clone là bản sao đầy đủ; CVCS có điểm lỗi đơn ở server.",
+  "s": "week01 tr.9-12"
+ },
+ {
+  "id": "git-010",
+  "topic": "git",
+  "st": "config",
+  "q": "Git configuration has three levels. Which one has the highest priority?",
+  "o": [
+   "--local (the repository)",
+   "--global (the user)",
+   "--system (all users)",
+   "They all have the same priority"
+  ],
+  "a": [
+   0
+  ],
+  "e": "local > global > system: cấp gần repo hơn đè cấp xa hơn.",
+  "s": "week01 tr.38"
+ },
+ {
+  "id": "git-011",
+  "topic": "git",
+  "st": "config",
+  "q": "The exam asks to configure user.name 'for this repository only'. Which command matches?",
+  "o": [
+   "git config user.name \"user\"",
+   "git config --global user.name \"user\"",
+   "git config --system user.name \"user\"",
+   "git init --name user"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Không ghi cờ = --local. --global áp cho mọi repo của user.",
+  "s": "Practice_Git"
+ },
+ {
+  "id": "git-012",
+  "topic": "git",
+  "st": "init",
+  "q": "You run git init in a directory that already contains source files. Which statements are true?",
+  "o": [
+   "A .git subdirectory is created",
+   "Existing files are automatically staged",
+   "No commit exists yet",
+   "A remote named origin is added"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "init chỉ tạo .git; không tự stage, chưa có commit, chưa có remote.",
+  "s": "Practice P1; week01 tr.44"
+ },
+ {
+  "id": "git-013",
+  "topic": "git",
+  "st": "init",
+  "q": "What does git clone do?",
+  "o": [
+   "Copies nearly all data the server has, including full history",
+   "Adds a remote named origin",
+   "Checks out a working copy of the default branch",
+   "Only downloads the latest snapshot without history"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "clone: kéo toàn bộ lịch sử, đặt remote origin, checkout nhánh mặc định.",
+  "s": "week01 tr.46"
+ },
+ {
+  "id": "git-014",
+  "topic": "git",
+  "st": "status",
+  "q": "In git status -s, what does the code 'MM' mean?",
+  "o": [
+   "Modified and staged, then modified again in the working tree",
+   "Merged twice",
+   "Moved and modified",
+   "The file is ignored"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Cột trái = staging so với HEAD, cột phải = working tree so với staging.",
+  "s": "week01 tr.51; Pro Git tr.37"
+ },
+ {
+  "id": "git-015",
+  "topic": "git",
+  "st": "status",
+  "q": "In git status -s, what does '??' mean?",
+  "o": [
+   "Untracked file",
+   "Conflicted file",
+   "Deleted file",
+   "Renamed file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "?? = untracked.",
+  "s": "week01 tr.51"
+ },
+ {
+  "id": "git-016",
+  "topic": "git",
+  "st": "status",
+  "q": "In git status -s, what does 'A ' (A then a space) mean?",
+  "o": [
+   "New file added to the staging area",
+   "File modified but not staged",
+   "File removed",
+   "File is ignored"
+  ],
+  "a": [
+   0
+  ],
+  "e": "A ở cột trái: file mới đã add.",
+  "s": "week01 tr.51"
+ },
+ {
+  "id": "git-017",
+  "topic": "git",
+  "st": "diff",
+  "q": "What does git diff with no arguments compare?",
+  "o": [
+   "Working tree vs staging area",
+   "Staging area vs last commit",
+   "Working tree vs last commit",
+   "Local branch vs remote branch"
+  ],
+  "a": [
+   0
+  ],
+  "e": "git diff: working vs index. Stage hết thì git diff rỗng.",
+  "s": "week01 tr.53; Pro Git tr.39"
+ },
+ {
+  "id": "git-018",
+  "topic": "git",
+  "st": "diff",
+  "q": "Which commands show changes that are staged but not yet committed?",
+  "o": [
+   "git diff --staged",
+   "git diff --cached",
+   "git diff",
+   "git log -p"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "--staged và --cached là một.",
+  "s": "week01 tr.53"
+ },
+ {
+  "id": "git-019",
+  "topic": "git",
+  "st": "gitignore",
+  "q": "Which .gitignore patterns are correct?",
+  "o": [
+   "build/ ignores a directory named build",
+   "!lib.a re-includes lib.a even if *.a is ignored",
+   "/TODO ignores TODO only in the root directory",
+   "doc/*.txt also ignores doc/server/arch.txt"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "doc/*.txt không vào thư mục con; muốn mọi cấp dùng doc/**/*.txt.",
+  "s": "week01 tr.52; Pro Git tr.38"
+ },
+ {
+  "id": "git-020",
+  "topic": "git",
+  "st": "gitignore",
+  "q": "debug.log is already tracked. You add debug.log to .gitignore and then modify debug.log. Which statements are true?",
+  "o": [
+   "debug.log is still tracked",
+   "git status still shows debug.log as modified",
+   "Git deletes debug.log from the repository",
+   "debug.log becomes untracked automatically"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": ".gitignore không ảnh hưởng file đã tracked; dùng git rm --cached để bỏ theo dõi.",
+  "s": "Practice P35"
+ },
+ {
+  "id": "git-021",
+  "topic": "git",
+  "st": "commit",
+  "q": "app.py is tracked and modified; draft.txt is new. You run git commit -am \"msg\". What is committed?",
+  "o": [
+   "Only app.py",
+   "app.py and draft.txt",
+   "Only draft.txt",
+   "Nothing, because nothing was staged"
+  ],
+  "a": [
+   0
+  ],
+  "e": "-a chỉ tự stage file đã tracked; file mới phải git add.",
+  "s": "Practice P26; Pro Git tr.43"
+ },
+ {
+  "id": "git-022",
+  "topic": "git",
+  "st": "commit",
+  "q": "Which command commits with an inline message?",
+  "o": [
+   "git commit -m \"Fix bug\"",
+   "git commit --msg-file",
+   "git save -m \"Fix bug\"",
+   "git push -m \"Fix bug\""
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.55"
+ },
+ {
+  "id": "git-023",
+  "topic": "git",
+  "st": "commit",
+  "q": "What does git commit --amend do?",
+  "o": [
+   "Replaces the last commit with a new commit",
+   "Creates an additional commit on top",
+   "Should be avoided for commits already pushed and shared",
+   "Deletes all history"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "--amend thay commit cuối bằng commit mới (SHA khác); chỉ dùng khi chưa push.",
+  "s": "week01 tr.63; Pro Git tr.52"
+ },
+ {
+  "id": "git-024",
+  "topic": "git",
+  "st": "rm-mv",
+  "q": "You run git mv old.txt new.txt and then commit. Which statements are true?",
+  "o": [
+   "new.txt replaces old.txt in the commit",
+   "git mv stages the rename automatically",
+   "You must run git add new.txt before committing",
+   "old.txt still exists in the new commit"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "git mv = mv + git rm + git add, đã stage sẵn.",
+  "s": "Practice P45; Pro Git tr.46"
+ },
+ {
+  "id": "git-025",
+  "topic": "git",
+  "st": "rm-mv",
+  "q": "What does git rm --cached notes.txt do?",
+  "o": [
+   "Stops tracking notes.txt but keeps it on disk",
+   "Deletes notes.txt from disk and the index",
+   "Reverts notes.txt to the last commit",
+   "Ignores notes.txt forever"
+  ],
+  "a": [
+   0
+  ],
+  "e": "--cached chỉ xoá khỏi index; file vẫn trên ổ đĩa.",
+  "s": "week01 tr.57; Pro Git tr.44"
+ },
+ {
+  "id": "git-026",
+  "topic": "git",
+  "st": "rm-mv",
+  "q": "You delete a tracked file using plain rm (not git rm). What is its state?",
+  "o": [
+   "Deleted, but the deletion is not staged",
+   "Deleted and staged",
+   "Untracked",
+   "Nothing changes in git status"
+  ],
+  "a": [
+   0
+  ],
+  "e": "rm thường: 'deleted' ở phần Changes not staged; git rm mới stage việc xoá.",
+  "s": "Pro Git tr.44"
+ },
+ {
+  "id": "git-027",
+  "topic": "git",
+  "st": "undo",
+  "q": "Which commands unstage app.py while keeping its changes in the working tree?",
+  "o": [
+   "git restore --staged app.py",
+   "git reset HEAD app.py",
+   "git restore app.py",
+   "git rm app.py"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "reset HEAD <file> = restore --staged <file>.",
+  "s": "week01 tr.64"
+ },
+ {
+  "id": "git-028",
+  "topic": "git",
+  "st": "undo",
+  "q": "What happens after git restore app.py (without --staged)?",
+  "o": [
+   "Uncommitted changes in app.py are lost",
+   "app.py is overwritten with the version from the staging area",
+   "app.py is unstaged but changes are kept",
+   "app.py is deleted"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "restore <file> ghi đè working tree; thay đổi chưa commit mất hẳn.",
+  "s": "week01 tr.65; Pro Git tr.55"
+ },
+ {
+  "id": "git-029",
+  "topic": "git",
+  "st": "log",
+  "q": "Which options are valid for git log?",
+  "o": [
+   "--oneline",
+   "--graph",
+   "--stat",
+   "--staged"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "--staged là của diff.",
+  "s": "week01 tr.60"
+ },
+ {
+  "id": "git-030",
+  "topic": "git",
+  "st": "log",
+  "q": "You see only the commits of your current branch in git log. How do you see all branches?",
+  "o": [
+   "git log --all",
+   "git log --oneline",
+   "git status --all",
+   "git branch --log"
+  ],
+  "a": [
+   0
+  ],
+  "e": "log mặc định chỉ đi theo HEAD.",
+  "s": "Pro Git tr.70; week01 tr.85"
+ },
+ {
+  "id": "git-031",
+  "topic": "git",
+  "st": "objects",
+  "q": "Which statements about Git objects are true?",
+  "o": [
+   "A commit points to a tree",
+   "A blob stores file content",
+   "A tree maps file names to blobs or subtrees",
+   "A blob stores the parent commit"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "blob = nội dung; tree = tên file → object; commit → tree + parent.",
+  "s": "Practice P9; week01 tr.83"
+ },
+ {
+  "id": "git-032",
+  "topic": "git",
+  "st": "objects",
+  "q": "You stage and commit 3 new files in the root directory. How many new objects are created?",
+  "o": [
+   "5 (3 blobs, 1 tree, 1 commit)",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": [
+   0
+  ],
+  "e": "3 blob + 1 tree + 1 commit.",
+  "s": "Pro Git tr.69"
+ },
+ {
+  "id": "git-033",
+  "topic": "git",
+  "st": "objects",
+  "q": "How many parents does a merge commit normally have?",
+  "o": [
+   "2",
+   "0",
+   "1",
+   "Any number but usually 0"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Commit đầu: 0 parent; thường: 1; merge: 2.",
+  "s": "week01 tr.82"
+ },
+ {
+  "id": "git-034",
+  "topic": "git",
+  "st": "branch",
+  "q": "What is a branch in Git?",
+  "o": [
+   "A lightweight movable pointer to a commit",
+   "A full copy of all files",
+   "A separate repository on the server",
+   "A folder inside the working tree"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Nhánh là file 41 byte chứa SHA của commit.",
+  "s": "week01 tr.85"
+ },
+ {
+  "id": "git-035",
+  "topic": "git",
+  "st": "branch",
+  "q": "What does git branch testing do?",
+  "o": [
+   "Creates a branch named testing at the current commit",
+   "Switches HEAD to testing",
+   "Creates testing and switches to it",
+   "Deletes testing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "git branch chỉ tạo, không chuyển.",
+  "s": "week02 tr.4"
+ },
+ {
+  "id": "git-036",
+  "topic": "git",
+  "st": "branch",
+  "q": "Which commands create branch feature and switch to it in one step?",
+  "o": [
+   "git switch -c feature",
+   "git checkout -b feature",
+   "git branch -c feature",
+   "git switch feature"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "switch -c và checkout -b.",
+  "s": "week02 tr.10-11"
+ },
+ {
+  "id": "git-037",
+  "topic": "git",
+  "st": "branch",
+  "q": "What is HEAD?",
+  "o": [
+   "A pointer to the local branch you are currently on",
+   "The newest commit on the remote",
+   "The first commit of the repository",
+   "A branch named HEAD on the server"
+  ],
+  "a": [
+   0
+  ],
+  "e": "HEAD trỏ nhánh hiện tại (hoặc thẳng commit khi detached).",
+  "s": "week02 tr.5-9"
+ },
+ {
+  "id": "git-038",
+  "topic": "git",
+  "st": "branch",
+  "q": "You run git checkout v1.0 (a tag). What state are you in?",
+  "o": [
+   "Detached HEAD",
+   "On branch v1.0",
+   "On branch main",
+   "Merging state"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Checkout tag/commit → detached HEAD.",
+  "s": "Pro Git tr.65"
+ },
+ {
+  "id": "git-039",
+  "topic": "git",
+  "st": "branch",
+  "q": "You switch from main to an older branch. What happens to the working tree?",
+  "o": [
+   "Files are changed to match the snapshot of that branch",
+   "Nothing changes",
+   "Untracked files are deleted",
+   "Git creates a new commit"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Working tree đổi về snapshot của nhánh đích.",
+  "s": "week02 tr.8"
+ },
+ {
+  "id": "git-040",
+  "topic": "git",
+  "st": "merge",
+  "q": "When does git merge perform a fast-forward?",
+  "o": [
+   "When the current branch is a direct ancestor of the branch being merged",
+   "When both branches have diverged",
+   "Always",
+   "Only with --no-ff"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Fast-forward: chỉ trượt nhãn, không tạo commit mới.",
+  "s": "week02 tr.13"
+ },
+ {
+  "id": "git-041",
+  "topic": "git",
+  "st": "merge",
+  "q": "Which statements about a three-way merge are true?",
+  "o": [
+   "It uses the two branch tips and their common ancestor",
+   "It creates a merge commit with two parents",
+   "It never causes conflicts",
+   "It rewrites existing commits"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "3-way merge tạo merge commit 2 parent; có thể xung đột.",
+  "s": "week02 tr.14-15"
+ },
+ {
+  "id": "git-042",
+  "topic": "git",
+  "st": "merge",
+  "q": "During a merge conflict, which statements are true?",
+  "o": [
+   "Git pauses and has not created the merge commit yet",
+   "Conflicting files contain markers <<<<<<<, =======, >>>>>>>",
+   "The part above ======= comes from HEAD",
+   "Git automatically picks the newest version"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Sửa marker, git add, rồi git commit.",
+  "s": "Pro Git tr.80-84"
+ },
+ {
+  "id": "git-043",
+  "topic": "git",
+  "st": "merge",
+  "q": "After resolving a conflict in src/app.txt, which commands finish the merge non-interactively?",
+  "o": [
+   "git add src/app.txt then git commit --no-edit",
+   "git merge --finish",
+   "git commit (opens an editor)",
+   "git push --merge"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Trong script không mở được editor → --no-edit hoặc -m.",
+  "s": "Practice_Git"
+ },
+ {
+  "id": "git-044",
+  "topic": "git",
+  "st": "merge",
+  "q": "In an exam bash script, why add '|| true' after git merge feature?",
+  "o": [
+   "A conflicting merge returns a non-zero exit code",
+   "It makes the merge automatically resolve conflicts",
+   "It forces a fast-forward",
+   "It deletes the feature branch"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Merge xung đột trả lỗi; || true để script chạy tiếp.",
+  "s": "Practice_Git"
+ },
+ {
+  "id": "git-045",
+  "topic": "git",
+  "st": "branch-mgmt",
+  "q": "What does git branch -v show?",
+  "o": [
+   "The last commit on each branch",
+   "Remote URLs",
+   "Deleted branches",
+   "Staged files"
+  ],
+  "a": [
+   0
+  ],
+  "e": "-v: commit cuối mỗi nhánh; -vv thêm upstream, ahead/behind.",
+  "s": "week02 tr.20-21"
+ },
+ {
+  "id": "git-046",
+  "topic": "git",
+  "st": "branch-mgmt",
+  "q": "Which statements about --merged / --no-merged are true?",
+  "o": [
+   "--merged lists branches already merged into the current branch",
+   "Branches in --merged can usually be deleted with -d safely",
+   "--no-merged lists branches with work not yet merged",
+   "--merged lists branches merged on the remote only"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "So với nhánh hiện tại (hoặc nhánh ghi thêm).",
+  "s": "week02 tr.22-25"
+ },
+ {
+  "id": "git-047",
+  "topic": "git",
+  "st": "branch-mgmt",
+  "q": "git branch -d feature fails with 'not fully merged'. Which command deletes it anyway?",
+  "o": [
+   "git branch -D feature",
+   "git branch --move feature",
+   "git push origin --delete feature",
+   "git branch -d --all"
+  ],
+  "a": [
+   0
+  ],
+  "e": "-D ép xoá, mất công việc chưa merge.",
+  "s": "week02 tr.26-27"
+ },
+ {
+  "id": "git-048",
+  "topic": "git",
+  "st": "branch-mgmt",
+  "q": "Which steps rename bad-name to good-name locally and on the remote?",
+  "o": [
+   "git branch --move bad-name good-name",
+   "git push --set-upstream origin good-name",
+   "git push origin --delete bad-name",
+   "git remote rename bad-name good-name"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "remote rename đổi tên remote, không phải nhánh.",
+  "s": "week02 tr.29-31"
+ },
+ {
+  "id": "git-049",
+  "topic": "git",
+  "st": "remote",
+  "q": "Which commands relate to managing remotes?",
+  "o": [
+   "git remote -v",
+   "git remote add pb https://github.com/x/y",
+   "git remote show origin",
+   "git remote commit"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week01 tr.67-68"
+ },
+ {
+  "id": "git-050",
+  "topic": "git",
+  "st": "remote",
+  "q": "Which statements about git fetch are true?",
+  "o": [
+   "It downloads new data from the remote",
+   "It moves remote-tracking branches like origin/main",
+   "It merges into your current branch",
+   "It changes your working tree"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "fetch không merge, không đổi working tree; pull = fetch + merge.",
+  "s": "week02 tr.42-44; Pro Git tr.56"
+ },
+ {
+  "id": "git-051",
+  "topic": "git",
+  "st": "remote",
+  "q": "What does git pull do (by default)?",
+  "o": [
+   "fetch followed by merge of the upstream branch",
+   "Only fetch",
+   "push then fetch",
+   "Only merge without downloading"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.43"
+ },
+ {
+  "id": "git-052",
+  "topic": "git",
+  "st": "remote",
+  "q": "When does origin/main move?",
+  "o": [
+   "When you communicate with the remote (fetch, pull, push)",
+   "Every time you commit locally",
+   "Every time you switch branches",
+   "Never"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Remote-tracking branch chỉ di chuyển khi liên lạc remote.",
+  "s": "week02 tr.39"
+ },
+ {
+  "id": "git-053",
+  "topic": "git",
+  "st": "remote",
+  "q": "Which statements about the name 'origin' are true?",
+  "o": [
+   "It is the default name given by git clone",
+   "It has no special meaning otherwise",
+   "git clone -o booyah names the remote booyah",
+   "It must always point to GitHub"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week02 tr.41"
+ },
+ {
+  "id": "git-054",
+  "topic": "git",
+  "st": "remote",
+  "q": "git push origin main is rejected. What is the most likely reason?",
+  "o": [
+   "Someone pushed commits you have not fetched",
+   "Your working tree has untracked files",
+   "You forgot git status",
+   "The tag was not pushed"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Phải fetch/merge rồi mới push được.",
+  "s": "Pro Git tr.59"
+ },
+ {
+  "id": "git-055",
+  "topic": "git",
+  "st": "remote",
+  "q": "Which commands set an upstream (tracking) branch?",
+  "o": [
+   "git push -u origin main",
+   "git branch -u origin/serverfix",
+   "git checkout -b sf origin/serverfix",
+   "git fetch --track"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "-u = --set-upstream(-to).",
+  "s": "week02 tr.51-53"
+ },
+ {
+  "id": "git-056",
+  "topic": "git",
+  "st": "remote",
+  "q": "What extra information does git branch -vv show?",
+  "o": [
+   "Upstream branch and ahead/behind counts",
+   "Only branch names",
+   "Merged commits on the remote server in real time",
+   "The SHA-1 of the staging area"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Số ahead/behind tính tới lần fetch cuối.",
+  "s": "week02 tr.54"
+ },
+ {
+  "id": "git-057",
+  "topic": "git",
+  "st": "remote",
+  "q": "How do you delete branch serverfix on the remote?",
+  "o": [
+   "git push origin --delete serverfix",
+   "git branch -d origin/serverfix",
+   "git remote remove serverfix",
+   "git fetch --prune serverfix"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.56"
+ },
+ {
+  "id": "git-058",
+  "topic": "git",
+  "st": "tag",
+  "q": "Which statements compare lightweight and annotated tags correctly?",
+  "o": [
+   "Annotated tags store tagger, date and message",
+   "A lightweight tag is just a pointer (checksum) to a commit",
+   "git tag -a v1.0 -m \"msg\" creates an annotated tag",
+   "Lightweight tags are pushed automatically"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week01 tr.74-75"
+ },
+ {
+  "id": "git-059",
+  "topic": "git",
+  "st": "tag",
+  "q": "Does git push send tags by default?",
+  "o": [
+   "No; use git push origin v1.0 or git push --tags",
+   "Yes, all tags",
+   "Only annotated tags",
+   "Only when pushing main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Tag không tự được push.",
+  "s": "week01 tr.76; Pro Git tr.63"
+ },
+ {
+  "id": "git-060",
+  "topic": "git",
+  "st": "tag",
+  "q": "You want to list tags matching v1.8.5*. Which command is correct?",
+  "o": [
+   "git tag -l \"v1.8.5*\"",
+   "git tag \"v1.8.5*\"",
+   "git tag --grep v1.8.5",
+   "git log --tags v1.8.5"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dùng wildcard bắt buộc -l.",
+  "s": "Pro Git tr.62"
+ },
+ {
+  "id": "git-061",
+  "topic": "git",
+  "st": "rebase",
+  "q": "Which statements about rebase are true?",
+  "o": [
+   "It replays commits on top of another base",
+   "It creates new commits with different SHA-1",
+   "It produces the same final snapshot as a merge",
+   "It creates a merge commit with two parents"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Khác merge ở hình dạng lịch sử (thẳng).",
+  "s": "week02 tr.58-60"
+ },
+ {
+  "id": "git-062",
+  "topic": "git",
+  "st": "rebase",
+  "q": "After git rebase main on branch experiment, how do you integrate it into main?",
+  "o": [
+   "git switch main then git merge experiment (fast-forward)",
+   "git rebase --abort",
+   "git push --force main",
+   "git branch -D main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.61"
+ },
+ {
+  "id": "git-063",
+  "topic": "git",
+  "st": "rebase",
+  "q": "What does git rebase --onto master server client do?",
+  "o": [
+   "Replays commits of client that are not in server onto master",
+   "Replays server onto client",
+   "Merges master into server",
+   "Deletes client"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.63-64"
+ },
+ {
+  "id": "git-064",
+  "topic": "git",
+  "st": "rebase",
+  "q": "Which rule about rebasing is recommended?",
+  "o": [
+   "Do not rebase commits that exist outside your repository and others rely on",
+   "Always rebase public branches",
+   "Rebase only after pushing",
+   "Never use merge"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.67; Pro Git tr.108"
+ },
+ {
+  "id": "git-065",
+  "topic": "git",
+  "st": "predict",
+  "q": "What is the result of these commands in a new repository?",
+  "o": [
+   "main and feature point to the same commit",
+   "There are 2 commits",
+   "HEAD points to feature",
+   "feature is ahead of main by 1 commit"
+  ],
+  "a": [
+   0,
+   2
+  ],
+  "e": "git branch/switch -c không tạo commit nên main và feature cùng trỏ 1 commit; HEAD trỏ feature.",
+  "s": "MidTerm Q2 (dạng)",
+  "c": "git init -b main\necho a > a.txt\ngit add . && git commit -m c1\ngit switch -c feature"
+ },
+ {
+  "id": "git-066",
+  "topic": "git",
+  "st": "predict",
+  "q": "Given the history below, git switch main && git merge iss53 produces what?",
+  "o": [
+   "A merge commit with 2 parents",
+   "A fast-forward",
+   "A conflict always",
+   "No change"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Hai nhánh đã rẽ đôi (C4 trên main, C5 trên iss53) → 3-way merge.",
+  "s": "week02 tr.12-15",
+  "c": "C1 - C2 - C4      <- main\n       \\\n        C3 - C5   <- iss53"
+ },
+ {
+  "id": "git-067",
+  "topic": "git",
+  "st": "predict",
+  "q": "Given the history below, git switch master && git merge hotfix produces what?",
+  "o": [
+   "A fast-forward; master moves to C4",
+   "A merge commit",
+   "A conflict",
+   "hotfix is deleted"
+  ],
+  "a": [
+   0
+  ],
+  "e": "master là tổ tiên trực tiếp của hotfix.",
+  "s": "week02 tr.13",
+  "c": "C1 - C2 - C4   <- hotfix\n      ^ master"
+ },
+ {
+  "id": "git-068",
+  "topic": "git",
+  "st": "staging",
+  "q": "After the commands below, what does git status -s show for app.py?",
+  "o": [
+   "MM",
+   "M ",
+   " M",
+   "A "
+  ],
+  "a": [
+   0
+  ],
+  "e": "Đã stage bản v2 (cột trái M) rồi sửa tiếp (cột phải M).",
+  "s": "Pro Git tr.35-37",
+  "c": "# app.py tracked with v1\necho v2 > app.py\ngit add app.py\necho v3 > app.py"
+ },
+ {
+  "id": "git-069",
+  "topic": "git",
+  "st": "staging",
+  "q": "After the commands below, what does git status -s show for new.txt?",
+  "o": [
+   "AM",
+   "A ",
+   "??",
+   "MM"
+  ],
+  "a": [
+   0
+  ],
+  "e": "File mới đã add (A) rồi sửa tiếp (M).",
+  "s": "Pro Git tr.35",
+  "c": "echo a > new.txt\ngit add new.txt\necho b >> new.txt"
+ },
+ {
+  "id": "git-070",
+  "topic": "git",
+  "st": "staging",
+  "q": "Which statements about the staging area are FALSE?",
+  "o": [
+   "It is the remote copy of the repository",
+   "Committing takes the working tree content, not the staged content",
+   "It is stored as a file inside .git (the index)",
+   "It defines what the next commit contains"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu hỏi đảo: chọn phát biểu SAI.",
+  "s": "week01 tr.30"
+ },
+ {
+  "id": "git-071",
+  "topic": "git",
+  "st": "staging",
+  "q": "You run git add . and then delete a.txt with rm. What will the next git commit contain?",
+  "o": [
+   "a.txt (as it was when staged)",
+   "Nothing about a.txt",
+   "The deletion of a.txt",
+   "An error"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Xoá bằng rm chưa được stage; commit lấy index.",
+  "s": "Pro Git tr.35"
+ },
+ {
+  "id": "git-072",
+  "topic": "git",
+  "st": "diff",
+  "q": "Everything is staged and nothing else changed. Which statements are true?",
+  "o": [
+   "git diff prints nothing",
+   "git diff --staged shows the staged changes",
+   "git diff shows the staged changes",
+   "git diff --cached prints nothing"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Pro Git tr.39-42"
+ },
+ {
+  "id": "git-073",
+  "topic": "git",
+  "st": "diff",
+  "q": "app.py: staged v2, working tree v3, HEAD v1. What does git diff show?",
+  "o": [
+   "v2 → v3",
+   "v1 → v2",
+   "v1 → v3",
+   "nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "git diff = index ↔ working.",
+  "s": "Pro Git tr.41"
+ },
+ {
+  "id": "git-074",
+  "topic": "git",
+  "st": "diff",
+  "q": "Same situation (HEAD v1, staged v2, working v3). What does git diff --staged show?",
+  "o": [
+   "v1 → v2",
+   "v2 → v3",
+   "v1 → v3",
+   "nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.41"
+ },
+ {
+  "id": "git-075",
+  "topic": "git",
+  "st": "undo",
+  "q": "app.py is modified and staged. You run git restore app.py (no --staged). What happens?",
+  "o": [
+   "The working tree copy is replaced by the staged copy; the staged change remains",
+   "The staged change is removed",
+   "app.py returns to HEAD in both places",
+   "Nothing, because it is staged"
+  ],
+  "a": [
+   0
+  ],
+  "e": "restore <file> lấy nguồn từ index.",
+  "s": "Pro Git tr.54"
+ },
+ {
+  "id": "git-076",
+  "topic": "git",
+  "st": "undo",
+  "q": "You committed but forgot to add notes.txt. What fixes it without creating a second commit?",
+  "o": [
+   "git add notes.txt then git commit --amend",
+   "git commit -a",
+   "git reset HEAD notes.txt",
+   "git restore notes.txt"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.63"
+ },
+ {
+  "id": "git-077",
+  "topic": "git",
+  "st": "undo",
+  "q": "Which operations can permanently lose work?",
+  "o": [
+   "git restore <file> on uncommitted changes",
+   "git branch -D on an unmerged branch (practically)",
+   "git restore --staged <file>",
+   "git commit"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Pro Git tr.56"
+ },
+ {
+  "id": "git-078",
+  "topic": "git",
+  "st": "gitignore",
+  "q": "Which files does this .gitignore ignore?",
+  "o": [
+   "build/app.o",
+   "debug.log",
+   "logs/important.log",
+   "README.md"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "!logs/important.log phủ định *.log.",
+  "s": "Pro Git tr.38",
+  "c": "*.log\n!logs/important.log\nbuild/"
+ },
+ {
+  "id": "git-079",
+  "topic": "git",
+  "st": "gitignore",
+  "q": "Which paths match the pattern doc/*.txt ?",
+  "o": [
+   "doc/notes.txt",
+   "doc/server/arch.txt",
+   "notes.txt",
+   "doc/notes.pdf"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Không vào thư mục con.",
+  "s": "Pro Git tr.38"
+ },
+ {
+  "id": "git-080",
+  "topic": "git",
+  "st": "gitignore",
+  "q": "You already committed .env. You add .env to .gitignore. What is still required to stop tracking it?",
+  "o": [
+   "git rm --cached .env and commit",
+   "Nothing",
+   "git restore .env",
+   "git branch -D .env"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Và nhớ đổi secret đã lộ.",
+  "s": "Buổi 1"
+ },
+ {
+  "id": "git-081",
+  "topic": "git",
+  "st": "commit",
+  "q": "Which statements about git commit -a are true?",
+  "o": [
+   "It stages modified tracked files",
+   "It stages deletions of tracked files",
+   "It stages untracked files",
+   "It skips the staging area for new files"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Pro Git tr.43"
+ },
+ {
+  "id": "git-082",
+  "topic": "git",
+  "st": "commit",
+  "q": "You run git commit --amend -m \"new msg\" after pushing. Which statements are true?",
+  "o": [
+   "The local commit gets a new SHA",
+   "A normal git push may be rejected",
+   "The remote commit is changed automatically",
+   "The old commit is edited in place"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Pro Git tr.52"
+ },
+ {
+  "id": "git-083",
+  "topic": "git",
+  "st": "rm-mv",
+  "q": "Which command removes a modified (unstaged) tracked file from both disk and index?",
+  "o": [
+   "git rm -f file",
+   "git rm file",
+   "git rm --cached file",
+   "rm file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "git rm thường từ chối file đã sửa.",
+  "s": "Pro Git tr.45"
+ },
+ {
+  "id": "git-084",
+  "topic": "git",
+  "st": "rm-mv",
+  "q": "Which sequences have the same effect as git mv a.txt b.txt?",
+  "o": [
+   "mv a.txt b.txt; git rm a.txt; git add b.txt",
+   "cp a.txt b.txt; git add b.txt",
+   "git rm --cached a.txt",
+   "mv a.txt b.txt only"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.46"
+ },
+ {
+  "id": "git-085",
+  "topic": "git",
+  "st": "config",
+  "q": "user.name is 'A' in --system, 'B' in --global, 'C' in --local. Which name does a commit use?",
+  "o": [
+   "C",
+   "B",
+   "A",
+   "Git asks every time"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.38"
+ },
+ {
+  "id": "git-086",
+  "topic": "git",
+  "st": "config",
+  "q": "Where is --global config stored?",
+  "o": [
+   "~/.gitconfig (or ~/.config/git/config)",
+   ".git/config",
+   "/etc/gitconfig",
+   "The remote server"
+  ],
+  "a": [
+   0
+  ],
+  "e": "--local ở .git/config, --system ở /etc/gitconfig.",
+  "s": "week01 tr.39"
+ },
+ {
+  "id": "git-087",
+  "topic": "git",
+  "st": "branch",
+  "q": "You are on main and run git branch feature, then git commit. Which statements are true?",
+  "o": [
+   "main moves to the new commit",
+   "feature stays at the old commit",
+   "feature moves too",
+   "HEAD points to feature"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "git branch không chuyển HEAD.",
+  "s": "week02 tr.5-8"
+ },
+ {
+  "id": "git-088",
+  "topic": "git",
+  "st": "branch",
+  "q": "How many bytes is a branch file (as described in Pro Git)?",
+  "o": [
+   "41 (40-char SHA-1 + newline)",
+   "20",
+   "1 MB",
+   "It depends on the number of files"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.75"
+ },
+ {
+  "id": "git-089",
+  "topic": "git",
+  "st": "branch",
+  "q": "Which command switches to an existing branch dev?",
+  "o": [
+   "git switch dev",
+   "git checkout dev",
+   "git switch -c dev",
+   "git branch dev"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "-c tạo mới, lỗi nếu đã có.",
+  "s": "week02 tr.11"
+ },
+ {
+  "id": "git-090",
+  "topic": "git",
+  "st": "merge",
+  "q": "In this conflict block, which part comes from the branch you are on?",
+  "o": [
+   "The part between <<<<<<< HEAD and =======",
+   "The part between ======= and >>>>>>> feature",
+   "Both equally",
+   "Neither"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.82",
+  "c": "<<<<<<< HEAD\nmain version\n=======\nversion 1\n>>>>>>> feature"
+ },
+ {
+  "id": "git-091",
+  "topic": "git",
+  "st": "merge",
+  "q": "During an unresolved conflict, what does git status report?",
+  "o": [
+   "Unmerged paths … both modified",
+   "nothing to commit",
+   "Your branch is ahead",
+   "detached HEAD"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.83"
+ },
+ {
+  "id": "git-092",
+  "topic": "git",
+  "st": "merge",
+  "q": "Branch hotfix was fast-forward merged into main. Which statements are true?",
+  "o": [
+   "No merge commit was created",
+   "main and hotfix point to the same commit",
+   "git branch -d hotfix succeeds",
+   "The history now has a commit with 2 parents"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Pro Git tr.81"
+ },
+ {
+  "id": "git-093",
+  "topic": "git",
+  "st": "merge",
+  "q": "When merging diverged branches, which commit does Git use as the third 'way'?",
+  "o": [
+   "The common ancestor",
+   "The first commit of the repo",
+   "The latest remote commit",
+   "HEAD~1"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.14"
+ },
+ {
+  "id": "git-094",
+  "topic": "git",
+  "st": "remote",
+  "q": "After git fetch origin, which statements are true?",
+  "o": [
+   "origin/main may move",
+   "Your local main does not move",
+   "Your working tree is updated",
+   "A merge commit is created"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.42"
+ },
+ {
+  "id": "git-095",
+  "topic": "git",
+  "st": "remote",
+  "q": "git branch -vv says 'ahead 2, behind 1'. Which is true?",
+  "o": [
+   "You have 2 local commits not on the remote, the remote has 1 you do not have (as of last fetch)",
+   "The numbers are always live",
+   "You must delete the branch",
+   "You have 1 commit to push"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.94"
+ },
+ {
+  "id": "git-096",
+  "topic": "git",
+  "st": "remote",
+  "q": "git remote rename pb paul. What happens to pb/master?",
+  "o": [
+   "It becomes paul/master",
+   "It is deleted",
+   "It stays pb/master",
+   "It is pushed"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.58"
+ },
+ {
+  "id": "git-097",
+  "topic": "git",
+  "st": "remote",
+  "q": "A teammate pushed new branch serverfix. After git fetch, which statements are true?",
+  "o": [
+   "You get origin/serverfix, which you cannot edit directly",
+   "git checkout -b serverfix origin/serverfix creates an editable tracking branch",
+   "A local serverfix branch is created automatically",
+   "Nothing is downloaded"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Pro Git tr.96"
+ },
+ {
+  "id": "git-098",
+  "topic": "git",
+  "st": "tag",
+  "q": "You run git push origin main. Are your local tags sent?",
+  "o": [
+   "No",
+   "Yes, all",
+   "Only annotated ones",
+   "Only v1.0"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.63"
+ },
+ {
+  "id": "git-099",
+  "topic": "git",
+  "st": "tag",
+  "q": "Which commands delete tag v1.4 from the remote?",
+  "o": [
+   "git push origin --delete v1.4",
+   "git tag -d v1.4",
+   "git remote remove v1.4",
+   "git fetch --prune v1.4"
+  ],
+  "a": [
+   0
+  ],
+  "e": "tag -d chỉ xoá local.",
+  "s": "Pro Git tr.64"
+ },
+ {
+  "id": "git-100",
+  "topic": "git",
+  "st": "rebase",
+  "q": "After git rebase main on branch exp (C3 based on C2, main at C4), which statements are true?",
+  "o": [
+   "exp now points to a new commit C3'",
+   "C3' has C4 as parent",
+   "C3 keeps the same SHA",
+   "A merge commit is created"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.60"
+ },
+ {
+  "id": "git-101",
+  "topic": "git",
+  "st": "rebase",
+  "q": "You rebased commits that teammates already pulled. What is suggested to recover?",
+  "o": [
+   "git pull --rebase",
+   "git branch -D main",
+   "git commit --amend",
+   "git tag -d"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.108"
+ },
+ {
+  "id": "git-102",
+  "topic": "git",
+  "st": "objects",
+  "q": "Which object stores the author and the commit message?",
+  "o": [
+   "commit",
+   "tree",
+   "blob",
+   "tag (lightweight)"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.70"
+ },
+ {
+  "id": "git-103",
+  "topic": "git",
+  "st": "predict",
+  "q": "What does git log --oneline show on main after this script (count commits)?",
+  "o": [
+   "4 (including the merge commit)",
+   "3",
+   "2",
+   "5"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Initial, Add app.txt (feature), Add app.txt on main, merge commit.",
+  "s": "Practice_Git",
+  "c": "git commit -m 'Initial commit'\ngit switch -c feature\n# commit 'Add app.txt'\ngit switch main\n# commit 'Add app.txt on main'\ngit merge feature   # conflict, resolved\ngit commit --no-edit"
+ },
+ {
+  "id": "git-104",
+  "topic": "git",
+  "st": "predict",
+  "q": "What does git branch -d feature print if feature has unmerged commits?",
+  "o": [
+   "error: The branch 'feature' is not fully merged.",
+   "Deleted branch feature",
+   "fatal: not a git repository",
+   "Nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.88"
+ },
+ {
+  "id": "git-105",
+  "topic": "git",
+  "st": "predict",
+  "q": "After these commands, what is in the latest commit?",
+  "o": [
+   "app.py v2 only",
+   "app.py v2 and new.txt",
+   "new.txt only",
+   "nothing (commit fails)"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Pro Git tr.43",
+  "c": "# app.py tracked (v1)\necho v2 > app.py\necho hi > new.txt\ngit commit -am 'update'"
+ }
+]

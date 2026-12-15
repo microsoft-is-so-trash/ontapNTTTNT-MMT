@@ -1,0 +1,1419 @@
+[
+ {
+  "id": "cicd-001",
+  "topic": "cicd",
+  "st": "ci",
+  "q": "Which problems of manual testing and building does CI address?",
+  "o": [
+   "Forgetting to run tests before pushing",
+   "Inconsistent results between people",
+   "Bugs discovered late",
+   "Slow internet"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.4"
+ },
+ {
+  "id": "cicd-002",
+  "topic": "cicd",
+  "st": "ci",
+  "q": "What is CI?",
+  "o": [
+   "Automatically testing and building whenever source code changes",
+   "Automatically deploying to production only",
+   "Manually reviewing code",
+   "A cloud provider"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.5"
+ },
+ {
+  "id": "cicd-003",
+  "topic": "cicd",
+  "st": "ci",
+  "q": "Which benefits does CI provide?",
+  "o": [
+   "Consistent checks on every change",
+   "Earlier feedback about errors",
+   "Automatic correction of every failed build instruction",
+   "All the statements are correct"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "CI không tự sửa lỗi → không tích 'All'.",
+  "s": "MidTerm Q37"
+ },
+ {
+  "id": "cicd-004",
+  "topic": "cicd",
+  "st": "ci",
+  "q": "Why automate the pipeline?",
+  "o": [
+   "Remove errors from manual operations",
+   "Repeatable process for everyone who pushes",
+   "Detect errors right after a change is pushed",
+   "Guarantee that the code has no bugs"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Từ 'guarantee' thường là sai.",
+  "s": "CI tr.7"
+ },
+ {
+  "id": "cicd-005",
+  "topic": "cicd",
+  "st": "runner",
+  "q": "Which statements about a GitHub-hosted runner are true?",
+  "o": [
+   "It is the machine that executes the workflow",
+   "GitHub provides it",
+   "It is deleted after the run",
+   "It keeps files between runs"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.6; MidTerm Q4/Q10 (dạng)"
+ },
+ {
+  "id": "cicd-006",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "What is GitHub Actions?",
+  "o": [
+   "An automation tool integrated into GitHub",
+   "A text editor",
+   "A container registry only",
+   "A Linux distribution"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.8"
+ },
+ {
+  "id": "cicd-007",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Which hierarchy is correct?",
+  "o": [
+   "workflow contains jobs; a job contains steps",
+   "step contains jobs; job contains workflows",
+   "job contains workflows",
+   "runner contains repositories"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Steps trong một job chạy lần lượt.",
+  "s": "CI tr.9"
+ },
+ {
+  "id": "cicd-008",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Which triggers are used in the course's ci.yml?",
+  "o": [
+   "push",
+   "pull_request",
+   "cron only",
+   "manual email"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CI tr.10"
+ },
+ {
+  "id": "cicd-009",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Where must workflow files be placed?",
+  "o": [
+   ".github/workflows/",
+   ".git/workflows/",
+   "workflows/ at any location",
+   "/etc/github/"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.12"
+ },
+ {
+  "id": "cicd-010",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Which statements about workflow files are true?",
+  "o": [
+   "One file describes one automated process",
+   "GitHub reads and runs them automatically on matching events",
+   "They must be named main.yml",
+   "They are written in JSON only"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CI tr.12"
+ },
+ {
+  "id": "cicd-011",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "In the ci.yml below, what does 'uses: actions/checkout@v4' do?",
+  "o": [
+   "Downloads the repository code onto the runner",
+   "Installs Python",
+   "Runs the tests",
+   "Pushes the image"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14",
+  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - run: pip install -r requirements.txt\n      - run: pytest\n      - run: docker build -t chat-app ."
+ },
+ {
+  "id": "cicd-012",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "In the same ci.yml, which step sets the Python version?",
+  "o": [
+   "actions/setup-python@v5 with python-version",
+   "runs-on",
+   "pytest",
+   "docker build"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-013",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "What does runs-on: ubuntu-latest specify?",
+  "o": [
+   "The type of runner machine for the job",
+   "The base image of the Dockerfile",
+   "The OS of the EC2 server",
+   "The branch to trigger on"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-014",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "Which statements about 'uses' and 'run' are true?",
+  "o": [
+   "uses runs a prepared action",
+   "run executes a shell command",
+   "uses executes a shell command",
+   "run downloads an action from the marketplace"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-015",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "Why add 'docker build' as a step after the tests?",
+  "o": [
+   "To detect a broken Dockerfile immediately",
+   "To deploy to EC2",
+   "To speed up pytest",
+   "To push to Docker Hub"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.20"
+ },
+ {
+  "id": "cicd-016",
+  "topic": "cicd",
+  "st": "redgreen",
+  "q": "pytest reports one failing test. What happens?",
+  "o": [
+   "The pytest step fails",
+   "The job fails",
+   "The workflow run turns red",
+   "Later steps still run and the run is green"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.18"
+ },
+ {
+  "id": "cicd-017",
+  "topic": "cicd",
+  "st": "redgreen",
+  "q": "What can a red workflow be used for?",
+  "o": [
+   "Blocking a pull request from being merged",
+   "Automatically fixing code",
+   "Deploying faster",
+   "Deleting the branch"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.18"
+ },
+ {
+  "id": "cicd-018",
+  "topic": "cicd",
+  "st": "redgreen",
+  "q": "How do you find the cause of a red run?",
+  "o": [
+   "Actions tab → red run → failed job → failed step → read the message",
+   "Delete the workflow file",
+   "Re-run until green",
+   "Check docker ps on your laptop"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.22"
+ },
+ {
+  "id": "cicd-019",
+  "topic": "cicd",
+  "st": "redgreen",
+  "q": "The workflow has steps install → pytest → build. pytest fails. Which statements are true?",
+  "o": [
+   "The build step does not run",
+   "The run is red",
+   "The build step still runs by default",
+   "The run is green because install passed"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "MidTerm Q30 (dạng)"
+ },
+ {
+  "id": "cicd-020",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "Which statements compare Continuous Delivery and Continuous Deployment correctly?",
+  "o": [
+   "Delivery needs a manual approval before production",
+   "Deployment releases every passing commit automatically",
+   "Delivery never builds images",
+   "Deployment always requires a human click"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.5"
+ },
+ {
+  "id": "cicd-021",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "What is the order of the full pipeline in the CD lesson?",
+  "o": [
+   "push → CI test/build → push image to registry → SSH into EC2 → EC2 pulls image → restart container",
+   "push → SSH → test → build → registry",
+   "registry → push → test → EC2",
+   "EC2 builds → push → test"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.6"
+ },
+ {
+  "id": "cicd-022",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "What are advantages of automated deployment over manual deployment?",
+  "o": [
+   "Standardized steps",
+   "Takes minutes instead of tens of minutes",
+   "Easier control and rollback",
+   "No need for any server"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.4"
+ },
+ {
+  "id": "cicd-023",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Which practices leak secrets?",
+  "o": [
+   "Hard-coding API_KEY in the .yml file",
+   "Printing a secret with echo in the log",
+   "Storing it in GitHub Secrets",
+   "Using ${{ secrets.X }}"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.7"
+ },
+ {
+  "id": "cicd-024",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Which statements about GitHub Secrets are true?",
+  "o": [
+   "They are stored encrypted",
+   "They are decrypted only when the workflow runs and loaded as environment variables",
+   "Values printed to the log are masked as ***",
+   "Anyone who can read the repo can read the values"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.8"
+ },
+ {
+  "id": "cicd-025",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Which are the three levels of secrets?",
+  "o": [
+   "Organization",
+   "Repository",
+   "Environment",
+   "Container"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Environment secrets có thể yêu cầu reviewer duyệt.",
+  "s": "CD tr.9"
+ },
+ {
+  "id": "cicd-026",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Which secrets are created in the CD lab?",
+  "o": [
+   "DOCKERHUB_USERNAME and DOCKERHUB_TOKEN",
+   "EC2_HOST and EC2_USERNAME",
+   "EC2_SSH_KEY",
+   "EC2_PUBLIC_KEY_ON_RUNNER"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.11"
+ },
+ {
+  "id": "cicd-027",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Why use a Docker access token instead of the real password?",
+  "o": [
+   "It can be revoked immediately if leaked",
+   "It is safer",
+   "It is required by pytest",
+   "It makes images smaller"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.14"
+ },
+ {
+  "id": "cicd-028",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Why build the image on the runner and push it through a registry instead of building on EC2?",
+  "o": [
+   "EC2 would be overloaded by builds",
+   "Build environments would be inconsistent",
+   "EC2 only needs to pull and run",
+   "Registries compile Python faster"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.12"
+ },
+ {
+  "id": "cicd-029",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Which actions are used to push the image?",
+  "o": [
+   "docker/login-action@v3",
+   "docker/build-push-action@v5",
+   "appleboy/ssh-action",
+   "actions/setup-python"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.13"
+ },
+ {
+  "id": "cicd-030",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Which tagging strategy is the best practice in the lesson?",
+  "o": [
+   "Tag both latest and the git commit SHA",
+   "Only latest",
+   "Only a random number",
+   "No tag"
+  ],
+  "a": [
+   0
+  ],
+  "e": "SHA giúp truy vết và rollback.",
+  "s": "CD tr.15"
+ },
+ {
+  "id": "cicd-031",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Why is latest alone hard to roll back?",
+  "o": [
+   "You do not know which build is running",
+   "latest cannot be pulled",
+   "latest is deleted every day",
+   "latest is private"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.15"
+ },
+ {
+  "id": "cicd-032",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Which expression gives the commit SHA in a workflow?",
+  "o": [
+   "${{ github.sha }}",
+   "${{ secrets.SHA }}",
+   "$GIT_COMMIT_ID only on EC2",
+   "${{ runner.sha }}"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.15"
+ },
+ {
+  "id": "cicd-033",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "Where does the 'script:' of appleboy/ssh-action run?",
+  "o": [
+   "On the EC2 host via SSH",
+   "On the GitHub runner",
+   "Inside the Docker registry",
+   "On the developer's laptop"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q11; CD tr.19"
+ },
+ {
+  "id": "cicd-034",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "Where are the SSH keys in the CD pipeline?",
+  "o": [
+   "Private key: stored in secret EC2_SSH_KEY and used by the runner",
+   "Public key: in ~/.ssh/authorized_keys on EC2",
+   "Private key: in authorized_keys on EC2",
+   "Public key: in the secret EC2_SSH_KEY"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.17"
+ },
+ {
+  "id": "cicd-035",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "Which inputs does appleboy/ssh-action take in the lesson?",
+  "o": [
+   "host",
+   "username",
+   "key",
+   "dockerfile"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "và script.",
+  "s": "CD tr.19"
+ },
+ {
+  "id": "cicd-036",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "What must be prepared on EC2 before CD?",
+  "o": [
+   "Docker and the Compose plugin",
+   "usermod -aG docker ubuntu",
+   "docker-compose.yml in the project directory",
+   "A GitHub runner installed on EC2"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.18"
+ },
+ {
+  "id": "cicd-037",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "In the deploy script, what is the purpose of each line?",
+  "o": [
+   "docker compose pull downloads new images",
+   "docker compose up -d restarts containers with the new images",
+   "docker image prune -f removes dangling images",
+   "docker image prune -f deletes running containers"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.20",
+  "c": "script: |\n  cd /home/ubuntu/app\n  docker compose pull\n  docker compose up -d\n  docker image prune -f"
+ },
+ {
+  "id": "cicd-038",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "Why add docker image prune -f at the end of the deploy script?",
+  "o": [
+   "Old images accumulate and fill the disk",
+   "To delete the database",
+   "To force a rebuild",
+   "To renew certificates"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.21"
+ },
+ {
+  "id": "cicd-039",
+  "topic": "cicd",
+  "st": "env",
+  "q": "Which ways of providing .env on the server are taught?",
+  "o": [
+   "Create .env manually on EC2 once",
+   "Write .env from GitHub Secrets inside the SSH script",
+   "Commit .env to Git",
+   "Bake .env into the image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.22"
+ },
+ {
+  "id": "cicd-040",
+  "topic": "cicd",
+  "st": "health",
+  "q": "What does this step do?",
+  "o": [
+   "Fails the workflow if /health does not return success",
+   "Always passes",
+   "Deploys the app",
+   "Checks the Docker Hub login"
+  ],
+  "a": [
+   0
+  ],
+  "e": "curl -f trả lỗi khi HTTP ≥ 400.",
+  "s": "CD tr.23",
+  "c": "- name: Healthcheck\n  run: curl -f http://${{ secrets.EC2_HOST }}:8080/health || exit 1"
+ },
+ {
+  "id": "cicd-041",
+  "topic": "cicd",
+  "st": "health",
+  "q": "curl -f gets HTTP 503 from /health. What happens to the step?",
+  "o": [
+   "curl exits with an error, so the step fails (red)",
+   "The step passes",
+   "curl retries forever",
+   "The runner is deleted immediately"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm (dạng)"
+ },
+ {
+  "id": "cicd-042",
+  "topic": "cicd",
+  "st": "trouble",
+  "q": "Deploy fails with 'Permission denied (publickey)'. Which causes are possible?",
+  "o": [
+   "The private key in the secret is wrong or truncated",
+   "The EC2 IP changed after a restart",
+   "Security Group blocks port 22",
+   "The Dockerfile has no EXPOSE"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.25"
+ },
+ {
+  "id": "cicd-043",
+  "topic": "cicd",
+  "st": "trouble",
+  "q": "'docker login failed' in the workflow. What is a likely cause?",
+  "o": [
+   "Wrong username or using the real password instead of an access token",
+   "Port 443 is closed on EC2",
+   "pytest failed",
+   "The tag is latest"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.26"
+ },
+ {
+  "id": "cicd-044",
+  "topic": "cicd",
+  "st": "trouble",
+  "q": "A container on EC2 exits with code 1 or 137. What do you check first?",
+  "o": [
+   "docker logs <container_id>",
+   "git log",
+   "Delete the Security Group",
+   "Re-create the key pair"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Thiếu biến .env hoặc xung đột port.",
+  "s": "CD tr.26"
+ },
+ {
+  "id": "cicd-045",
+  "topic": "cicd",
+  "st": "best",
+  "q": "Which are CI/CD best practices in the lesson?",
+  "o": [
+   "Never hard-code secrets",
+   "Build the image once and deploy that same image",
+   "Clean up unused images after deploying",
+   "Skip health checks to save time"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.27"
+ },
+ {
+  "id": "cicd-046",
+  "topic": "cicd",
+  "st": "needs",
+  "q": "What does needs: test do in a job?",
+  "o": [
+   "The job waits until job test succeeds",
+   "It installs a package named test",
+   "It runs test after this job",
+   "It skips job test"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (CD)"
+ },
+ {
+  "id": "cicd-047",
+  "topic": "cicd",
+  "st": "predict",
+  "q": "When does this workflow run?",
+  "o": [
+   "On every push to main only",
+   "On every push to any branch",
+   "On pull requests",
+   "Every day"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q33 (dạng)",
+  "c": "on:\n  push:\n    branches: [main]"
+ },
+ {
+  "id": "cicd-048",
+  "topic": "cicd",
+  "st": "predict",
+  "q": "How many jobs and steps does this workflow have?",
+  "o": [
+   "1 job, 3 steps",
+   "3 jobs, 1 step",
+   "1 job, 1 step",
+   "2 jobs, 3 steps"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14",
+  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: pip install -r requirements.txt\n      - run: pytest"
+ },
+ {
+  "id": "cicd-049",
+  "topic": "cicd",
+  "st": "predict",
+  "q": "What will appear in the log if a step runs echo ${{ secrets.DOCKERHUB_TOKEN }}?",
+  "o": [
+   "***",
+   "The real token",
+   "An empty line always",
+   "The workflow refuses to start"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Masking.",
+  "s": "CD tr.14"
+ },
+ {
+  "id": "cicd-050",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Which steps happen when a workflow runs?",
+  "o": [
+   "GitHub receives the event (push)",
+   "A runner is provisioned",
+   "Steps run one after another",
+   "The runner is kept forever"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.13"
+ },
+ {
+  "id": "cicd-051",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "Which line installs dependencies?",
+  "o": [
+   "- run: pip install -r requirements.txt",
+   "- uses: actions/checkout@v4",
+   "runs-on: ubuntu-latest",
+   "on: push"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-052",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "Which security measures appear across the course?",
+  "o": [
+   ".gitignore blocks secrets in Buổi 1",
+   ".env separates config in Buổi 3–6",
+   "Security Group controls ports in Buổi 8",
+   "GitHub Secrets protects the pipeline in Buổi 9"
+  ],
+  "a": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "",
+  "s": "CD tr.10"
+ },
+ {
+  "id": "cicd-053",
+  "topic": "cicd",
+  "st": "runner",
+  "q": "A step writes a file on the GitHub-hosted runner. Is it available in the next workflow run?",
+  "o": [
+   "No, the runner is deleted after the run",
+   "Yes, always",
+   "Only on main",
+   "Only if it is in .gitignore"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.6"
+ },
+ {
+  "id": "cicd-054",
+  "topic": "cicd",
+  "st": "runner",
+  "q": "Which statements are FALSE?",
+  "o": [
+   "The ssh-action script runs on the runner",
+   "EC2 stores the private key in authorized_keys",
+   "The runner uses EC2_SSH_KEY to connect",
+   "EC2 pulls the image from the registry"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu hỏi đảo.",
+  "s": "CD tr.17"
+ },
+ {
+  "id": "cicd-055",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "With 'on: pull_request', when does the workflow run?",
+  "o": [
+   "When a pull request is opened or updated",
+   "Only on push to main",
+   "Every hour",
+   "Only when merged"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.10"
+ },
+ {
+  "id": "cicd-056",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Two jobs without needs: in one workflow. How do they run?",
+  "o": [
+   "In parallel on separate runners",
+   "Sequentially on the same runner",
+   "Only the first runs",
+   "They share files automatically"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.9"
+ },
+ {
+  "id": "cicd-057",
+  "topic": "cicd",
+  "st": "gha",
+  "q": "Steps in one job run how?",
+  "o": [
+   "Sequentially on the same runner",
+   "In parallel",
+   "On different runners",
+   "Only if needs: is set"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.9"
+ },
+ {
+  "id": "cicd-058",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "The repository has no Dockerfile. Which step fails?",
+  "o": [
+   "run: docker build -t chat-app .",
+   "uses: actions/checkout@v4",
+   "run: pytest",
+   "uses: actions/setup-python@v5"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-059",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "requirements.txt lacks pytest. Which step fails first?",
+  "o": [
+   "run: pytest (command not found)",
+   "pip install",
+   "checkout",
+   "setup-python"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-060",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "The step 'uses: actions/checkout@v4' is removed. What happens to pip install -r requirements.txt?",
+  "o": [
+   "It fails: the file is not on the runner",
+   "It works normally",
+   "It installs from GitHub automatically",
+   "It is skipped"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-061",
+  "topic": "cicd",
+  "st": "ciyml",
+  "q": "Which YAML is valid for setting Python?",
+  "o": [
+   "- uses: actions/setup-python@v5\n  with:\n    python-version: \"3.12\"",
+   "- run: actions/setup-python@v5 3.12",
+   "- uses: python@3.12",
+   "setup-python: 3.12"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "cicd-062",
+  "topic": "cicd",
+  "st": "redgreen",
+  "q": "Branch protection requires CI to pass. The PR's run is red. What happens?",
+  "o": [
+   "The merge is blocked",
+   "GitHub merges and reverts later",
+   "The PR is deleted",
+   "Nothing"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.18"
+ },
+ {
+  "id": "cicd-063",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "A pipeline builds, tests and deploys to staging automatically, but production needs a manual approval. Which is it?",
+  "o": [
+   "Continuous Delivery",
+   "Continuous Deployment",
+   "Continuous Integration only",
+   "Manual deployment"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.5"
+ },
+ {
+  "id": "cicd-064",
+  "topic": "cicd",
+  "st": "cd",
+  "q": "'Build once, deploy the same image' is called?",
+  "o": [
+   "Immutable artifacts",
+   "Hot reload",
+   "Fast-forward",
+   "Rebase"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.27"
+ },
+ {
+  "id": "cicd-065",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Which statements are FALSE about GitHub Secrets?",
+  "o": [
+   "They are stored in plain text in the repo",
+   "Printing them shows the real value",
+   "They are injected as environment variables",
+   "They are masked in logs"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu hỏi đảo.",
+  "s": "CD tr.8"
+ },
+ {
+  "id": "cicd-066",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "Where do you create repository secrets?",
+  "o": [
+   "Settings › Secrets and variables › Actions",
+   "In .env committed to Git",
+   "In the Dockerfile ENV",
+   "In README.md"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.11"
+ },
+ {
+  "id": "cicd-067",
+  "topic": "cicd",
+  "st": "secrets",
+  "q": "In docker/login-action, which values are correct?",
+  "o": [
+   "username: ${{ secrets.DOCKERHUB_USERNAME }}",
+   "password: ${{ secrets.DOCKERHUB_TOKEN }}",
+   "password: my-real-password",
+   "username: ${{ github.sha }}"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.13"
+ },
+ {
+  "id": "cicd-068",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "Production breaks after a deploy with tag latest only. Why is rollback hard?",
+  "o": [
+   "latest now points to the broken build; the previous build has no unique tag",
+   "latest cannot be pulled",
+   "Docker Hub deletes old images",
+   "SSH keys expire"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.15"
+ },
+ {
+  "id": "cicd-069",
+  "topic": "cicd",
+  "st": "registry",
+  "q": "What does docker/build-push-action do?",
+  "o": [
+   "Builds the image and pushes it in one step",
+   "Only logs in",
+   "Runs pytest",
+   "SSHs into EC2"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.13"
+ },
+ {
+  "id": "cicd-070",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "Which statements about the deploy step are true?",
+  "o": [
+   "host comes from secrets.EC2_HOST",
+   "key is the PRIVATE key",
+   "script commands run on EC2",
+   "key is the public key"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.19"
+ },
+ {
+  "id": "cicd-071",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "The deploy script forgets 'cd /home/ubuntu/app'. What happens to docker compose pull?",
+  "o": [
+   "It fails: no compose file in the current directory",
+   "It works anyway",
+   "It pulls from GitHub",
+   "It builds the image"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.20"
+ },
+ {
+  "id": "cicd-072",
+  "topic": "cicd",
+  "st": "ssh",
+  "q": "docker compose pull on EC2 says permission denied on docker.sock. Fix?",
+  "o": [
+   "usermod -aG docker ubuntu (then log in again)",
+   "chmod 777 my-key.pem",
+   "Open port 80",
+   "Add needs: build"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.18"
+ },
+ {
+  "id": "cicd-073",
+  "topic": "cicd",
+  "st": "env",
+  "q": "Which statements about .env in CD are true?",
+  "o": [
+   "Never push .env to Git",
+   "It can be created once on EC2",
+   "It can be written from Secrets in the SSH script",
+   "It should be baked into the image"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.22"
+ },
+ {
+  "id": "cicd-074",
+  "topic": "cicd",
+  "st": "health",
+  "q": "Why use curl -f in the healthcheck?",
+  "o": [
+   "Without -f, curl exits 0 even on HTTP 500",
+   "-f forces HTTPS",
+   "-f follows redirects",
+   "-f sets a timeout"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.23"
+ },
+ {
+  "id": "cicd-075",
+  "topic": "cicd",
+  "st": "health",
+  "q": "The healthcheck runs but the Security Group does not allow port 8080 from the Internet. What happens?",
+  "o": [
+   "curl times out and the step fails",
+   "It passes",
+   "The deploy is rolled back automatically",
+   "Docker opens the port"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.23"
+ },
+ {
+  "id": "cicd-076",
+  "topic": "cicd",
+  "st": "trouble",
+  "q": "Copying the .pem into the secret without the line -----BEGIN RSA PRIVATE KEY----- causes?",
+  "o": [
+   "Permission denied (publickey) / key parse error",
+   "docker login failed",
+   "pytest failure",
+   "Let's Encrypt error"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.25"
+ },
+ {
+  "id": "cicd-077",
+  "topic": "cicd",
+  "st": "trouble",
+  "q": "The instance was stopped and started (no Elastic IP). The next deploy fails to connect. Fix?",
+  "o": [
+   "Update EC2_HOST with the new IP",
+   "Regenerate DOCKERHUB_TOKEN",
+   "Delete the workflow",
+   "Change the image tag"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.25"
+ },
+ {
+  "id": "cicd-078",
+  "topic": "cicd",
+  "st": "needs",
+  "q": "Job deploy has needs: build-push. build-push fails. What happens to deploy?",
+  "o": [
+   "It is skipped",
+   "It runs anyway",
+   "It runs first",
+   "It retries build-push"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Kế hoạch ôn (CD)"
+ },
+ {
+  "id": "cicd-079",
+  "topic": "cicd",
+  "st": "predict",
+  "q": "When does this workflow run?",
+  "o": [
+   "On push to main and on any pull request",
+   "Only on pull requests",
+   "Only on push to dev",
+   "Never"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.13",
+  "c": "on:\n  push:\n    branches: [main]\n  pull_request:"
+ },
+ {
+  "id": "cicd-080",
+  "topic": "cicd",
+  "st": "predict",
+  "q": "Where does 'echo $HOSTNAME' print the EC2 hostname?",
+  "o": [
+   "Inside script: of appleboy/ssh-action",
+   "In a normal run: step",
+   "In docker/login-action",
+   "Nowhere"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.20"
+ }
+]

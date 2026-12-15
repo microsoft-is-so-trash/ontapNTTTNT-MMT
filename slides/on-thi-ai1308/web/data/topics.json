@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "cicd",
+  "title": "CI/CD (GitHub Actions)",
+  "count": 80
+ },
+ {
+  "topic": "cloud",
+  "title": "EC2 + Caddy/HTTPS",
+  "count": 74
+ },
+ {
+  "topic": "docker",
+  "title": "Docker",
+  "count": 81
+ },
+ {
+  "topic": "fastapi",
+  "title": "FastAPI + PostgreSQL",
+  "count": 74
+ },
+ {
+  "topic": "git",
+  "title": "Git",
+  "count": 105
+ },
+ {
+  "topic": "linux",
+  "title": "Linux",
+  "count": 96
+ }
+]

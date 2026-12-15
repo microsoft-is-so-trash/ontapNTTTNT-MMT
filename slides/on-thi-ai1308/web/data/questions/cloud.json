@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "cloud-001",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Which statements about cloud computing are true?",
+  "o": [
+   "Resources are provided on demand over the network",
+   "You pay for what you use",
+   "You must buy physical servers first",
+   "Resources cannot be scaled"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.6-8; Tom tat B8 §2"
+ },
+ {
+  "id": "cloud-002",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Which service model is AWS EC2?",
+  "o": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "FaaS"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Bạn tự quản OS trở lên.",
+  "s": "Tom tat B8 §2.3"
+ },
+ {
+  "id": "cloud-003",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Which pairs are correct?",
+  "o": [
+   "IaaS: you manage the OS and applications",
+   "PaaS: you deploy code, the platform manages servers",
+   "SaaS: you use finished software",
+   "SaaS: you manage the kernel"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §2.3"
+ },
+ {
+  "id": "cloud-004",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "What is an AMI?",
+  "o": [
+   "A template (OS image) used to launch an instance",
+   "A firewall rule",
+   "An SSH key",
+   "A Docker registry"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.2"
+ },
+ {
+  "id": "cloud-005",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Which statements about the EC2 key pair are true?",
+  "o": [
+   "AWS keeps the public key; you download the private key (.pem) once",
+   "Lost .pem files cannot be downloaded again",
+   "The .pem file should be chmod 400",
+   "The .pem file is the public key"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.4"
+ },
+ {
+  "id": "cloud-006",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Which command logs into an Ubuntu EC2 instance?",
+  "o": [
+   "ssh -i my-key.pem ubuntu@<public-ip>",
+   "ssh my-key.pem",
+   "ssh -p my-key.pem root",
+   "scp ubuntu@<ip>"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.5"
+ },
+ {
+  "id": "cloud-007",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "On the first SSH connection you see 'authenticity of host can't be established'. What happens when you answer yes?",
+  "o": [
+   "The host fingerprint is saved in ~/.ssh/known_hosts",
+   "The private key is uploaded",
+   "The instance restarts",
+   "A new key pair is created"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.5"
+ },
+ {
+  "id": "cloud-008",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Why can the public IP change?",
+  "o": [
+   "Stop/start assigns a new public IP unless an Elastic IP is used",
+   "Security Group rules change it",
+   "Docker changes it",
+   "It never changes"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.6"
+ },
+ {
+  "id": "cloud-009",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "What is a Security Group?",
+  "o": [
+   "A virtual firewall controlling inbound/outbound traffic of an instance",
+   "A group of IAM users",
+   "A Docker network",
+   "A DNS record"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.14; Tom tat B8 §4.1"
+ },
+ {
+  "id": "cloud-010",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Which inbound rules follow least privilege for the project?",
+  "o": [
+   "Port 22 only from My IP",
+   "Ports 80 and 443 from 0.0.0.0/0",
+   "Port 8000 from 0.0.0.0/0",
+   "All ports from 0.0.0.0/0"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Không mở 8000; Caddy chuyển vào trong.",
+  "s": "Tom tat B8 §4.3"
+ },
+ {
+  "id": "cloud-011",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Why is port 8000 (the app) NOT opened in the Security Group?",
+  "o": [
+   "Users reach the app through Caddy on 443",
+   "The app should not be exposed directly",
+   "Port 8000 is reserved by AWS",
+   "Let's Encrypt needs 8000 closed to issue certs"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.20-21"
+ },
+ {
+  "id": "cloud-012",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Your browser times out on http://<ip>:8080 but SSH works. What is the likely cause?",
+  "o": [
+   "The Security Group has no inbound rule for 8080",
+   "The private key is wrong",
+   "Git is not installed",
+   "The AMI is wrong"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Timeout thường là SG chặn.",
+  "s": "Tom tat B8 §4.4"
+ },
+ {
+  "id": "cloud-013",
+  "topic": "cloud",
+  "st": "cost",
+  "q": "Which practices avoid unexpected charges on Free Tier?",
+  "o": [
+   "Use a Free Tier eligible instance type",
+   "Stop or terminate instances you do not use",
+   "Set a billing alarm/budget",
+   "Open all ports"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §5"
+ },
+ {
+  "id": "cloud-014",
+  "topic": "cloud",
+  "st": "deploy",
+  "q": "Which steps put the Docker stack on EC2?",
+  "o": [
+   "Install Docker on the instance",
+   "Add ubuntu to the docker group",
+   "Create .env on the server (not in the image)",
+   "Commit .env to GitHub so EC2 can clone it"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.18-19; Tom tat B8 §6"
+ },
+ {
+  "id": "cloud-015",
+  "topic": "cloud",
+  "st": "deploy",
+  "q": "After sudo usermod -aG docker ubuntu, docker still says permission denied. Why?",
+  "o": [
+   "You must log out and in again for the new group to apply",
+   "The command is wrong",
+   "Docker must be reinstalled",
+   "The Security Group blocks it"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §6.1"
+ },
+ {
+  "id": "cloud-016",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "What is a reverse proxy?",
+  "o": [
+   "A layer in front of the app that receives requests from the Internet and forwards them to the app",
+   "A proxy used by the browser to hide its IP",
+   "A database replica",
+   "A Git server"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.5"
+ },
+ {
+  "id": "cloud-017",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "Which responsibilities does Caddy have in the course?",
+  "o": [
+   "Accept public HTTPS requests",
+   "Forward requests to the internal HTTP app",
+   "Create the database tables",
+   "Guarantee the application logic is correct"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.6; MidTerm Q5"
+ },
+ {
+  "id": "cloud-018",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "What is TLS termination?",
+  "o": [
+   "The reverse proxy handles encryption; the app behind runs plain HTTP",
+   "Turning off HTTPS",
+   "Deleting certificates",
+   "Ending the SSH session"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.6"
+ },
+ {
+  "id": "cloud-019",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "What is the request flow with Caddy?",
+  "o": [
+   "Browser → Caddy → application",
+   "Browser → application → Caddy",
+   "Caddy → Browser → application",
+   "Application → Browser → Caddy"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q39"
+ },
+ {
+  "id": "cloud-020",
+  "topic": "cloud",
+  "st": "https",
+  "q": "Which statement describes HTTPS?",
+  "o": [
+   "HTTP plus encryption",
+   "A faster HTTP without headers",
+   "A file transfer protocol",
+   "SSH over port 80"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.7"
+ },
+ {
+  "id": "cloud-021",
+  "topic": "cloud",
+  "st": "https",
+  "q": "What is the role of Let's Encrypt?",
+  "o": [
+   "Issues certificates after validating domain control",
+   "Runs your application",
+   "Forwards traffic to the app",
+   "Stores Docker images"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.8; MidTerm Q38"
+ },
+ {
+  "id": "cloud-022",
+  "topic": "cloud",
+  "st": "https",
+  "q": "What does a certificate do?",
+  "o": [
+   "Proves the identity of the site",
+   "Enables HTTPS encryption",
+   "Speeds up the database",
+   "Replaces the SSH key"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.8-9"
+ },
+ {
+  "id": "cloud-023",
+  "topic": "cloud",
+  "st": "https",
+  "q": "What does the green lock in the browser mean?",
+  "o": [
+   "The certificate is valid and the data is encrypted",
+   "The site has no bugs",
+   "The server is in AWS",
+   "The site is open-source"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.10"
+ },
+ {
+  "id": "cloud-024",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Which statements about Caddy are true?",
+  "o": [
+   "It is a reverse proxy",
+   "It obtains HTTPS certificates automatically from Let's Encrypt",
+   "It renews certificates automatically",
+   "It requires you to buy a certificate manually"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.11"
+ },
+ {
+  "id": "cloud-025",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Which Caddyfile is correct for the course setup?",
+  "o": [
+   "myapp.example.com {\n  reverse_proxy localhost:8000\n}",
+   "reverse_proxy myapp.example.com:8000",
+   "server { proxy_pass 8000; }",
+   "localhost:8000 { https myapp }"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dòng đầu là tên miền, dòng trong là địa chỉ app.",
+  "s": "reverse_proxy tr.12"
+ },
+ {
+  "id": "cloud-026",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Which commands edit and apply the Caddyfile on the instance?",
+  "o": [
+   "sudo nano /etc/caddy/Caddyfile",
+   "sudo systemctl reload caddy",
+   "docker compose pull caddy",
+   "git push caddy"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.13"
+ },
+ {
+  "id": "cloud-027",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Which command follows Caddy's logs?",
+  "o": [
+   "sudo journalctl -u caddy -f",
+   "docker logs caddy.service",
+   "tail /etc/caddy/Caddyfile",
+   "caddy --history"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-028",
+  "topic": "cloud",
+  "st": "domain",
+  "q": "Why do you need a domain name for Let's Encrypt in the course?",
+  "o": [
+   "Let's Encrypt issues certificates for domain names, not bare IP addresses",
+   "Domains are faster",
+   "Caddy cannot listen on an IP",
+   "AWS requires a domain"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.15"
+ },
+ {
+  "id": "cloud-029",
+  "topic": "cloud",
+  "st": "domain",
+  "q": "What does an A record do?",
+  "o": [
+   "Points a domain name to an IP address",
+   "Stores the certificate",
+   "Opens port 443",
+   "Defines the app port"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.16"
+ },
+ {
+  "id": "cloud-030",
+  "topic": "cloud",
+  "st": "domain",
+  "q": "Instance IP is 203.0.113.25. Which domain works with nip.io without any DNS setup?",
+  "o": [
+   "203.0.113.25.nip.io",
+   "nip.io/203.0.113.25",
+   "203-0-113.nip",
+   "app.nip.io:203.0.113.25"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.17-18"
+ },
+ {
+  "id": "cloud-031",
+  "topic": "cloud",
+  "st": "le",
+  "q": "How does Let's Encrypt verify you control the domain in the course setup?",
+  "o": [
+   "It sends a request to the domain on port 80 and Caddy answers",
+   "It emails the AWS account",
+   "It SSHs into the instance",
+   "It reads the Dockerfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.19"
+ },
+ {
+  "id": "cloud-032",
+  "topic": "cloud",
+  "st": "le",
+  "q": "Which inbound rules are needed for HTTPS with Caddy?",
+  "o": [
+   "80/TCP from 0.0.0.0/0 for certificate validation",
+   "443/TCP from 0.0.0.0/0 for users",
+   "8000/TCP from 0.0.0.0/0",
+   "22/TCP from 0.0.0.0/0 for Let's Encrypt"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.21"
+ },
+ {
+  "id": "cloud-033",
+  "topic": "cloud",
+  "st": "le",
+  "q": "Which are the three common reasons a certificate is not issued?",
+  "o": [
+   "Port 80 is closed",
+   "The domain does not point to the right IP",
+   "Let's Encrypt rate limit reached",
+   "The app uses FastAPI"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-034",
+  "topic": "cloud",
+  "st": "le",
+  "q": "You hit the Let's Encrypt rate limit. What fix is suggested?",
+  "o": [
+   "Use a new subdomain or wait until the limit resets",
+   "Open port 8000",
+   "Restart Docker",
+   "Change the SSH key"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-035",
+  "topic": "cloud",
+  "st": "le",
+  "q": "Caddy log shows the challenge reaching the wrong server. What should you check?",
+  "o": [
+   "The A record or the nip.io string has the correct IP",
+   "The Dockerfile CMD",
+   "The Git remote URL",
+   "The pytest version"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-036",
+  "topic": "cloud",
+  "st": "check",
+  "q": "Which checks confirm HTTPS works?",
+  "o": [
+   "Open the HTTPS address and see the green lock",
+   "curl -v https://your-domain shows the certificate and TLS connection",
+   "Check the certificate expiry date",
+   "Run git status on the server"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.24"
+ },
+ {
+  "id": "cloud-037",
+  "topic": "cloud",
+  "st": "flow",
+  "q": "Put the full system in order for a user request.",
+  "o": [
+   "Browser → DNS (A record) → EC2 Security Group (443) → Caddy → app container",
+   "Browser → app container → Caddy → DNS",
+   "DNS → Docker Hub → app",
+   "Caddy → Browser → Security Group"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §7"
+ },
+ {
+  "id": "cloud-038",
+  "topic": "cloud",
+  "st": "predict",
+  "q": "With this Caddyfile on an instance, which statements are true?",
+  "o": [
+   "Caddy will try to obtain a certificate for api.example.com",
+   "Requests are forwarded to the app on port 8000",
+   "Users must open port 8000 to reach the app",
+   "The app itself must implement HTTPS"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "MidTerm Q3/Q15 (dạng)",
+  "c": "api.example.com {\n    reverse_proxy localhost:8000\n}"
+ },
+ {
+  "id": "cloud-039",
+  "topic": "cloud",
+  "st": "predict",
+  "q": "Port 80 is closed in the Security Group but 443 is open. What happens on first start?",
+  "o": [
+   "Certificate issuance fails",
+   "HTTPS works normally",
+   "Caddy uses port 8000 instead",
+   "Let's Encrypt validates through SSH"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.21"
+ },
+ {
+  "id": "cloud-040",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Why move the app from a laptop to a cloud server?",
+  "o": [
+   "The app must stay online when the laptop is off",
+   "It needs a public address reachable from the Internet",
+   "It makes Python code compile",
+   "It removes the need for Git"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.3-4"
+ },
+ {
+  "id": "cloud-041",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Which are essential characteristics of cloud computing?",
+  "o": [
+   "On-demand self-service",
+   "Broad network access",
+   "Rapid elasticity",
+   "Mandatory long-term hardware purchase"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §2.2 (NIST)"
+ },
+ {
+  "id": "cloud-042",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Which items are chosen when launching an EC2 instance?",
+  "o": [
+   "AMI",
+   "Instance type",
+   "Key pair",
+   "Dockerfile"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Cùng Security Group và storage.",
+  "s": "Tom tat B8 §3.1"
+ },
+ {
+  "id": "cloud-043",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "What does the instance type (e.g. t2.micro / t3.micro) define?",
+  "o": [
+   "CPU and memory size of the instance",
+   "The operating system",
+   "The domain name",
+   "The Git branch"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.3"
+ },
+ {
+  "id": "cloud-044",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Which default username logs into an Ubuntu AMI?",
+  "o": [
+   "ubuntu",
+   "root",
+   "ec2-user always",
+   "admin"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Amazon Linux dùng ec2-user.",
+  "s": "Tom tat B8 §3.5"
+ },
+ {
+  "id": "cloud-045",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "ssh says 'UNPROTECTED PRIVATE KEY FILE'. What fixes it?",
+  "o": [
+   "chmod 400 my-key.pem",
+   "chmod 777 my-key.pem",
+   "Rename it to .pub",
+   "Open port 443"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.4"
+ },
+ {
+  "id": "cloud-046",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Which statements about Security Group rules are true?",
+  "o": [
+   "Inbound rules control traffic coming to the instance",
+   "A rule specifies protocol, port and source",
+   "0.0.0.0/0 means any IPv4 address",
+   "Rules are applied inside the Docker container"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §4.1"
+ },
+ {
+  "id": "cloud-047",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Which source should port 22 use?",
+  "o": [
+   "My IP (your current IP address)",
+   "0.0.0.0/0 always",
+   "The Docker Hub IP",
+   "No rule; SSH works without it"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §4.2"
+ },
+ {
+  "id": "cloud-048",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Browser gets 'connection refused' (not timeout) on port 80 with the rule open. Likely cause?",
+  "o": [
+   "No process is listening on port 80 on the instance",
+   "The Security Group is blocking",
+   "The domain has no A record",
+   "The key pair is wrong"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Refused = tới máy nhưng không có dịch vụ.",
+  "s": "Tom tat B8 §4.4"
+ },
+ {
+  "id": "cloud-049",
+  "topic": "cloud",
+  "st": "deploy",
+  "q": "Which commands copy code from your laptop to EC2?",
+  "o": [
+   "scp -i my-key.pem -r ./app ubuntu@<IP>:~/",
+   "git clone on the instance",
+   "docker push ./app",
+   "ssh-keygen ./app"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tom tat B8 §6.1"
+ },
+ {
+  "id": "cloud-050",
+  "topic": "cloud",
+  "st": "deploy",
+  "q": "The app runs on EC2 with -p 8080:8000. Which URL works (before Caddy) if 8080 is open?",
+  "o": [
+   "http://<public-ip>:8080",
+   "http://<public-ip>:8000",
+   "https://<public-ip>",
+   "http://localhost:8080 from your laptop"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §6.2"
+ },
+ {
+  "id": "cloud-051",
+  "topic": "cloud",
+  "st": "https",
+  "q": "What happens during the TLS handshake?",
+  "o": [
+   "The browser checks the certificate",
+   "An encrypted session is established",
+   "The database schema is migrated",
+   "The Docker image is pulled"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.9"
+ },
+ {
+  "id": "cloud-052",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "When does Caddy request a certificate?",
+  "o": [
+   "When it starts with the domain in the Caddyfile",
+   "Only when you run certbot",
+   "Every HTTP request",
+   "Never; you upload it"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Và tự gia hạn khi sắp hết hạn.",
+  "s": "reverse_proxy tr.14"
+ },
+ {
+  "id": "cloud-053",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Which Security Group is correct for the final HTTPS system?",
+  "o": [
+   "22 My IP; 80 0.0.0.0/0; 443 0.0.0.0/0",
+   "22 0.0.0.0/0; 8000 0.0.0.0/0",
+   "443 only",
+   "80 and 8000 only"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.21"
+ },
+ {
+  "id": "cloud-054",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "Which statements about least privilege are true?",
+  "o": [
+   "Open only the ports you need",
+   "Limit sources when possible (My IP for SSH)",
+   "Open all ports during development and forget",
+   "Expose the database port to the Internet"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tom tat B8 §4.3"
+ },
+ {
+  "id": "cloud-055",
+  "topic": "cloud",
+  "st": "sg",
+  "q": "CD from GitHub runner to EC2 fails at port 22 while you can SSH from home. Why?",
+  "o": [
+   "Port 22 allows only your IP, not the runner's",
+   "The private key is public",
+   "Docker is not installed",
+   "Port 443 is closed"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.25"
+ },
+ {
+  "id": "cloud-056",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "Which are benefits of a reverse proxy in the lesson?",
+  "o": [
+   "Routing requests to the right app",
+   "Handling HTTPS so the app only runs HTTP",
+   "Replacing the database",
+   "Building Docker images"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.6"
+ },
+ {
+  "id": "cloud-057",
+  "topic": "cloud",
+  "st": "proxy",
+  "q": "Which statements about Caddy are FALSE?",
+  "o": [
+   "Caddy creates database tables",
+   "Caddy guarantees application logic is correct",
+   "Caddy forwards requests to the app",
+   "Caddy accepts HTTPS from browsers"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu hỏi đảo.",
+  "s": "MidTerm Q5"
+ },
+ {
+  "id": "cloud-058",
+  "topic": "cloud",
+  "st": "https",
+  "q": "Which statements about Let's Encrypt are true?",
+  "o": [
+   "It is free",
+   "It issues certificates after validation",
+   "It hosts your app",
+   "It replaces Caddy"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.8"
+ },
+ {
+  "id": "cloud-059",
+  "topic": "cloud",
+  "st": "https",
+  "q": "Can Let's Encrypt (as in the course) issue a certificate for https://3.25.10.4 directly?",
+  "o": [
+   "No, a domain name is needed (e.g. 3.25.10.4.nip.io)",
+   "Yes",
+   "Only on port 8000",
+   "Only with SSH"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.15"
+ },
+ {
+  "id": "cloud-060",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "In the Caddyfile below, what does localhost:8000 mean?",
+  "o": [
+   "The internal app address Caddy forwards to",
+   "The public HTTPS port",
+   "The DNS server",
+   "The Let's Encrypt server"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.12",
+  "c": "myapp.example.com {\n    reverse_proxy localhost:8000\n}"
+ },
+ {
+  "id": "cloud-061",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "You edited /etc/caddy/Caddyfile. What applies the change?",
+  "o": [
+   "sudo systemctl reload caddy",
+   "git push",
+   "docker compose pull",
+   "Nothing, Caddy reads it every request"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.13"
+ },
+ {
+  "id": "cloud-062",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Who renews the certificate before it expires?",
+  "o": [
+   "Caddy automatically",
+   "You manually every 90 days",
+   "AWS",
+   "GitHub Actions"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.14"
+ },
+ {
+  "id": "cloud-063",
+  "topic": "cloud",
+  "st": "caddy",
+  "q": "Browser shows 502 Bad Gateway through Caddy. Likely cause?",
+  "o": [
+   "The app behind Caddy is not running or the port is wrong",
+   "Port 443 closed",
+   "The domain is wrong",
+   "Rate limit"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-064",
+  "topic": "cloud",
+  "st": "domain",
+  "q": "You use your own domain. What do you add in the DNS manager?",
+  "o": [
+   "An A record pointing to the instance's public IP",
+   "A CNAME to localhost",
+   "An MX record",
+   "A TXT with the private key"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.16"
+ },
+ {
+  "id": "cloud-065",
+  "topic": "cloud",
+  "st": "domain",
+  "q": "With nip.io, what configuration is needed in a DNS manager?",
+  "o": [
+   "None",
+   "An A record",
+   "A CNAME",
+   "A TXT record"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.18"
+ },
+ {
+  "id": "cloud-066",
+  "topic": "cloud",
+  "st": "le",
+  "q": "Which logs help diagnose certificate errors?",
+  "o": [
+   "sudo journalctl -u caddy -f",
+   "git log",
+   "docker image history",
+   "cat ~/.bashrc"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-067",
+  "topic": "cloud",
+  "st": "le",
+  "q": "Which situations prevent certificate issuance?",
+  "o": [
+   "Port 80 closed",
+   "A record points to an old IP",
+   "Too many requests (rate limit)",
+   "App uses PostgreSQL"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "cloud-068",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "You lost the .pem file of a key pair. Which is true?",
+  "o": [
+   "AWS cannot give it to you again",
+   "You can re-download it from the console",
+   "The public key can decrypt it",
+   "Port 22 resets it"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §3.4"
+ },
+ {
+  "id": "cloud-069",
+  "topic": "cloud",
+  "st": "ec2",
+  "q": "Which errors come from SSH key problems?",
+  "o": [
+   "Permission denied (publickey)",
+   "UNPROTECTED PRIVATE KEY FILE",
+   "Connection timed out",
+   "502 Bad Gateway"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Timeout thường do Security Group/IP.",
+  "s": "Tom tat B8 §3.5"
+ },
+ {
+  "id": "cloud-070",
+  "topic": "cloud",
+  "st": "cloud",
+  "q": "Deploying on Render/Koyeb where you only push code is closer to which model?",
+  "o": [
+   "PaaS",
+   "IaaS",
+   "SaaS",
+   "On-premises"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tom tat B8 §2.3"
+ },
+ {
+  "id": "cloud-071",
+  "topic": "cloud",
+  "st": "cost",
+  "q": "Which actions can still cost money after the lab?",
+  "o": [
+   "Leaving instances running beyond Free Tier",
+   "Unattached Elastic IPs",
+   "Stopped instance's storage (EBS) beyond the free amount",
+   "Deleting the key pair"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tom tat B8 §5"
+ },
+ {
+  "id": "cloud-072",
+  "topic": "cloud",
+  "st": "flow",
+  "q": "Order the request path for https://app.1.2.3.4.nip.io:",
+  "o": [
+   "DNS → instance 443 → Caddy → localhost:8000 app",
+   "instance 8000 → Caddy → DNS",
+   "Caddy → DNS → app",
+   "Let's Encrypt → app → Caddy"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.22"
+ },
+ {
+  "id": "cloud-073",
+  "topic": "cloud",
+  "st": "predict",
+  "q": "SG opens 80 and 443; the app also listens on 8000 (not opened). What does http://<ip>:8000 give from outside?",
+  "o": [
+   "Time out",
+   "The app page",
+   "HTTPS lock",
+   "502"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.21"
+ },
+ {
+  "id": "cloud-074",
+  "topic": "cloud",
+  "st": "predict",
+  "q": "The domain still points to an old IP when Caddy starts. What happens?",
+  "o": [
+   "Validation goes to the wrong server; certificate issuance fails",
+   "HTTPS works",
+   "Caddy uses a self-signed cert silently and the browser shows a green lock",
+   "SSH fails"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.19"
+ }
+]
