@@ -780,39 +780,5 @@
   ],
   "e": "",
   "s": "week3 tr.33"
- },
- {
-  "id": "vi-linux-045",
-  "topic": "linux",
-  "st": "lenh",
-  "q": "Script Buổi 2 chạy bằng root trong container sạch. Lệnh nào tạo user deploy?",
-  "o": [
-   "useradd -m deploy",
-   "sudo adduser --gui deploy",
-   "passwd deploy",
-   "groupadd deploy (là đủ)"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Không cần sudo.",
-  "s": "Báo cáo cấu trúc đề §4.2"
- },
- {
-  "id": "vi-linux-046",
-  "topic": "linux",
-  "st": "lenh",
-  "q": "Đề Practice_Linux có tiêu chí 'Có lệnh sao chép'. Điều đó nghĩa là?",
-  "o": [
-   "Script phải chứa lệnh cp, không được tạo file trực tiếp trong dir1",
-   "Phải dùng mv",
-   "Phải dùng rsync",
-   "Không cần lệnh gì"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Bộ chấm quét script bằng regex.",
-  "s": "Báo cáo cấu trúc đề §4.2"
  }
 ]

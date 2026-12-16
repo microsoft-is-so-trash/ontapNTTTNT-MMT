@@ -777,24 +777,5 @@
   ],
   "e": "",
   "s": "Báo cáo cấu trúc đề §4.2"
- },
- {
-  "id": "vi-fastapi-044",
-  "topic": "fastapi",
-  "st": "lenh",
-  "q": "Bộ chấm Buổi 3 yêu cầu gì?",
-  "o": [
-   "main.py có POST /chat và GET /health",
-   "requirements.txt có dòng fastapi",
-   ".env liệt kê tên biến dạng TEN_BIEN= (không có giá trị)",
-   ".env chứa API key thật"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Báo cáo cấu trúc đề §4.2"
  }
 ]

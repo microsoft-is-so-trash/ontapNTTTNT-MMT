@@ -35,42 +35,6 @@
   "s": "Tom tat B8 §2.3"
  },
  {
-  "id": "cloud-003",
-  "topic": "cloud",
-  "st": "cloud",
-  "q": "Which pairs are correct?",
-  "o": [
-   "IaaS: you manage the OS and applications",
-   "PaaS: you deploy code, the platform manages servers",
-   "SaaS: you use finished software",
-   "SaaS: you manage the kernel"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tom tat B8 §2.3"
- },
- {
-  "id": "cloud-004",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "What is an AMI?",
-  "o": [
-   "A template (OS image) used to launch an instance",
-   "A firewall rule",
-   "An SSH key",
-   "A Docker registry"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §3.2"
- },
- {
   "id": "cloud-005",
   "topic": "cloud",
   "st": "ec2",
@@ -107,40 +71,6 @@
   "s": "Tom tat B8 §3.5"
  },
  {
-  "id": "cloud-007",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "On the first SSH connection you see 'authenticity of host can't be established'. What happens when you answer yes?",
-  "o": [
-   "The host fingerprint is saved in ~/.ssh/known_hosts",
-   "The private key is uploaded",
-   "The instance restarts",
-   "A new key pair is created"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §3.5"
- },
- {
-  "id": "cloud-008",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "Why can the public IP change?",
-  "o": [
-   "Stop/start assigns a new public IP unless an Elastic IP is used",
-   "Security Group rules change it",
-   "Docker changes it",
-   "It never changes"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §3.6"
- },
- {
   "id": "cloud-009",
   "topic": "cloud",
   "st": "sg",
@@ -156,24 +86,6 @@
   ],
   "e": "",
   "s": "cloudcomputing tr.14; Tom tat B8 §4.1"
- },
- {
-  "id": "cloud-010",
-  "topic": "cloud",
-  "st": "sg",
-  "q": "Which inbound rules follow least privilege for the project?",
-  "o": [
-   "Port 22 only from My IP",
-   "Ports 80 and 443 from 0.0.0.0/0",
-   "Port 8000 from 0.0.0.0/0",
-   "All ports from 0.0.0.0/0"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Không mở 8000; Caddy chuyển vào trong.",
-  "s": "Tom tat B8 §4.3"
  },
  {
   "id": "cloud-011",
@@ -192,42 +104,6 @@
   ],
   "e": "",
   "s": "reverse_proxy tr.20-21"
- },
- {
-  "id": "cloud-012",
-  "topic": "cloud",
-  "st": "sg",
-  "q": "Your browser times out on http://<ip>:8080 but SSH works. What is the likely cause?",
-  "o": [
-   "The Security Group has no inbound rule for 8080",
-   "The private key is wrong",
-   "Git is not installed",
-   "The AMI is wrong"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Timeout thường là SG chặn.",
-  "s": "Tom tat B8 §4.4"
- },
- {
-  "id": "cloud-013",
-  "topic": "cloud",
-  "st": "cost",
-  "q": "Which practices avoid unexpected charges on Free Tier?",
-  "o": [
-   "Use a Free Tier eligible instance type",
-   "Stop or terminate instances you do not use",
-   "Set a billing alarm/budget",
-   "Open all ports"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tom tat B8 §5"
  },
  {
   "id": "cloud-014",
@@ -316,23 +192,6 @@
   ],
   "e": "",
   "s": "reverse_proxy tr.6"
- },
- {
-  "id": "cloud-019",
-  "topic": "cloud",
-  "st": "proxy",
-  "q": "What is the request flow with Caddy?",
-  "o": [
-   "Browser → Caddy → application",
-   "Browser → application → Caddy",
-   "Caddy → Browser → application",
-   "Application → Browser → Caddy"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q39"
  },
  {
   "id": "cloud-020",
@@ -633,42 +492,6 @@
   "s": "reverse_proxy tr.24"
  },
  {
-  "id": "cloud-037",
-  "topic": "cloud",
-  "st": "flow",
-  "q": "Put the full system in order for a user request.",
-  "o": [
-   "Browser → DNS (A record) → EC2 Security Group (443) → Caddy → app container",
-   "Browser → app container → Caddy → DNS",
-   "DNS → Docker Hub → app",
-   "Caddy → Browser → Security Group"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §7"
- },
- {
-  "id": "cloud-038",
-  "topic": "cloud",
-  "st": "predict",
-  "q": "With this Caddyfile on an instance, which statements are true?",
-  "o": [
-   "Caddy will try to obtain a certificate for api.example.com",
-   "Requests are forwarded to the app on port 8000",
-   "Users must open port 8000 to reach the app",
-   "The app itself must implement HTTPS"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "MidTerm Q3/Q15 (dạng)",
-  "c": "api.example.com {\n    reverse_proxy localhost:8000\n}"
- },
- {
   "id": "cloud-039",
   "topic": "cloud",
   "st": "predict",
@@ -704,61 +527,6 @@
   "s": "cloudcomputing tr.3-4"
  },
  {
-  "id": "cloud-041",
-  "topic": "cloud",
-  "st": "cloud",
-  "q": "Which are essential characteristics of cloud computing?",
-  "o": [
-   "On-demand self-service",
-   "Broad network access",
-   "Rapid elasticity",
-   "Mandatory long-term hardware purchase"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tom tat B8 §2.2 (NIST)"
- },
- {
-  "id": "cloud-042",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "Which items are chosen when launching an EC2 instance?",
-  "o": [
-   "AMI",
-   "Instance type",
-   "Key pair",
-   "Dockerfile"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "Cùng Security Group và storage.",
-  "s": "Tom tat B8 §3.1"
- },
- {
-  "id": "cloud-043",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "What does the instance type (e.g. t2.micro / t3.micro) define?",
-  "o": [
-   "CPU and memory size of the instance",
-   "The operating system",
-   "The domain name",
-   "The Git branch"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §3.3"
- },
- {
   "id": "cloud-044",
   "topic": "cloud",
   "st": "ec2",
@@ -776,42 +544,6 @@
   "s": "Tom tat B8 §3.5"
  },
  {
-  "id": "cloud-045",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "ssh says 'UNPROTECTED PRIVATE KEY FILE'. What fixes it?",
-  "o": [
-   "chmod 400 my-key.pem",
-   "chmod 777 my-key.pem",
-   "Rename it to .pub",
-   "Open port 443"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §3.4"
- },
- {
-  "id": "cloud-046",
-  "topic": "cloud",
-  "st": "sg",
-  "q": "Which statements about Security Group rules are true?",
-  "o": [
-   "Inbound rules control traffic coming to the instance",
-   "A rule specifies protocol, port and source",
-   "0.0.0.0/0 means any IPv4 address",
-   "Rules are applied inside the Docker container"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tom tat B8 §4.1"
- },
- {
   "id": "cloud-047",
   "topic": "cloud",
   "st": "sg",
@@ -827,23 +559,6 @@
   ],
   "e": "",
   "s": "Tom tat B8 §4.2"
- },
- {
-  "id": "cloud-048",
-  "topic": "cloud",
-  "st": "sg",
-  "q": "Browser gets 'connection refused' (not timeout) on port 80 with the rule open. Likely cause?",
-  "o": [
-   "No process is listening on port 80 on the instance",
-   "The Security Group is blocking",
-   "The domain has no A record",
-   "The key pair is wrong"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Refused = tới máy nhưng không có dịch vụ.",
-  "s": "Tom tat B8 §4.4"
  },
  {
   "id": "cloud-049",
@@ -933,24 +648,6 @@
   "s": "reverse_proxy tr.21"
  },
  {
-  "id": "cloud-054",
-  "topic": "cloud",
-  "st": "sg",
-  "q": "Which statements about least privilege are true?",
-  "o": [
-   "Open only the ports you need",
-   "Limit sources when possible (My IP for SSH)",
-   "Open all ports during development and forget",
-   "Expose the database port to the Internet"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "Tom tat B8 §4.3"
- },
- {
   "id": "cloud-055",
   "topic": "cloud",
   "st": "sg",
@@ -984,24 +681,6 @@
   ],
   "e": "",
   "s": "reverse_proxy tr.6"
- },
- {
-  "id": "cloud-057",
-  "topic": "cloud",
-  "st": "proxy",
-  "q": "Which statements about Caddy are FALSE?",
-  "o": [
-   "Caddy creates database tables",
-   "Caddy guarantees application logic is correct",
-   "Caddy forwards requests to the app",
-   "Caddy accepts HTTPS from browsers"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Câu hỏi đảo.",
-  "s": "MidTerm Q5"
  },
  {
   "id": "cloud-058",
@@ -1193,60 +872,6 @@
   ],
   "e": "",
   "s": "Tom tat B8 §3.4"
- },
- {
-  "id": "cloud-069",
-  "topic": "cloud",
-  "st": "ec2",
-  "q": "Which errors come from SSH key problems?",
-  "o": [
-   "Permission denied (publickey)",
-   "UNPROTECTED PRIVATE KEY FILE",
-   "Connection timed out",
-   "502 Bad Gateway"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Timeout thường do Security Group/IP.",
-  "s": "Tom tat B8 §3.5"
- },
- {
-  "id": "cloud-070",
-  "topic": "cloud",
-  "st": "cloud",
-  "q": "Deploying on Render/Koyeb where you only push code is closer to which model?",
-  "o": [
-   "PaaS",
-   "IaaS",
-   "SaaS",
-   "On-premises"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat B8 §2.3"
- },
- {
-  "id": "cloud-071",
-  "topic": "cloud",
-  "st": "cost",
-  "q": "Which actions can still cost money after the lab?",
-  "o": [
-   "Leaving instances running beyond Free Tier",
-   "Unattached Elastic IPs",
-   "Stopped instance's storage (EBS) beyond the free amount",
-   "Deleting the key pair"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tom tat B8 §5"
  },
  {
   "id": "cloud-072",

@@ -249,24 +249,6 @@
   "s": "CD tr.12"
  },
  {
-  "id": "vi-docker-015",
-  "topic": "docker",
-  "st": "dinh-nghia",
-  "q": "Dockerfile multi-stage theo tiêu chí Buổi 5 là gì?",
-  "o": [
-   "Có ≥ 2 lệnh FROM",
-   "Stage sau có COPY --from=... lấy kết quả từ stage trước",
-   "Chỉ có một FROM nhưng nhiều RUN",
-   "Có hai Dockerfile"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "Báo cáo cấu trúc đề §4.2"
- },
- {
   "id": "vi-docker-016",
   "topic": "docker",
   "st": "dinh-nghia",
@@ -580,24 +562,5 @@
   ],
   "e": "",
   "s": "CD tr.26"
- },
- {
-  "id": "vi-docker-034",
-  "topic": "docker",
-  "st": "lenh",
-  "q": "Bộ chấm Buổi 5 kiểm tra những gì?",
-  "o": [
-   "Container trả lời /health với {\"status\": \"ok\"}",
-   "Dockerfile multi-stage",
-   ".dockerignore có nội dung thật và loại trừ .env",
-   "Có file docker-compose.yml"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Báo cáo cấu trúc đề §4.2"
  }
 ]

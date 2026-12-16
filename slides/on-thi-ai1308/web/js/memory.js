@@ -1,4 +1,4 @@
-// Mẹo nhớ, bảng dễ nhầm và flashcard thuật ngữ cho từng chủ đề (bám slide + bảng "Chi tiết từ sách").
+// Mẹo nhớ, bảng dễ nhầm và flashcard thuật ngữ cho từng chủ đề (chỉ trong phạm vi slide).
 export const MEMORY = {
   git: {
     mnemonics: [
@@ -18,7 +18,7 @@ export const MEMORY = {
       ["Tag", "lightweight: git tag v1", "annotated: git tag -a v1 -m msg", [["Lưu", "chỉ con trỏ", "tagger, ngày, message"], ["Push", "không tự push: git push origin v1 / --tags", "như bên trái"]]],
     ],
     cards: [
-      ["staging area", "Bản chụp sẽ vào commit kế tiếp (index)"], ["HEAD", "Con trỏ tới nhánh hiện tại"], ["detached HEAD", "HEAD trỏ thẳng commit (checkout tag/SHA)"],
+      ["staging area", "Bản chụp sẽ vào commit kế tiếp (index)"], ["HEAD", "Con trỏ tới nhánh hiện tại"],
       ["fast-forward", "Nhãn nhánh chỉ trượt tới, không tạo commit"], ["3-way merge", "Dùng 2 đầu nhánh + tổ tiên chung, tạo commit 2 parent"],
       ["remote-tracking branch", "origin/main: chỉ dời khi fetch/pull/push"], ["upstream", "Nhánh remote mà nhánh local theo dõi (-u, @{u})"],
       ["blob / tree / commit", "Nội dung file / tên file → object / snapshot + parent"], ["SHA-1", "Mã băm 40 ký tự hex"],
@@ -30,7 +30,7 @@ export const MEMORY = {
       "chmod: r=4, w=2, x=1 — đọc theo thứ tự u-g-o. 754 = rwx r-x r--.",
       "umask: lấy 666 (file) hoặc 777 (thư mục) bỏ bit của umask. 022 → 644 / 755.",
       "Glob: * nhiều ký tự (không khớp file ẩn), ? đúng 1, [!ab] không phải a/b — PHÂN BIỆT HOA THƯỜNG.",
-      "> là 'xoá rồi ghi', >> là 'ghi thêm'. Lỗi gộp: > out 2>&1 (thứ tự quan trọng).",
+      "> là 'xoá rồi ghi', >> là 'ghi thêm'.",
       "cd - = quay lại thư mục trước; cd = về home; .. = cha.",
       "Hard link = cùng inode (xoá gốc vẫn còn). Symlink = đường dẫn (xoá gốc → hỏng).",
       "su - cần mật khẩu NGƯỜI ĐÍCH; sudo cần mật khẩu CỦA MÌNH.",
@@ -38,15 +38,15 @@ export const MEMORY = {
     compare: [
       ["Liệt kê", "ls -a", "ls -A", [["Hiện file ẩn", "có", "có"], ["Hiện . và ..", "có", "không"]]],
       ["Liên kết", "ln f link (hard)", "ln -s f link (symbolic)", [["inode", "giống file gốc", "khác"], ["Xoá file gốc", "dữ liệu còn", "link hỏng"], ["Trỏ thư mục / qua FS khác", "không", "được"]]],
-      ["Đổi danh tính", "su -", "sudo", [["Mật khẩu", "của user đích", "của chính mình"], ["Shell mới", "login shell", "không (chạy 1 lệnh)"], ["Cấu hình", "—", "/etc/sudoers"]]],
+      ["Đổi danh tính", "su -", "sudo", [["Mật khẩu", "của user đích", "của chính mình"], ["Shell mới", "login shell", "không (chạy 1 lệnh)"]]],
       ["Quyền trên thư mục", "r", "x", [["Cho phép", "liệt kê tên file", "cd vào, xem thông tin file"]]],
     ],
     cards: [
       ["pwd", "In thư mục hiện tại"], ["mkdir -p", "Tạo cả thư mục cha còn thiếu"], ["cp -r", "Sao chép đệ quy"], ["cp -i", "Hỏi trước khi ghi đè"],
       ["wc -l", "Đếm dòng"], ["uniq", "Bỏ dòng trùng LIỀN KỀ → cần sort trước"], ["tee", "Ghi file và vẫn đẩy tiếp vào pipe"],
-      ["chmod g+s (2775)", "setgid: file mới nhận group của thư mục"], ["sticky bit", "/tmp: chỉ xoá được file của mình"],
+      
       ["usermod -a -G", "Thêm nhóm phụ mà không mất nhóm cũ"], ["chown u:g", "Đổi owner và group"], ["ssh-keygen", "Tạo cặp khoá SSH"],
-      ["authorized_keys", "Nơi server lưu public key"], ["known_hosts", "Nơi client lưu fingerprint server"], ["scp / rsync -av", "Chép file qua SSH"],
+      ["authorized_keys", "Nơi server lưu public key"], ["scp / rsync -av", "Chép file qua SSH"],
     ],
   },
   docker: {
@@ -60,15 +60,12 @@ export const MEMORY = {
     ],
     compare: [
       ["Image vs Container", "Image", "Container", [["Bản chất", "khuôn mẫu, chỉ đọc", "thực thể chạy, có writable layer"], ["Vòng đời", "pull, build, tag, push, rm", "create, start, stop, restart, rm"], ["Ví von", "class / bộ cài", "object / app đang chạy"]]],
-      ["CMD vs ENTRYPOINT", "CMD", "ENTRYPOINT", [["Ghi lệnh sau docker run", "thay thế CMD", "thành tham số cho ENTRYPOINT"]]],
-      ["COPY vs ADD", "COPY", "ADD", [["Chức năng", "chép file", "chép + giải nén tar, tải URL"], ["Khuyên dùng", "mặc định", "khi thật cần"]]],
-      ["Lưu dữ liệu", "named volume", "bind mount", [["Ai quản", "Docker", "đường dẫn trên host"], ["Xoá container", "dữ liệu còn", "dữ liệu còn trên host"]]],
     ],
     cards: [
       ["docker ps -a", "Mọi container kể cả đã dừng"], ["--rm", "Tự xoá container khi thoát"], ["-d", "Chạy nền"], ["-it", "Tương tác + terminal"],
       ["start -ai", "Khởi động lại và gắn vào container"], ["image history", "Lịch sử build từng lệnh"], ["repository:tag", "nginx:alpine"],
       ["digest", "sha256 nội dung, bất biến"], ["multi-stage", "Nhiều FROM; COPY --from=build chỉ lấy thứ cần"], ["build context", "Dấu . cuối docker build"],
-      ["--host 0.0.0.0", "Để truy cập được app từ ngoài container"], ["exit code 137", "128 + 9: bị SIGKILL"],
+      ["--host 0.0.0.0", "Để truy cập được app từ ngoài container"],
     ],
   },
   fastapi: {
@@ -86,7 +83,7 @@ export const MEMORY = {
     ],
     cards: [
       ["@app.post(\"/chat\")", "Khai báo endpoint POST"], ["response_model", "Chuẩn hoá dữ liệu trả về"], ["BaseModel", "Kiểm tra dữ liệu vào"],
-      ["APIRouter(prefix=...)", "Gom endpoint, cần include_router"], ["Depends(get_conn)", "FastAPI gọi hàm và tiêm kết quả"], ["/docs", "Swagger UI tự sinh"],
+      ["APIRouter(prefix=...)", "Gom nhóm endpoint theo tiền tố"], ["Depends(get_conn)", "FastAPI gọi hàm và tiêm kết quả"], ["/docs", "Swagger UI tự sinh"],
       ["DATABASE_URL", "postgresql://user:pass@host:5432/db"], ["connection pool", "Dùng lại kết nối"], ["$1 $2", "Tham số tách khỏi SQL, chống injection"],
       ["RETURNING id", "Trả id dòng vừa INSERT"], ["REFERENCES", "Khoá ngoại"], ["Alembic", "Migration schema có phiên bản"],
     ],
@@ -108,7 +105,7 @@ export const MEMORY = {
     ],
     cards: [
       ["runner", "Máy chạy workflow, GitHub cấp rồi xoá"], ["trigger", "push, pull_request"], ["actions/checkout@v4", "Tải code về runner"],
-      ["actions/setup-python@v5", "Cài Python"], ["needs:", "Job chờ job khác xong"], ["masking", "Secret in ra log thành ***"],
+      ["actions/setup-python@v5", "Cài Python"], ["masking", "Secret in ra log thành ***"],
       ["docker/login-action", "Đăng nhập registry bằng secrets"], ["docker/build-push-action", "Build và push 1 bước"], ["docker image prune -f", "Dọn image rác sau deploy"],
       ["curl -f … || exit 1", "Healthcheck làm workflow đỏ khi lỗi"], ["Permission denied (publickey)", "Key sai/thiếu, IP đổi, SG chặn 22"],
     ],
@@ -123,7 +120,6 @@ export const MEMORY = {
       "nip.io: 203.0.113.25.nip.io tự trỏ về IP đó.",
     ],
     compare: [
-      ["Mô hình dịch vụ", "IaaS (EC2)", "PaaS / SaaS", [["Bạn quản", "OS trở lên", "PaaS: code; SaaS: chỉ dùng"]]],
       ["Lỗi truy cập", "timeout", "connection refused", [["Nguyên nhân hay gặp", "Security Group chặn", "không có tiến trình nghe cổng"]]],
     ],
     cards: [

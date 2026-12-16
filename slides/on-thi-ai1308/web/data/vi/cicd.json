@@ -202,24 +202,6 @@
   "s": "CI tr.20"
  },
  {
-  "id": "vi-cicd-012",
-  "topic": "cicd",
-  "st": "dinh-nghia",
-  "q": "Lợi ích của CI (bẫy 'All the statements are correct')?",
-  "o": [
-   "Kiểm tra nhất quán mỗi lần thay đổi",
-   "Phản hồi lỗi sớm hơn",
-   "Tự sửa mọi lệnh build lỗi",
-   "Tất cả các ý trên đều đúng"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Có ý sai thì không tích 'Tất cả'.",
-  "s": "Báo cáo cấu trúc đề, MidTerm Q37"
- },
- {
   "id": "vi-cicd-013",
   "topic": "cicd",
   "st": "dinh-nghia",

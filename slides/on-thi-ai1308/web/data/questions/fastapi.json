@@ -491,23 +491,6 @@
   "s": "week4 tr.24"
  },
  {
-  "id": "fastapi-029",
-  "topic": "fastapi",
-  "st": "env",
-  "q": "The Buổi 3 grader checks that .env 'lists variable names'. Which content passes?",
-  "o": [
-   "GEMINI_API_KEY=",
-   "GEMINI_API_KEY=sk-123",
-   "export KEY",
-   "# no variables"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Chỉ tên biến, không có giá trị.",
-  "s": "Buổi 3"
- },
- {
   "id": "fastapi-030",
   "topic": "fastapi",
   "st": "pg",
@@ -525,23 +508,6 @@
   ],
   "e": "",
   "s": "week4 tr.20-21"
- },
- {
-  "id": "fastapi-031",
-  "topic": "fastapi",
-  "st": "pg",
-  "q": "Which DATABASE_URL is written correctly?",
-  "o": [
-   "postgresql://admin:pw@db:5432/app",
-   "postgresql:/admin@pw:db/5432",
-   "postgres://5432:db@admin",
-   "http://admin:pw@db:5432/app"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q9 (dạng)"
  },
  {
   "id": "fastapi-032",
@@ -688,23 +654,6 @@
   "s": "week4 tr.31"
  },
  {
-  "id": "fastapi-040",
-  "topic": "fastapi",
-  "st": "pg",
-  "q": "The Buổi 4 grader requires the save function to 'end the transaction'. What must the code call?",
-  "o": [
-   "conn.commit()",
-   "conn.close() only",
-   "print()",
-   "conn.rollback()"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Buổi 4"
- },
- {
   "id": "fastapi-041",
   "topic": "fastapi",
   "st": "pg",
@@ -775,24 +724,6 @@
   ],
   "e": "",
   "s": "CI tr.19"
- },
- {
-  "id": "fastapi-045",
-  "topic": "fastapi",
-  "st": "predict",
-  "q": "What does GET /items/abc return?",
-  "o": [
-   "422, because item_id must be an integer",
-   "200 with item_id abc",
-   "404",
-   "500"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q19/Q29 (dạng)",
-  "c": "@app.get(\"/items/{item_id}\")\ndef read(item_id: int):\n    return {\"item_id\": item_id}"
  },
  {
   "id": "fastapi-046",
@@ -952,23 +883,6 @@
   ],
   "e": "",
   "s": "week4 tr.9"
- },
- {
-  "id": "fastapi-055",
-  "topic": "fastapi",
-  "st": "uvicorn",
-  "q": "Inside Docker, why add --host 0.0.0.0 to uvicorn?",
-  "o": [
-   "Default 127.0.0.1 only accepts connections from inside the container",
-   "It enables HTTPS",
-   "It sets the database host",
-   "It is required by Pydantic"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "llm_app"
  },
  {
   "id": "fastapi-056",

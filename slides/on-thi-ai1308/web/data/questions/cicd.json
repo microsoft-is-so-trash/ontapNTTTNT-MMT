@@ -36,24 +36,6 @@
   "s": "CI tr.5"
  },
  {
-  "id": "cicd-003",
-  "topic": "cicd",
-  "st": "ci",
-  "q": "Which benefits does CI provide?",
-  "o": [
-   "Consistent checks on every change",
-   "Earlier feedback about errors",
-   "Automatic correction of every failed build instruction",
-   "All the statements are correct"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "CI không tự sửa lỗi → không tích 'All'.",
-  "s": "MidTerm Q37"
- },
- {
   "id": "cicd-004",
   "topic": "cicd",
   "st": "ci",

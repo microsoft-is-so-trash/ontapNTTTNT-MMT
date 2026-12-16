@@ -36,25 +36,6 @@
   "s": "Tóm tắt Buổi 8 §2.1"
  },
  {
-  "id": "vi-cloud-003",
-  "topic": "cloud",
-  "st": "dinh-nghia",
-  "q": "IaaS, PaaS, SaaS khác nhau thế nào?",
-  "o": [
-   "IaaS: thuê hạ tầng, bạn tự quản hệ điều hành trở lên (EC2)",
-   "PaaS: chỉ đưa code lên, nền tảng lo máy chủ",
-   "SaaS: dùng phần mềm hoàn chỉnh",
-   "SaaS: bạn tự quản kernel"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "Tóm tắt Buổi 8 §2.3"
- },
- {
   "id": "vi-cloud-004",
   "topic": "cloud",
   "st": "dinh-nghia",
@@ -413,23 +394,6 @@
   "s": "Báo cáo cấu trúc đề, MidTerm Q5"
  },
  {
-  "id": "vi-cloud-024",
-  "topic": "cloud",
-  "st": "dinh-nghia",
-  "q": "Luồng request đúng?",
-  "o": [
-   "Browser → Caddy → application",
-   "Browser → application → Caddy",
-   "Caddy → Browser → application",
-   "application → Caddy → Browser"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q39"
- },
- {
   "id": "vi-cloud-025",
   "topic": "cloud",
   "st": "lenh",
@@ -456,23 +420,6 @@
    "ssh my-key.pem",
    "ssh root@<IP> -p my-key.pem",
    "scp ubuntu@<IP>"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tóm tắt Buổi 8 §3.5"
- },
- {
-  "id": "vi-cloud-027",
-  "topic": "cloud",
-  "st": "lenh",
-  "q": "Lần đầu SSH gõ yes, fingerprint được lưu ở đâu?",
-  "o": [
-   "~/.ssh/known_hosts",
-   "~/.ssh/authorized_keys",
-   "/etc/passwd",
-   "~/.bashrc"
   ],
   "a": [
    0

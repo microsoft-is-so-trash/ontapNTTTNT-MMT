@@ -51,58 +51,6 @@
   "s": "week3 tr.8"
  },
  {
-  "id": "linux-004",
-  "topic": "linux",
-  "st": "nav",
-  "q": "Starting in /home/lee/projects/demo, you run cd .. and then cd ./demo/.. ; what does pwd print?",
-  "o": [
-   "/home/lee/projects",
-   "/home/lee",
-   "/home/lee/projects/demo",
-   "/"
-  ],
-  "a": [
-   0
-  ],
-  "e": "cd .. → projects; ./demo/.. → vẫn projects.",
-  "s": "MidTerm Q40"
- },
- {
-  "id": "linux-005",
-  "topic": "linux",
-  "st": "nav",
-  "q": "You run: cd /var/log; cd /tmp; cd - . What does pwd print?",
-  "o": [
-   "/var/log",
-   "/tmp",
-   "/",
-   "your home directory"
-  ],
-  "a": [
-   0
-  ],
-  "e": "cd - về thư mục trước đó.",
-  "s": "Practice P4; TLCL ch.2"
- },
- {
-  "id": "linux-006",
-  "topic": "linux",
-  "st": "nav",
-  "q": "Which commands take you to your home directory?",
-  "o": [
-   "cd",
-   "cd ~",
-   "cd /",
-   "cd .."
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "cd không đối số = về home.",
-  "s": "TLCL tr.31-33"
- },
- {
   "id": "linux-007",
   "topic": "linux",
   "st": "nav",
@@ -119,40 +67,6 @@
   ],
   "e": "Tuyệt đối bắt đầu từ /.",
   "s": "week3 tr.9"
- },
- {
-  "id": "linux-008",
-  "topic": "linux",
-  "st": "ls",
-  "q": "Which command lists report.txt, .env and .config but NOT . and .. ?",
-  "o": [
-   "ls -A",
-   "ls -a",
-   "ls -l",
-   "ls"
-  ],
-  "a": [
-   0
-  ],
-  "e": "-a có cả . và ..; -A thì không.",
-  "s": "Practice P23; TLCL tr.38"
- },
- {
-  "id": "linux-009",
-  "topic": "linux",
-  "st": "ls",
-  "q": "In ls -l output, what is the second column?",
-  "o": [
-   "The number of hard links",
-   "The file size",
-   "The inode number",
-   "The owner"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.40"
  },
  {
   "id": "linux-010",
@@ -172,24 +86,6 @@
   ],
   "e": "Ký tự đầu - là file thường; d là thư mục.",
   "s": "week3 tr.21"
- },
- {
-  "id": "linux-011",
-  "topic": "linux",
-  "st": "glob",
-  "q": "Directory contains: a.txt, b.txt, A.txt, notes.txt, .txt. Which files match [!ab]*.txt ?",
-  "o": [
-   "A.txt",
-   "notes.txt",
-   "a.txt",
-   ".txt"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Phân biệt hoa thường; * không khớp file ẩn bắt đầu bằng '.'.",
-  "s": "MidTerm Q24"
  },
  {
   "id": "linux-012",
@@ -244,23 +140,6 @@
   "s": "week3 tr.12; TLCL tr.53"
  },
  {
-  "id": "linux-015",
-  "topic": "linux",
-  "st": "glob",
-  "q": "What does [[:upper:]]* match?",
-  "o": [
-   "Any file whose name begins with an uppercase letter",
-   "Any file containing 'upper'",
-   "Only files in uppercase directories",
-   "Hidden files"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.52"
- },
- {
   "id": "linux-016",
   "topic": "linux",
   "st": "files",
@@ -297,23 +176,6 @@
   "s": "week3 tr.14; TLCL tr.55"
  },
  {
-  "id": "linux-018",
-  "topic": "linux",
-  "st": "files",
-  "q": "dir2 already exists. What does cp -r dir1 dir2 do?",
-  "o": [
-   "Copies dir1 into dir2 as dir2/dir1",
-   "Replaces dir2 with dir1",
-   "Fails",
-   "Merges contents of dir1 directly into dir2"
-  ],
-  "a": [
-   0
-  ],
-  "e": "dir2 chưa có thì tạo dir2 là bản sao.",
-  "s": "TLCL tr.57"
- },
- {
   "id": "linux-019",
   "topic": "linux",
   "st": "files",
@@ -330,24 +192,6 @@
   ],
   "e": "",
   "s": "week3 tr.15"
- },
- {
-  "id": "linux-020",
-  "topic": "linux",
-  "st": "files",
-  "q": "After these commands, where is report.txt?",
-  "o": [
-   "/tmp/work/archive/report.txt",
-   "/tmp/work/report.txt",
-   "/tmp/archive/report.txt",
-   "It no longer exists"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q16/26 (dạng)",
-  "c": "mkdir -p /tmp/work/archive\ncd /tmp/work\ntouch report.txt\nmv report.txt archive/"
  },
  {
   "id": "linux-021",
@@ -407,23 +251,6 @@
   "s": "week3 tr.18; TLCL tr.62"
  },
  {
-  "id": "linux-024",
-  "topic": "linux",
-  "st": "links",
-  "q": "Which command shows inode numbers?",
-  "o": [
-   "ls -li",
-   "ls -A",
-   "ls -h",
-   "ls -R"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.63"
- },
- {
   "id": "linux-025",
   "topic": "linux",
   "st": "links",
@@ -458,113 +285,6 @@
   "s": "week3 tr.19"
  },
  {
-  "id": "linux-027",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "Which statements about redirection are true?",
-  "o": [
-   "> overwrites the file",
-   ">> appends to the file",
-   "> file alone creates an empty file",
-   ">> deletes the file first"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "TLCL tr.82"
- },
- {
-  "id": "linux-028",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "How do you send both stdout and stderr of ls to out.txt?",
-  "o": [
-   "ls > out.txt 2>&1",
-   "ls &> out.txt",
-   "ls 2>&1 > out.txt",
-   "ls | out.txt"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Đảo thứ tự 2>&1 > out.txt thì lỗi vẫn ra màn hình.",
-  "s": "TLCL tr.84"
- },
- {
-  "id": "linux-029",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "Why do we usually run sort before uniq?",
-  "o": [
-   "uniq removes only adjacent duplicate lines",
-   "uniq requires numbers",
-   "sort deletes duplicates by itself",
-   "uniq only works on files"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.89"
- },
- {
-  "id": "linux-030",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "What does wc -l print?",
-  "o": [
-   "Number of lines",
-   "Number of words",
-   "Number of bytes",
-   "Longest line"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.90"
- },
- {
-  "id": "linux-031",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "What does tee do in ls | tee list.txt | grep zip ?",
-  "o": [
-   "Writes to list.txt and also passes the data to grep",
-   "Only writes list.txt",
-   "Only filters zip",
-   "Sorts the output"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.92"
- },
- {
-  "id": "linux-032",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "Which grep options are correct?",
-  "o": [
-   "-i ignore case",
-   "-v invert match",
-   "-l print matching file names",
-   "-r replace text"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "TLCL tr.91"
- },
- {
   "id": "linux-033",
   "topic": "linux",
   "st": "perm",
@@ -580,23 +300,6 @@
   ],
   "e": "r trên thư mục = liệt kê tên.",
   "s": "week3 tr.22; TLCL tr.120"
- },
- {
-  "id": "linux-034",
-  "topic": "linux",
-  "st": "perm",
-  "q": "Who decides whether you can delete or rename a file?",
-  "o": [
-   "The permissions of the directory containing it",
-   "Only the w bit of the file",
-   "The x bit of the file",
-   "Only root"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.121"
  },
  {
   "id": "linux-035",
@@ -633,23 +336,6 @@
   "s": "Practice P14"
  },
  {
-  "id": "linux-037",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A file has 664. You run chmod go-w then chmod u+x. What is the result?",
-  "o": [
-   "rwxr--r--",
-   "rwxrw-r--",
-   "rw-r--r--",
-   "rwxr-xr-x"
-  ],
-  "a": [
-   0
-  ],
-  "e": "664 → 644 → 744.",
-  "s": "Practice P20"
- },
- {
   "id": "linux-038",
   "topic": "linux",
   "st": "perm",
@@ -666,23 +352,6 @@
   ],
   "e": "+x = a+x.",
   "s": "week3 tr.24"
- },
- {
-  "id": "linux-039",
-  "topic": "linux",
-  "st": "perm",
-  "q": "Why must an EC2 .pem key be set to chmod 400?",
-  "o": [
-   "SSH refuses private keys readable by others",
-   "It makes the key executable",
-   "It allows group members to share the key",
-   "AWS requires 777"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Tom tat Buoi 8"
  },
  {
   "id": "linux-040",
@@ -738,23 +407,6 @@
   "s": "week3 tr.28; TLCL tr.130"
  },
  {
-  "id": "linux-043",
-  "topic": "linux",
-  "st": "perm",
-  "q": "What does the sticky bit on /tmp do?",
-  "o": [
-   "Users can delete only their own files",
-   "Files run as root",
-   "Directory cannot be listed",
-   "Files are encrypted"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.131"
- },
- {
   "id": "linux-044",
   "topic": "linux",
   "st": "users",
@@ -808,23 +460,6 @@
   ],
   "e": "Thiếu -a sẽ thay hết nhóm phụ.",
   "s": "week3 tr.28"
- },
- {
-  "id": "linux-047",
-  "topic": "linux",
-  "st": "users",
-  "q": "In the exam's clean container the script runs as root. Which is correct for creating user deploy?",
-  "o": [
-   "useradd -m deploy",
-   "sudo useradd deploy (sudo is always installed)",
-   "adduser --gui deploy",
-   "passwd deploy (creates the user)"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Không cần sudo; container có thể không có sudo.",
-  "s": "Buổi 2"
  },
  {
   "id": "linux-048",
@@ -915,23 +550,6 @@
   "s": "week3 tr.32"
  },
  {
-  "id": "linux-053",
-  "topic": "linux",
-  "st": "ssh",
-  "q": "SSH warns 'REMOTE HOST IDENTIFICATION HAS CHANGED'. Where is the old fingerprint stored?",
-  "o": [
-   "~/.ssh/known_hosts",
-   "~/.ssh/authorized_keys",
-   "/etc/passwd",
-   "~/.bashrc"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Xoá bằng ssh-keygen -R host.",
-  "s": "TLCL tr.250"
- },
- {
   "id": "linux-054",
   "topic": "linux",
   "st": "net",
@@ -949,44 +567,6 @@
   ],
   "e": "",
   "s": "week3 tr.33"
- },
- {
-  "id": "linux-055",
-  "topic": "linux",
-  "st": "process",
-  "q": "Which statements about signals are true?",
-  "o": [
-   "kill sends TERM (15) by default",
-   "KILL (9) cannot be caught",
-   "Ctrl-C sends INT",
-   "TERM always kills immediately without cleanup"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "TLCL tr.148"
- },
- {
-  "id": "linux-056",
-  "topic": "linux",
-  "st": "env",
-  "q": "Which statements about export are true?",
-  "o": [
-   "export makes a shell variable available to child processes",
-   "A child process cannot change its parent's environment",
-   "VAR=x cmd sets VAR only for that command",
-   "export writes the variable to /etc/environment"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "TLCL tr.160"
  },
  {
   "id": "linux-057",
@@ -1007,116 +587,6 @@
   "c": "printf 'ERROR a\\nINFO b\\nERROR c\\n' > log.txt\ngrep ERROR log.txt | wc -l"
  },
  {
-  "id": "linux-058",
-  "topic": "linux",
-  "st": "predict",
-  "q": "What is in out.txt after these commands?",
-  "o": [
-   "only 'two'",
-   "'one' then 'two'",
-   "empty",
-   "'two' then 'one'"
-  ],
-  "a": [
-   0
-  ],
-  "e": "> ghi đè.",
-  "s": "TLCL tr.82",
-  "c": "echo one > out.txt\necho two > out.txt"
- },
- {
-  "id": "linux-059",
-  "topic": "linux",
-  "st": "predict",
-  "q": "What is in out.txt after these commands?",
-  "o": [
-   "'one' then 'two'",
-   "only 'two'",
-   "only 'one'",
-   "empty"
-  ],
-  "a": [
-   0
-  ],
-  "e": ">> nối thêm.",
-  "s": "TLCL tr.82",
-  "c": "echo one > out.txt\necho two >> out.txt"
- },
- {
-  "id": "linux-060",
-  "topic": "linux",
-  "st": "glob",
-  "q": "Directory: Data.csv, data.csv, d.csv, data1.csv. Which match d*.csv ?",
-  "o": [
-   "data.csv",
-   "d.csv",
-   "data1.csv",
-   "Data.csv"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "Phân biệt hoa thường; * khớp cả chuỗi rỗng.",
-  "s": "TLCL tr.51-53"
- },
- {
-  "id": "linux-061",
-  "topic": "linux",
-  "st": "glob",
-  "q": "Which files match ??.txt ?",
-  "o": [
-   "ab.txt",
-   "a1.txt",
-   "abc.txt",
-   "a.txt"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "Đúng 2 ký tự.",
-  "s": "TLCL tr.52"
- },
- {
-  "id": "linux-062",
-  "topic": "linux",
-  "st": "glob",
-  "q": "Which files match [ab]* ?",
-  "o": [
-   "apple",
-   "banana",
-   "Apple",
-   "cherry"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "TLCL tr.52"
- },
- {
-  "id": "linux-063",
-  "topic": "linux",
-  "st": "glob",
-  "q": "Which files match *.??? ?",
-  "o": [
-   "photo.jpg",
-   "notes.txt",
-   "data.gz",
-   "archive.tar"
-  ],
-  "a": [
-   0,
-   1,
-   3
-  ],
-  "e": "Phần sau dấu chấm cuối phải đúng 3 ký tự.",
-  "s": "TLCL tr.53"
- },
- {
   "id": "linux-064",
   "topic": "linux",
   "st": "glob",
@@ -1132,111 +602,6 @@
   ],
   "e": "",
   "s": "week3 tr.12"
- },
- {
-  "id": "linux-065",
-  "topic": "linux",
-  "st": "nav",
-  "q": "Current directory is /usr/share. Where does cd ../../bin go?",
-  "o": [
-   "/bin",
-   "/usr/bin",
-   "/usr/share/bin",
-   "error"
-  ],
-  "a": [
-   0
-  ],
-  "e": "/usr/share → /usr → / → /bin.",
-  "s": "TLCL tr.33"
- },
- {
-  "id": "linux-066",
-  "topic": "linux",
-  "st": "nav",
-  "q": "From /home/lee, which commands lead to /home/lee/docs?",
-  "o": [
-   "cd docs",
-   "cd ./docs",
-   "cd ~/docs",
-   "cd /docs"
-  ],
-  "a": [
-   0,
-   1,
-   2
-  ],
-  "e": "",
-  "s": "TLCL tr.33"
- },
- {
-  "id": "linux-067",
-  "topic": "linux",
-  "st": "nav",
-  "q": "You are in /tmp. You run cd, then pwd. What is printed?",
-  "o": [
-   "your home directory",
-   "/tmp",
-   "/",
-   "nothing"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.33"
- },
- {
-  "id": "linux-068",
-  "topic": "linux",
-  "st": "nav",
-  "q": "Starting in /home/lee, what does pwd print at the end?",
-  "o": [
-   "/home/lee/a",
-   "/home/lee/a/b",
-   "/home/lee",
-   "/home/a"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "MidTerm Q16 (dạng)",
-  "c": "mkdir -p a/b\ncd a/b\ncd ..\npwd"
- },
- {
-  "id": "linux-069",
-  "topic": "linux",
-  "st": "files",
-  "q": "dir2 does NOT exist. What does mv dir1 dir2 do?",
-  "o": [
-   "Renames dir1 to dir2",
-   "Moves dir1 into dir2/dir1",
-   "Fails",
-   "Copies dir1"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.57"
- },
- {
-  "id": "linux-070",
-  "topic": "linux",
-  "st": "files",
-  "q": "file2 exists. What does cp file1 file2 do by default?",
-  "o": [
-   "Overwrites file2 silently",
-   "Asks first",
-   "Fails",
-   "Appends file1 to file2"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Cần -i để hỏi.",
-  "s": "TLCL tr.56"
  },
  {
   "id": "linux-071",
@@ -1255,194 +620,6 @@
   ],
   "e": "cp không -r sẽ bỏ qua thư mục.",
   "s": "week3 tr.14"
- },
- {
-  "id": "linux-072",
-  "topic": "linux",
-  "st": "files",
-  "q": "The grader checks 'Không còn tệp nguồn ở gốc ex3'. Which step matters?",
-  "o": [
-   "mv (not cp) HelloWorld.txt to Hi.txt and then mv into dir2",
-   "cp Hi.txt to dir2",
-   "touch Hi.txt in dir2",
-   "rm -r dir1"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Practice_Linux"
- },
- {
-  "id": "linux-073",
-  "topic": "linux",
-  "st": "links",
-  "q": "notes.txt has 3 hard links in total (including itself). What does the link count column show?",
-  "o": [
-   "3",
-   "1",
-   "4",
-   "0"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Mỗi tên trỏ inode tính 1.",
-  "s": "TLCL tr.63"
- },
- {
-  "id": "linux-074",
-  "topic": "linux",
-  "st": "links",
-  "q": "A symlink ../fun is created. What is its size in ls -l?",
-  "o": [
-   "6 bytes (length of '../fun')",
-   "Same as the target",
-   "0",
-   "4096"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.65"
- },
- {
-  "id": "linux-075",
-  "topic": "linux",
-  "st": "links",
-  "q": "You delete a symlink with rm. What happens to the target?",
-  "o": [
-   "Nothing; it still exists",
-   "It is deleted",
-   "It becomes empty",
-   "It becomes a hard link"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.64"
- },
- {
-  "id": "linux-076",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "ls /nonexistent > out.txt. Which statements are true?",
-  "o": [
-   "The error appears on the screen",
-   "out.txt exists and is empty",
-   "out.txt contains the error",
-   "out.txt is not created"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "> chỉ chuyển stdout; vẫn tạo/làm rỗng file.",
-  "s": "TLCL tr.83"
- },
- {
-  "id": "linux-077",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "Which command discards error messages?",
-  "o": [
-   "cmd 2> /dev/null",
-   "cmd > /dev/null",
-   "cmd | /dev/null",
-   "cmd 2>&1"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.85"
- },
- {
-  "id": "linux-078",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "Input lines: a, b, a. What does uniq output (no sort)?",
-  "o": [
-   "a, b, a",
-   "a, b",
-   "a",
-   "b"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Không liền kề nên không gộp.",
-  "s": "TLCL tr.90"
- },
- {
-  "id": "linux-079",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "What does head -n -5 file print?",
-  "o": [
-   "All lines except the last 5",
-   "The last 5 lines",
-   "The first 5 lines",
-   "An error"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.91"
- },
- {
-  "id": "linux-080",
-  "topic": "linux",
-  "st": "pipe",
-  "q": "What does tail -n +6 file print?",
-  "o": [
-   "From line 6 to the end",
-   "The last 6 lines",
-   "The first 6 lines",
-   "Line 6 only"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.91"
- },
- {
-  "id": "linux-081",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A file is rwxr-xr-x. You run chmod go=rw. What is the result?",
-  "o": [
-   "rwxrw-rw-",
-   "rwxrwxrwx",
-   "rw-rw-rw-",
-   "rwxr--r--"
-  ],
-  "a": [
-   0
-  ],
-  "e": "= đặt chính xác, xoá x của g và o.",
-  "s": "TLCL tr.124"
- },
- {
-  "id": "linux-082",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A file is 600. You run chmod +x. What is the result (umask 022)?",
-  "o": [
-   "711 (rwx--x--x)",
-   "700",
-   "777",
-   "611"
-  ],
-  "a": [
-   0
-  ],
-  "e": "+x không ghi rõ ai = a+x (theo umask: bit x không bị 022 chặn).",
-  "s": "TLCL tr.124"
  },
  {
   "id": "linux-083",
@@ -1479,162 +656,6 @@
   "s": "week3 tr.25"
  },
  {
-  "id": "linux-085",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A file is r--r--r-- but its directory is rwx for you. Can you delete the file?",
-  "o": [
-   "Yes, deleting depends on the directory's w permission",
-   "No, the file has no w",
-   "Only root can",
-   "Only if the file is empty"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Có thể bị hỏi xác nhận nhưng vẫn xoá được.",
-  "s": "TLCL tr.121"
- },
- {
-  "id": "linux-086",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A directory has r but not x for you. Which statements are true?",
-  "o": [
-   "You can list file names",
-   "You cannot cd into it",
-   "You can read file contents inside it",
-   "You can create files inside"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "TLCL tr.120"
- },
- {
-  "id": "linux-087",
-  "topic": "linux",
-  "st": "perm",
-  "q": "A script has x but not r for you. Can you run it with ./script.sh?",
-  "o": [
-   "No; a shell script must also be readable",
-   "Yes",
-   "Only with sudo is it impossible",
-   "Only if it is a symlink"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.119"
- },
- {
-  "id": "linux-088",
-  "topic": "linux",
-  "st": "users",
-  "q": "What does chown bob: file do?",
-  "o": [
-   "Owner bob, group set to bob's login group",
-   "Only changes the group",
-   "Removes the group",
-   "Error"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.133"
- },
- {
-  "id": "linux-089",
-  "topic": "linux",
-  "st": "users",
-  "q": "What happens with usermod -G music bob (without -a) if bob was in docker?",
-  "o": [
-   "bob is removed from docker and only in music (as supplementary)",
-   "bob is in both",
-   "Error",
-   "music is deleted"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.134"
- },
- {
-  "id": "linux-090",
-  "topic": "linux",
-  "st": "users",
-  "q": "Which check would FAIL for: mkdir /srv/app; chmod 750 /srv/app (as root, no chown)?",
-  "o": [
-   "Owner và group là deploy",
-   "Quyền 0750",
-   "Tạo thư mục /srv/app",
-   "None"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "Buổi 2"
- },
- {
-  "id": "linux-091",
-  "topic": "linux",
-  "st": "ssh",
-  "q": "Which permissions are expected on the server for SSH keys?",
-  "o": [
-   "~/.ssh is 700",
-   "~/.ssh/authorized_keys is 600",
-   "~/.ssh is 777",
-   "the private key is uploaded with 644"
-  ],
-  "a": [
-   0,
-   1
-  ],
-  "e": "",
-  "s": "Pro Git tr.119"
- },
- {
-  "id": "linux-092",
-  "topic": "linux",
-  "st": "ssh",
-  "q": "Why quote in ssh host 'ls *' > local.txt ?",
-  "o": [
-   "So the * is expanded on the remote host",
-   "To run ls locally",
-   "To encrypt the output",
-   "It is required for passwords"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Chuyển hướng > vẫn ở máy local.",
-  "s": "TLCL tr.251"
- },
- {
-  "id": "linux-093",
-  "topic": "linux",
-  "st": "predict",
-  "q": "What is in f.txt after these commands?",
-  "o": [
-   "empty (0 bytes)",
-   "hello",
-   "error text",
-   "the file does not exist"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Lệnh lỗi nhưng > đã làm rỗng file; lỗi ra stderr.",
-  "s": "TLCL tr.82",
-  "c": "echo hello > f.txt\nls /nope > f.txt"
- },
- {
   "id": "linux-094",
   "topic": "linux",
   "st": "predict",
@@ -1651,41 +672,5 @@
   "e": "750.",
   "s": "week3 tr.24",
   "c": "touch s.sh\nchmod 755 s.sh\nchmod o-rx s.sh"
- },
- {
-  "id": "linux-095",
-  "topic": "linux",
-  "st": "predict",
-  "q": "What does cat b.txt print?",
-  "o": [
-   "hi",
-   "nothing; b.txt is broken",
-   "an error",
-   "b"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Hard link vẫn còn dữ liệu.",
-  "s": "TLCL tr.60",
-  "c": "echo hi > a.txt\nln a.txt b.txt\nrm a.txt\ncat b.txt"
- },
- {
-  "id": "linux-096",
-  "topic": "linux",
-  "st": "predict",
-  "q": "What does cat s.txt print?",
-  "o": [
-   "No such file or directory (broken link)",
-   "hi",
-   "nothing",
-   "s.txt"
-  ],
-  "a": [
-   0
-  ],
-  "e": "",
-  "s": "TLCL tr.62",
-  "c": "echo hi > a.txt\nln -s a.txt s.txt\nrm a.txt\ncat s.txt"
  }
 ]

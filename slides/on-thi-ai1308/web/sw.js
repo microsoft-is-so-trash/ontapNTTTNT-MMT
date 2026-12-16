@@ -1,6 +1,6 @@
 // Cache ứng dụng để web vẫn mở được khi mạng chập chờn (kể cả trong phòng thi/ký túc).
 // Chiến lược: trả bản đã cache ngay, đồng thời tải bản mới về cho lần sau (stale-while-revalidate).
-const CACHE = "ontap-v5";
+const CACHE = "ontap-v6";
 const SHELL = [
   "./", "index.html", "css/style.css", "js/app.js", "js/ui.js", "js/store.js", "js/data.js", "js/question.js", "js/task.js", "js/terminal.js", "js/memory.js",
   "js/viz/index.js", "js/viz/kit.js", "js/viz/git.js", "js/viz/linux.js", "js/viz/docker.js", "js/viz/backend.js",

@@ -369,23 +369,6 @@
   "s": "week01 tr.44"
  },
  {
-  "id": "vi-git-022",
-  "topic": "git",
-  "st": "lenh",
-  "q": "Đề Practice_Git yêu cầu 'git init with the -b flag'. Lệnh đúng là?",
-  "o": [
-   "git init -b main",
-   "git init --branch=main --global",
-   "git branch -b main",
-   "git init main"
-  ],
-  "a": [
-   0
-  ],
-  "e": "Bộ chấm quét đúng chuỗi git init -b main.",
-  "s": "Báo cáo cấu trúc đề §4.2"
- },
- {
   "id": "vi-git-023",
   "topic": "git",
   "st": "lenh",

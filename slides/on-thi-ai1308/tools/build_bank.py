@@ -5,6 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "web" / "data" / "questions"
 LETTERS = "abcdefgh"
+# Câu vượt phạm vi slide (nguồn sách TLCL/Pro Git/Docker Deep Dive hoặc nội dung không có trong slide) — bị loại.
+EXCLUDE = set(json.loads((ROOT / "tools" / "out_of_slides.json").read_text()))
 
 
 def load(path):
@@ -25,7 +27,8 @@ def convert(mod, prefix=""):
                 "o": opts, "a": idx, "e": expl, "s": src}
         if rest and rest[0]:
             item["c"] = rest[0]
-        items.append(item)
+        if item["id"] not in EXCLUDE:
+            items.append(item)
     return items
 
 

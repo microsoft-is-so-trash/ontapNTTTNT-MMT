@@ -2,31 +2,31 @@
  {
   "topic": "cicd",
   "title": "CI/CD",
-  "count": 40
+  "count": 39
  },
  {
   "topic": "cloud",
   "title": "EC2 + Caddy/HTTPS",
-  "count": 36
+  "count": 33
  },
  {
   "topic": "docker",
   "title": "Docker",
-  "count": 34
+  "count": 32
  },
  {
   "topic": "fastapi",
   "title": "FastAPI + PostgreSQL",
-  "count": 44
+  "count": 43
  },
  {
   "topic": "git",
   "title": "Git",
-  "count": 50
+  "count": 49
  },
  {
   "topic": "linux",
   "title": "Linux",
-  "count": 46
+  "count": 44
  }
 ]
