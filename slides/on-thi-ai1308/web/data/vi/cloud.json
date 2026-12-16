@@ -15,7 +15,8 @@
    1
   ],
   "e": "",
-  "s": "cloudcomputing tr.3-4"
+  "s": "cloudcomputing tr.3-4",
+  "k": 1
  },
  {
   "id": "vi-cloud-002",
@@ -33,7 +34,8 @@
    1
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §2.1"
+  "s": "Tóm tắt Buổi 8 §2.1",
+  "k": 1
  },
  {
   "id": "vi-cloud-004",
@@ -50,7 +52,8 @@
    0
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.2"
+  "s": "Tóm tắt Buổi 8 §3.2",
+  "k": 1
  },
  {
   "id": "vi-cloud-005",
@@ -67,7 +70,8 @@
    0
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.3"
+  "s": "Tóm tắt Buổi 8 §3.3",
+  "k": 1
  },
  {
   "id": "vi-cloud-006",
@@ -86,7 +90,8 @@
    2
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.4"
+  "s": "Tóm tắt Buổi 8 §3.4",
+  "k": 1
  },
  {
   "id": "vi-cloud-007",
@@ -103,7 +108,8 @@
    0
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.6"
+  "s": "Tóm tắt Buổi 8 §3.6",
+  "k": 1
  },
  {
   "id": "vi-cloud-008",
@@ -122,7 +128,8 @@
    2
   ],
   "e": "",
-  "s": "cloudcomputing tr.14; Tóm tắt Buổi 8 §4.1"
+  "s": "cloudcomputing tr.14; Tóm tắt Buổi 8 §4.1",
+  "k": 1
  },
  {
   "id": "vi-cloud-009",
@@ -140,7 +147,8 @@
    1
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §4.3"
+  "s": "Tóm tắt Buổi 8 §4.3",
+  "k": 1
  },
  {
   "id": "vi-cloud-010",
@@ -158,7 +166,8 @@
    1
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §4.4"
+  "s": "Tóm tắt Buổi 8 §4.4",
+  "k": 1
  },
  {
   "id": "vi-cloud-011",
@@ -177,7 +186,8 @@
    2
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §5"
+  "s": "Tóm tắt Buổi 8 §5",
+  "k": 1
  },
  {
   "id": "vi-cloud-012",
@@ -213,7 +223,8 @@
    2
   ],
   "e": "",
-  "s": "reverse_proxy tr.6"
+  "s": "reverse_proxy tr.6",
+  "k": 1
  },
  {
   "id": "vi-cloud-014",
@@ -231,7 +242,8 @@
    1
   ],
   "e": "",
-  "s": "reverse_proxy tr.7"
+  "s": "reverse_proxy tr.7",
+  "k": 1
  },
  {
   "id": "vi-cloud-015",
@@ -249,7 +261,8 @@
    1
   ],
   "e": "",
-  "s": "reverse_proxy tr.8"
+  "s": "reverse_proxy tr.8",
+  "k": 1
  },
  {
   "id": "vi-cloud-016",
@@ -266,7 +279,8 @@
    0
   ],
   "e": "",
-  "s": "reverse_proxy tr.10"
+  "s": "reverse_proxy tr.10",
+  "k": 1
  },
  {
   "id": "vi-cloud-017",
@@ -285,7 +299,8 @@
    2
   ],
   "e": "",
-  "s": "reverse_proxy tr.11"
+  "s": "reverse_proxy tr.11",
+  "k": 1
  },
  {
   "id": "vi-cloud-018",
@@ -337,7 +352,8 @@
    1
   ],
   "e": "",
-  "s": "reverse_proxy tr.17-18"
+  "s": "reverse_proxy tr.17-18",
+  "k": 1
  },
  {
   "id": "vi-cloud-021",
@@ -373,7 +389,8 @@
    2
   ],
   "e": "",
-  "s": "reverse_proxy tr.23"
+  "s": "reverse_proxy tr.23",
+  "k": 1
  },
  {
   "id": "vi-cloud-023",
@@ -391,7 +408,8 @@
    1
   ],
   "e": "Câu bạn đã sai ở MidTerm.",
-  "s": "Báo cáo cấu trúc đề, MidTerm Q5"
+  "s": "Báo cáo cấu trúc đề, MidTerm Q5",
+  "k": 1
  },
  {
   "id": "vi-cloud-025",
@@ -408,7 +426,8 @@
    0
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.1"
+  "s": "Tóm tắt Buổi 8 §3.1",
+  "k": 1
  },
  {
   "id": "vi-cloud-026",
@@ -425,7 +444,8 @@
    0
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §3.5"
+  "s": "Tóm tắt Buổi 8 §3.5",
+  "k": 1
  },
  {
   "id": "vi-cloud-028",
@@ -444,7 +464,8 @@
    2
   ],
   "e": "Không mở 8000.",
-  "s": "Tóm tắt Buổi 8 §4.2"
+  "s": "Tóm tắt Buổi 8 §4.2",
+  "k": 1
  },
  {
   "id": "vi-cloud-029",
@@ -464,7 +485,8 @@
    3
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §6.1"
+  "s": "Tóm tắt Buổi 8 §6.1",
+  "k": 1
  },
  {
   "id": "vi-cloud-030",
@@ -482,7 +504,8 @@
    1
   ],
   "e": "",
-  "s": "Tóm tắt Buổi 8 §6.1"
+  "s": "Tóm tắt Buổi 8 §6.1",
+  "k": 1
  },
  {
   "id": "vi-cloud-031",
@@ -499,7 +522,8 @@
    0
   ],
   "e": "Dòng đầu là tên miền, dòng trong là địa chỉ app.",
-  "s": "reverse_proxy tr.12"
+  "s": "reverse_proxy tr.12",
+  "k": 1
  },
  {
   "id": "vi-cloud-032",
@@ -517,7 +541,8 @@
    1
   ],
   "e": "",
-  "s": "reverse_proxy tr.13"
+  "s": "reverse_proxy tr.13",
+  "k": 1
  },
  {
   "id": "vi-cloud-033",
@@ -535,7 +560,8 @@
    1
   ],
   "e": "",
-  "s": "reverse_proxy tr.21"
+  "s": "reverse_proxy tr.21",
+  "k": 1
  },
  {
   "id": "vi-cloud-034",
@@ -571,7 +597,8 @@
    2
   ],
   "e": "",
-  "s": "reverse_proxy tr.23"
+  "s": "reverse_proxy tr.23",
+  "k": 1
  },
  {
   "id": "vi-cloud-036",
@@ -590,6 +617,7 @@
    2
   ],
   "e": "",
-  "s": "reverse_proxy tr.24"
+  "s": "reverse_proxy tr.24",
+  "k": 1
  }
 ]

@@ -172,8 +172,8 @@ function viewVi(topic) {
   const topics = Object.keys(DATA.vi);
   const cur = topics.includes(topic) ? topic : topics[0];
   const bar = h("div", { class: "tabs" }, ...topics.map((t) =>
-    h("button", { class: t === cur ? "on" : "", onclick: () => (location.hash = `#/dinh-nghia/${t}`) }, `${TOPICS[t]?.title || t} (${DATA.vi[t].length})`)));
-  const list = (DATA.vi[cur] || []).map((q) => ({ ...q, st: VI_SUB[q.st] || q.st }));
+    h("button", { class: t === cur ? "on" : "", onclick: () => (location.hash = `#/dinh-nghia/${t}`) }, `${TOPICS[t]?.title || t} (${DATA.vi[t].filter((q) => q.k).length})`)));
+  const list = (DATA.vi[cur] || []).filter((q) => q.k).map((q) => ({ ...q, st: VI_SUB[q.st] || q.st }));
   return h("div", {}, h("h1", {}, "Định nghĩa & câu lệnh (tiếng Việt)"),
     h("p", { class: "muted" }, "Kiến thức chỉ lấy từ slide và các file markdown (báo cáo cấu trúc đề, hướng dẫn web Git, tóm tắt Buổi 8). Chấm giống đề thật: tích đúng +1/số đáp án đúng, tích sai −0,5."),
     bar, renderPractice(list));

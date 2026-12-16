@@ -16,7 +16,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.4"
+  "s": "fastapi_llm tr.4",
+  "k": 1
  },
  {
   "id": "vi-fastapi-002",
@@ -53,7 +54,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.6"
+  "s": "fastapi_llm tr.6",
+  "k": 1
  },
  {
   "id": "vi-fastapi-004",
@@ -72,7 +74,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.7"
+  "s": "fastapi_llm tr.7",
+  "k": 1
  },
  {
   "id": "vi-fastapi-005",
@@ -143,7 +146,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.11"
+  "s": "fastapi_llm tr.11",
+  "k": 1
  },
  {
   "id": "vi-fastapi-009",
@@ -162,7 +166,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.12-13"
+  "s": "fastapi_llm tr.12-13",
+  "k": 1
  },
  {
   "id": "vi-fastapi-010",
@@ -199,7 +204,8 @@
    2
   ],
   "e": "",
-  "s": "fastapi_llm tr.16"
+  "s": "fastapi_llm tr.16",
+  "k": 1
  },
  {
   "id": "vi-fastapi-012",
@@ -235,7 +241,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.5-6"
+  "s": "week4 tr.5-6",
+  "k": 1
  },
  {
   "id": "vi-fastapi-014",
@@ -253,7 +260,8 @@
    1
   ],
   "e": "",
-  "s": "week4 tr.7"
+  "s": "week4 tr.7",
+  "k": 1
  },
  {
   "id": "vi-fastapi-015",
@@ -272,7 +280,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.8"
+  "s": "week4 tr.8",
+  "k": 1
  },
  {
   "id": "vi-fastapi-016",
@@ -291,7 +300,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.12-13"
+  "s": "week4 tr.12-13",
+  "k": 1
  },
  {
   "id": "vi-fastapi-017",
@@ -327,7 +337,8 @@
    2
   ],
   "e": "FastAPI cache kết quả dependency trong một request.",
-  "s": "week4 tr.15-16"
+  "s": "week4 tr.15-16",
+  "k": 1
  },
  {
   "id": "vi-fastapi-019",
@@ -346,7 +357,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.18"
+  "s": "week4 tr.18",
+  "k": 1
  },
  {
   "id": "vi-fastapi-020",
@@ -384,7 +396,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.20"
+  "s": "week4 tr.20",
+  "k": 1
  },
  {
   "id": "vi-fastapi-022",
@@ -403,7 +416,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.22"
+  "s": "week4 tr.22",
+  "k": 1
  },
  {
   "id": "vi-fastapi-023",
@@ -440,7 +454,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.26"
+  "s": "week4 tr.26",
+  "k": 1
  },
  {
   "id": "vi-fastapi-025",
@@ -494,7 +509,8 @@
    1
   ],
   "e": "",
-  "s": "week4 tr.30"
+  "s": "week4 tr.30",
+  "k": 1
  },
  {
   "id": "vi-fastapi-028",
@@ -512,7 +528,8 @@
    1
   ],
   "e": "",
-  "s": "week4 tr.33-34"
+  "s": "week4 tr.33-34",
+  "k": 1
  },
  {
   "id": "vi-fastapi-029",
@@ -531,7 +548,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.9"
+  "s": "week4 tr.9",
+  "k": 1
  },
  {
   "id": "vi-fastapi-030",
@@ -548,7 +566,8 @@
    0
   ],
   "e": "main.py gọi app.include_router(router).",
-  "s": "week4 tr.11"
+  "s": "week4 tr.11",
+  "k": 1
  },
  {
   "id": "vi-fastapi-031",
@@ -565,7 +584,8 @@
    0
   ],
   "e": "",
-  "s": "week4 tr.23"
+  "s": "week4 tr.23",
+  "k": 1
  },
  {
   "id": "vi-fastapi-032",
@@ -582,7 +602,8 @@
    0
   ],
   "e": "",
-  "s": "week4 tr.26"
+  "s": "week4 tr.26",
+  "k": 1
  },
  {
   "id": "vi-fastapi-033",
@@ -599,7 +620,8 @@
    0
   ],
   "e": "",
-  "s": "week4 tr.27"
+  "s": "week4 tr.27",
+  "k": 1
  },
  {
   "id": "vi-fastapi-034",
@@ -651,7 +673,8 @@
    1
   ],
   "e": "",
-  "s": "week4 tr.14"
+  "s": "week4 tr.14",
+  "k": 1
  },
  {
   "id": "vi-fastapi-037",
@@ -668,7 +691,8 @@
    0
   ],
   "e": "",
-  "s": "week4 tr.31"
+  "s": "week4 tr.31",
+  "k": 1
  },
  {
   "id": "vi-fastapi-038",
@@ -687,7 +711,8 @@
    2
   ],
   "e": "",
-  "s": "week4 tr.32"
+  "s": "week4 tr.32",
+  "k": 1
  },
  {
   "id": "vi-fastapi-039",
@@ -705,7 +730,8 @@
    1
   ],
   "e": "",
-  "s": "week4 tr.34"
+  "s": "week4 tr.34",
+  "k": 1
  },
  {
   "id": "vi-fastapi-040",
@@ -722,7 +748,8 @@
    0
   ],
   "e": "",
-  "s": "fastapi_llm tr.18"
+  "s": "fastapi_llm tr.18",
+  "k": 1
  },
  {
   "id": "vi-fastapi-041",
@@ -739,7 +766,8 @@
    0
   ],
   "e": "",
-  "s": "fastapi_llm tr.19"
+  "s": "fastapi_llm tr.19",
+  "k": 1
  },
  {
   "id": "vi-fastapi-042",
@@ -756,7 +784,8 @@
    0
   ],
   "e": "",
-  "s": "CI tr.19"
+  "s": "CI tr.19",
+  "k": 1
  },
  {
   "id": "vi-fastapi-043",
@@ -776,6 +805,7 @@
    3
   ],
   "e": "",
-  "s": "Báo cáo cấu trúc đề §4.2"
+  "s": "Báo cáo cấu trúc đề §4.2",
+  "k": 1
  }
 ]

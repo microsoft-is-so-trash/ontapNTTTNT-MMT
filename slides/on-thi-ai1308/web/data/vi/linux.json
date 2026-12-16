@@ -85,7 +85,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.6"
+  "s": "week3 tr.6",
+  "k": 1
  },
  {
   "id": "vi-linux-006",
@@ -104,7 +105,8 @@
    3
   ],
   "e": "",
-  "s": "week3 tr.7"
+  "s": "week3 tr.7",
+  "k": 1
  },
  {
   "id": "vi-linux-007",
@@ -141,7 +143,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.9"
+  "s": "week3 tr.9",
+  "k": 1
  },
  {
   "id": "vi-linux-009",
@@ -178,7 +181,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.11"
+  "s": "week3 tr.11",
+  "k": 1
  },
  {
   "id": "vi-linux-011",
@@ -197,7 +201,8 @@
    2
   ],
   "e": "Mỗi file ban đầu đã có 1 hard link (chính tên của nó).",
-  "s": "week3 tr.17"
+  "s": "week3 tr.17",
+  "k": 1
  },
  {
   "id": "vi-linux-012",
@@ -216,7 +221,8 @@
    2
   ],
   "e": "ls -l hiện ký tự đầu là l.",
-  "s": "week3 tr.18"
+  "s": "week3 tr.18",
+  "k": 1
  },
  {
   "id": "vi-linux-013",
@@ -252,7 +258,8 @@
    3
   ],
   "e": "",
-  "s": "week3 tr.20"
+  "s": "week3 tr.20",
+  "k": 1
  },
  {
   "id": "vi-linux-015",
@@ -288,7 +295,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.22"
+  "s": "week3 tr.22",
+  "k": 1
  },
  {
   "id": "vi-linux-017",
@@ -324,7 +332,8 @@
    3
   ],
   "e": "",
-  "s": "week3 tr.26"
+  "s": "week3 tr.26",
+  "k": 1
  },
  {
   "id": "vi-linux-019",
@@ -361,7 +370,8 @@
    1
   ],
   "e": "",
-  "s": "week3 tr.30"
+  "s": "week3 tr.30",
+  "k": 1
  },
  {
   "id": "vi-linux-021",
@@ -379,7 +389,8 @@
    1
   ],
   "e": "sftp là lựa chọn tương tác thay ftp.",
-  "s": "week3 tr.32"
+  "s": "week3 tr.32",
+  "k": 1
  },
  {
   "id": "vi-linux-022",
@@ -398,7 +409,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.8"
+  "s": "week3 tr.8",
+  "k": 1
  },
  {
   "id": "vi-linux-023",
@@ -415,7 +427,8 @@
    0
   ],
   "e": "cd .. lên thư mục cha; cd ~ về home.",
-  "s": "week3 tr.9"
+  "s": "week3 tr.9",
+  "k": 1
  },
  {
   "id": "vi-linux-024",
@@ -432,7 +445,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.9"
+  "s": "week3 tr.9",
+  "k": 1
  },
  {
   "id": "vi-linux-025",
@@ -449,7 +463,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.13"
+  "s": "week3 tr.13",
+  "k": 1
  },
  {
   "id": "vi-linux-026",
@@ -466,7 +481,8 @@
    0
   ],
   "e": "Copy thư mục bắt buộc -r.",
-  "s": "week3 tr.14"
+  "s": "week3 tr.14",
+  "k": 1
  },
  {
   "id": "vi-linux-027",
@@ -485,7 +501,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.14"
+  "s": "week3 tr.14",
+  "k": 1
  },
  {
   "id": "vi-linux-028",
@@ -621,7 +638,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.23"
+  "s": "week3 tr.23",
+  "k": 1
  },
  {
   "id": "vi-linux-036",
@@ -656,7 +674,8 @@
    1
   ],
   "e": "",
-  "s": "week3 tr.24"
+  "s": "week3 tr.24",
+  "k": 1
  },
  {
   "id": "vi-linux-038",
@@ -692,7 +711,8 @@
    2
   ],
   "e": "Cần quyền superuser.",
-  "s": "week3 tr.27"
+  "s": "week3 tr.27",
+  "k": 1
  },
  {
   "id": "vi-linux-040",
@@ -743,7 +763,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.31"
+  "s": "week3 tr.31",
+  "k": 1
  },
  {
   "id": "vi-linux-043",
@@ -761,7 +782,8 @@
    1
   ],
   "e": "",
-  "s": "week3 tr.32"
+  "s": "week3 tr.32",
+  "k": 1
  },
  {
   "id": "vi-linux-044",
@@ -779,6 +801,7 @@
    1
   ],
   "e": "",
-  "s": "week3 tr.33"
+  "s": "week3 tr.33",
+  "k": 1
  }
 ]

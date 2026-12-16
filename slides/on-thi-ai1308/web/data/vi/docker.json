@@ -68,7 +68,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.5"
+  "s": "week5 tr.5",
+  "k": 1
  },
  {
   "id": "vi-docker-005",
@@ -87,7 +88,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.6"
+  "s": "week5 tr.6",
+  "k": 1
  },
  {
   "id": "vi-docker-006",
@@ -141,7 +143,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.9; MidTerm Q22"
+  "s": "week5 tr.9; MidTerm Q22",
+  "k": 1
  },
  {
   "id": "vi-docker-009",
@@ -159,7 +162,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.10"
+  "s": "week5 tr.10",
+  "k": 1
  },
  {
   "id": "vi-docker-010",
@@ -194,7 +198,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.12; MidTerm Q20"
+  "s": "week5 tr.12; MidTerm Q20",
+  "k": 1
  },
  {
   "id": "vi-docker-012",
@@ -212,7 +217,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.12"
+  "s": "week5 tr.12",
+  "k": 1
  },
  {
   "id": "vi-docker-013",
@@ -246,7 +252,8 @@
    0
   ],
   "e": "",
-  "s": "CD tr.12"
+  "s": "CD tr.12",
+  "k": 1
  },
  {
   "id": "vi-docker-016",
@@ -283,7 +290,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.7"
+  "s": "week5 tr.7",
+  "k": 1
  },
  {
   "id": "vi-docker-018",
@@ -301,7 +309,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.9"
+  "s": "week5 tr.9",
+  "k": 1
  },
  {
   "id": "vi-docker-019",
@@ -318,7 +327,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.9"
+  "s": "week5 tr.9",
+  "k": 1
  },
  {
   "id": "vi-docker-020",
@@ -335,7 +345,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.11"
+  "s": "week5 tr.11",
+  "k": 1
  },
  {
   "id": "vi-docker-021",
@@ -388,7 +399,8 @@
    2
   ],
   "e": "-p HOST:CONTAINER.",
-  "s": "week5 tr.13"
+  "s": "week5 tr.13",
+  "k": 1
  },
  {
   "id": "vi-docker-024",
@@ -423,7 +435,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.13"
+  "s": "week5 tr.13",
+  "k": 1
  },
  {
   "id": "vi-docker-026",
@@ -527,7 +540,8 @@
    2
   ],
   "e": "Slide CD: build ở runner, EC2 chỉ pull.",
-  "s": "CD tr.20"
+  "s": "CD tr.20",
+  "k": 1
  },
  {
   "id": "vi-docker-032",
@@ -544,7 +558,8 @@
    0
   ],
   "e": "",
-  "s": "CD tr.21"
+  "s": "CD tr.21",
+  "k": 1
  },
  {
   "id": "vi-docker-033",
@@ -561,6 +576,7 @@
    0
   ],
   "e": "",
-  "s": "CD tr.26"
+  "s": "CD tr.26",
+  "k": 1
  }
 ]
