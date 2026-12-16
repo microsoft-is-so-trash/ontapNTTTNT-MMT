@@ -177,6 +177,11 @@ def grade(task: dict, script: str | None = None, files: dict[str, str] | None = 
         sh_results = [status.get(str(i)) == "PASS" for i in range(len(sh_checks))]
         output = logs.split("===OUTPUT===", 1)[-1].strip() if "===OUTPUT===" in logs else logs
 
+    # Dòng lỗi và mọi dòng sau nó coi như không tồn tại: tiêu chí quét lệnh chỉ đọc phần đã chạy được.
+    stop = re.search(r"DỪNG Ở DÒNG (\d+)", output)
+    if task["mode"] == "script" and stop and script:
+        script = "\n".join(script.split("\n")[: int(stop.group(1)) - 1])
+
     results: list[CheckResult] = []
     sh_iter = iter(sh_results)
     for check in task["checks"]:

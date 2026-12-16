@@ -94,11 +94,14 @@ export async function grade(task, script, files) {
     shResults = shChecks.map((_, i) => status[i] === "PASS");
     output = logs.includes("===OUTPUT===") ? logs.split("===OUTPUT===").slice(1).join("").trim() : logs;
   }
+  // Dòng lỗi và mọi dòng sau nó coi như không tồn tại: tiêu chí quét lệnh chỉ đọc phần đã chạy được.
+  const stop = /DỪNG Ở DÒNG (\d+)/.exec(output);
+  const ranScript = task.mode === "script" && stop ? script.split("\n").slice(0, Number(stop[1]) - 1).join("\n") : script;
   let k = 0;
   const results = task.checks.map((c) => {
     if (c.kind === "sh") return { name: c.name, passed: shResults[k++] };
     const re = new RegExp(c.pattern, "m" + ((c.flags || "").includes("i") ? "i" : ""));
-    const found = re.test(regexTarget(c, script, cleanFiles));
+    const found = re.test(regexTarget(c, ranScript, cleanFiles));
     return { name: c.name, passed: c.kind === "absent_regex" ? !found : found };
   });
   const passed = results.filter((r) => r.passed).length;
