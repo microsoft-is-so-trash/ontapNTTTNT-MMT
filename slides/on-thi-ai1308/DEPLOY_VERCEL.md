@@ -10,7 +10,9 @@
 
 Vercel chỉ phục vụ file tĩnh trong thư mục `web/`, không có server, nên không có lỗi khởi động chậm hay hết hạn mức.
 
-## Cách 1: Vercel CLI (nhanh nhất, khoảng 3 phút)
+> **Hiện tại project đã nối GitHub với Root Directory = `slides/on-thi-ai1308`. Cách deploy là `git push` lên `main`.** Chạy `npx vercel --prod` trong thư mục này sẽ báo lỗi "Root Directory does not exist" (vô hại, bản đang chạy không đổi).
+
+## Cách 1: Vercel CLI (chỉ dùng cho lần đầu, trước khi nối GitHub)
 
 Chạy trong thư mục `on-thi-ai1308`:
 
@@ -34,7 +36,7 @@ Lần đầu CLI hỏi vài câu. Trả lời: Set up and deploy → Yes; scope 
 ## Giữ ổn định từ giờ tới lúc thi
 
 1. **Kiểm tra trước khi deploy.** Vercel tự chạy `python3 tools/check_static.py` khi build. Nếu dữ liệu lỗi (JSON hỏng, đề trỏ tới câu không có, file thiếu) thì build dừng và bản cũ vẫn chạy. Tự chạy trước ở máy: `python3 tools/check_static.py`.
-2. **Sửa câu hỏi thì sinh lại dữ liệu:** `python3 tools/build_bank.py`, rồi `python3 tools/build_exams.py`, rồi kiểm tra như bước 1, rồi `npx vercel --prod`.
+2. **Sửa câu hỏi thì sinh lại dữ liệu:** `python3 tools/build_bank.py`, rồi `python3 tools/build_exams.py`, rồi kiểm tra như bước 1, rồi commit và `git push origin main`.
 3. **Lỗi sau khi deploy thì quay lại bản trước ngay:** `npx vercel rollback` (hoặc trên dashboard: Deployments → bản cũ → Promote to Production).
 4. **Chốt bản cuối trước 12:00 ngày 17/12.** Sau giờ đó không deploy nữa, để không gặp lỗi mới sát giờ thi.
 5. **Mở được khi mạng yếu:** web có service worker lưu sẵn toàn bộ giao diện và câu hỏi sau lần mở đầu tiên. Mở web một lần khi có mạng tốt.
