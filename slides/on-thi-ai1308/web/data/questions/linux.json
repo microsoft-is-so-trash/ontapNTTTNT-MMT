@@ -14,7 +14,8 @@
    0
   ],
   "e": "Trên Linux, shell thường là bash.",
-  "s": "week3 tr.3"
+  "s": "week3 tr.3",
+  "k": 1
  },
  {
   "id": "linux-002",
@@ -48,7 +49,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.8"
+  "s": "week3 tr.8",
+  "k": 1
  },
  {
   "id": "linux-007",
@@ -66,7 +68,8 @@
    1
   ],
   "e": "Tuyệt đối bắt đầu từ /.",
-  "s": "week3 tr.9"
+  "s": "week3 tr.9",
+  "k": 1
  },
  {
   "id": "linux-010",
@@ -85,7 +88,8 @@
    2
   ],
   "e": "Ký tự đầu - là file thường; d là thư mục.",
-  "s": "week3 tr.21"
+  "s": "week3 tr.21",
+  "k": 1
  },
  {
   "id": "linux-012",
@@ -120,7 +124,8 @@
    1
   ],
   "e": "? đúng 1 ký tự.",
-  "s": "week3 tr.11"
+  "s": "week3 tr.11",
+  "k": 1
  },
  {
   "id": "linux-014",
@@ -173,7 +178,8 @@
    2
   ],
   "e": "Giữ owner/quyền cần cp -a.",
-  "s": "week3 tr.14; TLCL tr.55"
+  "s": "week3 tr.14; TLCL tr.55",
+  "k": 1
  },
  {
   "id": "linux-019",
@@ -210,7 +216,8 @@
    3
   ],
   "e": "Linux không có thùng rác cho rm.",
-  "s": "week3 tr.16; TLCL tr.58"
+  "s": "week3 tr.16; TLCL tr.58",
+  "k": 1
  },
  {
   "id": "linux-022",
@@ -229,7 +236,8 @@
    2
   ],
   "e": "Dữ liệu còn tới khi hết link.",
-  "s": "week3 tr.17; TLCL tr.60"
+  "s": "week3 tr.17; TLCL tr.60",
+  "k": 1
  },
  {
   "id": "linux-023",
@@ -248,7 +256,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.18; TLCL tr.62"
+  "s": "week3 tr.18; TLCL tr.62",
+  "k": 1
  },
  {
   "id": "linux-025",
@@ -282,7 +291,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.19"
+  "s": "week3 tr.19",
+  "k": 1
  },
  {
   "id": "linux-033",
@@ -333,7 +343,8 @@
    0
   ],
   "e": "u:6+1=7, g:4+2=6, o=4.",
-  "s": "Practice P14"
+  "s": "Practice P14",
+  "k": 1
  },
  {
   "id": "linux-038",
@@ -351,7 +362,8 @@
    1
   ],
   "e": "+x = a+x.",
-  "s": "week3 tr.24"
+  "s": "week3 tr.24",
+  "k": 1
  },
  {
   "id": "linux-040",
@@ -404,7 +416,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.28; TLCL tr.130"
+  "s": "week3 tr.28; TLCL tr.130",
+  "k": 1
  },
  {
   "id": "linux-044",
@@ -423,7 +436,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.26; TLCL tr.128"
+  "s": "week3 tr.26; TLCL tr.128",
+  "k": 1
  },
  {
   "id": "linux-045",
@@ -442,7 +456,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.27"
+  "s": "week3 tr.27",
+  "k": 1
  },
  {
   "id": "linux-046",
@@ -477,7 +492,8 @@
    1
   ],
   "e": "Server SSH nghe TCP 22.",
-  "s": "week3 tr.29"
+  "s": "week3 tr.29",
+  "k": 1
  },
  {
   "id": "linux-049",
@@ -495,7 +511,8 @@
    1
   ],
   "e": "",
-  "s": "week3 tr.30; Pro Git tr.118"
+  "s": "week3 tr.30; Pro Git tr.118",
+  "k": 1
  },
  {
   "id": "linux-050",
@@ -566,7 +583,8 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.33"
+  "s": "week3 tr.33",
+  "k": 1
  },
  {
   "id": "linux-057",
@@ -584,7 +602,8 @@
   ],
   "e": "Chỉ có 2 dòng chứa ERROR.",
   "s": "MidTerm (dạng)",
-  "c": "printf 'ERROR a\\nINFO b\\nERROR c\\n' > log.txt\ngrep ERROR log.txt | wc -l"
+  "c": "printf 'ERROR a\\nINFO b\\nERROR c\\n' > log.txt\ngrep ERROR log.txt | wc -l",
+  "k": 1
  },
  {
   "id": "linux-064",
@@ -671,7 +690,8 @@
   ],
   "e": "750.",
   "s": "week3 tr.24",
-  "c": "touch s.sh\nchmod 755 s.sh\nchmod o-rx s.sh"
+  "c": "touch s.sh\nchmod 755 s.sh\nchmod o-rx s.sh",
+  "k": 1
  },
  {
   "id": "linux-097",
@@ -724,7 +744,8 @@
    2
   ],
   "e": "Mặc định nhớ 1000 lệnh.",
-  "s": "week3 tr.5"
+  "s": "week3 tr.5",
+  "k": 1
  },
  {
   "id": "linux-100",
@@ -743,7 +764,8 @@
    2
   ],
   "e": "Ctrl-r là tìm lịch sử.",
-  "s": "week3 tr.6"
+  "s": "week3 tr.6",
+  "k": 1
  },
  {
   "id": "linux-101",
@@ -762,7 +784,8 @@
    3
   ],
   "e": "Thiết bị được mount vào các điểm trên cây.",
-  "s": "week3 tr.7"
+  "s": "week3 tr.7",
+  "k": 1
  },
  {
   "id": "linux-102",
@@ -797,7 +820,8 @@
    1
   ],
   "e": "Đúng 3 chữ số.",
-  "s": "week3 tr.11"
+  "s": "week3 tr.11",
+  "k": 1
  },
  {
   "id": "linux-104",
@@ -815,7 +839,8 @@
    1
   ],
   "e": "Bắt đầu bằng chữ hoa.",
-  "s": "week3 tr.11"
+  "s": "week3 tr.11",
+  "k": 1
  },
  {
   "id": "linux-105",
@@ -851,7 +876,8 @@
    2
   ],
   "e": "-v là verbose.",
-  "s": "week3 tr.14"
+  "s": "week3 tr.14",
+  "k": 1
  },
  {
   "id": "linux-107",
@@ -903,7 +929,8 @@
    1
   ],
   "e": "Symbolic link không có 2 giới hạn này.",
-  "s": "week3 tr.17"
+  "s": "week3 tr.17",
+  "k": 1
  },
  {
   "id": "linux-110",
@@ -937,7 +964,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.19"
+  "s": "week3 tr.19",
+  "k": 1
  },
  {
   "id": "linux-112",
@@ -954,7 +982,8 @@
    0
   ],
   "e": "",
-  "s": "week3 tr.19"
+  "s": "week3 tr.19",
+  "k": 1
  },
  {
   "id": "linux-113",
@@ -1043,7 +1072,8 @@
    3
   ],
   "e": "sudo không mở shell mới.",
-  "s": "week3 tr.26"
+  "s": "week3 tr.26",
+  "k": 1
  },
  {
   "id": "linux-118",
@@ -1062,6 +1092,7 @@
    2
   ],
   "e": "",
-  "s": "week3 tr.32"
+  "s": "week3 tr.32",
+  "k": 1
  }
 ]

@@ -16,7 +16,8 @@
    2
   ],
   "e": "",
-  "s": "CI tr.4"
+  "s": "CI tr.4",
+  "k": 1
  },
  {
   "id": "cicd-002",
@@ -33,7 +34,8 @@
    0
   ],
   "e": "",
-  "s": "CI tr.5"
+  "s": "CI tr.5",
+  "k": 1
  },
  {
   "id": "cicd-004",
@@ -52,7 +54,8 @@
    2
   ],
   "e": "Từ 'guarantee' thường là sai.",
-  "s": "CI tr.7"
+  "s": "CI tr.7",
+  "k": 1
  },
  {
   "id": "cicd-005",
@@ -71,7 +74,8 @@
    2
   ],
   "e": "",
-  "s": "CI tr.6; MidTerm Q4/Q10 (dạng)"
+  "s": "CI tr.6; MidTerm Q4/Q10 (dạng)",
+  "k": 1
  },
  {
   "id": "cicd-006",
@@ -123,7 +127,8 @@
    1
   ],
   "e": "",
-  "s": "CI tr.10"
+  "s": "CI tr.10",
+  "k": 1
  },
  {
   "id": "cicd-009",
@@ -158,7 +163,8 @@
    1
   ],
   "e": "",
-  "s": "CI tr.12"
+  "s": "CI tr.12",
+  "k": 1
  },
  {
   "id": "cicd-011",
@@ -176,7 +182,8 @@
   ],
   "e": "",
   "s": "CI tr.14",
-  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - run: pip install -r requirements.txt\n      - run: pytest\n      - run: docker build -t chat-app ."
+  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - run: pip install -r requirements.txt\n      - run: pytest\n      - run: docker build -t chat-app .",
+  "k": 1
  },
  {
   "id": "cicd-012",
@@ -193,7 +200,8 @@
    0
   ],
   "e": "",
-  "s": "CI tr.14"
+  "s": "CI tr.14",
+  "k": 1
  },
  {
   "id": "cicd-013",
@@ -228,7 +236,8 @@
    1
   ],
   "e": "",
-  "s": "CI tr.14"
+  "s": "CI tr.14",
+  "k": 1
  },
  {
   "id": "cicd-015",
@@ -264,7 +273,8 @@
    2
   ],
   "e": "",
-  "s": "CI tr.18"
+  "s": "CI tr.18",
+  "k": 1
  },
  {
   "id": "cicd-017",
@@ -281,7 +291,8 @@
    0
   ],
   "e": "",
-  "s": "CI tr.18"
+  "s": "CI tr.18",
+  "k": 1
  },
  {
   "id": "cicd-018",
@@ -316,7 +327,8 @@
    1
   ],
   "e": "",
-  "s": "MidTerm Q30 (dạng)"
+  "s": "MidTerm Q30 (dạng)",
+  "k": 1
  },
  {
   "id": "cicd-020",
@@ -334,7 +346,8 @@
    1
   ],
   "e": "",
-  "s": "CD tr.5"
+  "s": "CD tr.5",
+  "k": 1
  },
  {
   "id": "cicd-021",
@@ -370,7 +383,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.4"
+  "s": "CD tr.4",
+  "k": 1
  },
  {
   "id": "cicd-023",
@@ -407,7 +421,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.8"
+  "s": "CD tr.8",
+  "k": 1
  },
  {
   "id": "cicd-025",
@@ -426,7 +441,8 @@
    2
   ],
   "e": "Environment secrets có thể yêu cầu reviewer duyệt.",
-  "s": "CD tr.9"
+  "s": "CD tr.9",
+  "k": 1
  },
  {
   "id": "cicd-026",
@@ -445,7 +461,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.11"
+  "s": "CD tr.11",
+  "k": 1
  },
  {
   "id": "cicd-027",
@@ -482,7 +499,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.12"
+  "s": "CD tr.12",
+  "k": 1
  },
  {
   "id": "cicd-029",
@@ -500,7 +518,8 @@
    1
   ],
   "e": "",
-  "s": "CD tr.13"
+  "s": "CD tr.13",
+  "k": 1
  },
  {
   "id": "cicd-030",
@@ -517,7 +536,8 @@
    0
   ],
   "e": "SHA giúp truy vết và rollback.",
-  "s": "CD tr.15"
+  "s": "CD tr.15",
+  "k": 1
  },
  {
   "id": "cicd-031",
@@ -568,7 +588,8 @@
    0
   ],
   "e": "",
-  "s": "MidTerm Q11; CD tr.19"
+  "s": "MidTerm Q11; CD tr.19",
+  "k": 1
  },
  {
   "id": "cicd-034",
@@ -605,7 +626,8 @@
    2
   ],
   "e": "và script.",
-  "s": "CD tr.19"
+  "s": "CD tr.19",
+  "k": 1
  },
  {
   "id": "cicd-036",
@@ -624,7 +646,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.18"
+  "s": "CD tr.18",
+  "k": 1
  },
  {
   "id": "cicd-037",
@@ -679,7 +702,8 @@
    1
   ],
   "e": "",
-  "s": "CD tr.22"
+  "s": "CD tr.22",
+  "k": 1
  },
  {
   "id": "cicd-040",
@@ -697,7 +721,8 @@
   ],
   "e": "curl -f trả lỗi khi HTTP ≥ 400.",
   "s": "CD tr.23",
-  "c": "- name: Healthcheck\n  run: curl -f http://${{ secrets.EC2_HOST }}:8080/health || exit 1"
+  "c": "- name: Healthcheck\n  run: curl -f http://${{ secrets.EC2_HOST }}:8080/health || exit 1",
+  "k": 1
  },
  {
   "id": "cicd-041",
@@ -714,7 +739,8 @@
    0
   ],
   "e": "",
-  "s": "MidTerm (dạng)"
+  "s": "MidTerm (dạng)",
+  "k": 1
  },
  {
   "id": "cicd-042",
@@ -733,7 +759,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.25"
+  "s": "CD tr.25",
+  "k": 1
  },
  {
   "id": "cicd-043",
@@ -750,7 +777,8 @@
    0
   ],
   "e": "",
-  "s": "CD tr.26"
+  "s": "CD tr.26",
+  "k": 1
  },
  {
   "id": "cicd-044",
@@ -767,7 +795,8 @@
    0
   ],
   "e": "Thiếu biến .env hoặc xung đột port.",
-  "s": "CD tr.26"
+  "s": "CD tr.26",
+  "k": 1
  },
  {
   "id": "cicd-045",
@@ -786,7 +815,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.27"
+  "s": "CD tr.27",
+  "k": 1
  },
  {
   "id": "cicd-046",
@@ -803,7 +833,8 @@
    0
   ],
   "e": "",
-  "s": "Kế hoạch ôn (CD)"
+  "s": "Kế hoạch ôn (CD)",
+  "k": 1
  },
  {
   "id": "cicd-047",
@@ -821,7 +852,8 @@
   ],
   "e": "",
   "s": "MidTerm Q33 (dạng)",
-  "c": "on:\n  push:\n    branches: [main]"
+  "c": "on:\n  push:\n    branches: [main]",
+  "k": 1
  },
  {
   "id": "cicd-048",
@@ -839,7 +871,8 @@
   ],
   "e": "",
   "s": "CI tr.14",
-  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: pip install -r requirements.txt\n      - run: pytest"
+  "c": "jobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: pip install -r requirements.txt\n      - run: pytest",
+  "k": 1
  },
  {
   "id": "cicd-049",
@@ -856,7 +889,8 @@
    0
   ],
   "e": "Masking.",
-  "s": "CD tr.14"
+  "s": "CD tr.14",
+  "k": 1
  },
  {
   "id": "cicd-050",
@@ -875,7 +909,8 @@
    2
   ],
   "e": "",
-  "s": "CI tr.13"
+  "s": "CI tr.13",
+  "k": 1
  },
  {
   "id": "cicd-051",
@@ -912,7 +947,8 @@
    3
   ],
   "e": "",
-  "s": "CD tr.10"
+  "s": "CD tr.10",
+  "k": 1
  },
  {
   "id": "cicd-053",
@@ -929,7 +965,8 @@
    0
   ],
   "e": "",
-  "s": "CI tr.6"
+  "s": "CI tr.6",
+  "k": 1
  },
  {
   "id": "cicd-054",
@@ -947,7 +984,8 @@
    1
   ],
   "e": "Câu hỏi đảo.",
-  "s": "CD tr.17"
+  "s": "CD tr.17",
+  "k": 1
  },
  {
   "id": "cicd-055",
@@ -1276,7 +1314,8 @@
    2
   ],
   "e": "",
-  "s": "CD tr.22"
+  "s": "CD tr.22",
+  "k": 1
  },
  {
   "id": "cicd-074",
@@ -1293,7 +1332,8 @@
    0
   ],
   "e": "",
-  "s": "CD tr.23"
+  "s": "CD tr.23",
+  "k": 1
  },
  {
   "id": "cicd-075",
@@ -1361,7 +1401,8 @@
    0
   ],
   "e": "",
-  "s": "Kế hoạch ôn (CD)"
+  "s": "Kế hoạch ôn (CD)",
+  "k": 1
  },
  {
   "id": "cicd-079",

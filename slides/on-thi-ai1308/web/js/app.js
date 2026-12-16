@@ -38,7 +38,7 @@ function tickCountdown() {
 // ---------- Tổng quan ----------
 function topicStats(topic) {
   const stats = get("stats", {});
-  const qs = DATA.bank[topic] || [];
+  const qs = (DATA.bank[topic] || []).filter((q) => q.k);
   const seen = qs.filter((q) => stats[q.id]);
   const avg = seen.length ? seen.reduce((s, q) => s + stats[q.id].last, 0) / seen.length : 0;
   return { total: qs.length, seen: seen.length, avg };
@@ -80,7 +80,7 @@ function viewTopic(topic, tab = "hieu") {
     h("button", { class: id === tab ? "on" : "", onclick: () => (location.hash = `#/topic/${topic}/${id}`) }, label)));
   if (tab === "hieu") body.append(...renderVizList(topic));
   if (tab === "nho") body.append(renderMemory(topic));
-  if (tab === "luyen") body.append(renderPractice(DATA.bank[topic] || []));
+  if (tab === "luyen") body.append(renderPractice((DATA.bank[topic] || []).filter((q) => q.k)));
   if (tab === "go") body.append(renderTaskList(info.groups));
   return h("div", {}, h("h1", {}, info.title), bar, body);
 }

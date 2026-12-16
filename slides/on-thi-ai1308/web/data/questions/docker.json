@@ -16,7 +16,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.3"
+  "s": "week5 tr.3",
+  "k": 1
  },
  {
   "id": "docker-002",
@@ -51,7 +52,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.5"
+  "s": "week5 tr.5",
+  "k": 1
  },
  {
   "id": "docker-004",
@@ -70,7 +72,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.6"
+  "s": "week5 tr.6",
+  "k": 1
  },
  {
   "id": "docker-007",
@@ -89,7 +92,8 @@
    2
   ],
   "e": "--rm xoá container, không xoá image.",
-  "s": "week5 tr.7"
+  "s": "week5 tr.7",
+  "k": 1
  },
  {
   "id": "docker-008",
@@ -125,7 +129,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.8"
+  "s": "week5 tr.8",
+  "k": 1
  },
  {
   "id": "docker-010",
@@ -143,7 +148,8 @@
    1
   ],
   "e": "",
-  "s": "MidTerm Q20"
+  "s": "MidTerm Q20",
+  "k": 1
  },
  {
   "id": "docker-012",
@@ -161,7 +167,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.9"
+  "s": "week5 tr.9",
+  "k": 1
  },
  {
   "id": "docker-018",
@@ -197,7 +204,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.11"
+  "s": "week5 tr.11",
+  "k": 1
  },
  {
   "id": "docker-020",
@@ -214,7 +222,8 @@
    0
   ],
   "e": "",
-  "s": "Practice P21"
+  "s": "Practice P21",
+  "k": 1
  },
  {
   "id": "docker-021",
@@ -232,7 +241,8 @@
    1
   ],
   "e": "",
-  "s": "Practice P39"
+  "s": "Practice P39",
+  "k": 1
  },
  {
   "id": "docker-026",
@@ -251,7 +261,8 @@
    2
   ],
   "e": "-p HOST:CONTAINER.",
-  "s": "week5 tr.13"
+  "s": "week5 tr.13",
+  "k": 1
  },
  {
   "id": "docker-027",
@@ -303,7 +314,8 @@
    1
   ],
   "e": "",
-  "s": "MidTerm Q12/14 (dạng)"
+  "s": "MidTerm Q12/14 (dạng)",
+  "k": 1
  },
  {
   "id": "docker-030",
@@ -320,7 +332,8 @@
    0
   ],
   "e": "-f để chọn Dockerfile khác tên.",
-  "s": "week5 tr.14"
+  "s": "week5 tr.14",
+  "k": 1
  },
  {
   "id": "docker-031",
@@ -337,7 +350,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.14"
+  "s": "week5 tr.14",
+  "k": 1
  },
  {
   "id": "docker-032",
@@ -354,7 +368,8 @@
    0
   ],
   "e": "",
-  "s": "llm_app/Dockerfile"
+  "s": "llm_app/Dockerfile",
+  "k": 1
  },
  {
   "id": "docker-037",
@@ -371,7 +386,8 @@
    0
   ],
   "e": "Tạo .env trên máy chạy.",
-  "s": "Buổi 5; week5 tr.15"
+  "s": "Buổi 5; week5 tr.15",
+  "k": 1
  },
  {
   "id": "docker-041",
@@ -388,7 +404,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.15"
+  "s": "week5 tr.15",
+  "k": 1
  },
  {
   "id": "docker-042",
@@ -405,7 +422,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.15"
+  "s": "week5 tr.15",
+  "k": 1
  },
  {
   "id": "docker-044",
@@ -422,7 +440,8 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.15"
+  "s": "week5 tr.15",
+  "k": 1
  },
  {
   "id": "docker-045",
@@ -439,7 +458,8 @@
    0
   ],
   "e": "",
-  "s": "Kế hoạch ôn (Compose)"
+  "s": "Kế hoạch ôn (Compose)",
+  "k": 1
  },
  {
   "id": "docker-046",
@@ -456,7 +476,8 @@
    0
   ],
   "e": "",
-  "s": "Kế hoạch ôn (Compose)"
+  "s": "Kế hoạch ôn (Compose)",
+  "k": 1
  },
  {
   "id": "docker-047",
@@ -474,7 +495,8 @@
    1
   ],
   "e": "",
-  "s": "CD tr.20"
+  "s": "CD tr.20",
+  "k": 1
  },
  {
   "id": "docker-049",
@@ -492,7 +514,8 @@
   ],
   "e": "",
   "s": "MidTerm Q35 (dạng)",
-  "c": "docker run -d --name web nginx:alpine\ndocker stop web"
+  "c": "docker run -d --name web nginx:alpine\ndocker stop web",
+  "k": 1
  },
  {
   "id": "docker-050",
@@ -510,7 +533,8 @@
   ],
   "e": "Xoá container không xoá image.",
   "s": "week5 tr.13",
-  "c": "docker run -d --name web -p 8080:80 nginx:alpine\ndocker stop web\ndocker rm web"
+  "c": "docker run -d --name web -p 8080:80 nginx:alpine\ndocker stop web\ndocker rm web",
+  "k": 1
  },
  {
   "id": "docker-052",
@@ -547,7 +571,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.5"
+  "s": "week5 tr.5",
+  "k": 1
  },
  {
   "id": "docker-055",
@@ -566,7 +591,8 @@
    2
   ],
   "e": "",
-  "s": "week5 tr.8"
+  "s": "week5 tr.8",
+  "k": 1
  },
  {
   "id": "docker-057",
@@ -602,7 +628,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.9"
+  "s": "week5 tr.9",
+  "k": 1
  },
  {
   "id": "docker-060",
@@ -689,7 +716,8 @@
    1
   ],
   "e": "",
-  "s": "week5 tr.14"
+  "s": "week5 tr.14",
+  "k": 1
  },
  {
   "id": "docker-070",
@@ -706,7 +734,8 @@
    0
   ],
   "e": "",
-  "s": "llm_app/Dockerfile"
+  "s": "llm_app/Dockerfile",
+  "k": 1
  },
  {
   "id": "docker-076",
@@ -740,6 +769,7 @@
    0
   ],
   "e": "",
-  "s": "week5 tr.7"
+  "s": "week5 tr.7",
+  "k": 1
  }
 ]

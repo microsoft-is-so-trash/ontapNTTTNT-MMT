@@ -14,7 +14,8 @@
    0
   ],
   "e": "Staging area (index) chỉ là 'bản chụp sẽ vào commit kế tiếp'. Lịch sử nằm trong Git directory.",
-  "s": "MidTerm Q21; week01 tr.30"
+  "s": "MidTerm Q21; week01 tr.30",
+  "k": 1
  },
  {
   "id": "git-003",
@@ -33,7 +34,8 @@
    2
   ],
   "e": "Ba trạng thái: modified, staged, committed.",
-  "s": "week01 tr.27"
+  "s": "week01 tr.27",
+  "k": 1
  },
  {
   "id": "git-004",
@@ -52,7 +54,8 @@
    2
   ],
   "e": "Working tree, staging area (index), Git directory (.git).",
-  "s": "week01 tr.28"
+  "s": "week01 tr.28",
+  "k": 1
  },
  {
   "id": "git-005",
@@ -69,7 +72,8 @@
    0
   ],
   "e": ".git chứa metadata và object database; đây là thứ được sao chép khi clone.",
-  "s": "week01 tr.31"
+  "s": "week01 tr.31",
+  "k": 1
  },
  {
   "id": "git-006",
@@ -87,7 +91,8 @@
    2
   ],
   "e": "Git lưu snapshot; file không đổi chỉ là liên kết tới bản cũ.",
-  "s": "week01 tr.18"
+  "s": "week01 tr.18",
+  "k": 1
  },
  {
   "id": "git-007",
@@ -105,7 +110,8 @@
    2
   ],
   "e": "Gần như mọi thao tác chạy local vì cả lịch sử nằm trên máy.",
-  "s": "week01 tr.22"
+  "s": "week01 tr.22",
+  "k": 1
  },
  {
   "id": "git-008",
@@ -123,7 +129,8 @@
    1
   ],
   "e": "Mọi thứ được băm SHA-1 (40 ký tự hex) và tham chiếu bằng hash.",
-  "s": "week01 tr.25-26"
+  "s": "week01 tr.25-26",
+  "k": 1
  },
  {
   "id": "git-009",
@@ -157,7 +164,8 @@
    0
   ],
   "e": "local > global > system: cấp gần repo hơn đè cấp xa hơn.",
-  "s": "week01 tr.38"
+  "s": "week01 tr.38",
+  "k": 1
  },
  {
   "id": "git-011",
@@ -174,7 +182,8 @@
    0
   ],
   "e": "Không ghi cờ = --local. --global áp cho mọi repo của user.",
-  "s": "Practice_Git"
+  "s": "Practice_Git",
+  "k": 1
  },
  {
   "id": "git-012",
@@ -192,7 +201,8 @@
    2
   ],
   "e": "init chỉ tạo .git; không tự stage, chưa có commit, chưa có remote.",
-  "s": "Practice P1; week01 tr.44"
+  "s": "Practice P1; week01 tr.44",
+  "k": 1
  },
  {
   "id": "git-013",
@@ -211,7 +221,8 @@
    2
   ],
   "e": "clone: kéo toàn bộ lịch sử, đặt remote origin, checkout nhánh mặc định.",
-  "s": "week01 tr.46"
+  "s": "week01 tr.46",
+  "k": 1
  },
  {
   "id": "git-014",
@@ -228,7 +239,8 @@
    0
   ],
   "e": "Cột trái = staging so với HEAD, cột phải = working tree so với staging.",
-  "s": "week01 tr.51; Pro Git tr.37"
+  "s": "week01 tr.51; Pro Git tr.37",
+  "k": 1
  },
  {
   "id": "git-015",
@@ -245,7 +257,8 @@
    0
   ],
   "e": "?? = untracked.",
-  "s": "week01 tr.51"
+  "s": "week01 tr.51",
+  "k": 1
  },
  {
   "id": "git-016",
@@ -262,7 +275,8 @@
    0
   ],
   "e": "A ở cột trái: file mới đã add.",
-  "s": "week01 tr.51"
+  "s": "week01 tr.51",
+  "k": 1
  },
  {
   "id": "git-017",
@@ -279,7 +293,8 @@
    0
   ],
   "e": "git diff: working vs index. Stage hết thì git diff rỗng.",
-  "s": "week01 tr.53; Pro Git tr.39"
+  "s": "week01 tr.53; Pro Git tr.39",
+  "k": 1
  },
  {
   "id": "git-018",
@@ -297,7 +312,8 @@
    1
   ],
   "e": "--staged và --cached là một.",
-  "s": "week01 tr.53"
+  "s": "week01 tr.53",
+  "k": 1
  },
  {
   "id": "git-019",
@@ -316,7 +332,8 @@
    2
   ],
   "e": "doc/*.txt không vào thư mục con; muốn mọi cấp dùng doc/**/*.txt.",
-  "s": "week01 tr.52; Pro Git tr.38"
+  "s": "week01 tr.52; Pro Git tr.38",
+  "k": 1
  },
  {
   "id": "git-022",
@@ -333,7 +350,8 @@
    0
   ],
   "e": "",
-  "s": "week01 tr.55"
+  "s": "week01 tr.55",
+  "k": 1
  },
  {
   "id": "git-023",
@@ -351,7 +369,8 @@
    2
   ],
   "e": "--amend thay commit cuối bằng commit mới (SHA khác); chỉ dùng khi chưa push.",
-  "s": "week01 tr.63; Pro Git tr.52"
+  "s": "week01 tr.63; Pro Git tr.52",
+  "k": 1
  },
  {
   "id": "git-025",
@@ -368,7 +387,8 @@
    0
   ],
   "e": "--cached chỉ xoá khỏi index; file vẫn trên ổ đĩa.",
-  "s": "week01 tr.57; Pro Git tr.44"
+  "s": "week01 tr.57; Pro Git tr.44",
+  "k": 1
  },
  {
   "id": "git-027",
@@ -386,7 +406,8 @@
    1
   ],
   "e": "reset HEAD <file> = restore --staged <file>.",
-  "s": "week01 tr.64"
+  "s": "week01 tr.64",
+  "k": 1
  },
  {
   "id": "git-028",
@@ -404,7 +425,8 @@
    1
   ],
   "e": "restore <file> ghi đè working tree; thay đổi chưa commit mất hẳn.",
-  "s": "week01 tr.65; Pro Git tr.55"
+  "s": "week01 tr.65; Pro Git tr.55",
+  "k": 1
  },
  {
   "id": "git-029",
@@ -423,7 +445,8 @@
    2
   ],
   "e": "--staged là của diff.",
-  "s": "week01 tr.60"
+  "s": "week01 tr.60",
+  "k": 1
  },
  {
   "id": "git-030",
@@ -440,7 +463,8 @@
    0
   ],
   "e": "log mặc định chỉ đi theo HEAD.",
-  "s": "Pro Git tr.70; week01 tr.85"
+  "s": "Pro Git tr.70; week01 tr.85",
+  "k": 1
  },
  {
   "id": "git-031",
@@ -459,7 +483,8 @@
    2
   ],
   "e": "blob = nội dung; tree = tên file → object; commit → tree + parent.",
-  "s": "Practice P9; week01 tr.83"
+  "s": "Practice P9; week01 tr.83",
+  "k": 1
  },
  {
   "id": "git-033",
@@ -476,7 +501,8 @@
    0
   ],
   "e": "Commit đầu: 0 parent; thường: 1; merge: 2.",
-  "s": "week01 tr.82"
+  "s": "week01 tr.82",
+  "k": 1
  },
  {
   "id": "git-034",
@@ -528,7 +554,8 @@
    1
   ],
   "e": "switch -c và checkout -b.",
-  "s": "week02 tr.10-11"
+  "s": "week02 tr.10-11",
+  "k": 1
  },
  {
   "id": "git-037",
@@ -579,7 +606,8 @@
    0
   ],
   "e": "Fast-forward: chỉ trượt nhãn, không tạo commit mới.",
-  "s": "week02 tr.13"
+  "s": "week02 tr.13",
+  "k": 1
  },
  {
   "id": "git-041",
@@ -597,7 +625,8 @@
    1
   ],
   "e": "3-way merge tạo merge commit 2 parent; có thể xung đột.",
-  "s": "week02 tr.14-15"
+  "s": "week02 tr.14-15",
+  "k": 1
  },
  {
   "id": "git-045",
@@ -614,7 +643,8 @@
    0
   ],
   "e": "-v: commit cuối mỗi nhánh; -vv thêm upstream, ahead/behind.",
-  "s": "week02 tr.20-21"
+  "s": "week02 tr.20-21",
+  "k": 1
  },
  {
   "id": "git-046",
@@ -633,7 +663,8 @@
    2
   ],
   "e": "So với nhánh hiện tại (hoặc nhánh ghi thêm).",
-  "s": "week02 tr.22-25"
+  "s": "week02 tr.22-25",
+  "k": 1
  },
  {
   "id": "git-047",
@@ -669,7 +700,8 @@
    2
   ],
   "e": "remote rename đổi tên remote, không phải nhánh.",
-  "s": "week02 tr.29-31"
+  "s": "week02 tr.29-31",
+  "k": 1
  },
  {
   "id": "git-049",
@@ -688,7 +720,8 @@
    2
   ],
   "e": "",
-  "s": "week01 tr.67-68"
+  "s": "week01 tr.67-68",
+  "k": 1
  },
  {
   "id": "git-050",
@@ -759,7 +792,8 @@
    2
   ],
   "e": "",
-  "s": "week02 tr.41"
+  "s": "week02 tr.41",
+  "k": 1
  },
  {
   "id": "git-055",
@@ -778,7 +812,8 @@
    2
   ],
   "e": "-u = --set-upstream(-to).",
-  "s": "week02 tr.51-53"
+  "s": "week02 tr.51-53",
+  "k": 1
  },
  {
   "id": "git-056",
@@ -831,7 +866,8 @@
    2
   ],
   "e": "",
-  "s": "week01 tr.74-75"
+  "s": "week01 tr.74-75",
+  "k": 1
  },
  {
   "id": "git-059",
@@ -848,7 +884,8 @@
    0
   ],
   "e": "Tag không tự được push.",
-  "s": "week01 tr.76; Pro Git tr.63"
+  "s": "week01 tr.76; Pro Git tr.63",
+  "k": 1
  },
  {
   "id": "git-061",
@@ -867,7 +904,8 @@
    2
   ],
   "e": "Khác merge ở hình dạng lịch sử (thẳng).",
-  "s": "week02 tr.58-60"
+  "s": "week02 tr.58-60",
+  "k": 1
  },
  {
   "id": "git-062",
@@ -884,7 +922,8 @@
    0
   ],
   "e": "",
-  "s": "week02 tr.61"
+  "s": "week02 tr.61",
+  "k": 1
  },
  {
   "id": "git-063",
@@ -937,7 +976,8 @@
   ],
   "e": "git branch/switch -c không tạo commit nên main và feature cùng trỏ 1 commit; HEAD trỏ feature.",
   "s": "MidTerm Q2 (dạng)",
-  "c": "git init -b main\necho a > a.txt\ngit add . && git commit -m c1\ngit switch -c feature"
+  "c": "git init -b main\necho a > a.txt\ngit add . && git commit -m c1\ngit switch -c feature",
+  "k": 1
  },
  {
   "id": "git-066",
@@ -955,7 +995,8 @@
   ],
   "e": "Hai nhánh đã rẽ đôi (C4 trên main, C5 trên iss53) → 3-way merge.",
   "s": "week02 tr.12-15",
-  "c": "C1 - C2 - C4      <- main\n       \\\n        C3 - C5   <- iss53"
+  "c": "C1 - C2 - C4      <- main\n       \\\n        C3 - C5   <- iss53",
+  "k": 1
  },
  {
   "id": "git-067",
@@ -991,7 +1032,8 @@
    1
   ],
   "e": "Câu hỏi đảo: chọn phát biểu SAI.",
-  "s": "week01 tr.30"
+  "s": "week01 tr.30",
+  "k": 1
  },
  {
   "id": "git-076",
@@ -1008,7 +1050,8 @@
    0
   ],
   "e": "",
-  "s": "week01 tr.63"
+  "s": "week01 tr.63",
+  "k": 1
  },
  {
   "id": "git-080",
@@ -1025,7 +1068,8 @@
    0
   ],
   "e": "Và nhớ đổi secret đã lộ.",
-  "s": "Buổi 1"
+  "s": "Buổi 1",
+  "k": 1
  },
  {
   "id": "git-085",
@@ -1042,7 +1086,8 @@
    0
   ],
   "e": "",
-  "s": "week01 tr.38"
+  "s": "week01 tr.38",
+  "k": 1
  },
  {
   "id": "git-086",
@@ -1077,7 +1122,8 @@
    1
   ],
   "e": "git branch không chuyển HEAD.",
-  "s": "week02 tr.5-8"
+  "s": "week02 tr.5-8",
+  "k": 1
  },
  {
   "id": "git-089",
@@ -1095,7 +1141,8 @@
    1
   ],
   "e": "-c tạo mới, lỗi nếu đã có.",
-  "s": "week02 tr.11"
+  "s": "week02 tr.11",
+  "k": 1
  },
  {
   "id": "git-093",
@@ -1112,7 +1159,8 @@
    0
   ],
   "e": "",
-  "s": "week02 tr.14"
+  "s": "week02 tr.14",
+  "k": 1
  },
  {
   "id": "git-094",
@@ -1148,7 +1196,8 @@
    1
   ],
   "e": "",
-  "s": "week02 tr.60"
+  "s": "week02 tr.60",
+  "k": 1
  },
  {
   "id": "git-103",
@@ -1166,6 +1215,7 @@
   ],
   "e": "Initial, Add app.txt (feature), Add app.txt on main, merge commit.",
   "s": "Practice_Git",
-  "c": "git commit -m 'Initial commit'\ngit switch -c feature\n# commit 'Add app.txt'\ngit switch main\n# commit 'Add app.txt on main'\ngit merge feature   # conflict, resolved\ngit commit --no-edit"
+  "c": "git commit -m 'Initial commit'\ngit switch -c feature\n# commit 'Add app.txt'\ngit switch main\n# commit 'Add app.txt on main'\ngit merge feature   # conflict, resolved\ngit commit --no-edit",
+  "k": 1
  }
 ]
