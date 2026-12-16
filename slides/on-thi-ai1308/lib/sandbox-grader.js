@@ -1,8 +1,8 @@
 // Chấm bài trong Vercel Sandbox (máy ảo Ubuntu dùng một lần, có sudo, git, python).
 // Cùng cách chấm với backend/app/grader/runner.py: kiểm tra bằng lệnh shell + quét regex.
-import { readFileSync } from "node:fs";
 import path from "node:path";
 import { createSandbox } from "./create-sandbox.js";
+import TASKS from "../web/data/tasks.json" with { type: "json" };
 
 const G = "/tmp/grader";
 const SCRIPT_TIMEOUT_S = 20;
@@ -14,13 +14,9 @@ const PY_DEPS = "fastapi 'uvicorn[standard]' pydantic pydantic-settings python-d
 
 export class GradeError extends Error {}
 
-let tasksCache = null;
+const taskMap = new Map(TASKS.map((t) => [t.id, t]));
 export function loadTasks() {
-  if (!tasksCache) {
-    const file = path.join(process.cwd(), "web", "data", "tasks.json");
-    tasksCache = new Map(JSON.parse(readFileSync(file, "utf8")).map((t) => [t.id, t]));
-  }
-  return tasksCache;
+  return taskMap;
 }
 
 function safePath(p) {
