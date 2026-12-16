@@ -12,6 +12,11 @@ for t in topics:
         if q["id"] in ids: errors.append(f"trùng id {q['id']}")
         ids.add(q["id"])
         if not q["a"] or max(q["a"]) >= len(q["o"]): errors.append(f"đáp án sai chỉ số {q['id']}")
+for t in json.loads((WEB / "data/vi/topics.json").read_text()):
+    for q in json.loads((WEB / f"data/vi/{t['topic']}.json").read_text()):
+        if q["id"] in ids: errors.append(f"trùng id {q['id']}")
+        ids.add(q["id"])
+        if not q["a"] or max(q["a"]) >= len(q["o"]): errors.append(f"đáp án sai chỉ số {q['id']}")
 tasks = {t["id"] for t in json.loads((WEB / "data/tasks.json").read_text())}
 for e in json.loads((WEB / "data/exams.json").read_text()):
     errors += [f"đề {e['id']}: thiếu câu {i}" for i in e["questions"] if i not in ids]

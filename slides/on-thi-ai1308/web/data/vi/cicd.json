@@ -1,0 +1,731 @@
+[
+ {
+  "id": "vi-cicd-001",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Vấn đề khi kiểm thử và build bằng tay?",
+  "o": [
+   "Dễ quên chạy test trước khi đẩy code",
+   "Mỗi người làm một kiểu, kết quả không đồng nhất",
+   "Lỗi bị phát hiện muộn",
+   "Code chạy chậm hơn"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.4"
+ },
+ {
+  "id": "vi-cicd-002",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "CI và CD là gì?",
+  "o": [
+   "CI: tự động kiểm thử và build mỗi khi mã nguồn thay đổi",
+   "CD: tự động triển khai sau khi test và build đạt",
+   "CI: tự động sửa lỗi code",
+   "CD: viết test thay lập trình viên"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CI tr.5"
+ },
+ {
+  "id": "vi-cicd-003",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Runner là gì?",
+  "o": [
+   "Máy thực thi workflow",
+   "GitHub tự cấp",
+   "Bị xoá sau khi chạy xong",
+   "Máy chủ EC2 của bạn"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.6"
+ },
+ {
+  "id": "vi-cicd-004",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Vì sao cần tự động hoá?",
+  "o": [
+   "Loại bỏ lỗi do thao tác tay",
+   "Quy trình lặp lại được: ai push cũng chạy cùng các bước",
+   "Phát hiện lỗi sớm",
+   "Đảm bảo code không bao giờ có bug"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Từ 'đảm bảo' (guarantee) thường là đáp án sai.",
+  "s": "CI tr.7"
+ },
+ {
+  "id": "vi-cicd-005",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "GitHub Actions là gì?",
+  "o": [
+   "Công cụ tự động hoá tích hợp sẵn trong GitHub",
+   "Mô tả các bước trong một file",
+   "GitHub tự chạy khi có sự kiện phù hợp",
+   "Một registry chứa image"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.8"
+ },
+ {
+  "id": "vi-cicd-006",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Quan hệ workflow, job, step, runner?",
+  "o": [
+   "Workflow chứa job",
+   "Job chứa step, các step chạy lần lượt",
+   "Tất cả chạy trên runner GitHub cấp",
+   "Step chứa workflow"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.9"
+ },
+ {
+  "id": "vi-cicd-007",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Trigger là gì? Hai trigger trong slide?",
+  "o": [
+   "Điều kiện để workflow chạy",
+   "push: mỗi lần đẩy code",
+   "pull_request: khi mở PR, test trước khi gộp",
+   "cron: mỗi phút"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.10"
+ },
+ {
+  "id": "vi-cicd-008",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "File workflow đặt ở đâu?",
+  "o": [
+   ".github/workflows/ci.yml",
+   ".git/ci.yml",
+   "workflows.json ở thư mục gốc",
+   "/etc/github/ci.yml"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Một file = một quy trình tự động.",
+  "s": "CI tr.12"
+ },
+ {
+  "id": "vi-cicd-009",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "pytest là gì?",
+  "o": [
+   "Công cụ chạy các bài kiểm thử viết bằng Python",
+   "Thư viện web",
+   "Lệnh build image",
+   "Trình quản lý gói"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.16"
+ },
+ {
+  "id": "vi-cicd-010",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Cơ chế đỏ và xanh?",
+  "o": [
+   "Một test không đạt → step pytest lỗi → job hỏng → workflow đỏ",
+   "Mọi test đạt → workflow xanh",
+   "Có thể chặn gộp PR đang đỏ",
+   "Đỏ thì GitHub tự sửa code"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CI tr.18"
+ },
+ {
+  "id": "vi-cicd-011",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Vì sao thêm bước build image vào workflow?",
+  "o": [
+   "Phát hiện ngay thay đổi làm hỏng Dockerfile",
+   "Để deploy lên EC2",
+   "Để chạy pytest nhanh hơn",
+   "Để đăng nhập Docker Hub"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.20"
+ },
+ {
+  "id": "vi-cicd-012",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Lợi ích của CI (bẫy 'All the statements are correct')?",
+  "o": [
+   "Kiểm tra nhất quán mỗi lần thay đổi",
+   "Phản hồi lỗi sớm hơn",
+   "Tự sửa mọi lệnh build lỗi",
+   "Tất cả các ý trên đều đúng"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Có ý sai thì không tích 'Tất cả'.",
+  "s": "Báo cáo cấu trúc đề, MidTerm Q37"
+ },
+ {
+  "id": "vi-cicd-013",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Continuous Delivery khác Continuous Deployment?",
+  "o": [
+   "Delivery: tự động build, test, đóng gói; lên production cần bấm duyệt tay",
+   "Deployment: mọi commit qua test đều tự lên production",
+   "Delivery không build image",
+   "Deployment luôn cần người duyệt"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.5"
+ },
+ {
+  "id": "vi-cicd-014",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Deploy tự động hơn deploy tay ở điểm nào?",
+  "o": [
+   "Chuẩn hoá các bước",
+   "Mất dưới 3 phút thay vì 30-40 phút",
+   "Dễ kiểm soát và rollback",
+   "Không cần máy chủ"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.4"
+ },
+ {
+  "id": "vi-cicd-015",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Thứ tự pipeline CD toàn cảnh?",
+  "o": [
+   "push → CI test/build → push image lên registry → SSH vào EC2 → EC2 pull image → restart container",
+   "push → SSH → test → registry",
+   "EC2 build → push → test",
+   "registry → push → test"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.6"
+ },
+ {
+  "id": "vi-cicd-016",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Cách nào làm lộ bí mật?",
+  "o": [
+   "Ghi cứng API_KEY vào file .yml / mã nguồn",
+   "In biến bí mật ra log bằng echo",
+   "Lưu trong GitHub Secrets",
+   "Dùng ${{ secrets.X }}"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.7"
+ },
+ {
+  "id": "vi-cicd-017",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Cơ chế của GitHub Secrets?",
+  "o": [
+   "Nhập vào Settings, được mã hoá",
+   "Chỉ giải mã khi workflow chạy, nạp làm biến môi trường",
+   "Lỡ in ra log thì bị che thành ***",
+   "Ai xem repo cũng đọc được"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.8"
+ },
+ {
+  "id": "vi-cicd-018",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Ba loại secret?",
+  "o": [
+   "Organization: dùng chung cho cả tổ chức",
+   "Repository: cho mọi branch/workflow trong repo",
+   "Environment: riêng từng môi trường, có thể cần người duyệt",
+   "Container: riêng từng container"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.9"
+ },
+ {
+  "id": "vi-cicd-019",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Sợi chỉ bảo mật qua các buổi?",
+  "o": [
+   "Buổi 1: .gitignore chặn file nhạy cảm",
+   "Buổi 3-6: .env tách cấu hình",
+   "Buổi 8: Security Group kiểm soát cổng và IP",
+   "Buổi 9: GitHub Secrets bảo vệ pipeline"
+  ],
+  "a": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "",
+  "s": "CD tr.10"
+ },
+ {
+  "id": "vi-cicd-020",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Vì sao build ở runner rồi đẩy qua registry, không build trên EC2?",
+  "o": [
+   "EC2 bị quá tải CPU/RAM khi build",
+   "Môi trường build không đồng nhất",
+   "EC2 chỉ cần pull về chạy",
+   "Registry chạy pytest giúp"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.12"
+ },
+ {
+  "id": "vi-cicd-021",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Chiến lược tag image?",
+  "o": [
+   ":latest tiện nhưng khó rollback, không biết đang chạy bản nào",
+   ":<git-commit-sha> duy nhất, truy vết và rollback chính xác",
+   "Best practice: gán cả hai tag",
+   "Không cần tag"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.15"
+ },
+ {
+  "id": "vi-cicd-022",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Khoá SSH giữa runner và EC2 nằm ở đâu?",
+  "o": [
+   "Runner giữ 'chìa': private key trong secret EC2_SSH_KEY",
+   "EC2 giữ 'ổ khoá': public key trong ~/.ssh/authorized_keys",
+   "Private key nằm trên EC2",
+   "Public key nằm trong secret"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.17; Báo cáo cấu trúc đề"
+ },
+ {
+  "id": "vi-cicd-023",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "appleboy/ssh-action là gì? script của nó chạy ở đâu?",
+  "o": [
+   "Action chạy lệnh shell trên máy chủ từ xa qua SSH",
+   "script chạy trên EC2",
+   "script chạy trên runner",
+   "Action build image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu bạn đã sai ở MidTerm.",
+  "s": "CD tr.19; MidTerm Q11"
+ },
+ {
+  "id": "vi-cicd-024",
+  "topic": "cicd",
+  "st": "dinh-nghia",
+  "q": "Best practice CI/CD trong slide?",
+  "o": [
+   "Never hardcode secrets",
+   "Immutable artifacts: build image một lần, dùng chính image đó để test và deploy",
+   "Auto cleanup image rác",
+   "Fail fast và healthcheck"
+  ],
+  "a": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "",
+  "s": "CD tr.27"
+ },
+ {
+  "id": "vi-cicd-025",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Trong ci.yml, actions/checkout@v4 làm gì?",
+  "o": [
+   "Tải code của repo về runner",
+   "Cài Python",
+   "Chạy test",
+   "Đẩy image"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "vi-cicd-026",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Đúng thứ tự step trong ci.yml mẫu?",
+  "o": [
+   "checkout → setup-python → pip install → pytest → docker build",
+   "pytest → checkout → build",
+   "docker build → checkout → pytest",
+   "setup-python → pytest → checkout"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "vi-cicd-027",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Khai báo trigger chạy mỗi khi push và mở PR?",
+  "o": [
+   "on:\n  push:\n  pull_request:",
+   "trigger: push, pr",
+   "when: [push]",
+   "jobs: push"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "vi-cicd-028",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "runs-on: ubuntu-latest khai báo gì?",
+  "o": [
+   "Loại máy runner cho job",
+   "Base image của Dockerfile",
+   "Hệ điều hành của EC2",
+   "Nhánh kích hoạt"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.14"
+ },
+ {
+  "id": "vi-cicd-029",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Cách đọc log khi workflow đỏ?",
+  "o": [
+   "Tab Actions → chọn lần chạy đỏ → mở job hỏng → mở step lỗi → đọc thông báo",
+   "Xoá workflow",
+   "Chạy lại tới khi xanh",
+   "Xem docker ps"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CI tr.22"
+ },
+ {
+  "id": "vi-cicd-030",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Tạo repository secret ở đâu?",
+  "o": [
+   "Settings › Secrets and variables › Actions › New repository secret",
+   "Trong file .env commit lên Git",
+   "Trong Dockerfile",
+   "Trong README"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.11"
+ },
+ {
+  "id": "vi-cicd-031",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Các secret cần tạo cho bài CD?",
+  "o": [
+   "DOCKERHUB_USERNAME, DOCKERHUB_TOKEN",
+   "EC2_HOST, EC2_USERNAME",
+   "EC2_SSH_KEY",
+   "EC2_PUBLIC_KEY"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.11"
+ },
+ {
+  "id": "vi-cicd-032",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Step đăng nhập Docker Hub viết thế nào?",
+  "o": [
+   "uses: docker/login-action@v3 với username: ${{ secrets.DOCKERHUB_USERNAME }} và password: ${{ secrets.DOCKERHUB_TOKEN }}",
+   "run: docker login -p matkhauthat",
+   "uses: appleboy/ssh-action",
+   "uses: actions/checkout@v4"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dùng access token, không dùng mật khẩu thật.",
+  "s": "CD tr.13-14"
+ },
+ {
+  "id": "vi-cicd-033",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Action nào build và push image trong một bước?",
+  "o": [
+   "docker/build-push-action@v5",
+   "docker/login-action@v3",
+   "actions/setup-python@v5",
+   "appleboy/ssh-action@v1.0.3"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.13"
+ },
+ {
+  "id": "vi-cicd-034",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Các tham số của appleboy/ssh-action?",
+  "o": [
+   "host: ${{ secrets.EC2_HOST }}",
+   "username: ${{ secrets.EC2_USERNAME }}",
+   "key: ${{ secrets.EC2_SSH_KEY }}",
+   "dockerfile: Dockerfile"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Cùng với script.",
+  "s": "CD tr.19"
+ },
+ {
+  "id": "vi-cicd-035",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "script trong deploy.yml gồm những lệnh nào?",
+  "o": [
+   "cd /home/ubuntu/app",
+   "docker compose pull",
+   "docker compose up -d",
+   "docker image prune -f"
+  ],
+  "a": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "",
+  "s": "CD tr.20"
+ },
+ {
+  "id": "vi-cicd-036",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Chuẩn bị gì trên EC2 trước khi làm CD?",
+  "o": [
+   "Docker và Docker Compose plugin",
+   "usermod -aG docker ubuntu để chạy docker không cần sudo",
+   "docker-compose.yml ở thư mục dự án",
+   "Cài runner GitHub lên EC2"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.18"
+ },
+ {
+  "id": "vi-cicd-037",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Hai cách cung cấp .env trên server?",
+  "o": [
+   "Tạo sẵn .env trên EC2 bằng tay một lần",
+   "Ghi .env từ GitHub Secrets ngay trong script SSH",
+   "Commit .env lên Git",
+   "Đóng gói .env vào image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.22"
+ },
+ {
+  "id": "vi-cicd-038",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Step healthcheck sau deploy?",
+  "o": [
+   "run: curl -f http://${{ secrets.EC2_HOST }}:8080/health || exit 1",
+   "run: ping github.com",
+   "uses: actions/checkout",
+   "run: echo ok"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Lỗi thì exit 1 → workflow đỏ.",
+  "s": "CD tr.23"
+ },
+ {
+  "id": "vi-cicd-039",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Lỗi 'Permission denied (publickey)' do đâu?",
+  "o": [
+   "Private key sai hoặc dán thiếu dòng BEGIN",
+   "IP EC2 đổi sau restart (không dùng Elastic IP)",
+   "Security Group chặn cổng 22",
+   "pytest lỗi"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "CD tr.25"
+ },
+ {
+  "id": "vi-cicd-040",
+  "topic": "cicd",
+  "st": "lenh",
+  "q": "Lỗi 'Docker login failed' do đâu?",
+  "o": [
+   "Sai username",
+   "Dùng mật khẩu thật thay vì access token",
+   "Cổng 443 đóng",
+   "Thiếu file .gitignore"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "CD tr.26"
+ }
+]

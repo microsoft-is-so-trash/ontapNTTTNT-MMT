@@ -20,10 +20,10 @@ const app = document.getElementById("app");
 let DATA = { bank: {}, byId: {}, tasks: [], taskById: {}, exams: [] };
 
 async function load() {
-  const { bank, tasks, full, exams } = await loadData();
+  const { bank, vi, tasks, full, exams } = await loadData();
   const byId = {};
-  Object.values(bank).flat().forEach((q) => (byId[q.id] = q));
-  DATA = { bank, byId, tasks, full, taskById: Object.fromEntries(tasks.map((t) => [t.id, t])), exams };
+  [...Object.values(bank), ...Object.values(vi)].flat().forEach((q) => (byId[q.id] = q));
+  DATA = { bank, vi, byId, tasks, full, taskById: Object.fromEntries(tasks.map((t) => [t.id, t])), exams };
 }
 
 function tickCountdown() {
@@ -79,7 +79,7 @@ function viewTopic(topic, tab = "hieu") {
     h("button", { class: id === tab ? "on" : "", onclick: () => (location.hash = `#/topic/${topic}/${id}`) }, label)));
   if (tab === "hieu") body.append(...renderVizList(topic));
   if (tab === "nho") body.append(renderMemory(topic));
-  if (tab === "luyen") body.append(renderPractice(topic));
+  if (tab === "luyen") body.append(renderPractice(DATA.bank[topic] || []));
   if (tab === "go") body.append(renderTaskList(info.groups));
   return h("div", {}, h("h1", {}, info.title), bar, body);
 }
@@ -119,8 +119,7 @@ function renderMemory(topic) {
   return wrap;
 }
 
-function renderPractice(topic) {
-  const all = DATA.bank[topic] || [];
+function renderPractice(all) {
   const subs = [...new Set(all.map((q) => q.st))];
   const state = { filter: "all", sub: "", queue: [], pos: 0 };
   const area = h("div");
@@ -164,6 +163,19 @@ function renderTaskList(groups) {
   const tasks = DATA.tasks.filter((t) => groups.includes(t.group));
   if (!tasks.length) return h("p", { class: "muted" }, "Chủ đề này không có bài thực hành chấm tự động trên courses. Phần code của nó nằm trong câu trắc nghiệm đọc YAML/Caddyfile.");
   return h("div", {}, ...tasks.map((t) => h("div", { style: "margin-bottom:16px" }, renderTask(t, { storeKey: `task:${t.id}` }))));
+}
+
+// ---------- Định nghĩa & lệnh (tiếng Việt, chỉ từ slide + markdown) ----------
+const VI_SUB = { "dinh-nghia": "Định nghĩa", lenh: "Câu lệnh" };
+function viewVi(topic) {
+  const topics = Object.keys(DATA.vi);
+  const cur = topics.includes(topic) ? topic : topics[0];
+  const bar = h("div", { class: "tabs" }, ...topics.map((t) =>
+    h("button", { class: t === cur ? "on" : "", onclick: () => (location.hash = `#/dinh-nghia/${t}`) }, `${TOPICS[t]?.title || t} (${DATA.vi[t].length})`)));
+  const list = (DATA.vi[cur] || []).map((q) => ({ ...q, st: VI_SUB[q.st] || q.st }));
+  return h("div", {}, h("h1", {}, "Định nghĩa & câu lệnh (tiếng Việt)"),
+    h("p", { class: "muted" }, "Kiến thức chỉ lấy từ slide và các file markdown (báo cáo cấu trúc đề, hướng dẫn web Git, tóm tắt Buổi 8). Chấm giống đề thật: tích đúng +1/số đáp án đúng, tích sai −0,5."),
+    bar, renderPractice(list));
 }
 
 // ---------- Ôn câu sai (Leitner) ----------
@@ -331,6 +343,7 @@ function route() {
   let view;
   try {
     if (parts[0] === "topic") view = viewTopic(parts[1], parts[2]);
+    else if (parts[0] === "dinh-nghia") view = viewVi(parts[1]);
     else if (parts[0] === "review") view = viewReview();
     else if (parts[0] === "errors") view = viewErrors();
     else if (parts[0] === "exams") view = viewExams();

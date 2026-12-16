@@ -1,0 +1,873 @@
+[
+ {
+  "id": "vi-git-001",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Hệ thống quản lý phiên bản (version control) là gì?",
+  "o": [
+   "Hệ thống ghi lại thay đổi của file theo thời gian để có thể quay lại phiên bản cũ",
+   "Công cụ nén file",
+   "Trình soạn thảo mã nguồn",
+   "Máy chủ web"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.5"
+ },
+ {
+  "id": "vi-git-002",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Điểm khác nhau chính giữa CVCS và DVCS là gì?",
+  "o": [
+   "CVCS có một máy chủ trung tâm duy nhất",
+   "Với DVCS, mỗi bản clone là bản sao đầy đủ của repo",
+   "CVCS không có điểm lỗi đơn",
+   "DVCS bắt buộc phải có mạng để commit"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Git là DVCS: commit được khi offline.",
+  "s": "week01 tr.9-12"
+ },
+ {
+  "id": "vi-git-003",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Git lưu dữ liệu theo cách nào?",
+  "o": [
+   "Lưu snapshot (ảnh chụp) toàn bộ dự án ở mỗi commit",
+   "File không đổi thì chỉ lưu liên kết tới bản cũ",
+   "Chỉ lưu danh sách các thay đổi (diff) của từng file",
+   "Lưu mỗi file thành một nhánh riêng"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week01 tr.18"
+ },
+ {
+  "id": "vi-git-004",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "SHA-1 trong Git là gì?",
+  "o": [
+   "Mã băm 40 ký tự hex dùng để định danh và kiểm tra toàn vẹn dữ liệu",
+   "Tên nhánh mặc định",
+   "Mật khẩu của repo",
+   "Số thứ tự commit"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.25-26"
+ },
+ {
+  "id": "vi-git-005",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Ba trạng thái của một file trong Git là gì?",
+  "o": [
+   "Modified (đã sửa)",
+   "Staged (đã đưa vào vùng chờ)",
+   "Committed (đã lưu vào repo)",
+   "Deployed (đã triển khai)"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week01 tr.27"
+ },
+ {
+  "id": "vi-git-006",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Ba vùng của một dự án Git là gì?",
+  "o": [
+   "Working tree (thư mục làm việc)",
+   "Staging area (vùng chờ / index)",
+   "Git directory (.git)",
+   "Remote server"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week01 tr.28-31"
+ },
+ {
+  "id": "vi-git-007",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Staging area dùng để làm gì?",
+  "o": [
+   "Xác định bản chụp sẽ được ghi vào commit tiếp theo",
+   "Lưu toàn bộ lịch sử dự án",
+   "Lưu bản sao trên GitHub",
+   "Tự động sao lưu mọi file"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Câu bạn đã sai ở MidTerm.",
+  "s": "Báo cáo cấu trúc đề, MidTerm Q21"
+ },
+ {
+  "id": "vi-git-008",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Thư mục .git chứa gì?",
+  "o": [
+   "Metadata và cơ sở dữ liệu object của dự án",
+   "Chỉ các file đang sửa",
+   "Cấu hình máy chủ GitHub",
+   "File thực thi của Git"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Đây là phần được sao chép khi clone.",
+  "s": "week01 tr.31"
+ },
+ {
+  "id": "vi-git-009",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Commit có mấy parent?",
+  "o": [
+   "Commit đầu tiên: 0 parent",
+   "Commit thường: 1 parent",
+   "Merge commit: 2 parent",
+   "Mọi commit đều có 2 parent"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week01 tr.82"
+ },
+ {
+  "id": "vi-git-010",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Nhánh (branch) trong Git thực chất là gì?",
+  "o": [
+   "Một con trỏ nhẹ, di chuyển được, trỏ tới một commit",
+   "Một bản sao đầy đủ của mọi file",
+   "Một repo riêng trên server",
+   "Một thư mục con trong working tree"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.85"
+ },
+ {
+  "id": "vi-git-011",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "HEAD là gì?",
+  "o": [
+   "Con trỏ cho biết bạn đang đứng ở nhánh nào",
+   "Commit đầu tiên của repo",
+   "Nhánh trên máy chủ",
+   "Tên khác của main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.5"
+ },
+ {
+  "id": "vi-git-012",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Remote-tracking branch (như origin/main) là gì?",
+  "o": [
+   "Tham chiếu tới trạng thái nhánh trên remote ở lần liên lạc gần nhất",
+   "Nhánh local tự cập nhật mỗi giây",
+   "Nhánh bạn sửa trực tiếp được",
+   "Bản sao của staging area"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chỉ dịch chuyển khi fetch/pull/push.",
+  "s": "week02 tr.39"
+ },
+ {
+  "id": "vi-git-013",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Tên remote origin có gì đặc biệt?",
+  "o": [
+   "Không có gì đặc biệt, chỉ là tên mặc định khi git clone",
+   "Bắt buộc phải trỏ tới GitHub",
+   "Không đổi tên được",
+   "Chỉ dùng cho nhánh main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.41"
+ },
+ {
+  "id": "vi-git-014",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Tracking branch (nhánh có upstream) là gì?",
+  "o": [
+   "Nhánh local gắn với một nhánh remote, nên git pull/push biết lấy và đẩy đi đâu",
+   "Nhánh chỉ có trên server",
+   "Nhánh bị xoá",
+   "Nhánh tạm khi merge"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.50"
+ },
+ {
+  "id": "vi-git-015",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Khác nhau giữa lightweight tag và annotated tag?",
+  "o": [
+   "Annotated tag lưu người tạo, ngày và lời nhắn",
+   "Lightweight tag chỉ là con trỏ tới commit",
+   "Lightweight tag được push tự động",
+   "Annotated tag không push được"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week01 tr.74-75"
+ },
+ {
+  "id": "vi-git-016",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Rebase khác merge ở điểm nào?",
+  "o": [
+   "Rebase chép lại commit lên base mới, tạo commit mới với SHA khác",
+   "Lịch sử sau rebase là một đường thẳng",
+   "Snapshot cuối cùng khác hoàn toàn so với merge",
+   "Rebase luôn tạo merge commit 2 parent"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Snapshot cuối giống nhau.",
+  "s": "week02 tr.58-62"
+ },
+ {
+  "id": "vi-git-017",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Fast-forward merge là gì?",
+  "o": [
+   "Nhánh hiện tại chỉ việc trượt nhãn tới commit mới, không tạo commit mới",
+   "Merge tạo commit 2 parent",
+   "Merge xoá nhánh kia",
+   "Merge có xung đột"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.13-14"
+ },
+ {
+  "id": "vi-git-018",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "3-way merge dùng những commit nào?",
+  "o": [
+   "Đầu nhánh hiện tại",
+   "Đầu nhánh được merge vào",
+   "Tổ tiên chung của hai nhánh",
+   "Commit đầu tiên của repo"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week02 tr.14"
+ },
+ {
+  "id": "vi-git-019",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Khi xung đột, khối nằm phía trên dấu ======= là của ai?",
+  "o": [
+   "Của HEAD (nhánh đang đứng)",
+   "Của nhánh được merge vào",
+   "Của remote",
+   "Của commit đầu tiên"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Hướng dẫn web Git §4.4"
+ },
+ {
+  "id": "vi-git-020",
+  "topic": "git",
+  "st": "dinh-nghia",
+  "q": "Thứ tự ưu tiên của 3 cấp cấu hình Git?",
+  "o": [
+   "local > global > system",
+   "system > global > local",
+   "global > local > system",
+   "Ngang nhau"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Cấp gần repo hơn đè cấp xa hơn.",
+  "s": "week01 tr.38"
+ },
+ {
+  "id": "vi-git-021",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào tạo repo Git mới trong thư mục hiện tại?",
+  "o": [
+   "git init",
+   "git clone",
+   "git start",
+   "git new"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.44"
+ },
+ {
+  "id": "vi-git-022",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Đề Practice_Git yêu cầu 'git init with the -b flag'. Lệnh đúng là?",
+  "o": [
+   "git init -b main",
+   "git init --branch=main --global",
+   "git branch -b main",
+   "git init main"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Bộ chấm quét đúng chuỗi git init -b main.",
+  "s": "Báo cáo cấu trúc đề §4.2"
+ },
+ {
+  "id": "vi-git-023",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Cấu hình tên chỉ cho repo hiện tại (for this repository only)?",
+  "o": [
+   "git config user.name \"Lan\"",
+   "git config --global user.name \"Lan\"",
+   "git config --system user.name \"Lan\"",
+   "git user.name \"Lan\""
+  ],
+  "a": [
+   0
+  ],
+  "e": "Không có cờ = --local.",
+  "s": "week01 tr.39; Báo cáo cấu trúc đề §4.2"
+ },
+ {
+  "id": "vi-git-024",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào tải một repo có sẵn về máy?",
+  "o": [
+   "git clone <url>",
+   "git pull <url> (khi chưa có repo)",
+   "git fetch --new",
+   "git init <url>"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.45"
+ },
+ {
+  "id": "vi-git-025",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào xem trạng thái file dạng rút gọn?",
+  "o": [
+   "git status -s",
+   "git log -s",
+   "git diff -s",
+   "git show -s"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.48-51"
+ },
+ {
+  "id": "vi-git-026",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào đưa file vào staging area?",
+  "o": [
+   "git add <file>",
+   "git commit <file>",
+   "git push <file>",
+   "git stage --remove <file>"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.49-50"
+ },
+ {
+  "id": "vi-git-027",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xem thay đổi đã stage nhưng chưa commit?",
+  "o": [
+   "git diff --staged",
+   "git diff --cached",
+   "git diff",
+   "git status --diff"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "git diff (không tham số) so working tree với staging.",
+  "s": "week01 tr.53"
+ },
+ {
+  "id": "vi-git-028",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào commit kèm lời nhắn, tự stage các file ĐÃ được theo dõi?",
+  "o": [
+   "git commit -am \"msg\"",
+   "git commit -m \"msg\" --all-new",
+   "git add -m \"msg\"",
+   "git push -am \"msg\""
+  ],
+  "a": [
+   0
+  ],
+  "e": "-a không thêm file mới (untracked).",
+  "s": "week01 tr.55-56"
+ },
+ {
+  "id": "vi-git-029",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Ngừng theo dõi .env nhưng vẫn giữ file trên ổ đĩa?",
+  "o": [
+   "git rm --cached .env",
+   "git rm .env",
+   "rm .env",
+   "git restore .env"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.57"
+ },
+ {
+  "id": "vi-git-030",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Đổi tên file bằng lệnh Git (đã tự stage)?",
+  "o": [
+   "git mv old.txt new.txt",
+   "mv old.txt new.txt",
+   "git rename old.txt new.txt",
+   "git cp old.txt new.txt"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Bộ chấm Practice_Git quét git mv.",
+  "s": "week01 tr.58; Báo cáo cấu trúc đề §3"
+ },
+ {
+  "id": "vi-git-031",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xem lịch sử gọn, có đồ thị nhánh?",
+  "o": [
+   "git log --oneline --graph",
+   "git status --graph",
+   "git diff --oneline",
+   "git branch --graph"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.60"
+ },
+ {
+  "id": "vi-git-032",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Sửa commit cuối (thêm file quên add hoặc sửa lời nhắn)?",
+  "o": [
+   "git commit --amend",
+   "git commit --fix",
+   "git reset --amend",
+   "git push --amend"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Chỉ nên dùng khi chưa push.",
+  "s": "week01 tr.63"
+ },
+ {
+  "id": "vi-git-033",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Bỏ stage app.py nhưng giữ nội dung đã sửa?",
+  "o": [
+   "git restore --staged app.py",
+   "git reset HEAD app.py",
+   "git restore app.py",
+   "git rm app.py"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week01 tr.64"
+ },
+ {
+  "id": "vi-git-034",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh nào bỏ hẳn thay đổi chưa commit của app.py (không lấy lại được)?",
+  "o": [
+   "git restore app.py",
+   "git restore --staged app.py",
+   "git status app.py",
+   "git log app.py"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.65"
+ },
+ {
+  "id": "vi-git-035",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Thêm remote tên origin?",
+  "o": [
+   "git remote add origin <url>",
+   "git origin add <url>",
+   "git remote -v origin",
+   "git clone origin"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.67-68"
+ },
+ {
+  "id": "vi-git-036",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xem danh sách remote kèm URL?",
+  "o": [
+   "git remote -v",
+   "git remote show-all",
+   "git branch -r -v",
+   "git log --remote"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week01 tr.67"
+ },
+ {
+  "id": "vi-git-037",
+  "topic": "git",
+  "st": "lenh",
+  "q": "fetch và pull khác nhau thế nào?",
+  "o": [
+   "fetch chỉ tải về và dời origin/main",
+   "pull = fetch + merge vào nhánh hiện tại",
+   "fetch làm thay đổi working tree",
+   "pull không tải gì về"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.42-44"
+ },
+ {
+  "id": "vi-git-038",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Đẩy nhánh main lên và đặt upstream luôn?",
+  "o": [
+   "git push -u origin main",
+   "git push --set-upstream origin main",
+   "git pull -u origin main",
+   "git fetch -u origin main"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.47"
+ },
+ {
+  "id": "vi-git-039",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Tạo annotated tag v1.0 rồi đẩy lên remote?",
+  "o": [
+   "git tag -a v1.0 -m \"msg\" rồi git push origin v1.0",
+   "git tag v1.0 rồi git push (tự đẩy tag)",
+   "git branch v1.0",
+   "git push --tag-only"
+  ],
+  "a": [
+   0
+  ],
+  "e": "git push không tự đẩy tag.",
+  "s": "week01 tr.75-76"
+ },
+ {
+  "id": "vi-git-040",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh git branch testing làm gì?",
+  "o": [
+   "Tạo nhánh testing tại commit hiện tại, KHÔNG chuyển sang",
+   "Tạo và chuyển sang testing",
+   "Xoá nhánh testing",
+   "Đổi tên nhánh hiện tại"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.4"
+ },
+ {
+  "id": "vi-git-041",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Tạo và chuyển sang nhánh feature bằng một lệnh?",
+  "o": [
+   "git switch -c feature",
+   "git checkout -b feature",
+   "git branch feature",
+   "git switch feature (khi chưa có)"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.10-11; Báo cáo cấu trúc đề §4.2"
+ },
+ {
+  "id": "vi-git-042",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xem commit cuối của mỗi nhánh? Xem thêm upstream và ahead/behind?",
+  "o": [
+   "git branch -v (commit cuối)",
+   "git branch -vv (thêm upstream, ahead/behind)",
+   "git branch -d",
+   "git branch --move"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.20-21"
+ },
+ {
+  "id": "vi-git-043",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Liệt kê nhánh đã merge / chưa merge vào nhánh hiện tại?",
+  "o": [
+   "git branch --merged",
+   "git branch --no-merged",
+   "git branch --all-merged",
+   "git merge --list"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week02 tr.22-25"
+ },
+ {
+  "id": "vi-git-044",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xoá nhánh feature khi nó CHƯA được merge?",
+  "o": [
+   "git branch -D feature",
+   "git branch -d feature",
+   "git push --delete feature",
+   "git branch --move feature"
+  ],
+  "a": [
+   0
+  ],
+  "e": "-d sẽ báo 'not fully merged'.",
+  "s": "week02 tr.24-27"
+ },
+ {
+  "id": "vi-git-045",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Các bước đổi tên nhánh bad thành good cả local lẫn remote?",
+  "o": [
+   "git branch --move bad good",
+   "git push --set-upstream origin good",
+   "git push origin --delete bad",
+   "git remote rename bad good"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week02 tr.29-31"
+ },
+ {
+  "id": "vi-git-046",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Xoá nhánh serverfix trên remote?",
+  "o": [
+   "git push origin --delete serverfix",
+   "git branch -d serverfix",
+   "git remote remove serverfix",
+   "git fetch --delete serverfix"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.56"
+ },
+ {
+  "id": "vi-git-047",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Đang ở nhánh experiment, chuyển các commit của nó lên đầu main?",
+  "o": [
+   "git rebase main",
+   "git merge main --rebase-all",
+   "git switch main --rebase",
+   "git rebase experiment main --delete"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.59"
+ },
+ {
+  "id": "vi-git-048",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Lệnh git rebase --onto master server client làm gì?",
+  "o": [
+   "Lấy các commit của client không có trong server, chép lên master",
+   "Gộp server vào client",
+   "Xoá nhánh client",
+   "Đổi tên master"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week02 tr.63-64"
+ },
+ {
+  "id": "vi-git-049",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Trong script bash nộp bài, kết thúc merge sau khi sửa xung đột thế nào?",
+  "o": [
+   "git add <file> rồi git commit --no-edit",
+   "git commit (mở editor)",
+   "git merge --finish",
+   "nano rồi :wq"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Script không được mở editor.",
+  "s": "Báo cáo cấu trúc đề §4.3"
+ },
+ {
+  "id": "vi-git-050",
+  "topic": "git",
+  "st": "lenh",
+  "q": "Vì sao viết git merge feature || true trong script?",
+  "o": [
+   "Merge xung đột trả mã lỗi, || true để script chạy tiếp",
+   "Để tự giải quyết xung đột",
+   "Để ép fast-forward",
+   "Để xoá nhánh feature"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Báo cáo cấu trúc đề §4.2"
+ }
+]

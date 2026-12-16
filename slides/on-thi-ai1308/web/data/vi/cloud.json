@@ -1,0 +1,648 @@
+[
+ {
+  "id": "vi-cloud-001",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Vì sao cần đưa ứng dụng lên máy chủ trên cloud?",
+  "o": [
+   "Ứng dụng phải chạy cả khi laptop tắt",
+   "Cần địa chỉ công khai để người khác truy cập",
+   "Để code tự hết lỗi",
+   "Để không cần Docker"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.3-4"
+ },
+ {
+  "id": "vi-cloud-002",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Điện toán đám mây là gì?",
+  "o": [
+   "Thuê tài nguyên tính toán qua mạng khi cần",
+   "Trả tiền theo mức dùng",
+   "Phải tự mua máy chủ vật lý",
+   "Không mở rộng được"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §2.1"
+ },
+ {
+  "id": "vi-cloud-003",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "IaaS, PaaS, SaaS khác nhau thế nào?",
+  "o": [
+   "IaaS: thuê hạ tầng, bạn tự quản hệ điều hành trở lên (EC2)",
+   "PaaS: chỉ đưa code lên, nền tảng lo máy chủ",
+   "SaaS: dùng phần mềm hoàn chỉnh",
+   "SaaS: bạn tự quản kernel"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §2.3"
+ },
+ {
+  "id": "vi-cloud-004",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "AMI là gì?",
+  "o": [
+   "Mẫu (image hệ điều hành) để tạo instance",
+   "Một rule tường lửa",
+   "Một khoá SSH",
+   "Một registry"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.2"
+ },
+ {
+  "id": "vi-cloud-005",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Instance type quyết định gì?",
+  "o": [
+   "Cấu hình CPU và RAM của instance",
+   "Hệ điều hành",
+   "Tên miền",
+   "Nhánh Git"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.3"
+ },
+ {
+  "id": "vi-cloud-006",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Key pair của EC2?",
+  "o": [
+   "AWS giữ public key, bạn tải private key (.pem) đúng một lần",
+   "Mất .pem thì không tải lại được",
+   "File .pem phải để chmod 400",
+   ".pem là public key"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.4"
+ },
+ {
+  "id": "vi-cloud-007",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Vì sao IP công khai của instance có thể đổi?",
+  "o": [
+   "Stop rồi start sẽ được IP mới nếu không dùng Elastic IP",
+   "Do Security Group",
+   "Do Docker",
+   "Không bao giờ đổi"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.6"
+ },
+ {
+  "id": "vi-cloud-008",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Security Group là gì?",
+  "o": [
+   "Tường lửa ảo kiểm soát lưu lượng vào/ra của instance",
+   "Mỗi rule gồm giao thức, cổng và nguồn",
+   "0.0.0.0/0 nghĩa là mọi địa chỉ IPv4",
+   "Nhóm người dùng IAM"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "cloudcomputing tr.14; Tóm tắt Buổi 8 §4.1"
+ },
+ {
+  "id": "vi-cloud-009",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Nguyên tắc tối thiểu quyền với Security Group?",
+  "o": [
+   "Chỉ mở cổng cần thiết",
+   "Cổng 22 chỉ cho My IP",
+   "Mở mọi cổng cho tiện",
+   "Mở cổng database ra Internet"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §4.3"
+ },
+ {
+  "id": "vi-cloud-010",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Phân biệt hai lỗi truy cập?",
+  "o": [
+   "Timeout: thường do Security Group chặn",
+   "Connection refused: tới được máy nhưng không có tiến trình nghe cổng",
+   "Timeout: do sai mật khẩu database",
+   "Connection refused: do tên miền"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §4.4"
+ },
+ {
+  "id": "vi-cloud-011",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Tránh phát sinh chi phí ngoài Free Tier?",
+  "o": [
+   "Dùng instance type thuộc Free Tier",
+   "Stop/terminate instance khi không dùng",
+   "Đặt cảnh báo ngân sách",
+   "Mở mọi cổng"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §5"
+ },
+ {
+  "id": "vi-cloud-012",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Reverse proxy là gì?",
+  "o": [
+   "Lớp đứng trước ứng dụng, nhận request từ Internet rồi chuyển vào ứng dụng bên trong",
+   "Proxy trình duyệt dùng để ẩn IP",
+   "Bản sao database",
+   "Máy chủ Git"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.5"
+ },
+ {
+  "id": "vi-cloud-013",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Vì sao cần reverse proxy?",
+  "o": [
+   "Định tuyến request tới đúng ứng dụng",
+   "Lo phần mã hoá HTTPS thay ứng dụng (TLS termination)",
+   "Ứng dụng bên trong chỉ cần chạy HTTP thường",
+   "Thay database"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.6"
+ },
+ {
+  "id": "vi-cloud-014",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "HTTPS là gì?",
+  "o": [
+   "HTTP + mã hoá",
+   "Dữ liệu giữa trình duyệt và máy chủ được bảo vệ",
+   "HTTP không có header",
+   "SSH qua cổng 80"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.7"
+ },
+ {
+  "id": "vi-cloud-015",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Chứng chỉ và Let's Encrypt là gì?",
+  "o": [
+   "Chứng chỉ chứng minh danh tính trang và cho phép mã hoá HTTPS",
+   "Let's Encrypt là tổ chức cấp chứng chỉ miễn phí",
+   "Let's Encrypt chạy ứng dụng của bạn",
+   "Chứng chỉ là private key SSH"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.8"
+ },
+ {
+  "id": "vi-cloud-016",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Ổ khoá xanh trên trình duyệt nghĩa là gì?",
+  "o": [
+   "Chứng chỉ hợp lệ và dữ liệu đang được mã hoá",
+   "Trang không có lỗi",
+   "Máy chủ ở AWS",
+   "Trang mã nguồn mở"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.10"
+ },
+ {
+  "id": "vi-cloud-017",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Caddy là gì?",
+  "o": [
+   "Reverse proxy tự cấp HTTPS qua Let's Encrypt",
+   "Tự gia hạn chứng chỉ",
+   "Học viên không phải xin chứng chỉ bằng tay",
+   "Một database"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.11"
+ },
+ {
+  "id": "vi-cloud-018",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Vì sao cần tên miền?",
+  "o": [
+   "Let's Encrypt cấp chứng chỉ cho tên miền, không cho IP thuần",
+   "Tên miền chạy nhanh hơn",
+   "Caddy không nghe được IP",
+   "AWS bắt buộc"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.15"
+ },
+ {
+  "id": "vi-cloud-019",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Bản ghi A (A record) là gì?",
+  "o": [
+   "Bản ghi DNS trỏ tên miền tới một địa chỉ IP",
+   "Nơi lưu chứng chỉ",
+   "Rule mở cổng 443",
+   "Cổng của ứng dụng"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.16"
+ },
+ {
+  "id": "vi-cloud-020",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "nip.io là gì?",
+  "o": [
+   "Dịch vụ tên miền miễn phí trỏ sẵn về IP, vd 203.0.113.25.nip.io",
+   "Không cần cấu hình DNS gì thêm",
+   "Một reverse proxy",
+   "Một registry"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.17-18"
+ },
+ {
+  "id": "vi-cloud-021",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Let's Encrypt xác minh quyền sở hữu tên miền thế nào?",
+  "o": [
+   "Gửi request tới tên miền qua cổng 80, Caddy tự trả lời đúng",
+   "Gửi email cho AWS",
+   "SSH vào instance",
+   "Đọc Dockerfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.19"
+ },
+ {
+  "id": "vi-cloud-022",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Ba lỗi thường gặp khi chứng chỉ không cấp được?",
+  "o": [
+   "Cổng 80 đóng",
+   "Tên miền chưa trỏ đúng IP",
+   "Chạm rate limit do xin quá nhiều lần",
+   "App dùng FastAPI"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "vi-cloud-023",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Trách nhiệm của Caddy (bẫy đề)?",
+  "o": [
+   "Nhận HTTPS công khai",
+   "Chuyển request tới app HTTP nội bộ",
+   "Tạo bảng database",
+   "Đảm bảo logic ứng dụng đúng"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Câu bạn đã sai ở MidTerm.",
+  "s": "Báo cáo cấu trúc đề, MidTerm Q5"
+ },
+ {
+  "id": "vi-cloud-024",
+  "topic": "cloud",
+  "st": "dinh-nghia",
+  "q": "Luồng request đúng?",
+  "o": [
+   "Browser → Caddy → application",
+   "Browser → application → Caddy",
+   "Caddy → Browser → application",
+   "application → Caddy → Browser"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "MidTerm Q39"
+ },
+ {
+  "id": "vi-cloud-025",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Thứ tự tạo instance EC2?",
+  "o": [
+   "Chọn AMI → instance type → key pair → Security Group → Launch",
+   "Launch → chọn AMI",
+   "Security Group → AMI → key pair (bắt buộc sau launch)",
+   "Chỉ cần key pair"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.1"
+ },
+ {
+  "id": "vi-cloud-026",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "SSH vào instance Ubuntu?",
+  "o": [
+   "chmod 400 my-key.pem rồi ssh -i my-key.pem ubuntu@<IP>",
+   "ssh my-key.pem",
+   "ssh root@<IP> -p my-key.pem",
+   "scp ubuntu@<IP>"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.5"
+ },
+ {
+  "id": "vi-cloud-027",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Lần đầu SSH gõ yes, fingerprint được lưu ở đâu?",
+  "o": [
+   "~/.ssh/known_hosts",
+   "~/.ssh/authorized_keys",
+   "/etc/passwd",
+   "~/.bashrc"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §3.5"
+ },
+ {
+  "id": "vi-cloud-028",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Cổng cần mở cho dự án cuối?",
+  "o": [
+   "22 cho My IP",
+   "80 cho 0.0.0.0/0",
+   "443 cho 0.0.0.0/0",
+   "8000 cho 0.0.0.0/0"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Không mở 8000.",
+  "s": "Tóm tắt Buổi 8 §4.2"
+ },
+ {
+  "id": "vi-cloud-029",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Đưa stack Docker lên EC2?",
+  "o": [
+   "Cài Docker",
+   "usermod -aG docker ubuntu (đăng nhập lại)",
+   "Tạo .env trên server, không có trong image",
+   "docker compose up -d"
+  ],
+  "a": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §6.1"
+ },
+ {
+  "id": "vi-cloud-030",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Cách đưa code lên EC2?",
+  "o": [
+   "git clone trên instance",
+   "scp -i my-key.pem -r ./app ubuntu@<IP>:~/",
+   "docker push ./app",
+   "ssh-keygen ./app"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Tóm tắt Buổi 8 §6.1"
+ },
+ {
+  "id": "vi-cloud-031",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Caddyfile tối giản đúng slide?",
+  "o": [
+   "myapp.example.com {\n    reverse_proxy localhost:8000\n}",
+   "reverse_proxy myapp.example.com:8000",
+   "server { proxy_pass 8000; }",
+   "localhost:8000 { https myapp }"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dòng đầu là tên miền, dòng trong là địa chỉ app.",
+  "s": "reverse_proxy tr.12"
+ },
+ {
+  "id": "vi-cloud-032",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Sửa và áp dụng Caddyfile trên instance?",
+  "o": [
+   "sudo nano /etc/caddy/Caddyfile",
+   "sudo systemctl reload caddy",
+   "docker compose pull caddy",
+   "git push caddy"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.13"
+ },
+ {
+  "id": "vi-cloud-033",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Inbound rule cho HTTPS với Caddy?",
+  "o": [
+   "80/TCP từ 0.0.0.0/0 để Let's Encrypt cấp chứng chỉ",
+   "443/TCP từ 0.0.0.0/0 cho người dùng",
+   "8000/TCP từ 0.0.0.0/0",
+   "22/TCP từ 0.0.0.0/0 cho Let's Encrypt"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.21"
+ },
+ {
+  "id": "vi-cloud-034",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Xem log khi chứng chỉ không cấp được?",
+  "o": [
+   "sudo journalctl -u caddy -f",
+   "docker logs caddy.service",
+   "git log",
+   "cat /etc/caddy/Caddyfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "vi-cloud-035",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Sửa từng lỗi cấp chứng chỉ?",
+  "o": [
+   "Cổng 80 đóng → mở cổng 80",
+   "Tên miền trỏ sai → kiểm tra bản ghi A hoặc chuỗi nip.io",
+   "Rate limit → dùng tên miền con mới hoặc chờ",
+   "Rate limit → mở cổng 8000"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.23"
+ },
+ {
+  "id": "vi-cloud-036",
+  "topic": "cloud",
+  "st": "lenh",
+  "q": "Kiểm tra HTTPS đã đạt?",
+  "o": [
+   "Mở địa chỉ HTTPS thấy ổ khoá xanh",
+   "curl -v https://tên-miền để xem chứng chỉ và kết nối",
+   "Xem hạn chứng chỉ",
+   "git status trên server"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "reverse_proxy tr.24"
+ }
+]

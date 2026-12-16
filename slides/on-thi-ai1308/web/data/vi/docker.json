@@ -1,0 +1,603 @@
+[
+ {
+  "id": "vi-docker-001",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Docker giải quyết vấn đề gì?",
+  "o": [
+   "App chạy được trên máy dev nhưng lỗi trên máy khác/server",
+   "Thiếu thư viện, khác phiên bản runtime giữa các máy",
+   "Mạng chậm",
+   "Lỗi logic trong code"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.3"
+ },
+ {
+  "id": "vi-docker-002",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Docker là gì?",
+  "o": [
+   "Nền tảng để build, phân phối và chạy ứng dụng trong container",
+   "Một hệ điều hành",
+   "Một máy ảo đầy đủ",
+   "Một ngôn ngữ lập trình"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.4"
+ },
+ {
+  "id": "vi-docker-003",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Luồng đúng trong Docker?",
+  "o": [
+   "Dockerfile → Image → Container",
+   "Container → Image → Dockerfile",
+   "Image → Dockerfile → Container",
+   "Registry → Dockerfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Build → Share → Run.",
+  "s": "week5 tr.4"
+ },
+ {
+  "id": "vi-docker-004",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Lợi ích của Docker theo slide?",
+  "o": [
+   "Nhất quán (cùng image cho dev, test, deploy)",
+   "Di động (chạy trên mọi Docker host)",
+   "Cô lập nhưng dùng chung kernel của host",
+   "Tự sửa lỗi code"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.5"
+ },
+ {
+  "id": "vi-docker-005",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Kiến trúc Docker gồm những phần nào?",
+  "o": [
+   "Client gửi lệnh tới Docker daemon",
+   "Daemon tạo và quản lý image, container, network, volume",
+   "Registry cung cấp image để pull",
+   "Client tự chạy container không cần daemon"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.6"
+ },
+ {
+  "id": "vi-docker-006",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Docker image là gì?",
+  "o": [
+   "Gói bất biến chứa app, thư viện, cấu hình và metadata để tạo container",
+   "Gồm các layer chỉ đọc",
+   "Một tiến trình đang chạy",
+   "Có writable layer riêng"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.8"
+ },
+ {
+  "id": "vi-docker-007",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Trong nginx:alpine, nginx và alpine là gì?",
+  "o": [
+   "nginx là repository, alpine là tag",
+   "nginx là tag, alpine là repository",
+   "nginx là registry",
+   "alpine là container"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.8"
+ },
+ {
+  "id": "vi-docker-008",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Vì sao layer quan trọng?",
+  "o": [
+   "Layer chỉ đọc được dùng chung giữa image và container",
+   "Giảm lưu trữ trùng lặp",
+   "Giúp phân phối image hiệu quả hơn",
+   "Làm image ghi được"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.9; MidTerm Q22"
+ },
+ {
+  "id": "vi-docker-009",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Docker container là gì?",
+  "o": [
+   "Thực thể chạy được của image, có tiến trình và filesystem cô lập",
+   "Có một writable layer mỏng",
+   "Là file Dockerfile",
+   "Là kho chứa image"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.10"
+ },
+ {
+  "id": "vi-docker-010",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Khi nào container dừng?",
+  "o": [
+   "Khi tiến trình chính của nó kết thúc",
+   "Khi xoá image",
+   "Sau 10 phút",
+   "Khi tắt Docker Hub"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.10"
+ },
+ {
+  "id": "vi-docker-011",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "So sánh image và container đúng?",
+  "o": [
+   "Image: khuôn mẫu, chỉ đọc; container: có writable layer",
+   "Một image tạo được nhiều container",
+   "Dừng container thì nó thành image mới",
+   "Image tự chạy tiến trình"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.12; MidTerm Q20"
+ },
+ {
+  "id": "vi-docker-012",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Vòng đời nào là của image, cái nào của container?",
+  "o": [
+   "Image: pull, build, tag, push, remove",
+   "Container: create, start, stop, restart, remove",
+   "Image: start, stop",
+   "Container: push, tag"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.12"
+ },
+ {
+  "id": "vi-docker-013",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Ví von nào đúng theo slide?",
+  "o": [
+   "Image như class / gói cài đặt; container như object / app đang chạy",
+   "Image như object; container như class",
+   "Image như database",
+   "Container như Dockerfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.12"
+ },
+ {
+  "id": "vi-docker-014",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Registry (Docker Hub, ECR) đóng vai trò gì trong CD?",
+  "o": [
+   "Nơi lưu image đã build để EC2 pull về chạy",
+   "Nơi chạy pytest",
+   "Nơi lưu private key",
+   "Nơi viết Dockerfile"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.12"
+ },
+ {
+  "id": "vi-docker-015",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Dockerfile multi-stage theo tiêu chí Buổi 5 là gì?",
+  "o": [
+   "Có ≥ 2 lệnh FROM",
+   "Stage sau có COPY --from=... lấy kết quả từ stage trước",
+   "Chỉ có một FROM nhưng nhiều RUN",
+   "Có hai Dockerfile"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "Báo cáo cấu trúc đề §4.2"
+ },
+ {
+  "id": "vi-docker-016",
+  "topic": "docker",
+  "st": "dinh-nghia",
+  "q": "Vì sao image không được chứa .env?",
+  "o": [
+   "Ai pull image cũng đọc được bí mật",
+   ".dockerignore phải loại trừ .env",
+   "Docker không đọc được .env",
+   ".env làm image không build được"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Tạo .env ở máy chạy.",
+  "s": "week5 tr.15; Báo cáo cấu trúc đề §4.2"
+ },
+ {
+  "id": "vi-docker-017",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "docker run --rm hello-world làm những gì (lần đầu)?",
+  "o": [
+   "Kiểm tra image có sẵn chưa, chưa có thì pull",
+   "Tạo container mới và chạy",
+   "Xoá container khi nó thoát (--rm)",
+   "Xoá luôn image khi thoát"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week5 tr.7"
+ },
+ {
+  "id": "vi-docker-018",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Lệnh nào xem các lớp/lịch sử của image?",
+  "o": [
+   "docker image history nginx:alpine",
+   "docker image inspect nginx:alpine",
+   "docker logs nginx:alpine",
+   "docker ps nginx"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.9"
+ },
+ {
+  "id": "vi-docker-019",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Lệnh nào liệt kê image trên máy?",
+  "o": [
+   "docker images",
+   "docker ps",
+   "docker logs",
+   "docker container ls"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.9"
+ },
+ {
+  "id": "vi-docker-020",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Chạy container Ubuntu tương tác, đặt tên ubuntu-lab?",
+  "o": [
+   "docker run -it --name ubuntu-lab ubuntu:24.04 bash",
+   "docker start ubuntu:24.04",
+   "docker run -d ubuntu-lab",
+   "docker exec ubuntu:24.04"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.11"
+ },
+ {
+  "id": "vi-docker-021",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Liệt kê mọi container, kể cả đã dừng?",
+  "o": [
+   "docker ps -a",
+   "docker ps",
+   "docker images -a",
+   "docker logs -a"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.11"
+ },
+ {
+  "id": "vi-docker-022",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Khởi động lại container ubuntu-lab đã dừng và gắn vào nó?",
+  "o": [
+   "docker start -ai ubuntu-lab",
+   "docker run -it ubuntu-lab",
+   "docker attach --new ubuntu-lab",
+   "docker exec -d ubuntu-lab"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.11"
+ },
+ {
+  "id": "vi-docker-023",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "docker run -d --name web -p 8080:80 nginx:alpine nghĩa là?",
+  "o": [
+   "-d chạy nền",
+   "--name đặt tên container là web",
+   "Cổng 8080 của máy host nối vào cổng 80 của container",
+   "Cổng 8080 của container nối vào cổng 80 của host"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "-p HOST:CONTAINER.",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "vi-docker-024",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Xem log của container web?",
+  "o": [
+   "docker logs web",
+   "docker ps web",
+   "docker images web",
+   "docker history web"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "vi-docker-025",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Sau docker stop web rồi docker rm web, điều gì đúng?",
+  "o": [
+   "Container web đã bị xoá",
+   "Image nginx:alpine vẫn còn",
+   "Image cũng bị xoá",
+   "docker ps -a vẫn thấy web"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "",
+  "s": "week5 tr.13"
+ },
+ {
+  "id": "vi-docker-026",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Build image chatbot-api phiên bản 1.0 từ thư mục hiện tại?",
+  "o": [
+   "docker build -t chatbot-api:1.0 .",
+   "docker run -t chatbot-api:1.0",
+   "docker build chatbot-api",
+   "docker image chatbot-api:1.0"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Dấu . là build context.",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "vi-docker-027",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Chạy chatbot-api, tự xoá khi dừng, nạp biến từ .env, mở cổng 8000?",
+  "o": [
+   "docker run --rm --name chatbot-api -p 8000:8000 --env-file .env chatbot-api:1.0",
+   "docker run -d .env chatbot-api",
+   "docker start --env .env",
+   "docker build --env-file .env"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.14"
+ },
+ {
+  "id": "vi-docker-028",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Thứ tự đưa image lên Docker Hub?",
+  "o": [
+   "docker login → docker tag → docker push",
+   "docker push → docker login",
+   "docker tag → docker pull",
+   "docker build → docker logs"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "vi-docker-029",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Gắn tag để đẩy lên tài khoản yourusername?",
+  "o": [
+   "docker tag chatbot-api:1.0 yourusername/chatbot-api:1.0",
+   "docker push chatbot-api:1.0 yourusername",
+   "docker rename chatbot-api yourusername",
+   "docker login chatbot-api"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "vi-docker-030",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Repo Docker Hub để private. Trước khi pull ở máy khác cần làm gì?",
+  "o": [
+   "docker login",
+   "docker build",
+   "docker rm",
+   "Không cần gì"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week5 tr.15"
+ },
+ {
+  "id": "vi-docker-031",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Trên EC2, cập nhật stack sang image mới?",
+  "o": [
+   "docker compose pull",
+   "docker compose up -d",
+   "docker image prune -f để dọn image cũ",
+   "docker build trên EC2"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Slide CD: build ở runner, EC2 chỉ pull.",
+  "s": "CD tr.20"
+ },
+ {
+  "id": "vi-docker-032",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "docker image prune -f dùng để làm gì?",
+  "o": [
+   "Xoá các dangling image không còn dùng để tránh đầy ổ đĩa",
+   "Xoá container đang chạy",
+   "Build lại image",
+   "Đẩy image lên registry"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.21"
+ },
+ {
+  "id": "vi-docker-033",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Container trên EC2 bị crash (exit code 1/137). Lệnh debug đầu tiên?",
+  "o": [
+   "docker logs <container_id>",
+   "docker build",
+   "git log",
+   "docker push"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "CD tr.26"
+ },
+ {
+  "id": "vi-docker-034",
+  "topic": "docker",
+  "st": "lenh",
+  "q": "Bộ chấm Buổi 5 kiểm tra những gì?",
+  "o": [
+   "Container trả lời /health với {\"status\": \"ok\"}",
+   "Dockerfile multi-stage",
+   ".dockerignore có nội dung thật và loại trừ .env",
+   "Có file docker-compose.yml"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "Báo cáo cấu trúc đề §4.2"
+ }
+]

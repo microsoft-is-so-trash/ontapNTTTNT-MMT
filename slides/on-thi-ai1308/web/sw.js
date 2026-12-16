@@ -1,11 +1,12 @@
 // Cache ứng dụng để web vẫn mở được khi mạng chập chờn (kể cả trong phòng thi/ký túc).
 // Chiến lược: trả bản đã cache ngay, đồng thời tải bản mới về cho lần sau (stale-while-revalidate).
-const CACHE = "ontap-v2";
+const CACHE = "ontap-v3";
 const SHELL = [
   "./", "index.html", "css/style.css", "js/app.js", "js/ui.js", "js/store.js", "js/data.js", "js/question.js", "js/task.js", "js/memory.js",
   "js/viz/index.js", "js/viz/kit.js", "js/viz/git.js", "js/viz/linux.js", "js/viz/docker.js", "js/viz/backend.js",
   "data/topics.json", "data/tasks.json", "data/exams.json",
-  ...["git", "linux", "docker", "fastapi", "cicd", "cloud"].map((t) => `data/questions/${t}.json`),
+  "data/vi/topics.json",
+  ...["git", "linux", "docker", "fastapi", "cicd", "cloud"].flatMap((t) => [`data/questions/${t}.json`, `data/vi/${t}.json`]),
 ];
 
 self.addEventListener("install", (e) => {

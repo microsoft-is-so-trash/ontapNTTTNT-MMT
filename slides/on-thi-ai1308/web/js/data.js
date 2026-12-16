@@ -9,15 +9,18 @@ async function getJSON(path) {
 
 export async function loadData() {
   const topics = await getJSON("data/topics.json");
-  const [lists, tasks, exams] = await Promise.all([
+  const viTopics = await getJSON("data/vi/topics.json").catch(() => []);
+  const [lists, viLists, tasks, exams] = await Promise.all([
     Promise.all(topics.map((t) => getJSON(`data/questions/${t.topic}.json`))),
+    Promise.all(viTopics.map((t) => getJSON(`data/vi/${t.topic}.json`))),
     getJSON("data/tasks.json"),
     getJSON("data/exams.json"),
   ]);
   const bank = Object.fromEntries(topics.map((t, i) => [t.topic, lists[i]]));
   const full = Object.fromEntries(tasks.map((t) => [t.id, t]));
   const pub = tasks.map((t) => ({ ...t, criteria: t.checks.map((c) => c.name), has_solution: "solution" in t }));
-  return { bank, tasks: pub, full, exams };
+  const vi = Object.fromEntries(viTopics.map((t, i) => [t.topic, viLists[i]]));
+  return { bank, vi, tasks: pub, full, exams };
 }
 
 // Python regex → JS: chỉ cần cờ m (mặc định của bộ chấm) và i.
