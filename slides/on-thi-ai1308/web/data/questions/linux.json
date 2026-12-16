@@ -672,5 +672,396 @@
   "e": "750.",
   "s": "week3 tr.24",
   "c": "touch s.sh\nchmod 755 s.sh\nchmod o-rx s.sh"
+ },
+ {
+  "id": "linux-097",
+  "topic": "linux",
+  "st": "shell",
+  "q": "The prompt ends in # instead of $. What does it mean?",
+  "o": [
+   "The session has superuser privileges",
+   "The last command failed",
+   "You are inside a Git repository",
+   "The shell is sh, not bash"
+  ],
+  "a": [
+   0
+  ],
+  "e": "# = root/superuser.",
+  "s": "week3 tr.4"
+ },
+ {
+  "id": "linux-098",
+  "topic": "linux",
+  "st": "shell",
+  "q": "You type an unknown word in bash. What is printed?",
+  "o": [
+   "bash: <word>: command not found",
+   "Nothing",
+   "Segmentation fault",
+   "Permission denied"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week3 tr.4"
+ },
+ {
+  "id": "linux-099",
+  "topic": "linux",
+  "st": "shell",
+  "q": "Which statements about bash command history are true?",
+  "o": [
+   "Ctrl-r searches history incrementally",
+   "History is stored in ~/.bash_history",
+   "Up/Down arrows scroll through history",
+   "History is erased after every command"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Mặc định nhớ 1000 lệnh.",
+  "s": "week3 tr.5"
+ },
+ {
+  "id": "linux-100",
+  "topic": "linux",
+  "st": "shell",
+  "q": "Which actions end a shell session?",
+  "o": [
+   "Type exit",
+   "Press Ctrl-d",
+   "Close the terminal emulator window",
+   "Press Ctrl-r"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "Ctrl-r là tìm lịch sử.",
+  "s": "week3 tr.6"
+ },
+ {
+  "id": "linux-101",
+  "topic": "linux",
+  "st": "nav",
+  "q": "Which statements about the Linux filesystem tree are true?",
+  "o": [
+   "There is a single tree no matter how many storage devices are attached",
+   "The first directory is the root directory /",
+   "Each disk gets its own drive letter like C:",
+   "df -h shows mounted devices"
+  ],
+  "a": [
+   0,
+   1,
+   3
+  ],
+  "e": "Thiết bị được mount vào các điểm trên cây.",
+  "s": "week3 tr.7"
+ },
+ {
+  "id": "linux-102",
+  "topic": "linux",
+  "st": "nav",
+  "q": "You are in /home/me/projects/demo. Where does cd ../.. take you?",
+  "o": [
+   "/home/me",
+   "/home",
+   "/home/me/projects",
+   "/"
+  ],
+  "a": [
+   0
+  ],
+  "e": "../.. = lên 2 cấp.",
+  "s": "week3 tr.9"
+ },
+ {
+  "id": "linux-103",
+  "topic": "linux",
+  "st": "glob",
+  "q": "Which file names match BACKUP.[0-9][0-9][0-9] ?",
+  "o": [
+   "BACKUP.001",
+   "BACKUP.999",
+   "BACKUP.01",
+   "BACKUP.0001"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Đúng 3 chữ số.",
+  "s": "week3 tr.11"
+ },
+ {
+  "id": "linux-104",
+  "topic": "linux",
+  "st": "glob",
+  "q": "Which files match [[:upper:]]* ?",
+  "o": [
+   "Report.txt",
+   "README",
+   "report.txt",
+   "1st.txt"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Bắt đầu bằng chữ hoa.",
+  "s": "week3 tr.11"
+ },
+ {
+  "id": "linux-105",
+  "topic": "linux",
+  "st": "files",
+  "q": "Why does the slide warn about running rm * .html (with a stray space)?",
+  "o": [
+   "It deletes every file in the directory, then fails on .html",
+   "It only deletes .html files",
+   "Linux asks for confirmation first",
+   "Deleted files go to the trash and can be restored"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Linux không có undelete; thử mẫu bằng ls trước.",
+  "s": "week3 tr.16"
+ },
+ {
+  "id": "linux-106",
+  "topic": "linux",
+  "st": "files",
+  "q": "Which cp options match their meaning?",
+  "o": [
+   "-i: ask before overwriting",
+   "-u: copy only when the source is newer",
+   "-a: archive, preserves attributes",
+   "-v: copy silently"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "-v là verbose.",
+  "s": "week3 tr.14"
+ },
+ {
+  "id": "linux-107",
+  "topic": "linux",
+  "st": "files",
+  "q": "Directory dir2 already exists. What does mv dir1 dir2 do?",
+  "o": [
+   "Moves dir1 into dir2 (dir2/dir1)",
+   "Renames dir1 to dir2 and deletes the old dir2",
+   "Fails with an error",
+   "Merges the contents and deletes dir1's files"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Nếu dir2 chưa có thì dir1 được đổi tên thành dir2.",
+  "s": "week3 tr.15"
+ },
+ {
+  "id": "linux-108",
+  "topic": "linux",
+  "st": "links",
+  "q": "How can you check that two names are hard links to the same file?",
+  "o": [
+   "ls -li shows the same inode number",
+   "ls -a shows a leading l",
+   "pwd prints the same path",
+   "cat prints the same text"
+  ],
+  "a": [
+   0
+  ],
+  "e": "Hard link dùng chung inode.",
+  "s": "week3 tr.17"
+ },
+ {
+  "id": "linux-109",
+  "topic": "linux",
+  "st": "links",
+  "q": "Which are limitations of hard links?",
+  "o": [
+   "Cannot cross filesystems",
+   "Cannot link to directories",
+   "Break when the original name is deleted",
+   "Cannot be listed by ls"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "Symbolic link không có 2 giới hạn này.",
+  "s": "week3 tr.17"
+ },
+ {
+  "id": "linux-110",
+  "topic": "linux",
+  "st": "links",
+  "q": "In ls -l output, how is a symbolic link shown?",
+  "o": [
+   "The line starts with l and shows link -> target",
+   "The line starts with d",
+   "The line starts with -",
+   "It is hidden"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week3 tr.18"
+ },
+ {
+  "id": "linux-111",
+  "topic": "linux",
+  "st": "pipe",
+  "q": "What does tail -f /var/log/messages do?",
+  "o": [
+   "Shows the end of the file and keeps printing new lines as they are added",
+   "Shows the first 10 lines",
+   "Deletes the file",
+   "Counts the lines"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week3 tr.19"
+ },
+ {
+  "id": "linux-112",
+  "topic": "linux",
+  "st": "pipe",
+  "q": "What does ls /bin | tee list.txt do?",
+  "o": [
+   "Writes the list to list.txt and also shows it on the screen",
+   "Only writes to list.txt",
+   "Only shows it on the screen",
+   "Appends to list.txt silently"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week3 tr.19"
+ },
+ {
+  "id": "linux-113",
+  "topic": "linux",
+  "st": "perm",
+  "q": "In -rw-rw-r-- / drwxr-xr-x / lrwxrwxrwx, what does the first character tell you?",
+  "o": [
+   "The file type: - regular file, d directory, l symbolic link",
+   "The owner's read permission",
+   "Whether the file is hidden",
+   "The number of links"
+  ],
+  "a": [
+   0
+  ],
+  "e": "",
+  "s": "week3 tr.21"
+ },
+ {
+  "id": "linux-114",
+  "topic": "linux",
+  "st": "perm",
+  "q": "On a directory, which statements about w are true?",
+  "o": [
+   "It allows creating, deleting and renaming files inside",
+   "It needs x as well to take effect",
+   "It allows reading file contents",
+   "It allows listing hidden files only"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "r trên thư mục = liệt kê nội dung.",
+  "s": "week3 tr.22"
+ },
+ {
+  "id": "linux-115",
+  "topic": "linux",
+  "st": "perm",
+  "q": "A file is rw-rw-rw-. You run chmod o-rw file.txt. What is the result?",
+  "o": [
+   "rw-rw----",
+   "rw-------",
+   "---rw-rw-",
+   "rw-rw-r--"
+  ],
+  "a": [
+   0
+  ],
+  "e": "o-rw bỏ đọc/ghi của others.",
+  "s": "week3 tr.24"
+ },
+ {
+  "id": "linux-116",
+  "topic": "linux",
+  "st": "users",
+  "q": "Which commands change only the group of file.txt to admins?",
+  "o": [
+   "chown :admins file.txt",
+   "chgrp admins file.txt",
+   "chown admins file.txt",
+   "chmod g=admins file.txt"
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "e": "chown admins đổi owner.",
+  "s": "week3 tr.27"
+ },
+ {
+  "id": "linux-117",
+  "topic": "linux",
+  "st": "users",
+  "q": "Which statements are true?",
+  "o": [
+   "id shows your uid, gid and group memberships",
+   "sudo -l lists your allowed sudo privileges",
+   "sudo starts a new login shell",
+   "su -c \"cmd\" runs one command as another user"
+  ],
+  "a": [
+   0,
+   1,
+   3
+  ],
+  "e": "sudo không mở shell mới.",
+  "s": "week3 tr.26"
+ },
+ {
+  "id": "linux-118",
+  "topic": "linux",
+  "st": "ssh",
+  "q": "Which statements about file transfer over SSH are true?",
+  "o": [
+   "scp copies a file over an encrypted connection",
+   "rsync is better for many files or repeated updates",
+   "sftp is an interactive secure replacement for ftp",
+   "rsync sends files unencrypted"
+  ],
+  "a": [
+   0,
+   1,
+   2
+  ],
+  "e": "",
+  "s": "week3 tr.32"
  }
 ]
