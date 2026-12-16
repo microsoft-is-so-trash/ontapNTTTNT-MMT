@@ -10,6 +10,11 @@ const CHECK_TIMEOUT_S = 10;
 const OUTPUT_LIMIT = 6000;
 const MAX_BYTES = 1_000_000;
 const MAX_FILES = 40;
+// Giống máy chấm thi: dòng nào lỗi thì dừng luôn, các dòng sau không chạy.
+export const STRICT_WRAPPER = (file) => `set -eE
+trap 'rc=$?; echo; echo "✗ DỪNG Ở DÒNG $LINENO (exit $rc): $BASH_COMMAND"; echo "  → Toàn bộ các dòng phía dưới KHÔNG được chạy."' ERR
+source ${file}
+`;
 const PY_DEPS = "fastapi 'uvicorn[standard]' pydantic pydantic-settings python-dotenv httpx pyyaml";
 
 export class GradeError extends Error {}
@@ -43,7 +48,7 @@ function buildRunScript(task, shChecks) {
   if (needPy) lines.push(`pip install -q --root-user-action=ignore ${PY_DEPS} >/dev/null 2>&1`);
   lines.push("rm -rf /work/run && mkdir -p /work/run", `cp -a ${G}/work/. /work/run/ 2>/dev/null`, "cd /work/run");
   if (task.mode === "script") {
-    lines.push(`timeout ${SCRIPT_TIMEOUT_S} bash ${G}/submission.sh > ${G}/out.txt 2>&1`, `echo "EXIT=$?" >> ${G}/out.txt`);
+    lines.push(`timeout ${SCRIPT_TIMEOUT_S} bash ${G}/strict.sh > ${G}/out.txt 2>&1`, `echo "EXIT=$?" >> ${G}/out.txt`);
   } else {
     lines.push(`: > ${G}/out.txt`);
   }
@@ -67,7 +72,7 @@ async function runInSandbox(task, script, files, shChecks) {
       { path: `${G}/run.sh`, content: Buffer.from(buildRunScript(task, shChecks)) },
       ...shChecks.map((c, i) => ({ path: `${G}/c${i}.sh`, content: Buffer.from(c.cmd + "\n") })),
     ];
-    if (task.mode === "script") writes.push({ path: `${G}/submission.sh`, content: Buffer.from(script) });
+    if (task.mode === "script") writes.push({ path: `${G}/submission.sh`, content: Buffer.from(script) }, { path: `${G}/strict.sh`, content: Buffer.from(STRICT_WRAPPER(`${G}/submission.sh`)) });
     else for (const [p, c] of Object.entries(files)) writes.push({ path: `${G}/work/${p}`, content: Buffer.from(String(c)) });
     await sb.writeFiles(writes);
     const r = await sb.runCommand({ cmd: "bash", args: ["-c", `sudo env "PATH=$PATH" bash ${G}/run.sh`] });

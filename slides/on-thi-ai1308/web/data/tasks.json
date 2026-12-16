@@ -4,7 +4,7 @@
   "group": "linux",
   "mode": "script",
   "title": "Practice_Linux (đề gốc)",
-  "prompt": "In your current directory: create directory ex3 and enter it. Create dir1 and dir2. Create an empty file HelloWorld.txt and copy it into dir1. Rename HelloWorld.txt (in ex3) to Hi.txt, then move Hi.txt into dir2.",
+  "prompt": "- Create directory ex3 and enter it\n- Create dir1 and dir2\n- Create an empty file HelloWorld.txt\n- Copy HelloWorld.txt into dir1\n- Rename HelloWorld.txt (in ex3) to Hi.txt\n- Move Hi.txt into dir2",
   "checks": [
    {
     "name": "Tạo thư mục ex3",
@@ -44,7 +44,7 @@
   "group": "linux",
   "mode": "script",
   "title": "Cây thư mục dự án + liên kết",
-  "prompt": "In your current directory: create project/src, project/docs and project/backup in one mkdir command (use -p). Create project/src/main.py containing the single line print(\"hi\"). Copy the whole src directory recursively to project/backup/src. Create a symbolic link project/latest pointing to src (relative target). Create a hard link project/docs/main_hard.py of project/src/main.py.",
+  "prompt": "- Create project/src, project/docs, project/backup in ONE mkdir command (use -p)\n- Create project/src/main.py containing the single line print(\"hi\")\n- Copy the whole src directory recursively to project/backup/src\n- Create symbolic link project/latest → src (relative target)\n- Create hard link project/docs/main_hard.py of project/src/main.py",
   "checks": [
    {
     "name": "Dùng mkdir -p",
@@ -89,7 +89,7 @@
   "group": "linux",
   "mode": "script",
   "title": "Pipe, chuyển hướng, đếm dòng",
-  "prompt": "In your current directory a file is NOT provided: first create logs/app.log with these 6 lines (in order): INFO start, ERROR db, INFO ok, ERROR db, WARN slow, ERROR auth. Then: (1) write all lines containing ERROR into logs/errors.txt using grep and >; (2) write the number of ERROR lines into logs/count.txt using a pipe to wc -l; (3) write the unique sorted ERROR lines into logs/unique.txt using sort and uniq; (4) append the line DONE to logs/errors.txt with >>.",
+  "prompt": "- Create logs/app.log with 6 lines in order: INFO start, ERROR db, INFO ok, ERROR db, WARN slow, ERROR auth\n- Write all ERROR lines into logs/errors.txt (grep + >)\n- Write the number of ERROR lines into logs/count.txt (pipe to wc -l)\n- Write unique sorted ERROR lines into logs/unique.txt (sort + uniq)\n- Append the line DONE to logs/errors.txt (>>)",
   "checks": [
    {
     "name": "app.log có đủ 6 dòng",
@@ -134,7 +134,7 @@
   "group": "linux",
   "mode": "script",
   "title": "Quyền file: chmod số và chữ",
-  "prompt": "In your current directory: create directory secure. Inside it create run.sh, notes.txt and key.pem (empty files are fine). Set run.sh to rwxr-xr-x using octal notation, notes.txt to rw-r----- using octal notation, key.pem to 400. Then use symbolic notation to add write permission for the group on notes.txt. Finally set directory secure to 750.",
+  "prompt": "- Create directory secure\n- Inside it create run.sh, notes.txt, key.pem (empty files are fine)\n- run.sh → rwxr-xr-x (octal)\n- notes.txt → rw-r----- (octal)\n- key.pem → 400\n- Add group write on notes.txt (symbolic notation)\n- Directory secure → 750",
   "checks": [
    {
     "name": "run.sh là 755",
@@ -174,7 +174,7 @@
   "group": "users",
   "mode": "script",
   "title": "Buổi 2 (đề gốc): user deploy và /srv/app",
-  "prompt": "Create user deploy. Create directory /srv/app owned by deploy:deploy with permission 0750. Create file /srv/app/trien-khai.txt containing exactly the line MOI_TRUONG=staging. The script runs as root in a clean container (no sudo needed).",
+  "prompt": "- Create user deploy\n- Create /srv/app owned by deploy:deploy, permission 0750\n- Create /srv/app/trien-khai.txt containing exactly MOI_TRUONG=staging\n- Script runs as root in a clean container (no sudo needed)",
   "checks": [
    {
     "name": "Tạo user deploy",
@@ -209,7 +209,7 @@
   "group": "users",
   "mode": "script",
   "title": "Nhóm dùng chung + setgid",
-  "prompt": "Create group music. Create users alice and bob and add both to group music as a supplementary group using usermod -a -G. Create directory /srv/music with group music and permission 2775 (setgid), owner root. Create /srv/music/playlist.txt; it must end up with group music.",
+  "prompt": "- Create group music\n- Create users alice and bob\n- Add both to music as supplementary group (usermod -a -G)\n- Create /srv/music: owner root, group music, permission 2775 (setgid)\n- Create /srv/music/playlist.txt — it must end up with group music",
   "checks": [
    {
     "name": "Tạo nhóm music",
@@ -249,7 +249,7 @@
   "group": "users",
   "mode": "script",
   "title": "User webapp + thư mục log",
-  "prompt": "Create user webapp with a home directory (useradd -m). Create /var/log/webapp owned by webapp:webapp with permission 0700. Create /opt/webapp/.env containing PORT=8000 and set that file to 600, owner webapp.",
+  "prompt": "- Create user webapp with a home directory (useradd -m)\n- Create /var/log/webapp owned by webapp:webapp, permission 0700\n- Create /opt/webapp/.env containing PORT=8000\n- .env → permission 600, owner webapp",
   "checks": [
    {
     "name": "Có user webapp và home",
@@ -279,7 +279,7 @@
   "group": "git",
   "mode": "script",
   "title": "Practice_Git (đề gốc)",
-  "prompt": "mkdir ex4 and cd into it. git init with the -b flag for branch main. Configure user.name and user.email for this repository only. Create src and docs. Create HelloWorld.txt, copy it into src. Stage HelloWorld.txt. Use a Git command to rename HelloWorld.txt to Hi.txt, then a Git command to move Hi.txt into docs. Commit \"Initial commit\" (include everything). Create and switch to branch feature with a single command. Create src/app.txt containing \"version 1\", commit \"Add app.txt\". Switch to main. Create src/app.txt containing \"main version\", commit \"Add app.txt on main\". Merge feature (conflict). Resolve by keeping both lines (version 1 then main version), stage, and finish with git commit --no-edit. Delete branch feature.",
+  "prompt": "- mkdir ex4 and cd into it\n- git init with -b main\n- Configure user.name and user.email for this repository only\n- Create src and docs; create HelloWorld.txt and copy it into src\n- Stage HelloWorld.txt\n- Git command: rename HelloWorld.txt → Hi.txt; Git command: move Hi.txt into docs\n- Commit \"Initial commit\" (include everything)\n- Create and switch to branch feature with ONE command\n- Create src/app.txt containing \"version 1\", commit \"Add app.txt\"\n- Switch to main; create src/app.txt containing \"main version\", commit \"Add app.txt on main\"\n- Merge feature (conflict) → keep both lines (version 1 then main version), stage, git commit --no-edit\n- Delete branch feature",
   "checks": [
    {
     "name": "ex4 là repo, nhánh main",
@@ -354,7 +354,7 @@
   "group": "git",
   "mode": "script",
   "title": "Fast-forward, tag và .gitignore",
-  "prompt": "mkdir repo and cd into it. git init -b main; config user.name/email locally. Create .gitignore that ignores .env and the directory __pycache__/. Create README.md (\"demo\") and .env (\"KEY=1\"). Stage everything with git add . and commit \"init\". Create branch hotfix with switch -c, add line \"fix\" to README.md, commit with git commit -am \"fix readme\". Switch to main and merge hotfix (it must be a fast-forward). Create an annotated tag v1.0 with message \"release 1.0\". Delete hotfix.",
+  "prompt": "- mkdir repo and cd into it; git init -b main; local user.name/email\n- Create .gitignore ignoring .env and __pycache__/\n- Create README.md (\"demo\") and .env (\"KEY=1\")\n- git add . and commit \"init\"\n- Create branch hotfix with switch -c; add line \"fix\" to README.md; git commit -am \"fix readme\"\n- Switch to main and merge hotfix (must be fast-forward)\n- Create annotated tag v1.0 with message \"release 1.0\"\n- Delete hotfix",
   "checks": [
    {
     "name": ".env không được track",
@@ -399,7 +399,7 @@
   "group": "git",
   "mode": "script",
   "title": "Hoàn tác: rm --cached, restore, amend",
-  "prompt": "mkdir undo and cd into it. git init -b main; local config. Create app.py (\"v1\") and secret.txt (\"s\"). Stage both and commit \"init\". Stop tracking secret.txt WITHOUT deleting it from disk (git rm --cached), add secret.txt to .gitignore, stage .gitignore and amend the last commit (keep message, use --no-edit). Then change app.py to \"v2\" and discard that change with git restore.",
+  "prompt": "- mkdir undo and cd into it; git init -b main; local config\n- Create app.py (\"v1\") and secret.txt (\"s\"); stage both; commit \"init\"\n- Stop tracking secret.txt WITHOUT deleting it (git rm --cached)\n- Add secret.txt to .gitignore; stage .gitignore\n- Amend the last commit, keep message (--no-edit)\n- Change app.py to \"v2\", then discard that change with git restore",
   "checks": [
    {
     "name": "Dùng git rm --cached",
@@ -444,7 +444,7 @@
   "group": "git",
   "mode": "script",
   "title": "Remote cục bộ: push, fetch, upstream",
-  "prompt": "Create a bare repository server.git (git init --bare -b main). Create repo dev (git init -b main, local config), add file a.txt (\"1\"), commit \"a\". Add remote origin pointing to ../server.git and push main with upstream set (-u). Then clone server.git into teammate, inside teammate add b.txt, commit \"b\" (local config needed) and push. Back in dev: git fetch (do NOT merge), so dev's main still has 1 commit while origin/main has 2.",
+  "prompt": "- Create bare repo server.git (git init --bare -b main)\n- Create repo dev (git init -b main, local config); add a.txt (\"1\"); commit \"a\"\n- Add remote origin → ../server.git; push main with upstream (-u)\n- Clone server.git into teammate; add b.txt; commit \"b\" (local config); push\n- Back in dev: git fetch only (do NOT merge) → dev main has 1 commit, origin/main has 2",
   "checks": [
    {
     "name": "server.git là bare",
@@ -484,7 +484,7 @@
   "group": "github",
   "mode": "script",
   "title": "Buổi 1: repo chuẩn để nộp GitHub",
-  "prompt": "Buổi 1 nộp link repo GitHub + mã commit. Ở đây mô phỏng bằng script: tạo repo myrepo (git init -b main, config local) sao cho: có README.md ít nhất 5 từ; có .gitignore loại trừ .env; lịch sử có ít nhất 5 commit; có file .env nhưng KHÔNG được commit. In ra mã commit 40 ký tự cuối cùng bằng git rev-parse HEAD.",
+  "prompt": "- Mô phỏng Buổi 1 (nộp link repo GitHub + mã commit)\n- Tạo repo myrepo: git init -b main, config local\n- README.md có ít nhất 5 từ\n- .gitignore loại trừ .env\n- Lịch sử có ít nhất 5 commit\n- Có file .env nhưng KHÔNG được commit\n- In mã commit 40 ký tự cuối cùng: git rev-parse HEAD",
   "checks": [
    {
     "name": "Có README.md",
@@ -529,7 +529,7 @@
   "group": "fastapi",
   "mode": "files",
   "title": "Buổi 3 (đề gốc): POST /chat và GET /health",
-  "prompt": "Nộp dự án (mô phỏng ZIP) gồm: main.py có app FastAPI với GET /health trả {\"status\": \"ok\"} và POST /chat nhận JSON {\"message\": str} trả {\"reply\": str} (không cần gọi LLM thật, trả lời giả lập); requirements.txt có dòng fastapi; .env chỉ liệt kê tên biến dạng TEN_BIEN= (không có giá trị), ví dụ GEMINI_API_KEY=. Bộ chấm còn chạy thử uvicorn main:app và gọi 2 endpoint.",
+  "prompt": "- main.py: app FastAPI\n- GET /health trả {\"status\": \"ok\"}\n- POST /chat nhận JSON {\"message\": str}, trả {\"reply\": str} (trả lời giả lập, không gọi LLM)\n- requirements.txt có dòng fastapi\n- .env chỉ liệt kê tên biến, không có giá trị (vd GEMINI_API_KEY=)\n- Bộ chấm chạy uvicorn main:app và gọi thử 2 endpoint",
   "files_template": {
    "main.py": "",
    "requirements.txt": "",
@@ -587,7 +587,7 @@
   "group": "fastapi",
   "mode": "files",
   "title": "APIRouter + Pydantic validate (422)",
-  "prompt": "Tạo routers/chat.py có router = APIRouter(prefix=\"/chat\", tags=[\"chat\"]) với POST \"\" (tức /chat) nhận ChatRequest(message: str = Field(min_length=1)) trả {\"reply\": ...}. main.py tạo app, include_router(chat.router) và có GET /health. Gửi message rỗng phải nhận 422. Cần routers/__init__.py (có thể rỗng).",
+  "prompt": "- routers/__init__.py (có thể rỗng)\n- routers/chat.py: router = APIRouter(prefix=\"/chat\", tags=[\"chat\"])\n- POST \"\" (tức /chat) nhận ChatRequest(message: str = Field(min_length=1)), trả {\"reply\": ...}\n- main.py: tạo app, include_router(chat.router), có GET /health\n- Gửi message rỗng phải nhận 422",
   "files_template": {
    "main.py": "",
    "routers/__init__.py": "",
@@ -634,7 +634,7 @@
   "group": "postgres",
   "mode": "files",
   "title": "Buổi 4 (đề gốc): bảng messages + lưu/đọc lịch sử",
-  "prompt": "Bộ chấm đọc mã nguồn (chấm tĩnh). db.py: có câu CREATE TABLE messages với cột role và content; hàm luu_tin_nhan(role, content) dùng INSERT và kết thúc giao dịch (conn.commit()); hàm doc_lich_su() dùng SELECT. main.py: POST /chat gọi luu_tin_nhan, GET /history gọi doc_lich_su. .env.example khai báo DATABASE_URL=.",
+  "prompt": "- Chấm tĩnh (đọc mã nguồn)\n- db.py: CREATE TABLE messages có cột role và content\n- db.py: luu_tin_nhan(role, content) dùng INSERT rồi conn.commit()\n- db.py: doc_lich_su() dùng SELECT\n- main.py: POST /chat gọi luu_tin_nhan; GET /history gọi doc_lich_su\n- .env.example khai báo DATABASE_URL=",
   "files_template": {
    "db.py": "",
    "main.py": "",
@@ -709,7 +709,7 @@
   "group": "postgres",
   "mode": "files",
   "title": "SQL viết tay: 2 bảng + JOIN",
-  "prompt": "Viết schema.sql gồm: bảng conversations (id SERIAL PRIMARY KEY, title TEXT NOT NULL); bảng messages (id SERIAL PRIMARY KEY, conversation_id INTEGER REFERENCES conversations(id), role VARCHAR(20) NOT NULL, content TEXT NOT NULL, created_at TIMESTAMP DEFAULT now()). Viết queries.sql gồm: 1 câu INSERT vào conversations có RETURNING id; 1 câu SELECT dùng JOIN ... ON để lấy title cùng content, sắp theo created_at; 1 câu UPDATE và 1 câu DELETE có WHERE.",
+  "prompt": "- schema.sql: bảng conversations (id SERIAL PRIMARY KEY, title TEXT NOT NULL)\n- schema.sql: bảng messages (id SERIAL PRIMARY KEY, conversation_id INTEGER REFERENCES conversations(id), role VARCHAR(20) NOT NULL, content TEXT NOT NULL, created_at TIMESTAMP DEFAULT now())\n- queries.sql: INSERT vào conversations có RETURNING id\n- queries.sql: SELECT dùng JOIN ... ON lấy title + content, sắp theo created_at\n- queries.sql: 1 UPDATE và 1 DELETE đều có WHERE",
   "files_template": {
    "schema.sql": "",
    "queries.sql": ""
@@ -789,7 +789,7 @@
   "group": "docker",
   "mode": "files",
   "title": "Buổi 5 (đề gốc): Dockerfile multi-stage",
-  "prompt": "Nộp app FastAPI có GET /health trả {\"status\": \"ok\"} kèm Dockerfile multi-stage (≥ 2 lệnh FROM đầu dòng; stage sau có COPY --from=...) và .dockerignore có nội dung thật, loại trừ .env. CMD chạy uvicorn với --host 0.0.0.0. Bộ chấm chạy app và gọi /health (mô phỏng chạy container).",
+  "prompt": "- App FastAPI có GET /health trả {\"status\": \"ok\"}\n- Dockerfile multi-stage: ≥ 2 lệnh FROM; stage sau có COPY --from=...\n- CMD chạy uvicorn với --host 0.0.0.0\n- .dockerignore có nội dung thật, loại trừ .env\n- Bộ chấm chạy app và gọi /health (mô phỏng chạy container)",
   "files_template": {
    "main.py": "",
    "requirements.txt": "",
@@ -852,7 +852,7 @@
   "group": "docker",
   "mode": "files",
   "title": "Dockerfile tối ưu cache + compose api/db",
-  "prompt": "Viết Dockerfile (một stage là đủ) theo thứ tự tối ưu cache: FROM python:3.12-slim, WORKDIR /app, COPY requirements.txt . TRƯỚC, RUN pip install -r requirements.txt, rồi mới COPY . ., tạo user không phải root (useradd) và USER, EXPOSE 8000, CMD dạng JSON array. Viết compose.yaml với 2 service: api (build: ., ports \"8000:8000\", env_file: .env, depends_on: db) và db (image postgres:16, environment POSTGRES_PASSWORD, volumes named volume pgdata:/var/lib/postgresql/data); khai báo volumes: pgdata ở cuối.",
+  "prompt": "- Dockerfile (1 stage): FROM python:3.12-slim → WORKDIR /app\n- COPY requirements.txt . TRƯỚC → RUN pip install -r requirements.txt → rồi mới COPY . .\n- Tạo user không phải root (useradd) + USER\n- EXPOSE 8000; CMD dạng JSON array\n- compose.yaml service api: build: ., ports \"8000:8000\", env_file: .env, depends_on: db\n- compose.yaml service db: image postgres:16, environment POSTGRES_PASSWORD, volume pgdata:/var/lib/postgresql/data\n- Khai báo volumes: pgdata ở cuối",
   "files_template": {
    "Dockerfile": "",
    "compose.yaml": ""

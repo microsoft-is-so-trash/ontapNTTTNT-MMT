@@ -5,6 +5,7 @@ import { h, api, toast } from "./ui.js";
 const KEY = "term:session";
 
 export function renderTerminal({ title = "Terminal (Ubuntu thật, quyền root)", getScript = null, getFiles = null } = {}) {
+  const strictRun = (s) => `cat > /tmp/sub.sh <<'__SUB_EOF__'\n${s}\n__SUB_EOF__\n(set -eE\ntrap 'rc=$?; echo; echo "✗ DỪNG Ở DÒNG $LINENO (exit $rc): $BASH_COMMAND"; echo "  → Các dòng phía dưới KHÔNG được chạy."' ERR\nsource /tmp/sub.sh)`;
   let sess = JSON.parse(sessionStorage.getItem(KEY) || "null");
   const history = [];
   let hIdx = 0;
@@ -43,7 +44,7 @@ export function renderTerminal({ title = "Terminal (Ubuntu thật, quyền root)
     return `mkdir -p "$(dirname ${JSON.stringify(path)})" && cat > ${JSON.stringify(path)} <<'${tag}'\n${content}\n${tag}`;
   };
   const tools = h("div", { class: "row", style: "margin-top:6px" },
-    getScript ? h("button", { class: "btn", onclick: () => { const s = getScript(); if (s?.trim()) run(s, "(chạy script trong ô soạn bài)"); else toast("Script đang trống."); } }, "▶ Chạy script ở terminal") : null,
+    getScript ? h("button", { class: "btn", onclick: () => { const s = getScript(); if (s?.trim()) run(strictRun(s), "(chạy script trong ô soạn bài — dừng ở dòng lỗi đầu tiên)"); else toast("Script đang trống."); } }, "▶ Chạy script ở terminal") : null,
     getFiles ? h("button", { class: "btn", onclick: () => {
       const f = getFiles() || {};
       const names = Object.keys(f);

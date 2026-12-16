@@ -77,12 +77,13 @@ export function renderTask(task, opts) {
   root.append(
     h("h3", {}, task.title),
     h("div", { class: "muted", style: "font-size:13px" }, `${MODE_LABEL[task.mode]} · nhóm: ${task.group}`),
-    h("p", {}, task.prompt),
+    h("ol", { class: "steps" }, ...task.prompt.split("\n").map((l) => h("li", {}, l.replace(/^- /, "")))),
+    task.mode === "script" ? h("div", { class: "warn" }, h("b", {}, "⚠ Chạy như máy chấm thi: "), "lệnh nào lỗi thì script DỪNG NGAY ở dòng đó, toàn bộ các dòng bên dưới bị bỏ qua và không được điểm. Kiểm tra từng dòng trong terminal trước khi nộp.") : null,
     tabs, editor,
     h("div", { class: "row", style: "margin-top:8px" }, gradeBtn, solBtn,
       saved?.best !== undefined ? h("span", { class: "muted" }, `Điểm cao nhất: ${saved.best}`) : null),
     h("h4", {}, "Tiêu chí chấm"), crit, out,
-    renderTerminal(task.mode === "script" ? { getScript: () => draft } : { getFiles: () => draft }),
+    renderTerminal(task.mode === "script" ? { getScript: () => draft, strict: true } : { getFiles: () => draft }),
   );
   showResult(saved?.last);
   return root;

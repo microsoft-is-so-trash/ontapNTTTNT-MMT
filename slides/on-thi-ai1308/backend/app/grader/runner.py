@@ -22,6 +22,13 @@ MAX_FILES = 40
 OUTPUT_LIMIT = 6000
 
 
+# Giống máy chấm thi: dòng nào lỗi thì dừng luôn, các dòng sau không chạy.
+STRICT_WRAPPER = """set -eE
+trap 'rc=$?; echo; echo "✗ DỪNG Ở DÒNG $LINENO (exit $rc): $BASH_COMMAND"; echo "  → Toàn bộ các dòng phía dưới KHÔNG được chạy."' ERR
+source /grader/submission.sh
+"""
+
+
 class GradeError(Exception):
     """Lỗi hiển thị được cho người dùng."""
 
@@ -72,7 +79,7 @@ def _build_archive(task: dict, script: str | None, files: dict[str, str] | None)
     lines = ["#!/bin/bash", "mkdir -p /work/run", "cd /work/run"]
     if task["mode"] == "script":
         lines.append(
-            f"timeout {SCRIPT_TIMEOUT_S} bash /grader/submission.sh > /grader/out.txt 2>&1"
+            f"timeout {SCRIPT_TIMEOUT_S} bash /grader/strict.sh > /grader/out.txt 2>&1"
         )
         lines.append('echo "EXIT=$?" >> /grader/out.txt')
     else:
@@ -94,6 +101,7 @@ def _build_archive(task: dict, script: str | None, files: dict[str, str] | None)
             _add_file(tar, f"grader/c{i}.sh", check["cmd"] + "\n", 0o755)
         if task["mode"] == "script":
             _add_file(tar, "grader/submission.sh", script or "", 0o755)
+            _add_file(tar, "grader/strict.sh", STRICT_WRAPPER, 0o755)
         else:
             for path, content in (files or {}).items():
                 _add_file(tar, "work/run/" + _safe_path(path), content)

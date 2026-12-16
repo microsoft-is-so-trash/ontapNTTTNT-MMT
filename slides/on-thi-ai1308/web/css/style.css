@@ -131,3 +131,6 @@ svg text { font-family: var(--mono); }
 .term-err { color: #ff7b72; }
 .term-note { color: #8b949e; font-style: italic; }
 .term.busy .term-prompt::after { content: " …"; }
+.steps { margin: 8px 0; padding-left: 22px; line-height: 1.55; }
+.steps li { margin: 2px 0; }
+.warn { background: #3a2a0c; border: 1px solid #d29922; color: #f0c674; border-radius: var(--r); padding: 8px 12px; margin: 8px 0; font-size: 14px; }
