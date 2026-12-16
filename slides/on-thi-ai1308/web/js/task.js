@@ -2,6 +2,7 @@
 import { h, toast } from "./ui.js";
 import { gradeTask } from "./data.js";
 import { get, set } from "./store.js";
+import { renderTerminal } from "./terminal.js";
 
 const MODE_LABEL = { script: "Nộp script bash (như ô Bash commands)", files: "Nộp bộ file dự án (như file ZIP)" };
 
@@ -27,7 +28,7 @@ export function renderTask(task, opts) {
       crit.append(h("li", {}, h("b", {}, `Điểm: ${res.score}/100 (${res.passed}/${res.total} tiêu chí)`)));
       out.textContent = res.output || "(không có output)";
       out.style.display = res.output ? "block" : "none";
-      if (res.mode === "static") crit.append(h("li", { class: "muted" }, "Chấm một phần (bản online không có sandbox)."));
+      if (res.mode === "static") crit.append(h("li", { class: "muted" }, "Máy chấm đang lỗi nên chỉ chấm phần quét nội dung. Thử bấm Chấm bài lại sau ít giây."));
     }
   }
 
@@ -54,7 +55,7 @@ export function renderTask(task, opts) {
 
   const gradeBtn = h("button", { class: "btn primary" }, "Chấm bài");
   gradeBtn.addEventListener("click", async () => {
-    gradeBtn.disabled = true; gradeBtn.textContent = "Đang chấm trong sandbox…";
+    gradeBtn.disabled = true; gradeBtn.textContent = "Đang chấm trên máy ảo (5-30 giây)…";
     try {
       const res = task.mode === "script" ? await gradeTask(task, draft, null) : await gradeTask(task, null, draft);
       const best = Math.max(res.score, get(opts.storeKey, {}).best ?? 0);
@@ -81,6 +82,7 @@ export function renderTask(task, opts) {
     h("div", { class: "row", style: "margin-top:8px" }, gradeBtn, solBtn,
       saved?.best !== undefined ? h("span", { class: "muted" }, `Điểm cao nhất: ${saved.best}`) : null),
     h("h4", {}, "Tiêu chí chấm"), crit, out,
+    renderTerminal(task.mode === "script" ? { getScript: () => draft } : { getFiles: () => draft }),
   );
   showResult(saved?.last);
   return root;

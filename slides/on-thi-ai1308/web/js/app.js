@@ -3,6 +3,7 @@ import { h, api, shuffle, toast, pillFor } from "./ui.js";
 import { get, set, scoreQuestion, recordAttempt } from "./store.js";
 import { renderQuestion } from "./question.js";
 import { renderTask } from "./task.js";
+import { renderTerminal } from "./terminal.js";
 import { MEMORY } from "./memory.js";
 import { VIZ } from "./viz/index.js";
 import { loadData } from "./data.js";
@@ -344,6 +345,7 @@ function route() {
   try {
     if (parts[0] === "topic") view = viewTopic(parts[1], parts[2]);
     else if (parts[0] === "dinh-nghia") view = viewVi(parts[1]);
+    else if (parts[0] === "terminal") view = h("div", {}, h("h2", {}, "Terminal luyện lệnh"), h("p", { class: "muted" }, "Gõ lệnh Linux, Git, Python như trên máy thật. Thích hợp để thử lệnh trước khi viết vào bài code."), renderTerminal({ title: "Terminal" }));
     else if (parts[0] === "review") view = viewReview();
     else if (parts[0] === "errors") view = viewErrors();
     else if (parts[0] === "exams") view = viewExams();

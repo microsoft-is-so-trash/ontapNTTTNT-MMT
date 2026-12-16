@@ -2,9 +2,18 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "python3 tools/check_static.py",
-  "installCommand": "",
+  "installCommand": "npm install",
   "outputDirectory": "web",
   "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
     {
       "source": "/sw.js",
       "headers": [
@@ -40,5 +49,14 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/grade.js": {
+      "maxDuration": 120,
+      "includeFiles": "web/data/tasks.json"
+    },
+    "api/term.js": {
+      "maxDuration": 60
+    }
+  }
 }

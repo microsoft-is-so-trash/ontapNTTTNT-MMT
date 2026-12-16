@@ -1,0 +1,6 @@
+{
+  "name": "on-thi-ai1308",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/sandbox": "^5.3.1" }
+}
