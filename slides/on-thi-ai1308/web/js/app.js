@@ -63,7 +63,7 @@ function viewHome() {
     h("div", { class: "grid" },
       h("a", { class: "card", href: "#/review", style: "color:inherit" }, h("h3", {}, "Ôn câu sai"), h("div", {}, `${due} câu đến hạn`)),
       h("a", { class: "card", href: "#/exams", style: "color:inherit" }, h("h3", {}, "Thi thử"),
-        h("div", {}, `${Object.keys(results).length}/10 đề đã nộp`)),
+        h("div", {}, `${Object.keys(results).length}/5 đề đã nộp`)),
       h("a", { class: "card", href: "#/errors", style: "color:inherit" }, h("h3", {}, "Sổ lỗi"), h("div", {}, `${get("errors", []).length} câu`))),
     h("h2", {}, "Chiến thuật tích checkbox"),
     h("div", { class: "mnemo" }, "Chỉ tích ô chắc chắn. Bỏ sót 1 ô chỉ mất một phần; tích thừa 1 ô mất nửa câu. Cẩn thận đáp án 'All the statements are correct' và các từ phóng đại: automatically, every, guarantee."),
@@ -228,14 +228,14 @@ function viewErrors() {
 // ---------- Thi thử ----------
 function viewExams() {
   const results = get("examResults", {});
-  return h("div", {}, h("h1", {}, "Thi thử: 10 đề"),
+  return h("div", {}, h("h1", {}, "Thi thử: 5 đề"),
     h("p", { class: "muted" }, "Mỗi đề: 50 câu checkbox theo phân bổ chủ đề của đề thật + 2 bài code chấm trong sandbox. 180 phút, 1 câu/trang."),
     h("div", { class: "grid" }, ...DATA.exams.map((e) => {
       const r = results[e.id];
       const live = get(`exam:${e.id}`, null);
       return h("a", { class: "card", href: `#/exam/${e.id}`, style: "color:inherit" }, h("h3", {}, e.title),
         h("div", { class: "muted" }, `Bài code: ${e.tasks.map((t) => DATA.taskById[t]?.group).join(" + ")}`),
-        r ? h("div", {}, `Đã nộp: ${r.mcq.toFixed(2)}/50 trắc nghiệm`) : live ? h("div", { style: "color:var(--amber)" }, "Đang làm dở") : h("div", { class: "muted" }, "Chưa làm"));
+        r ? h("div", {}, `Đã nộp: ${examTotal(r).total.toFixed(2)}/10 (TN ${r.mcq.toFixed(2)}/50)`) : live ? h("div", { style: "color:var(--amber)" }, "Đang làm dở") : h("div", { class: "muted" }, "Chưa làm"));
     })));
 }
 
@@ -323,6 +323,8 @@ function viewExamReview(exam, res) {
   const careful = res.per.reduce((s, p) => { const q = DATA.byId[p.id]; return s + scoreQuestion(q.a, p.chosen.filter((c) => q.a.includes(c))); }, 0);
   const wrap = h("div", {}, h("h1", {}, `${exam.title}: kết quả`),
     h("div", { class: "grid" },
+      h("div", { class: "card" }, h("h3", {}, "Tổng điểm (thang 10)"), h("div", { class: "timer" }, `${examTotal(res).total.toFixed(2)} / 10`),
+        h("div", { class: "muted" }, `Trắc nghiệm 60%: ${examTotal(res).mcq.toFixed(2)}/6 · Code 40%: ${examTotal(res).code.toFixed(2)}/4`)),
       h("div", { class: "card" }, h("h3", {}, "Trắc nghiệm"), h("div", { class: "timer" }, `${res.mcq.toFixed(2)} / 50`), h("div", { class: "muted" }, `${res.minutes} phút`)),
       h("div", { class: "card" }, h("h3", {}, "Nếu chỉ tích ô chắc"), h("div", {}, `Bỏ hết ô tích sai: ${careful.toFixed(2)}/50`),
         h("div", { class: "muted" }, `Tích thừa làm mất ${(careful - res.mcq).toFixed(2)} điểm`)),
@@ -366,3 +368,11 @@ tickCountdown();
 setInterval(tickCountdown, 30e3);
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch((e) => console.warn("SW", e));
 load().then(route).catch((e) => app.replaceChildren(h("p", {}, `Không tải được dữ liệu: ${e.message}`)));
+
+/** Điểm thang 10: 50 câu trắc nghiệm chiếm 60%, 2 bài code chiếm 40% (mỗi bài 20%). */
+function examTotal(res) {
+  const mcq = (res.mcq / 50) * 6;
+  const tasks = res.tasks || [];
+  const code = tasks.length ? (tasks.reduce((s, t) => s + (t.score || 0), 0) / (tasks.length * 100)) * 4 : 0;
+  return { mcq, code, total: mcq + code };
+}

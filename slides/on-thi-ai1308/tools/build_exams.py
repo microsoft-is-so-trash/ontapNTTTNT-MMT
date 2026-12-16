@@ -1,10 +1,10 @@
-"""Sinh 10 đề thi thử: 50 câu theo phân bổ mục 2.2 + 2 bài code khác nhóm."""
+"""Sinh 5 đề thi thử: 50 câu theo phân bổ mục 2.2 + 2 bài code khác nhóm."""
 import json, random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 QUOTA = {"git": 7, "linux": 6, "docker": 8, "fastapi": 9, "cicd": 12, "cloud": 8}
-N_EXAMS, MAX_USE, SEED = 10, 3, 1712
+N_EXAMS, MAX_USE, SEED = 5, 3, 1712
 
 
 def main():
@@ -20,8 +20,8 @@ def main():
         for topic, k in QUOTA.items():
             pool = [q for q in bank[topic] if used[q["id"]] < MAX_USE]
             rng.shuffle(pool)
-            # đề 1 và đề 10 ưu tiên câu gốc MidTerm/Practice
-            pool.sort(key=lambda q: (used[q["id"]], 0 if n in (1, 10) and ("MidTerm" in q["s"] or "Practice" in q["s"]) else 1))
+            # đề 1 và đề 5 ưu tiên câu gốc MidTerm/Practice
+            pool.sort(key=lambda q: (used[q["id"]], 0 if n in (1, 5) and ("MidTerm" in q["s"] or "Practice" in q["s"]) else 1))
             for q in pool[:k]:
                 used[q["id"]] += 1
                 ids.append(q["id"])
