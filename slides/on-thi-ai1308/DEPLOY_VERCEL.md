@@ -50,3 +50,11 @@ curl -s -o /dev/null -w "%{http_code}\n" https://<tên>.vercel.app/data/exams.js
 Kết quả phải là `200`. Sau đó mở trang, vào Thi thử, xem đủ 10 đề.
 
 Nếu build trên Vercel báo không có `python3`: trong Project Settings → Build & Development, xoá Build Command, rồi luôn tự chạy bước 1 ở máy trước khi deploy.
+
+## Máy chấm và terminal trên Vercel (Vercel Sandbox)
+
+- `api/grade.js`: chấm bài code trong một máy ảo Ubuntu dùng một lần (sudo, git, python; tự `pip install` FastAPI khi cần). Cách chấm giống `backend/app/grader/runner.py`.
+- `api/term.js`: terminal thật; mỗi phiên là một máy ảo sống 15 phút, giữ thư mục hiện tại và biến `export`.
+- Xác thực bằng OIDC token Vercel tự cấp cho project, không cần khai báo secret.
+- Máy ảo tạo với `persistent: false` để không sinh snapshot (gói Hobby giới hạn dung lượng snapshot).
+- Thử ở máy local: `npx vercel env pull .env.local`, rồi chạy script Node có `--env-file=.env.local`.
