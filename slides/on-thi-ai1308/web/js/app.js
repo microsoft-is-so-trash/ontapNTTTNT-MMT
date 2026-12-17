@@ -5,6 +5,7 @@ import { renderQuestion } from "./question.js";
 import { renderTask } from "./task.js";
 import { renderTerminal } from "./terminal.js";
 import { MEMORY } from "./memory.js";
+import { SUMMARY } from "./summary.js";
 import { VIZ } from "./viz/index.js";
 import { loadData } from "./data.js";
 
@@ -71,18 +72,34 @@ function viewHome() {
 }
 
 // ---------- Chủ đề ----------
-function viewTopic(topic, tab = "hieu") {
+function viewTopic(topic, tab = "tomtat") {
   const info = TOPICS[topic];
   if (!info) return h("p", {}, "Không có chủ đề này.");
   const body = h("div");
-  const tabs = [["hieu", "Hiểu (tương tác)"], ["nho", "Nhớ"], ["luyen", "Luyện trắc nghiệm"], ["go", "Gõ code"]];
+  const tabs = [["tomtat", "Tóm tắt lý thuyết"], ["hieu", "Hiểu (tương tác)"], ["nho", "Nhớ"], ["luyen", "Luyện trắc nghiệm"], ["go", "Gõ code"]];
   const bar = h("div", { class: "tabs" }, ...tabs.map(([id, label]) =>
     h("button", { class: id === tab ? "on" : "", onclick: () => (location.hash = `#/topic/${topic}/${id}`) }, label)));
+  if (tab === "tomtat") body.append(renderSummary(topic));
   if (tab === "hieu") body.append(...renderVizList(topic));
   if (tab === "nho") body.append(renderMemory(topic));
   if (tab === "luyen") body.append(renderPractice((DATA.bank[topic] || []).filter((q) => q.k)));
   if (tab === "go") body.append(renderTaskList(info.groups));
   return h("div", {}, h("h1", {}, info.title), bar, body);
+}
+
+/** Đoạn `...` trong chuỗi tóm tắt hiển thị thành <code>; phần còn lại là chữ thường (không dùng innerHTML). */
+function richText(text) {
+  return text.split(/(`[^`]+`)/).filter(Boolean).map((part) =>
+    part.startsWith("`") ? h("code", {}, part.slice(1, -1)) : document.createTextNode(part));
+}
+
+function renderSummary(topic) {
+  const sum = SUMMARY[topic];
+  if (!sum) return h("p", { class: "muted" }, "Chưa có tóm tắt.");
+  return h("div", { class: "summary" },
+    h("p", { class: "muted" }, `Nguồn: ${sum.src}`),
+    ...sum.sections.map(([title, items]) => h("section", { class: "card" },
+      h("h3", {}, title), h("ul", {}, ...items.map((t) => h("li", {}, ...richText(t)))))));
 }
 
 function renderVizList(topic) {
