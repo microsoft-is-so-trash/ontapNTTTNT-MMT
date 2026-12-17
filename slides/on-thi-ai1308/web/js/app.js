@@ -6,6 +6,7 @@ import { renderTask } from "./task.js";
 import { renderTerminal } from "./terminal.js";
 import { MEMORY } from "./memory.js";
 import { SUMMARY } from "./summary.js";
+import { DIAGRAMS, COMMANDS } from "./summary-extra.js";
 import { VIZ } from "./viz/index.js";
 import { loadData } from "./data.js";
 
@@ -98,8 +99,24 @@ function renderSummary(topic) {
   if (!sum) return h("p", { class: "muted" }, "Chưa có tóm tắt.");
   return h("div", { class: "summary" },
     h("p", { class: "muted" }, `Nguồn: ${sum.src}`),
+    h("h2", {}, "Sơ đồ minh hoạ"),
+    h("div", { class: "diagrams" }, ...(DIAGRAMS[topic] || []).map(renderDiagram)),
+    h("h2", {}, "Kiến thức chính"),
     ...sum.sections.map(([title, items]) => h("section", { class: "card" },
-      h("h3", {}, title), h("ul", {}, ...items.map((t) => h("li", {}, ...richText(t)))))));
+      h("h3", {}, title), h("ul", {}, ...items.map((t) => h("li", {}, ...richText(t)))))),
+    h("h2", {}, "Danh sách câu lệnh (trong slide)"),
+    h("table", { class: "cmds" }, h("tr", {}, h("th", {}, "Lệnh"), h("th", {}, "Ý nghĩa")),
+      ...(COMMANDS[topic] || []).map(([cmd, meaning]) => h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, meaning)))));
+}
+
+/** Sơ đồ dạng chuỗi hộp nối bằng mũi tên có nhãn. */
+function renderDiagram([title, nodes, note]) {
+  const flow = h("div", { class: "flow" });
+  nodes.forEach(([label, edge], i) => {
+    flow.append(h("div", { class: "node" }, label));
+    if (i < nodes.length - 1) flow.append(h("div", { class: "edge" }, h("span", {}, edge || ""), h("b", {}, "→")));
+  });
+  return h("section", { class: "card diagram" }, h("h3", {}, title), flow, note ? h("p", { class: "muted" }, ...richText(note)) : null);
 }
 
 function renderVizList(topic) {

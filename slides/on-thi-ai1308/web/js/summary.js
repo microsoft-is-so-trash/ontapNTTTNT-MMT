@@ -160,7 +160,7 @@ export const SUMMARY = {
         "`APIRouter` gom nhóm endpoint. `Depends()`: FastAPI tự gọi hàm phụ thuộc và truyền kết quả vào endpoint (dependency injection).",
       ]],
       ["Uvicorn", [
-        "Uvicorn là server ASGI chạy app FastAPI: `uvicorn main:app --reload` (main.py, biến app).",
+        "Uvicorn là server ASGI chạy app FastAPI: `uvicorn app.main:app --reload --port 8000` (file app/main.py, biến app).",
         "Trong Docker phải có `--host 0.0.0.0` để truy cập từ ngoài container.",
       ]],
       ["Bí mật & .env", [
