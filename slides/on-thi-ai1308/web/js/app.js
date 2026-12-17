@@ -107,8 +107,8 @@ function renderSummary(topic) {
     h("h2", {}, "Danh sách câu lệnh (trong slide)"),
     h("table", { class: "cmds" }, h("tr", {}, h("th", {}, "Lệnh"), h("th", {}, "Ý nghĩa")),
       ...(COMMANDS[topic] || []).map(([cmd, meaning]) => h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, meaning)))),
-    h("h2", {}, "Lệnh trong đề thi thử"),
-    h("p", { class: "muted" }, "Lệnh và cú pháp xuất hiện trong bài code và câu trắc nghiệm của 5 đề thi thử."),
+    h("h2", {}, "Lệnh trong bài code và đề thi thử"),
+    h("p", { class: "muted" }, "Lệnh và cú pháp trong lời giải các bài code (phần Gõ code và 5 đề thi thử) và trong câu trắc nghiệm của đề. Cột cuối là mã bài code."),
     h("table", { class: "cmds" }, h("tr", {}, h("th", {}, "Lệnh / cú pháp"), h("th", {}, "Ý nghĩa"), h("th", {}, "Xuất hiện ở")),
       ...(EXAM_COMMANDS[topic] || []).map(([cmd, meaning, where]) =>
         h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, ...richText(meaning)), h("td", { class: "muted" }, where)))));
