@@ -6,7 +6,7 @@ import { renderTask } from "./task.js";
 import { renderTerminal } from "./terminal.js";
 import { MEMORY } from "./memory.js";
 import { SUMMARY } from "./summary.js";
-import { DIAGRAMS, COMMANDS } from "./summary-extra.js";
+import { DIAGRAMS, COMMANDS, EXAM_COMMANDS } from "./summary-extra.js";
 import { VIZ } from "./viz/index.js";
 import { loadData } from "./data.js";
 
@@ -106,7 +106,12 @@ function renderSummary(topic) {
       h("h3", {}, title), h("ul", {}, ...items.map((t) => h("li", {}, ...richText(t)))))),
     h("h2", {}, "Danh sách câu lệnh (trong slide)"),
     h("table", { class: "cmds" }, h("tr", {}, h("th", {}, "Lệnh"), h("th", {}, "Ý nghĩa")),
-      ...(COMMANDS[topic] || []).map(([cmd, meaning]) => h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, meaning)))));
+      ...(COMMANDS[topic] || []).map(([cmd, meaning]) => h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, meaning)))),
+    h("h2", {}, "Lệnh trong đề thi thử"),
+    h("p", { class: "muted" }, "Lệnh và cú pháp xuất hiện trong bài code và câu trắc nghiệm của 5 đề thi thử."),
+    h("table", { class: "cmds" }, h("tr", {}, h("th", {}, "Lệnh / cú pháp"), h("th", {}, "Ý nghĩa"), h("th", {}, "Xuất hiện ở")),
+      ...(EXAM_COMMANDS[topic] || []).map(([cmd, meaning, where]) =>
+        h("tr", {}, h("td", {}, h("code", {}, cmd)), h("td", {}, ...richText(meaning)), h("td", { class: "muted" }, where)))));
 }
 
 /** Sơ đồ dạng chuỗi hộp nối bằng mũi tên có nhãn. */
