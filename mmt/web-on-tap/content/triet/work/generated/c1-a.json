@@ -1,0 +1,756 @@
+[
+  {
+    "question": "Theo giáo trình, xét về lịch sử các loại hình lý luận của nhân loại, triết học có vị trí như thế nào?",
+    "options": [
+      "Là dạng tri thức lý luận xuất hiện sớm nhất trong lịch sử các loại hình lý luận của nhân loại",
+      "Là dạng tri thức xuất hiện sau khi các khoa học chuyên ngành đã hoàn thiện",
+      "Là hình thức tư duy thực nghiệm thay thế cho toàn bộ nghệ thuật cổ đại",
+      "Là hệ thống tín điều tôn giáo sơ khai xuất hiện trước thời kỳ đồ đá"
+    ],
+    "answer": 0,
+    "explanation": "Triết học ra đời vào khoảng thế kỷ VIII - VI TCN, là hình thức tư duy lý luận đầu tiên thay thế tư duy huyền thoại và xuất hiện sớm nhất trong các loại hình lý luận.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "Triết học là dạng tri thức lý luận xuất hiện sớm nhất trong lịch sử các loại hình lý luận của nhân loại."
+  },
+  {
+    "question": "Theo giáo trình, đỉnh cao của tư duy huyền thoại và tín ngưỡng nguyên thủy là những hình thức nào?",
+    "options": [
+      "Khoa học thực nghiệm và triết học tự nhiên cổ đại",
+      "Kho tàng các câu chuyện thần thoại và những tôn giáo sơ khai như Tô tem giáo, Bái vật giáo, Saman giáo",
+      "Các hệ thống kinh viện học và thần học Kitô giáo thời trung cổ",
+      "Các học thuyết duy vật chất phác về bốn yếu tố đất, nước, lửa, khí"
+    ],
+    "answer": 1,
+    "explanation": "Trước khi triết học ra đời, con người dùng tư duy huyền thoại và tín ngưỡng nguyên thủy để giải thích thế giới, kết tinh ở kho tàng thần thoại và các tôn giáo sơ khai.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "Đỉnh cao của tư duy huyền thoại và tín ngưỡng nguyên thủy là kho tàng những câu chuyện thần thoại và những tôn giáo sơ khai như Tô tem giáo, Bái vật giáo, Saman giáo."
+  },
+  {
+    "question": "Trong quá trình phát triển nhận thức, yếu tố nào vừa là đối tượng vừa là động lực đòi hỏi con người ngày càng quan tâm sâu sắc hơn đến cái chung và những quy luật chung?",
+    "options": [
+      "Sự cạnh tranh giữa các trường phái nghệ thuật và kiến trúc cổ đại",
+      "Nhu cầu giữ gìn các nghi lễ tín ngưỡng nguyên thủy của bộ lạc",
+      "Mối quan hệ giữa cái đã biết và cái chưa biết",
+      "Sự hoàn chỉnh của các ngành khoa học thực nghiệm từ thời cổ đại"
+    ],
+    "answer": 2,
+    "explanation": "Khi sản xuất và đời sống tiến bộ, nhận thức chuyển dần từ tri thức cảm tính riêng lẻ sang giải thích hệ thống, lôgích; chính mối quan hệ giữa cái đã biết và cái chưa biết thúc đẩy tìm kiếm quy luật chung.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "Mối quan hệ giữa cái đã biết và cái chưa biết là đối tượng, đồng thời là động lực đòi hỏi nhận thức ngày càng quan tâm sâu sắc hơn đến cái chung, những quy luật chung."
+  },
+  {
+    "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ giữa triết học thời cổ đại với các tri thức cụ thể lúc bấy giờ?",
+    "options": [
+      "Triết học tách biệt hoàn toàn với toán học, y học, cơ học để tránh bị lệ thuộc",
+      "Triết học hình thành từ tư duy thuần túy, không cần dựa vào các tri thức cụ thể",
+      "Các khoa học chuyên ngành đã phát triển độc lập nên triết học chỉ nghiên cứu tâm lý",
+      "Triết học không thể hình thành từ mảnh đất trống, mà phải dựa vào các tri thức khác để khái quát và định hướng ứng dụng"
+    ],
+    "answer": 3,
+    "explanation": "Dù ở thời cổ đại các khoa học độc lập chưa hình thành, triết học vẫn dựa trên vốn tri thức phong phú về toán học, cơ học, y học, giải phẫu học... để khái quát thành luận thuyết.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "Triết học không thể hình thành từ mảnh đất trống, mà phải dựa vào các tri thức khác để khái quát và định hướng ứng dụng."
+  },
+  {
+    "question": "Theo giáo trình, thuật ngữ \"triết học\" và thuật ngữ \"triết gia\" (philosophos) lần đầu tiên xuất hiện gắn liền với tên tuổi của những ai?",
+    "options": [
+      "\"Triết học\" trong trường phái Socrates; \"Triết gia\" đầu tiên ở Heraclitus",
+      "\"Triết học\" ở Plato; \"Triết gia\" đầu tiên ở Aristotle",
+      "\"Triết học\" ở Thales; \"Triết gia\" đầu tiên ở Epicurus",
+      "\"Triết học\" ở Democritos; \"Triết gia\" đầu tiên ở Pythagoras"
+    ],
+    "answer": 0,
+    "explanation": "Thuật ngữ \"triết học\" được sử dụng lần đầu trong trường phái Socrates, còn \"triết gia\" (philosophos) xuất hiện đầu tiên ở Heraclitus để chỉ người nghiên cứu bản chất sự vật.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "“Triết học” là thuật ngữ được sử dụng lần đầu tiên trong trường phái Socrates (Xôcrát). Còn thuật ngữ “Triết gia” (philosophos) đầu tiên xuất hiện ở Heraclitus (Hêraclit), dùng để chỉ người nghiên cứu về bản chất của sự vật"
+  },
+  {
+    "question": "Trong luận điểm \"Nhưng các triết gia không mọc lên như nấm từ trái đất, họ là sản phẩm của thời đại của mình, của dân tộc mình...\", C. Mác muốn nhấn mạnh điều gì?",
+    "options": [
+      "Triết gia là những cá nhân tách rời hoàn toàn khỏi đời sống kinh tế và văn hóa dân tộc",
+      "Tư tưởng triết học bắt nguồn từ điều kiện lịch sử - xã hội, thời đại và dân tộc cụ thể",
+      "Mọi hệ thống triết học đều chỉ do cảm hứng ngẫu nhiên của cá nhân tạo nên",
+      "Triết học chỉ nảy sinh trong xã hội nguyên thủy chưa có phân công lao động"
+    ],
+    "answer": 1,
+    "explanation": "C. Mác khẳng định mỗi triết gia đều gắn bó với cội nguồn xã hội, kết tinh tinh hoa tinh thần của thời đại và dân tộc mình vào trong tư tưởng triết học.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "“Nhưng các triết gia không mọc lên như nấm từ trái đất, họ là sản phẩm của thời đại của mình, của dân tộc mình, mà dòng sữa tỉnh tế nhất, quý giá và vô hình được tập trung lại trong những tư tưởng triết học”"
+  },
+  {
+    "question": "Vì sao triết học ngay từ khi ra đời trong xã hội có giai cấp đã mang trong mình tính giai cấp sâu sắc và công khai tính đảng?",
+    "options": [
+      "Vì triết học ra đời trước khi có sự phân công lao động xã hội",
+      "Vì các nhà triết học thời cổ đại đều xuất thân từ tầng lớp nô lệ",
+      "Vì triết học gắn với sự tồn tại mang tính pháp lý của chế độ sở hữu tư nhân về tư liệu sản xuất, trật tự giai cấp và bộ máy nhà nước",
+      "Vì mọi triết thuyết đều phủ nhận sự tồn tại của bộ máy nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Khi xã hội phân hóa giai cấp, có tư hữu được luật định và có nhà nước, các học thuyết triết học tất yếu phục vụ cho lợi ích của những giai cấp, lực lượng xã hội nhất định.",
+    "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+    "quote": "Với sự tồn tại mang tính pháp lý của chế độ sở hữu tư nhân về tư liệu sản xuất, của trật tự giai cấp và của bộ máy nhà nước, triết học đã mang trong mình tính giai cấp sâu sắc, nó công khai tính đảng là phục vụ cho lợi ích của những giai cấp, những lực lượng xã hội nhất định."
+  },
+  {
+    "question": "So với các loại hình tri thức xây dựng thế giới quan dựa trên niềm tin và quan niệm tưởng tượng, điểm khác biệt đặc thù của triết học là gì?",
+    "options": [
+      "Triết học sử dụng các tín điều tôn giáo để giải thích thế giới",
+      "Triết học chỉ mô tả các sự kiện riêng lẻ bằng cảm xúc chủ quan",
+      "Triết học dựa vào mặc khải siêu nhiên thay cho kinh nghiệm thực tiễn",
+      "Triết học sử dụng các công cụ lý tính, các tiêu chuẩn lôgích và những kinh nghiệm đã khám phá thực tại để diễn tả thế giới"
+    ],
+    "answer": 3,
+    "explanation": "Triết học không xây dựng thế giới quan bằng niềm tin mù quáng hay tưởng tượng mà dùng lý tính, lôgích và kinh nghiệm thực tại để khái quát thành lý luận.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Nhưng khác với các loại hình tri thức xây dựng thế giới quan dựa trên niềm tin và quan niệm tưởng tượng về thế giới, triết học sử dụng các công cụ lý tính, các tiêu chuẩn lôgích và những kinh nghiệm mà con người đã khám phá thực tại để diễn tả thế giới và khái quát thế giới quan bằng lý luận."
+  },
+  {
+    "question": "Theo định nghĩa của Bách khoa thư Britannica được trích trong giáo trình, triết học là sự xem xét thực tại với những tính chất nào sau đây?",
+    "options": [
+      "Lý tính, trừu tượng và có phương pháp về thực tại với tính cách là một chỉnh thể hoặc những khía cạnh nền tảng của kinh nghiệm và sự tồn tại người",
+      "Cảm tính, cụ thể và ngẫu nhiên về từng hiện tượng tự nhiên tách rời nhau",
+      "Tín ngưỡng, mặc khải và phi thực nghiệm về thế giới bên kia",
+      "Thực nghiệm thuần túy trong phòng thí nghiệm về cấu tạo vật lý của vật chất"
+    ],
+    "answer": 0,
+    "explanation": "Định nghĩa trong Bách khoa thư Britannica nhấn mạnh ba đặc trưng phương pháp luận của triết học là lý tính, trừu tượng và có phương pháp khi xem xét thực tại như một chỉnh thể.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Triết học là sự xem xét lý tính, trừu tượng và có phương pháp về thực tại với tính cách là một chỉnh thể hoặc những khía cạnh nền tảng của kinh nghiệm và sự tổn tại người."
+  },
+  {
+    "question": "Theo tổng kết các định nghĩa về triết học trong giáo trình, khách thể khám phá của triết học là gì?",
+    "options": [
+      "Chỉ thế giới tự nhiên vô sinh nằm bên ngoài con người",
+      "Thế giới (gồm cả thế giới bên trong và bên ngoài con người) trong hệ thống chỉnh thể toàn vẹn vốn có của nó",
+      "Chỉ các hiện tượng tâm lý cá nhân tách rời đời sống xã hội",
+      "Chỉ các quy luật cơ học của những vật thể vĩ mô"
+    ],
+    "answer": 1,
+    "explanation": "Khách thể của triết học không bị giới hạn ở một bộ phận hẹp mà là toàn bộ thế giới bên trong lẫn bên ngoài con người trong tính chỉnh thể toàn vẹn.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Khách thể khám phá của triết học là thế giới (gồm cả thế giới bên trong và bên ngoài con người) trong hệ thống chỉnh thể toàn vẹn vốn có của nó."
+  },
+  {
+    "question": "Theo giáo trình, nhận định nào sau đây KHÔNG đúng khi nói về đặc trưng tri thức triết học trong các định nghĩa?",
+    "options": [
+      "Tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới",
+      "Triết học là loại hình nhận thức đặc thù, độc lập với khoa học và khác biệt với tôn giáo",
+      "Tri thức triết học chỉ bao gồm các mô tả kinh nghiệm vụn vặt, không mang tính nguyên tắc nền tảng",
+      "Tri thức triết học bao gồm những nguyên tắc cơ bản, những đặc trưng bản chất về mọi tồn tại"
+    ],
+    "answer": 2,
+    "explanation": "Triết học luôn mang tính hệ thống, lôgích và trừu tượng cao, bao gồm các nguyên tắc cơ bản và quan điểm nền tảng chứ không phải kinh nghiệm vụn vặt.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Với tư cách là loại hình nhận thức đặc thù, độc lập với khoa học và khác biệt với tôn giáo, tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới, bao gồm những nguyên tắc cơ bản, những đặc trưng bản chất và những quan điểm nền tảng về mọi tồn tại."
+  },
+  {
+    "question": "Triết học khác với các khoa học khác chủ yếu ở phương diện nào?",
+    "options": [
+      "Không sử dụng tư duy lôgích trong nghiên cứu",
+      "Chỉ dựa vào niềm tin tôn giáo mà không cần tổng kết lịch sử khoa học",
+      "Chỉ nghiên cứu thế giới tinh thần mà bỏ qua giới tự nhiên",
+      "Tính đặc thù của hệ thống tri thức khoa học và phương pháp nghiên cứu"
+    ],
+    "answer": 3,
+    "explanation": "Tri thức triết học có tính khái quát cao dựa trên trừu tượng hóa sâu sắc và phương pháp xem xét thế giới như một chỉnh thể, tạo nên sự khác biệt với các khoa học chuyên ngành.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Triết học khác với các khoa học khác ở tính đặc thù của hệ thống tri thức khoa học và phương pháp nghiên cứu."
+  },
+  {
+    "question": "Theo giáo trình, phương pháp nghiên cứu đặc thù của triết học được xác định như thế nào?",
+    "options": [
+      "Xem xét thế giới như một chỉnh thể trong mối quan hệ giữa các yếu tố và tìm cách đưa ra một hệ thống các quan niệm về chỉnh thể đó",
+      "Tách rời từng bộ phận của sự vật khỏi mọi mối liên hệ để khảo sát riêng lẻ",
+      "Chỉ dùng phương pháp thí nghiệm hóa học và vật lý trong phòng thí nghiệm",
+      "Dựa hoàn toàn vào trực giác tâm linh, không cần hệ thống hóa quan niệm"
+    ],
+    "answer": 0,
+    "explanation": "Khác với các khoa học cụ thể nghiên cứu từng mặt riêng biệt, triết học tiếp cận thế giới như một chỉnh thể thống nhất và xây dựng hệ thống quan niệm lý luận về chỉnh thể ấy.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Phương pháp nghiên cứu của triết học là xem xét thế giới như một chỉnh thể trong mối quan hệ giữa các yếu tố và tìm cách đưa ra một hệ thống các quan niệm về chỉnh thể đó."
+  },
+  {
+    "question": "Theo giáo trình, \"Không phải mọi triết học đều là khoa học\". Trình độ khoa học của một học thuyết triết học phụ thuộc vào những yếu tố nào?",
+    "options": [
+      "Sự ủng hộ của giới cầm quyền và quy mô trường phái",
+      "Sự phát triển của đối tượng nghiên cứu, hệ thống tri thức và hệ thống phương pháp nghiên cứu",
+      "Số lượng tác phẩm thành văn còn lưu giữ được đến ngày nay",
+      "Mức độ phù hợp với các tín điều tôn giáo truyền thống"
+    ],
+    "answer": 1,
+    "explanation": "Dù mọi học thuyết đều là những \"vòng khâu\" trên đường xoáy ốc của tư tưởng, tính khoa học của một học thuyết phụ thuộc vào đối tượng, hệ thống tri thức và hệ thống phương pháp của nó.",
+    "section": "Chương 1, I.1.b Khái niệm triết học",
+    "quote": "Trình độ khoa học của một học thuyết triết học phụ thuộc vào sự phát triển của đối tượng nghiên cứu, hệ thống tri thức và hệ thống phương pháp nghiên cứu."
+  },
+  {
+    "question": "Các lĩnh vực tri thức vốn nằm trong triết học từ thời cổ đại mới dần tách ra thành các ngành khoa học riêng vào khoảng thời gian nào?",
+    "options": [
+      "Từ thế kỷ V đến thế kỷ VIII",
+      "Từ thế kỷ XI đến thế kỷ XIII",
+      "Từ thế kỷ XV đến thế kỷ XVII",
+      "Từ cuối thế kỷ XIX đến đầu thế kỷ XX"
+    ],
+    "answer": 2,
+    "explanation": "Ban đầu triết học bao hàm tri thức của mọi lĩnh vực (toán học, vật lý, thiên văn...), và phải đến thế kỷ XV - XVII các ngành khoa học riêng mới dần tách ra.",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "Ngay từ khi ra đời, triết học được xem là hình thái cao nhất của tri thức, bao hàm trong nó tri thức của tất cả các lĩnh vực mà mãi về sau, từ thế kỷ XV đến thế kỷ XVII, mới dần thuộc về các ngành khoa học riêng."
+  },
+  {
+    "question": "Theo S. Hawking được dẫn trong giáo trình, ai là người đứng ở đỉnh cao nhất trong số các nhà triết học coi \"toàn bộ kiến thức của loài người trong đó có khoa học tự nhiên là thuộc lĩnh vực của họ\"?",
+    "options": [
+      "Socrates",
+      "R. Descartes",
+      "L. Feuerbach",
+      "I. Kant"
+    ],
+    "answer": 3,
+    "explanation": "S. Hawking nhận xét I. Kant là đỉnh cao của những nhà triết học vĩ đại coi cả khoa học tự nhiên thuộc phạm vi triết học, điều này góp phần làm nảy sinh quan niệm \"khoa học của mọi khoa học\".",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "Theo S. Hawking, I. Kant (Cantơ) là người đứng ở đỉnh cao nhất trong số các nhà triết học vĩ đại của nhân loại - những người coi “toàn bộ kiến thức của loài người trong đó có khoa học tự nhiên là thuộc lĩnh vực của hợ”."
+  },
+  {
+    "question": "Theo giáo trình, sự kiện khoa học nào đã mở đường cho các khoa học Tây Âu thế kỷ XV - XVI dần phục hưng, tạo cơ sở tri thức cho sự phát triển mới của triết học?",
+    "options": [
+      "\"Cuộc cách mạng\" Copernicus (Côpécních)",
+      "Sự ra đời của định luật bảo toàn và chuyển hóa năng lượng",
+      "Học thuyết tế bào của Schleiden và Schwann",
+      "Thuyết tương đối của A. Einstein"
+    ],
+    "answer": 0,
+    "explanation": "Sau thời trung cổ bị thần học chi phối, phải đến sau \"cuộc cách mạng\" Copernicus với thuyết nhật tâm thì khoa học Tây Âu thế kỷ XV - XVI mới phục hưng và thúc đẩy triết học phát triển.",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "Phải đến sau “cuộc cách mạng” Copernicus (Côpécních), các khoa học Tây Âu thế kỷ XV, XVI mới dần phục hưng, tạo cơ sở tri thức cho sự phát triển mới của triết học."
+  },
+  {
+    "question": "Trong lịch sử triết học trước C. Mác, V.I. Lênin đặc biệt đánh giá cao công lao của trào lưu nào trong cuộc quyết chiến chống tàn dư tư tưởng thời trung cổ và chế độ phong kiến?",
+    "options": [
+      "Các nhà triết học kinh viện Tây Âu",
+      "Các nhà duy vật Pháp thế kỷ XVIII",
+      "Các nhà hoài nghi luận Hy Lạp cổ đại",
+      "Các nhà thần học Kitô giáo thời trung cổ"
+    ],
+    "answer": 1,
+    "explanation": "V.I. Lênin ca ngợi các nhà duy vật Pháp (như Diderot, Helvetius...) đã giữ lập trường triệt để, trung thành với khoa học tự nhiên và chống lại mê tín, phong kiến.",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "V.I. Lênin đặc biệt đánh giá cao công lao của các nhà duy vật Pháp thời kỳ này đối với sự phát triển chủ nghĩa duy vật trong lịch sử triết học trước C. Mác."
+  },
+  {
+    "question": "Theo giáo trình, học thuyết triết học nào là học thuyết cuối cùng thể hiện tham vọng coi triết học là \"khoa học của các khoa học\"?",
+    "options": [
+      "Triết học cổ đại của Aristotle",
+      "Triết học của F. Bacon",
+      "Triết học của G.W.F. Hegel",
+      "Triết học của L. Feuerbach"
+    ],
+    "answer": 2,
+    "explanation": "Hegel tự coi triết học của mình là hệ thống nhận thức phổ biến, còn các khoa học riêng biệt chỉ là mắt khâu phụ thuộc, là lôgích học ứng dụng; đến triết học Mác tham vọng này bị xóa bỏ triệt để.",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "Triết học Hegel là học thuyết triết học cuối cùng thể hiện tham vọng đó. Hegel tự coi triết học của mình là một hệ thống nhận thức phổ biến, trong đó những ngành khoa học riêng biệt chỉ là những mắt khâu phụ thuộc vào triết học, là lôgích học ứng dụng."
+  },
+  {
+    "question": "Mặc dù nhiều học thuyết triết học hiện đại ở phương Tây muốn thu hẹp đối tượng vào mô tả hiện tượng tinh thần, phân tích ngữ nghĩa hay chú giải văn bản, điểm chung của các học thuyết triết học vẫn là gì?",
+    "options": [
+      "Đều phủ nhận vai trò của tư duy con người trong nhận thức thế giới",
+      "Đều quy mọi hiện tượng tự nhiên về các quy luật cơ học cổ điển",
+      "Đều đồng nhất triết học với các giáo điều thần học",
+      "Nghiên cứu những vấn đề chung nhất của giới tự nhiên, của xã hội và con người, mối quan hệ của con người và tư duy với thế giới"
+    ],
+    "answer": 3,
+    "explanation": "Dù có nhiều xu hướng rẽ nhánh khác nhau, cái chung xuyên suốt mọi học thuyết triết học vẫn là tìm hiểu những vấn đề chung nhất về tự nhiên, xã hội, con người và quan hệ tư duy - thế giới.",
+    "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+    "quote": "Mặc dù vậy, cái chung trong các học thuyết triết học là nghiên cứu những vấn đề chung nhất của giới tự nhiên, của xã hội và con người, mối quan hệ của con người, của tư duy con người nói riêng với thế giới."
+  },
+  {
+    "question": "Khái niệm \"Thế giới quan\" (Weltanschauung) lần đầu tiên được nhà triết học nào sử dụng và trong tác phẩm nào?",
+    "options": [
+      "I. Kant trong tác phẩm \"Phê phán năng lực phán đoán\" (1790)",
+      "G.W.F. Hegel trong tác phẩm \"Hiện tượng học tinh thần\"",
+      "F. Schelling trong tác phẩm \"Hệ thống chủ nghĩa duy tâm tiên nghiệm\"",
+      "Ph. Ăngghen trong tác phẩm \"Biện chứng của tự nhiên\""
+    ],
+    "answer": 0,
+    "explanation": "I. Kant dùng thuật ngữ Weltanschauung lần đầu năm 1790 để chỉ thế giới trong sự cảm nhận của con người; sau đó Schelling, Hegel, Goethe và Ranke tiếp tục bổ sung và phổ biến khái niệm này.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "“Thế giới quan” là khái niệm có gốc từ tiếng Đức “Weltanschauung”, lần đầu tiên được Kant sử dụng trong tác phẩm Phê phán năng lực phán đoán (Rritik der Drteilskraft, 1790), dùng để chỉ thế giới quan sát được với nghĩa là thế giới trong sự cảm nhận của con người."
+  },
+  {
+    "question": "Theo giáo trình, mối quan hệ giữa \"thế giới quan\" và \"nhân sinh quan\" được hiểu như thế nào?",
+    "options": [
+      "Nhân sinh quan là khái niệm rộng hơn, bao trùm toàn bộ thế giới quan",
+      "Thế giới quan thường được coi là bao hàm trong nó nhân sinh quan",
+      "Thế giới quan và nhân sinh quan hoàn toàn tách rời, không liên quan đến nhau",
+      "Nhân sinh quan chỉ đề cập đến giới tự nhiên vô sinh, không đề cập đến con người"
+    ],
+    "answer": 1,
+    "explanation": "Thế giới quan là hệ thống quan điểm về toàn bộ thế giới và vị trí con người trong đó, nên nó bao hàm cả nhân sinh quan — tức quan niệm về đời sống và định hướng giá trị hoạt động của con người.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Thế giới quan thường được coi là bao hàm trong nó nhân sinh quan - vì nhân sinh quan là quan niệm của con người về đời sống với các nguyên tắc, thái độ và định hướng giá trị của hoạt động con người."
+  },
+  {
+    "question": "Trong cấu trúc của thế giới quan gồm tri thức, niềm tin và lý tưởng, điều kiện để tri thức thực sự gia nhập vào thế giới quan là gì?",
+    "options": [
+      "Tri thức chỉ cần được ghi nhớ máy móc từ sách vở",
+      "Tri thức phải tách rời khỏi mọi kiểm nghiệm thực tiễn",
+      "Tri thức phải được kiểm nghiệm ít nhiều trong thực tiễn và trở thành niềm tin",
+      "Tri thức phải phủ nhận hoàn toàn vai trò của lý trí"
+    ],
+    "answer": 2,
+    "explanation": "Tri thức là cơ sở trực tiếp hình thành thế giới quan, nhưng tri thức đơn thuần chưa phải thế giới quan; nó phải qua kiểm nghiệm thực tiễn để chuyển hóa thành niềm tin.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Những thành phần chủ yếu của thế giới quan là tri thức, niềm tin và lý tưởng; trong đó tri thức là cơ sở trực tiếp hình thành thế giới quan, nhưng tri thức chỉ gia nhập thế giới quan khi đã được kiểm nghiệm ít nhiều trong thực tiễn và trở thành niềm tin."
+  },
+  {
+    "question": "Thành phần nào được xem là trình độ phát triển cao nhất của thế giới quan?",
+    "options": [
+      "Tri thức cảm tính",
+      "Kinh nghiệm thông thường",
+      "Cảm xúc ngẫu nhiên",
+      "Lý tưởng"
+    ],
+    "answer": 3,
+    "explanation": "Lý tưởng là đỉnh cao trong cấu trúc thế giới quan, đóng vai trò mục tiêu dẫn dắt tư duy và hành động giúp con người có phương hướng chiếm lĩnh hiện thực.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Lý tưởng là trình độ phát triển cao nhất của thế giới quan. Với tính cách là hệ quan điểm chỉ dẫn tư duy và hành động, thế giới quan là phương thức để con người chiếm lĩnh hiện thực, thiếu thế giới quan, con người không có phương hướng hành động."
+  },
+  {
+    "question": "Theo giáo trình, luận điểm nào sau đây KHÔNG phải là lý do khẳng định triết học là hạt nhân lý luận của thế giới quan?",
+    "options": [
+      "Triết học thay thế hoàn toàn mọi tri thức kinh nghiệm và cảm xúc của cá nhân trong đời sống",
+      "Bản thân triết học chính là thế giới quan",
+      "Trong các thế giới quan khác như thế giới quan của các khoa học cụ thể, dân tộc hay thời đại, triết học bao giờ cũng là nhân tố cốt lõi",
+      "Thế giới quan triết học như thế nào sẽ quy định các thế giới quan và các quan niệm khác như thế"
+    ],
+    "answer": 0,
+    "explanation": "Triết học là hạt nhân của thế giới quan vì bản thân nó là thế giới quan, là cốt lõi của các thế giới quan khác, ảnh hưởng đến thế giới quan tôn giáo/kinh nghiệm và quy định chúng, chứ không thay thế mọi kinh nghiệm hay cảm xúc cá nhân.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Thứ nhất, bản thân triết học chính là thế giới quan. Thứ hai, trong các thế giới quan khác như thế giới quan của các khoa học cụ thể, thế giới quan của các dân tộc, hay các thời đại... triết học bao giờ cũng là thành phần quan trọng, đóng vai trò là nhân tố cốt lõi."
+  },
+  {
+    "question": "Vì sao thế giới quan duy vật biện chứng được coi là đỉnh cao của các loại thế giới quan đã từng có trong lịch sử?",
+    "options": [
+      "Vì nó đặt niềm tin vào các tín điều siêu nhiên cao hơn lý trí",
+      "Vì nó đòi hỏi thế giới phải được xem xét dựa trên những nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển",
+      "Vì nó xem xét mọi sự vật ở trạng thái cô lập, bất biến và tách rời nhau",
+      "Vì nó quy mọi hiện tượng xã hội về các quy luật của cơ học cổ điển"
+    ],
+    "answer": 1,
+    "explanation": "Nhờ dựa trên hai nguyên lý về mối liên hệ phổ biến và sự phát triển, thế giới quan duy vật biện chứng nhận thức thế giới và con người theo quan điểm toàn diện, lịch sử, cụ thể và phát triển.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Thế giới quan duy vật biện chứng được coi là đỉnh cao của các loại thế giới quan đã từng có trong lịch sử vì thế giới quan này đòi hỏi thế giới phải được xem xét dựa trên những nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển."
+  },
+  {
+    "question": "Trong tác phẩm \"Biện chứng của tự nhiên\", Ph. Ăngghen khẳng định điều gì về mối quan hệ giữa các nhà khoa học tự nhiên và triết học?",
+    "options": [
+      "Các nhà khoa học tự nhiên chỉ cần thực nghiệm, hoàn toàn không bị bất kỳ thứ triết học nào chi phối",
+      "Những người phủ nhận triết học thường đạt tới tư duy lý luận cao nhất",
+      "Dù các nhà khoa học tự nhiên có làm gì đi nữa thì họ cũng vẫn bị triết học chi phối",
+      "Triết học chỉ chi phối khoa học xã hội, không ảnh hưởng đến khoa học tự nhiên"
+    ],
+    "answer": 2,
+    "explanation": "Ph. Ăngghen chỉ rõ mọi nhà khoa học tự nhiên đều bị triết học chi phối; vấn đề chỉ là họ chọn bị chi phối bởi thứ triết học tồi tệ hợp mốt hay bởi tư duy lý luận dựa trên hiểu biết lịch sử tư tưởng.",
+    "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+    "quote": "Dù những nhà khoa học tự nhiên có làm gì đi nữa thì họ cũng vẫn bị triết học chi phối."
+  },
+  {
+    "question": "Vì sao vấn đề mối quan hệ giữa vật chất với ý thức được gọi là vấn đề cơ bản của triết học?",
+    "options": [
+      "Vì đây là vấn đề duy nhất tồn tại trong triết học thời cổ đại",
+      "Vì đây là vấn đề chỉ xuất hiện từ khi chủ nghĩa Mác ra đời",
+      "Vì các khoa học tự nhiên không bao giờ đề cập đến vật chất hay ý thức",
+      "Vì đó là vấn đề có ý nghĩa nền tảng và là điểm xuất phát để giải quyết tất cả những vấn đề còn lại của triết học"
+    ],
+    "answer": 3,
+    "explanation": "Trước khi giải quyết các vấn đề chuyên sâu, mọi trường phái triết học đều phải trả lời câu hỏi về quan hệ giữa vật chất và ý thức làm điểm xuất phát và cơ sở lập trường.",
+    "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+    "quote": "Triết học, khác với một số loại hình nhận thức khác, trước khi giải quyết các vấn đề cụ thể của mình, nó buộc phải giải quyết một vấn đề có ý nghĩa nền tảng và là điểm xuất phát để giải quyết tất cả những vấn đề còn lại - vấn đề về mối quan hệ giữa vật chất với ý thức."
+  },
+  {
+    "question": "Theo giáo trình, tất cả các đối tượng nhận thức phức tạp như linh hồn, linh cảm, vô thức, ánh sáng, hạt Quark, hạt Strangelet hay trường (Sphere) rốt cuộc có vị trí như thế nào?",
+    "options": [
+      "Không phải là hiện tượng gì khác nằm ngoài vật chất và ý thức",
+      "Chỉ thuộc về thế giới tự nhiên vô sinh tách rời tư duy",
+      "Hoàn toàn là sản phẩm tưởng tượng của thần thoại nguyên thủy",
+      "Nằm ngoài cả vật chất lẫn ý thức trong một thực thể thứ ba"
+    ],
+    "answer": 0,
+    "explanation": "Dù đối tượng nhận thức đa dạng, lạ lùng hay phức tạp đến đâu, xét về bản chất triết học chúng đều hoặc là hiện tượng vật chất độc lập với ý thức, hoặc là hiện tượng thuộc tinh thần, ý thức.",
+    "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+    "quote": "Những đối tượng nhận thức lạ lùng, huyền bí, hay phức tạp như linh hồn, đấng siêu nhiên, linh cảm, vô thức, vật thể, tia vũ trụ, ánh sáng, hạt Quark, hạt Strangelet, hay trường (Sphere)..., tất cả cho đến nay vẫn không phải là hiện tượng gì khác nằm ngoài vật chất và ý thức."
+  },
+  {
+    "question": "Nội dung của mặt thứ hai trong vấn đề cơ bản của triết học trả lời cho câu hỏi lớn nào?",
+    "options": [
+      "Giữa vật chất và ý thức cái nào có trước, cái nào quyết định cái nào?",
+      "Con người có khả năng nhận thức được thế giới hay không?",
+      "Thế giới vật chất tồn tại ở trạng thái tĩnh tại hay vận động?",
+      "Triết học có phải là khoa học của mọi khoa học hay không?"
+    ],
+    "answer": 1,
+    "explanation": "Mặt thứ nhất giải quyết tính thứ nhất giữa vật chất và ý thức, còn mặt thứ hai đặt câu hỏi về khả năng nhận thức thế giới của con người, làm căn cứ phân chia thuyết khả tri và bất khả tri.",
+    "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+    "quote": "Mặt thứ hai. Con người có khả năng nhận thức được thế giới hay không? Nói cách khác, khi khám phá sự vật và hiện tượng, con người có dám tin rằng mình sẽ nhận thức được sự vật và hiện tượng hay không."
+  },
+  {
+    "question": "Theo giáo trình, việc giải quyết vấn đề cơ bản của triết học có vai trò gì đối với mỗi học thuyết và triết gia?",
+    "options": [
+      "Chỉ có ý nghĩa trong việc phân chia lịch sử triết học cổ đại",
+      "Không ảnh hưởng đến thế giới quan mà chỉ ảnh hưởng đến phương pháp thực nghiệm",
+      "Xác định nền tảng, điểm xuất phát để giải quyết các vấn đề khác, đồng thời xác định lập trường và thế giới quan",
+      "Giúp các học thuyết triết học tránh phải trả lời câu hỏi về vật chất và ý thức"
+    ],
+    "answer": 2,
+    "explanation": "Thông qua cách giải quyết vấn đề cơ bản, mỗi trường phái triết học xác lập được điểm xuất phát lý luận và bộc lộ rõ lập trường, thế giới quan của mình.",
+    "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+    "quote": "Rhi giải quyết vấn đề cơ bản, mỗi triết học không chỉ xác định nền tảng và điểm xuất phát của mình để giải quyết các vấn đề khác mà thông qua đó, lập trường, thế giới quan của các học thuyết và của các triết gia cũng được xác định."
+  },
+  {
+    "question": "Nhận định nào sau đây đúng về thái độ của các trường phái triết học đối với mối quan hệ giữa vật chất và ý thức, giữa tồn tại và tư duy?",
+    "options": [
+      "Chỉ các trường phái duy vật mới giải quyết vấn đề này, còn duy tâm thì bỏ qua",
+      "Triết học hiện đại đã hoàn toàn gạt bỏ vấn đề này ra khỏi phạm vi nghiên cứu",
+      "Các trường phái nhị nguyên luận không cần đề cập đến vật chất và ý thức",
+      "Bất kỳ trường phái triết học nào cũng không thể lảng tránh việc giải quyết vấn đề này"
+    ],
+    "answer": 3,
+    "explanation": "Dù trực tiếp hay gián tiếp, mọi trường phái triết học muốn giải quyết các vấn đề chuyên sâu đều buộc phải đối diện với câu hỏi về quan hệ giữa tồn tại bên ngoài tư duy và thế giới tinh thần.",
+    "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+    "quote": "Bất kỳ trường phái triết học nào cũng không thể lảng tránh giải quyết vấn đề này - Mối quan hệ giữa vật chất và ý thức, giữa tồn tại và tư duy."
+  },
+  {
+    "question": "Dù còn mang tính trực quan, ngây thơ, vì sao chủ nghĩa duy vật chất phác thời cổ đại vẫn được đánh giá về cơ bản là đúng?",
+    "options": [
+      "Vì nó đã lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến thần linh, thượng đế hay các lực lượng siêu nhiên",
+      "Vì nó đã đưa ra định nghĩa khoa học hoàn chỉnh về phạm trù vật chất",
+      "Vì nó đã vận dụng thành công các thành tựu của cơ học cổ điển",
+      "Vì nó đã kết hợp triệt để chủ nghĩa duy vật với phép biện chứng khoa học"
+    ],
+    "answer": 0,
+    "explanation": "Tuy hạn chế bởi trình độ nhận thức thời cổ đại, chủ nghĩa duy vật chất phác đã xuất phát từ chính thế giới tự nhiên để lý giải thế giới thay vì tìm nguyên nhân ở thần linh hay lực lượng siêu nhiên.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Tuy hạn chế do trình độ nhận thức thời đại về vật chất và cấu trúc vật chất, nhưng chủ nghĩa duy vật chất . phác thời cổ đại về cơ bản là đúng vì nó đã lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến thần linh, thượng đế hay các lực lượng siêu nhiên."
+  },
+  {
+    "question": "Tuy không phản ánh đúng hiện thực trong toàn cục, chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII đã có đóng góp lịch sử gì?",
+    "options": [
+      "Khắc phục hoàn toàn hạn chế máy móc của cơ học cổ điển",
+      "Góp phần không nhỏ vào việc đẩy lùi thế giới quan duy tâm và tôn giáo, đặc biệt ở thời kỳ chuyển tiếp từ đêm trường trung cổ sang thời phục hưng",
+      "Xây dựng phép biện chứng duy vật làm công cụ cải tạo xã hội",
+      "Chứng minh thế giới là kết quả tha hóa của ý niệm tuyệt đối"
+    ],
+    "answer": 1,
+    "explanation": "Dù nhìn thế giới như một cỗ máy cơ học tĩnh tại, chủ nghĩa duy vật siêu hình đã đóng vai trò tích cực trong cuộc đấu tranh chống lại thế giới quan duy tâm và thần học trung cổ.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Tuy không phản ánh đúng hiện thực trong toàn cục nhưng chủ nghĩa duy vật siêu hình đã góp phần không nhỏ vào việc đẩy lùi thế giới quan duy tâm và tôn giáo, đặc biệt là ở thời kỳ chuyển tiếp từ đêm trường trung cổ sang thời phục hưng."
+  },
+  {
+    "question": "So với các hình thức chủ nghĩa duy vật trước đó, điểm nổi bật về vai trò thực tiễn của chủ nghĩa duy vật biện chứng là gì?",
+    "options": [
+      "Đồng nhất vật chất với một vài dạng vật chất cụ thể trong tự nhiên",
+      "Nhìn thế giới như một cỗ máy khổng lồ với các bộ phận tĩnh tại",
+      "Không chỉ phản ánh hiện thực đúng như chính bản thân nó tồn tại mà còn là công cụ hữu hiệu giúp các lực lượng tiến bộ cải tạo hiện thực",
+      "Thừa nhận vai trò sáng tạo thế giới của tinh thần tuyệt đối"
+    ],
+    "answer": 2,
+    "explanation": "Chủ nghĩa duy vật biện chứng khắc phục hạn chế của duy vật chất phác và duy vật siêu hình, vừa phản ánh đúng hiện thực khách quan vừa phục vụ đắc lực cho công cuộc cải tạo thế giới.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Chủ nghĩa duy vật biện chứng không chỉ phản ánh hiện thực đúng như chính bản thân nó tổn tại mà còn là một công cụ hữu hiệu giúp những lực lượng tiến bộ trong xã hội cải tạo hiện thực ấy."
+  },
+  {
+    "question": "Chủ nghĩa duy vật biện chứng - hình thức cơ bản thứ ba của chủ nghĩa duy vật - được C. Mác và Ph. Ăngghen xây dựng vào thời gian nào?",
+    "options": [
+      "Những năm 20 của thế kỷ XVIII",
+      "Cuối thế kỷ XVII",
+      "Đầu thế kỷ XX",
+      "Những năm 40 của thế kỷ XIX"
+    ],
+    "answer": 3,
+    "explanation": "C. Mác và Ph. Ăngghen sáng lập chủ nghĩa duy vật biện chứng vào những năm 40 của thế kỷ XIX trên cơ sở kế thừa tinh hoa tư tưởng trước đó và thành tựu khoa học đương thời, sau đó được V.I. Lênin phát triển.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Chủ nghĩa duy vật biện chứng là hình thức cơ bản thứ ba của chủ nghĩa duy vật, do C. Mác và Ph. Ăngghen xây dựng vào những năm 40 của thế kỷ XIX, sau đó được V.I. Lênin phát triển."
+  },
+  {
+    "question": "Về phương diện nhận thức luận, sai lầm của chủ nghĩa duy tâm bắt nguồn từ đâu?",
+    "options": [
+      "Cách xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức mang tính biện chứng",
+      "Việc dựa vào thực nghiệm khoa học tự nhiên để giải thích giới tự nhiên",
+      "Việc thừa nhận sự tồn tại khách quan của thế giới vật chất bên ngoài ý thức",
+      "Việc kết hợp lao động trí óc với lao động chân tay trong sản xuất"
+    ],
+    "answer": 0,
+    "explanation": "Ngoài nguồn gốc xã hội (sự tách rời lao động trí óc và lao động chân tay), về mặt nhận thức luận chủ nghĩa duy tâm nảy sinh do thổi phồng, tuyệt đối hóa một khâu của quá trình nhận thức.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Về phương diện nhận thức luận, sai lầm cố ý của chủ nghĩa duy tâm bắt nguồn từ cách xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức mang tính biện chứng của con người."
+  },
+  {
+    "question": "Theo giáo trình, mặc dù thừa nhận cả hai bản nguyên vật chất và tinh thần, xét đến cùng thuyết nhị nguyên luận thuộc về trường phái triết học nào?",
+    "options": [
+      "Chủ nghĩa duy vật chất phác",
+      "Chủ nghĩa duy tâm",
+      "Chủ nghĩa duy vật siêu hình",
+      "Thuyết khả tri duy vật"
+    ],
+    "answer": 1,
+    "explanation": "Các nhà nhị nguyên luận (tiêu biểu là Descartes) thường dao động giữa duy vật và duy tâm tùy vấn đề và thời điểm, nhưng xét đến cùng vẫn rơi vào lập trường chủ nghĩa duy tâm.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Song, xét đến cùng nhị nguyên luận thuộc về chủ nghĩa duy tâm."
+  },
+  {
+    "question": "Quan điểm nào dưới đây phản ánh đúng đặc trưng của chủ nghĩa duy tâm khách quan?",
+    "options": [
+      "Cho rằng cây cối, bàn ghế chỉ tồn tại khi có giác quan của con người cảm nhận trực tiếp",
+      "Cho rằng lửa hay nước là khởi nguyên vật chất sinh ra mọi sự vật trong vũ trụ",
+      "Cho rằng mọi biến đổi của tự nhiên và xã hội đều bắt nguồn từ một \"ý niệm\" hay \"tinh thần tuyệt đối\" tồn tại độc lập với con người",
+      "Cho rằng thế giới vận hành như một cỗ máy cơ học gồm những bộ phận tách rời, đứng yên"
+    ],
+    "answer": 2,
+    "explanation": "Khác với duy tâm chủ quan (quy sự vật về phức hợp cảm giác cá nhân), duy tâm khách quan coi bản nguyên thế giới là thực thể tinh thần khách quan có trước và độc lập với con người.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Chủ nghĩa duy tâm khách quan cũng thừa nhận tính thứ nhất của ý thức nhưng coi đó là thứ tỉnh thần khách quan có trước và tồn tại độc lập với con người. Thực thể tỉnh thần khách quan này thường được gọi bằng những cái tên khác nhau như ý niệm, tỉnh thần tuyệt đối, lý tính thế giới, v.v.."
+  },
+  {
+    "question": "Vì sao giáo trình khẳng định lịch sử triết học chủ yếu là lịch sử đấu tranh của hai trường phái duy vật và duy tâm?",
+    "options": [
+      "Vì trong lịch sử chưa từng xuất hiện thuyết nhị nguyên luận hay bất khả tri",
+      "Vì các nhà triết học chỉ quan tâm đến các quy luật của cơ học cổ điển",
+      "Vì chủ nghĩa duy vật và chủ nghĩa duy tâm có cùng bản chất nhận thức luận",
+      "Vì các quan điểm, học phái triết học dù phong phú, đa dạng đến mấy cũng chỉ thuộc về hai lập trường cơ bản đó"
+    ],
+    "answer": 3,
+    "explanation": "Mọi học thuyết triết học dù muôn hình muôn vẻ đều rốt cuộc quy về một trong hai lập trường cơ bản là duy vật hoặc duy tâm, tạo nên trục đấu tranh xuyên suốt lịch sử triết học.",
+    "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+    "quote": "Những quan điểm, học phái triết học thực tế rất phong phú và đa dạng, nhưng dù đa dạng đến mấy chúng cũng chỉ thuộc về hai lập trường cơ bản. Triết học, do vậy, được chia thành hai trường phái chính: chủ nghĩa duy vật và chủ nghĩa duy tâm."
+  },
+  {
+    "question": "Theo thuyết khả tri, mối quan hệ giữa cảm giác, biểu tượng, ý thức mà con người có được với bản thân sự vật là như thế nào?",
+    "options": [
+      "Về nguyên tắc là phù hợp với bản thân sự vật, giúp con người hiểu được bản chất của sự vật",
+      "Hoàn toàn đối lập và cắt đứt mọi liên hệ với bản thân sự vật",
+      "Chỉ phản ánh hình thức bề ngoài, không bao giờ chạm tới bản chất sự vật",
+      "Chỉ là sản phẩm chủ quan của tinh thần, không tương ứng với hiện thực nào"
+    ],
+    "answer": 0,
+    "explanation": "Thuyết khả tri khẳng định về nguyên tắc con người có thể nhận thức được bản chất sự vật vì hình ảnh, cảm giác, ý thức phản ánh phù hợp với bản thân sự vật.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Thuyết khả trị khẳng định về nguyên tắc con người có thể hiểu được bản chất của sự vật. Nói cách khác, cảm giác, biểu tượng, quan niệm và nói chung ý thức mà con người có được về sự vật về nguyên tắc là phù hợp với bản thân sự vật."
+  },
+  {
+    "question": "Nhận định nào sau đây là ĐÚNG về thuyết bất khả tri theo trình bày của giáo trình?",
+    "options": [
+      "Bất khả tri tuyệt đối phủ nhận mọi thực tại được cảm giác của con người",
+      "Bất khả tri không tuyệt đối phủ nhận thực tại siêu nhiên hay cảm giác, mà khẳng định ý thức không thể đạt tới thực tại tuyệt đối như nó vốn có",
+      "Bất khả tri khẳng định mọi kết quả nhận thức giác quan đều đạt tới thực tại tuyệt đối",
+      "Bất khả tri đồng nhất hình ảnh cảm tính của con người với bản thân đối tượng"
+    ],
+    "answer": 1,
+    "explanation": "Thuyết bất khả tri không phủ nhận niềm tin hay thực tại được cảm giác, nhưng cho rằng mọi thực tại tuyệt đối đều nằm ngoài kinh nghiệm nên nhận thức con người chỉ thu nhận được bề ngoài, hạn hẹp.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Bất khả tri không tuyệt đối phủ nhận những thực tại siêu nhiên hay thực tại được cảm giác của con người, nhưng vẫn khẳng định ý thức con người không thể đạt tới thực tại tuyệt đối hay thực tại như nó vốn có, vì mọi thực tại tuyệt đối đều nằm ngoài kinh nghiệm của con người về thế giới."
+  },
+  {
+    "question": "Thuật ngữ \"Thuyết bất khả tri\" (Agnosticism) được nhà triết học tự nhiên người Anh nào đưa ra vào năm 1869 trên cơ sở khái quát tư tưởng của D. Hume và I. Kant?",
+    "options": [
+      "F. Bacon",
+      "J. Locke",
+      "T.H. Huxley",
+      "G. Berkeley"
+    ],
+    "answer": 2,
+    "explanation": "T.H. Huxley (1825 - 1895) là người đặt ra thuật ngữ \"Thuyết bất khả tri\" vào năm 1869 nhằm khái quát thực chất lập trường của D. Hume và I. Kant.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Thuật ngữ “Thuyết bất khả tri” được đưa ra năm 1869 bởi T.H. Huxley (Hắcxli) (1825 - 1895), nhà triết học tự nhiên người Anh, người đã khái quát thực chất của lập trường này từ các tư tưởng triết học của D. Hume (Hium) và Kant."
+  },
+  {
+    "question": "Mặc dù cực đoan về mặt nhận thức, hoài nghi luận thời Phục hưng đã giữ vai trò lịch sử tích cực nào?",
+    "options": [
+      "Khẳng định quyền uy tuyệt đối của Kinh thánh và các tín điều tôn giáo",
+      "Xây dựng nền tảng lý luận cho chủ nghĩa duy vật biện chứng",
+      "Chứng minh con người có khả năng nhận thức vô hạn mọi bản chất sự vật",
+      "Giữ vai trò quan trọng trong cuộc đấu tranh chống hệ tư tưởng và quyền uy của Giáo hội thời trung cổ"
+    ],
+    "answer": 3,
+    "explanation": "Nhờ thừa nhận sự hoài nghi đối với cả Kinh thánh và các tín điều tôn giáo, hoài nghi luận thời Phục hưng góp phần làm lung lay quyền uy tư tưởng của Giáo hội trung cổ.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Tuy cực đoan về mặt nhận thức, nhưng hoài nghi luận thời phục hưng đã giữ vai trò quan trọng trong cuộc đấu tranh chống hệ tư tưởng và quyền uy của Giáo hội thời trung cổ. Hoài nghỉ luận thừa nhận sự hoài nghi đối với cả Kinh thánh và các tín điều tôn giáo."
+  },
+  {
+    "question": "Điểm khác biệt nổi bật giữa quan điểm bất khả tri của D. Hume và của I. Kant được giáo trình chỉ ra là gì?",
+    "options": [
+      "Hume phủ nhận các thực tại siêu nhiên bằng cách tuyệt đối hóa kinh nghiệm, còn Kant không phủ nhận thực tại siêu nhiên nhưng tuyệt đối hóa sự bí ẩn của \"vật tự nó\"",
+      "Hume thừa nhận \"vật tự nó\" vượt quá kinh nghiệm, còn Kant phủ nhận hoàn toàn các thực tại siêu nhiên",
+      "Cả Hume và Kant đều tin rằng tri thức lý tính có thể nắm bắt trọn vẹn thực tại ngoài cảm giác",
+      "Hume xuất hiện sau Kant và phát triển thuyết \"vật tự nó\""
+    ],
+    "answer": 0,
+    "explanation": "Hume tuyệt đối hóa kinh nghiệm nên phủ nhận thực tại siêu nhiên; ngược lại Kant không phủ nhận thực tại siêu nhiên nhưng cho rằng trí tuệ bất lực trước \"vật tự nó\" ngoài kinh nghiệm cảm giác.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Mặc dù quan điểm bất khả tri của Kant không phủ nhận các thực tại siêu nhiên như Hume, nhưng với thuyết về vật tự nó (Ding an sich, còn được dịch là vật tự thân), Kant đã tuyệt đối hóa sự bí ẩn của đối tượng được nhận thức."
+  },
+  {
+    "question": "Theo quan điểm của khả tri luận được trình bày trong giáo trình, quá trình nhận thức không ngừng đi sâu khám phá bản chất sự vật sẽ dẫn đến kết quả gì đối với \"vật tự nó\"?",
+    "options": [
+      "\"Vật tự nó\" mãi mãi nằm ngoài khả năng hiểu biết của con người",
+      "\"Vật tự nó\" sẽ buộc phải biến thành \"Vật cho ta\"",
+      "\"Vật tự nó\" bị xóa bỏ và thay thế bằng các tín điều tôn giáo",
+      "\"Vật tự nó\" chỉ dừng lại ở các cảm giác bề ngoài rời rạc"
+    ],
+    "answer": 1,
+    "explanation": "Ph. Ăngghen cùng các nhà khả tri khẳng định không có ranh giới bất khả xâm phạm của \"vật tự nó\"; thông qua thực tiễn và nhận thức sâu sắc, \"vật tự nó\" chuyển hóa thành \"vật cho ta\".",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Những người theo khả tri luận tin rằng, nhận thức là một quá trình không ngừng đi sâu khám phá bản chất sự vật. Với quá trình đó, vật tự nó sẽ buộc phải biến thành “Vật cho ta”."
+  },
+  {
+    "question": "Theo giáo trình, quan niệm bất khả tri đã manh nha trong triết học từ thời cổ đại gắn với nhà triết học nào khi ông chống lại quan niệm đương thời về chân lý tuyệt đối?",
+    "options": [
+      "Socrates",
+      "Heraclitus",
+      "Epicurus",
+      "Aristotle"
+    ],
+    "answer": 2,
+    "explanation": "Dù phải đến Kant thuyết bất khả tri mới trở thành học thuyết ảnh hưởng sâu rộng ở châu Âu, nhưng quan niệm bất khả tri đã xuất hiện ngay từ thời Epicurus khi ông phê phán quan niệm về chân lý tuyệt đối.",
+    "section": "Chương 1, I.2.c Thuyết có thể biết (Thuyết khả tri) và thuyết không thể biết (Thuyết bất khả tri)",
+    "quote": "Quan niệm bất khả tri đã có trong triết học ngay từ thời Epicurus khi ông đưa ra những luận thuyết chống lại quan niệm đương thời về chân lý tuyệt đối."
+  },
+  {
+    "question": "Trong lịch sử triết học, nghĩa xuất phát ban đầu của khái niệm \"biện chứng\" (gắn với Socrates) và \"siêu hình\" (gắn với Aristotle) lần lượt là gì?",
+    "options": [
+      "\"Biện chứng\" là khoa học siêu cảm tính; \"siêu hình\" là nghệ thuật tranh luận phát hiện mâu thuẫn",
+      "\"Biện chứng\" là phương pháp mô tả trạng thái tĩnh tại; \"siêu hình\" là phương pháp nghiên cứu vận động",
+      "\"Biện chứng\" là tri thức thực nghiệm vật lý; \"siêu hình\" là tri thức thần học",
+      "\"Biện chứng\" là nghệ thuật tranh luận tìm chân lý bằng cách phát hiện mâu thuẫn trong lập luận; \"siêu hình\" là khoa học siêu cảm tính, phi thực nghiệm"
+    ],
+    "answer": 3,
+    "explanation": "Trước khi mang nghĩa hai phương pháp tư duy đối lập trong triết học hiện đại, \"biện chứng\" ở Socrates chỉ nghệ thuật tranh luận tìm chân lý, còn \"siêu hình\" ở Aristotle chỉ khoa học siêu cảm tính, phi thực nghiệm.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Nghĩa xuất phát của từ “biện chứng” là nghệ thuật tranh luận để tìm chân lý bằng cách phát hiện mâu thuẫn trong cách lập luận (Soecrates dùng). Nghĩa ban đầu của từ “siêu hình” là dùng để chỉ triết học, với tư cách là khoa học siêu cảm tính, phi thực nghiệm (Aristotle dùng)."
+  },
+  {
+    "question": "Theo phương pháp siêu hình, sự biến đổi của đối tượng (nếu có) mang tính chất gì và có nguyên nhân từ đâu?",
+    "options": [
+      "Chỉ là sự biến đổi về số lượng, về các hiện tượng bề ngoài; nguyên nhân của sự biến đổi nằm ở bên ngoài đối tượng",
+      "Là sự thay đổi cả về lượng và chất; nguyên nhân nằm ở mâu thuẫn nội tại của đối tượng",
+      "Là quá trình phát triển đi lên theo khuynh hướng phủ định biện chứng",
+      "Là sự chuyển hóa liên tục giữa các mặt đối lập bên trong bản thân sự vật"
+    ],
+    "answer": 0,
+    "explanation": "Phương pháp siêu hình xem xét đối tượng ở trạng thái tĩnh; nếu có biến đổi thì chỉ quy về biến đổi lượng, bề ngoài và coi nguyên nhân nằm ngoài đối tượng chứ không từ mâu thuẫn nội tại.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Thừa nhận sự biến đổi chỉ là sự biến đổi về số lượng, về các hiện tượng bề ngoài. Nguyên nhân của sự biến đổi được coi là nằm ở bên ngoài đối tượng."
+  },
+  {
+    "question": "Vì sao phương pháp siêu hình chỉ có tác dụng trong một phạm vi nhất định?",
+    "options": [
+      "Vì phương pháp này chưa từng được áp dụng vào toán học và vật lý cổ điển",
+      "Vì hiện thực khách quan trong bản chất của nó không rời rạc và không ngưng đọng như phương pháp này quan niệm",
+      "Vì cơ học cổ điển không cho phép tách đối tượng ra khỏi liên hệ để nghiên cứu",
+      "Vì mọi sự vật trong thực tế chỉ biến đổi về số lượng mà không biến đổi về chất"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp siêu hình có công lớn trong cơ học cổ điển khi cần cô lập đối tượng để khảo sát, nhưng hiện thực khách quan vốn vận động và liên hệ phổ biến nên vượt ra ngoài phạm vi hẹp đó sẽ dẫn tới sai lầm.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Song, phương pháp siêu hình chỉ có tác dụng trong một phạm vi nhất định bởi hiện thực khách quan, trong bản chất của nó, không rời rạc và không ngưng đọng như phương pháp tư duy này quan niệm."
+  },
+  {
+    "question": "Theo nhận xét của Ph. Ăngghen về tư duy của nhà siêu hình, họ nhìn nhận cái khẳng định và cái phủ định như thế nào?",
+    "options": [
+      "Vừa loại trừ nhau lại vừa gắn bó, chuyển hóa lẫn nhau",
+      "Thực hiện sự môi giới linh hoạt giữa các mặt đối lập",
+      "Tuyệt đối bài trừ lẫn nhau, dựa trên những phản đề tuyệt đối không thể dung nhau được",
+      "Một sự vật trong quá trình vận động vừa có thể là chính nó vừa có thể là cái khác"
+    ],
+    "answer": 2,
+    "explanation": "Ph. Ăngghen chỉ ra nhà siêu hình tư duy cứng nhắc theo kiểu \"hoặc tồn tại hoặc không tồn tại\", coi khẳng định và phủ định tuyệt đối loại trừ nhau, trái với tư duy biện chứng linh hoạt.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Ph. Ăngghen nhận xét, tư duy của nhà siêu hình chỉ dựa trên những phản đề tuyệt đối không thể dung nhau được, đối với họ một sự vật hoặc tổn tại hoặc không tổn tại, một sự vật không thể vừa là chính nó lại vừa là cái khác, cái khẳng định và cái phủ định tuyệt đối bài trừ lẫn nhau."
+  },
+  {
+    "question": "Theo phương pháp biện chứng, nguồn gốc của sự vận động và phát triển của các sự vật, hiện tượng là gì?",
+    "options": [
+      "Tác động thuần túy từ những lực đẩy cơ học ở bên ngoài",
+      "Sự sắp đặt ngẫu nhiên của các yếu tố tách rời nhau",
+      "Ý muốn chủ quan của con người áp đặt lên tự nhiên",
+      "Sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật, hiện tượng"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp biện chứng nhìn đối tượng trong trạng thái vận động biến đổi cả về lượng và chất theo khuynh hướng phát triển, bắt nguồn từ sự đấu tranh giữa các mặt đối lập bên trong sự vật.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Quá trình vận động này thay đổi cả về lượng và chất của các sự vật, hiện tượng. Nguồn gốc của sự vận động, thay đổi đó là sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật, hiện tượng."
+  },
+  {
+    "question": "Một người khi đánh giá sự vật luôn mềm dẻo, linh hoạt, không tuyệt đối hóa ranh giới giữa các mặt đối lập, thấy được một chỉnh thể vừa là nó lại vừa không phải là nó trong quá trình biến đổi. Cách nhìn này thể hiện phương pháp tư duy nào?",
+    "options": [
+      "Phương pháp tư duy biện chứng",
+      "Phương pháp tư duy siêu hình",
+      "Phương pháp tư duy kinh viện",
+      "Thuyết bất khả tri luận"
+    ],
+    "answer": 0,
+    "explanation": "Khác với tư duy siêu hình cứng nhắc, tư duy biện chứng mềm dẻo, thừa nhận tính thống nhất và đấu tranh giữa cái khẳng định và cái phủ định trong một chỉnh thể đang vận động.",
+    "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+    "quote": "Tư duy biện chứng thừa nhận một chỉnh thể trong lúc vừa là nó lại vừa không phải là nó; thừa nhận cái khẳng định và cái phủ định vừa loại trừ nhau lại vừa gắn bó với nhau."
+  },
+  {
+    "question": "Trong lịch sử triết học, phương pháp biện chứng đã trải qua ba hình thức phát triển theo trình tự nào?",
+    "options": [
+      "Phép biện chứng duy tâm -> Phép biện chứng tự phát -> Phép biện chứng duy vật",
+      "Phép biện chứng tự phát -> Phép biện chứng duy tâm -> Phép biện chứng duy vật",
+      "Phép biện chứng siêu hình -> Phép biện chứng tự phát -> Phép biện chứng duy vật",
+      "Phép biện chứng duy vật -> Phép biện chứng tự phát -> Phép biện chứng duy tâm"
+    ],
+    "answer": 1,
+    "explanation": "Gắn với sự phát triển của tư duy nhân loại, phép biện chứng lần lượt trải qua ba hình thức lịch sử: tự phát (cổ đại), duy tâm (cổ điển Đức) và duy vật (triết học Mác - Lênin).",
+    "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+    "quote": "Cùng với sự phát triển của tư duy con người, phương pháp biện chứng đã trải qua ba giai đoạn phát triển, được thể hiện trong triết học với ba hình thức lịch sử: phép biện chứng tự phát, phép biện chứng duy tâm và phép biện chứng duy vật."
+  },
+  {
+    "question": "Các nhà biện chứng cả phương Đông và phương Tây thời cổ đại (thuộc phép biện chứng tự phát) đã nhận thức được điều gì về vũ trụ?",
+    "options": [
+      "Các sự vật, hiện tượng hoàn toàn đứng yên, bất biến trong không gian",
+      "Thế giới chỉ là phức hợp của cảm giác chủ quan nơi con người",
+      "Các sự vật, hiện tượng của vũ trụ vận động trong sự sinh thành, biến hóa vô cùng vô tận",
+      "Mọi biến đổi đều bắt nguồn từ sự tha hóa của ý niệm tuyệt đối"
+    ],
+    "answer": 2,
+    "explanation": "Phép biện chứng tự phát thời cổ đại đã trực giác được bức tranh vận động, sinh thành, biến hóa không ngừng của vạn vật, dù lúc đó chưa có kết quả nghiên cứu và thực nghiệm khoa học chứng minh.",
+    "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+    "quote": "Các nhà biện chứng cả phương Đông và phương Tây thời cổ đại đã thấy được các sự vật, hiện tượng của vũ trụ vận động trong sự sinh thành, biến hóa vô cùng vô tận."
+  },
+  {
+    "question": "Đỉnh cao của phép biện chứng duy tâm được thể hiện trong triết học cổ điển Đức với người khởi đầu và người hoàn thiện lần lượt là ai?",
+    "options": [
+      "Socrates khởi đầu và Aristotle hoàn thiện",
+      "F. Bacon khởi đầu và J. Locke hoàn thiện",
+      "L. Feuerbach khởi đầu và C. Mác hoàn thiện",
+      "I. Kant khởi đầu và G.W.F. Hegel hoàn thiện"
+    ],
+    "answer": 3,
+    "explanation": "Trong triết học cổ điển Đức, I. Kant là người mở đầu và G.W.F. Hegel là người hoàn thiện phép biện chứng duy tâm, lần đầu tiên trình bày có hệ thống các nội dung quan trọng của phép biện chứng.",
+    "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+    "quote": "Hình thức thứ hai là phép biện chứng duy tâm. Đỉnh cao của hình thức này được thể hiện trong triết học cổ điển Đức, người khởi đầu là Kant và người hoàn thiện là Hegel."
+  },
+  {
+    "question": "Vì sao giáo trình xác định phép biện chứng của các nhà triết học cổ điển Đức là phép biện chứng duy tâm?",
+    "options": [
+      "Vì theo họ, biện chứng bắt đầu từ tinh thần và kết thúc cũng ở tinh thần; thế giới hiện thực chỉ là sự phản ánh biện chứng của ý niệm",
+      "Vì họ phủ nhận mọi mối liên hệ phổ biến và sự phát triển trong tư duy",
+      "Vì họ chưa trình bày có hệ thống những nội dung quan trọng của phương pháp biện chứng",
+      "Vì họ coi vật chất tự nhiên là cái có trước và quyết định hoàn toàn tinh thần"
+    ],
+    "answer": 0,
+    "explanation": "Dù có công hệ thống hóa phép biện chứng, các nhà triết học cổ điển Đức lại đặt nền tảng trên tinh thần và ý niệm thay vì thế giới vật chất, khiến phép biện chứng của họ mang tính chất duy tâm.",
+    "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+    "quote": "Theo các nhà triết học Đức, biện chứng bắt đầu từ tỉnh thần và kết thúc cũng ở tỉnh thần. Thế giới hiện thực chỉ là sự phản ánh biện chứng của ý niệm nên phép biện chứng của các nhà triết học cổ điển Đức là biện chứng duy tâm."
+  },
+  {
+    "question": "Công lao mang tính bước ngoặt của C. Mác và Ph. Ăngghen trong việc xây dựng phép biện chứng duy vật là gì?",
+    "options": [
+      "Tách rời hoàn toàn chủ nghĩa duy vật khỏi mọi phương pháp biện chứng",
+      "Gạt bỏ tính thần bí, tư biện của triết học cổ điển Đức và kế thừa hạt nhân hợp lý để xây dựng học thuyết về mối liên hệ phổ biến và sự phát triển dưới hình thức hoàn bị nhất",
+      "Giữ nguyên tính chất duy tâm của phép biện chứng Hegel để giải thích lịch sử",
+      "Quay trở lại với phép biện chứng tự phát mang tính trực kiến thời cổ đại"
+    ],
+    "answer": 1,
+    "explanation": "C. Mác và Ph. Ăngghen đã cải tạo phép biện chứng duy tâm của Hegel, loại bỏ vỏ thần bí tư biện và thống nhất hữu cơ phép biện chứng với chủ nghĩa duy vật.",
+    "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+    "quote": "C. Mác và Ph. Ăngghen đã gạt bỏ tính thần bí, tư biện của triết học cổ điển Đức, kế thừa những hạt nhân hợp lý trong phép biện chứng duy tâm để xây dựng phép biện chứng duy vật với tư cách là học thuyết về mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất."
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "id": "triet-c2-0084",
+    "textbook_answer": 2,
+    "explanation": "Chủ nghĩa chiết trung là sai lầm lắp ghép vô nguyên tắc các mối liên hệ trái ngược nhau vào một mối liên hệ phổ biến. Khác với chiết trung, ngụy biện là đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại, còn phiến diện là chỉ thấy một mặt mà không thấy các mặt khác.",
+    "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+    "quote": "dễ rơi vào thuật ngụy biện (đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại) và chủ nghĩa chiết trung (lắp ghép vô nguyên tắc các mối liên hệ trái ngược nhau vào một mối liên hệ phổ biến)."
+  },
+  {
+    "id": "triet-c2-0085",
+    "textbook_answer": null,
+    "explanation": "Đáp án gốc chọn C (một nguyên nhân có thể sinh ra một hoặc nhiều kết quả khi đặt trong những điều kiện khác nhau). Tuy nhiên, giáo trình hiện hành nhấn mạnh rằng một nguyên nhân nhất định trong hoàn cảnh nhất định chỉ có thể gây ra một kết quả nhất định, và đề cập trực tiếp đến việc một kết quả có thể do nhiều nguyên nhân sinh ra nên chưa đủ căn cứ rõ ràng để kết luận theo đúng nguyên văn đề bài."
+  },
+  {
+    "id": "triet-c2-0086",
+    "textbook_answer": 3,
+    "explanation": "Mối quan hệ nhân quả mang tính biện chứng không cố định, bất biến: cái là kết quả trong mối quan hệ này lại trở thành nguyên nhân trong mối quan hệ khác, tạo thành chuỗi liên hệ vô tận nên không có nguyên nhân đầu tiên và không có kết quả cuối cùng.",
+    "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+    "quote": "Trong quá trình vận động, phát triển, nguyên nhân có thể chuyển hóa thành kết quả. Cái mà ở thời điểm hoặc trong mối quan hệ này là nguyên nhân thì ở thời điểm hoặc trong mối quan hệ khác lại là kết quả; còn kết quả lại trở thành nguyên nhân"
+  },
+  {
+    "id": "triet-c2-0087",
+    "textbook_answer": 1,
+    "explanation": "Quy luật lượng - chất chỉ ra cách thức chung nhất của mọi sự vận động và phát triển: sự thay đổi dần dần về lượng đạt đến điểm nút sẽ dẫn đến sự thay đổi nhảy vọt về chất và ngược lại.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển, khi cho thấy sự thay đổi về chất chỉ xảy ra khi sự vật, hiện tượng đã tích lũy những thay đổi về lượng đạt đến ngưỡng nhất định."
+  },
+  {
+    "id": "triet-c2-0088",
+    "textbook_answer": 3,
+    "explanation": "Hiện tượng là sự biểu hiện ra bên ngoài của những mặt, những mối liên hệ tất nhiên tương đối ổn định (tức bản chất). Còn bản chất là tổng thể các mối liên hệ tất nhiên, tương đối ổn định bên trong sự vật.",
+    "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+    "quote": "Hiện tượng là phạm trù triết học dùng để chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài; là mặt dễ biến đổi hơn và là hình thức thể hiện của bản chất đối tượng."
+  },
+  {
+    "id": "triet-c2-0151",
+    "textbook_answer": 3,
+    "explanation": "Dựa trên thành tựu khoa học thời đại mình, Ph. Ăngghen phân chia vận động của vật chất thành năm hình thức cơ bản theo trình độ từ thấp đến cao: cơ học, vật lý, hóa học, sinh học và xã hội.",
+    "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+    "quote": "vật chất thành năm hình thức cơ bản: cơ học, vật lý, hóa học, sinh học và xã hội."
+  },
+  {
+    "id": "triet-c2-0157",
+    "textbook_answer": 1,
+    "explanation": "Động vật bậc cao mới chỉ có tâm lý động vật mang tính bản năng, chưa phải là ý thức; ý thức là hình thức phản ánh cao nhất của thế giới vật chất, chỉ có ở con người gắn với bộ óc người và hoạt động thực tiễn - xã hội.",
+    "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+    "quote": "Ý thức là hình thức phản ánh đặc trưng chỉ có ở con người và là hình thức phản ánh cao nhất của thế giới vật chất. Ý thức là sự phản ánh thế giới hiện thực bởi bộ óc con người."
+  },
+  {
+    "id": "triet-c2-0158",
+    "textbook_answer": 2,
+    "explanation": "Ý thức không phải là thuộc tính của mọi dạng vật chất và không sao chép thụ động, nguyên xi hiện thực khách quan, mà là sự phản ánh năng động, sáng tạo hiện thực khách quan vào bộ óc người thông qua hoạt động thực tiễn.",
+    "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+    "quote": "Nhận thức lý tính phát triển làm cho ý thức ngày càng trở nên năng động, sáng tạo hơn. Ý thức không chỉ là sự phản ánh tái tạo mà còn chủ yếu là sự phản ánh sáng tạo hiện thực khách quan."
+  },
+  {
+    "id": "triet-c2-0159",
+    "textbook_answer": 2,
+    "explanation": "Chủ nghĩa duy vật tầm thường sai lầm khi ví óc tiết ra ý thức như gan tiết ra mật; ý thức cũng không phải bẩm sinh mà trực tiếp hình thành từ hoạt động thực tiễn xã hội của con người (trước hết là lao động và ngôn ngữ).",
+    "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+    "quote": "Hoạt động thực tiễn của loài người mới là nguồn gốc trực tiếp quyết định sự ra đời của ý thức."
+  },
+  {
+    "id": "triet-c2-0160",
+    "textbook_answer": 0,
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định chỉ có một thế giới duy nhất và thống nhất là thế giới vật chất; bản chất của thế giới là vật chất và thế giới thống nhất ở tính vật chất của nó.",
+    "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+    "quote": "chủ nghĩa duy vật biện chứng khẳng định bản chất của thế giới là vật chất, thế giới thống nhất ở tính vật chất."
+  },
+  {
+    "id": "triet-c2-0161",
+    "textbook_answer": 1,
+    "explanation": "Đáp án gốc A sai vì \"phạm trù triết học\" chỉ là loại khái niệm, không phải thuộc tính đặc trưng của vật chất. Theo định nghĩa của V.I. Lênin, thuộc tính duy nhất đặc trưng của vật chất là tồn tại với tư cách là thực tại khách quan, ở ngoài và không lệ thuộc vào ý thức, cảm giác của con người.",
+    "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+    "quote": "Thứ nhất, vật chất là thực tại khách quan - cái tôn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức."
+  },
+  {
+    "id": "triet-c2-0162",
+    "textbook_answer": 3,
+    "explanation": "Theo Ph. Ăngghen và chủ nghĩa duy vật biện chứng, vận động là thuộc tính cố hữu và là phương thức tồn tại cơ bản của vật chất; không có vật chất nào không vận động.",
+    "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+    "quote": "Vận động là cách thức tổn tại, đồng thời là hình thức tổn tại của vật chất; không gian, thời gian là hình thức tổn tại của vật chất."
+  },
+  {
+    "id": "triet-c2-0163",
+    "textbook_answer": 2,
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định vận động, không gian và thời gian tồn tại khách quan, không phải sản phẩm của ý thức con người, và đều là những hình thức tồn tại của vật chất.",
+    "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+    "quote": "Vận động là cách thức tổn tại, đồng thời là hình thức tổn tại của vật chất; không gian, thời gian là hình thức tổn tại của vật chất."
+  },
+  {
+    "id": "triet-c2-0164",
+    "textbook_answer": 2,
+    "explanation": "Đáp án gốc B sai vì cho rằng ý thức quyết định vận động là quan điểm duy tâm. Theo chủ nghĩa duy vật biện chứng, vận động là tự thân vận động, bắt nguồn từ sự tác động qua lại giữa các mặt, các yếu tố, các khuynh hướng đối lập bên trong bản thân sự vật, hiện tượng.",
+    "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+    "quote": "Trong hệ thống ấy, chúng luôn tác động, ảnh hưởng lẫn nhau và chính sự ảnh hưởng, tác động qua lại lẫn nhau ấy gây ra sự biến đổi nói chung,"
+  },
+  {
+    "id": "triet-c2-0165",
+    "textbook_answer": 3,
+    "explanation": "Nguyên lý về mối liên hệ phổ biến khẳng định các sự vật, hiện tượng không tồn tại tách rời nhau mà nằm trong mối liên hệ qua lại, quy định, thâm nhập và chuyển hóa lẫn nhau trong một chỉnh thể thống nhất của thế giới vật chất.",
+    "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+    "quote": "quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+  },
+  {
+    "id": "triet-c2-0166",
+    "textbook_answer": null,
+    "explanation": "Đáp án gốc chọn B: theo luận điểm của V.I. Lênin (ngoài phần trích trực tiếp trong giáo trình), yêu cầu toàn diện tuy không thể đạt tuyệt đối nhưng vẫn cần đề ra nhằm đề phòng chúng ta khỏi sai lầm và sự cứng nhắc. Giáo trình chỉ trích yêu cầu nhìn bao quát tất cả các mặt, không trích nguyên câu về mục đích đề phòng sai lầm và sự cứng nhắc."
+  },
+  {
+    "id": "triet-c2-0167",
+    "textbook_answer": 0,
+    "explanation": "Luận điểm A sai vì đó là quan điểm phủ định siêu hình. Phủ định biện chứng có tính kế thừa: loại bỏ những yếu tố không phù hợp của cái cũ nhưng đồng thời giữ lại và cải tạo những yếu tố còn thích hợp để đưa vào cái mới.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "tính kế thừa (loại bỏ các yếu tố không phù hợp và cải tạo các yếu tố của sự vật, hiện tượng cũ còn phù hợp để đưa vào sự vật, hiện tượng mới)."
+  },
+  {
+    "id": "triet-c2-0168",
+    "textbook_answer": 0,
+    "explanation": "Thống nhất giữa các mặt đối lập biểu hiện rõ trước hết ở việc chúng cần đến nhau, nương tựa vào nhau, làm tiền đề cho nhau tồn tại. (Lưu ý: giáo trình cũng nêu thêm biểu hiện tác động ngang bằng và đồng nhất/có yếu tố giống nhau, còn bài trừ phủ định nhau là đấu tranh).",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Thống nhất giữa các mặt đối lập là khái niệm dùng để chỉ sự liên hệ giữa chúng và được thể hiện ở việc: Thứ nhất, các mặt đối lập cần đến nhau, nương tựa vào nhau, làm tiền đề cho nhau tồn tại, không có mặt này thì không có mặt kia;"
+  },
+  {
+    "id": "triet-c2-0169",
+    "textbook_answer": 2,
+    "explanation": "Luận điểm C sai vì cả chất và lượng đều tồn tại khách quan, không phụ thuộc vào ý chí con người. Sự phân biệt giữa chất và lượng chỉ mang tính tương đối, tùy thuộc vào từng mối quan hệ cụ thể.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Sự phân biệt giữa chất và lượng chỉ có ý nghĩa tương đối, tùy theo từng mối quan hệ mà xác định đâu là lượng và đâu là chất;"
+  },
+  {
+    "id": "triet-c2-0170",
+    "textbook_answer": 2,
+    "explanation": "Sáu cặp phạm trù nêu trong đề là các cặp phạm trù cơ bản của phép biện chứng duy vật, khái quát những mối liên hệ phổ biến giữa các sự vật, hiện tượng trong thế giới khách quan.",
+    "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+    "quote": "Trong phép biện chứng duy vật, các cặp phạm trù có vai trò phương pháp luận khác nhau. Các cặp phạm trù cái riêng và cái chung, tất nhiên và ngẫu nhiên, bản chất và hiện tượng là cơ sở phương pháp luận"
+  },
+  {
+    "id": "triet-c2-0171",
+    "textbook_answer": 1,
+    "explanation": "Cái chung là phạm trù chỉ những mặt, thuộc tính không chỉ có ở một sự vật mà còn lặp lại ở nhiều sự vật, hiện tượng (nhiều cái riêng) khác. Khác với cái chung, cái riêng chỉ một sự vật nhất định, còn cái đơn nhất chỉ đặc điểm riêng biệt không lặp lại ở sự vật khác.",
+    "section": "Chương 2, II.2.b Cái riêng và cái chung",
+    "quote": "Cái chung là phạm trù triết học dùng để chỉ những mặt, những thuộc tính không những có ở một sự vật, hiện tượng nào đó, mà còn lặp lại trong nhiều sự vật, hiện tượng (nhiều cái riêng) khác."
+  },
+  {
+    "id": "triet-c2-0172",
+    "textbook_answer": 3,
+    "explanation": "Trong mối liên hệ biện chứng giữa nguyên nhân và kết quả, hai hiện tượng có thể chuyển hóa, đổi chỗ cho nhau tùy theo quan hệ được xét: đói nghèo dẫn đến dốt nát và dốt nát lại dẫn đến đói nghèo, nên mỗi hiện tượng vừa là nguyên nhân vừa là kết quả của hiện tượng kia.",
+    "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+    "quote": "Cái mà ở thời điểm hoặc trong mối quan hệ này là nguyên nhân thì ở thời điểm hoặc trong mối quan hệ khác lại là kết quả; còn kết quả lại trở thành nguyên nhân"
+  },
+  {
+    "id": "triet-c2-0173",
+    "textbook_answer": 0,
+    "explanation": "Theo phép biện chứng duy vật, cái chung không tồn tại tách rời độc lập bên ngoài sự vật, mà chỉ tồn tại trong cái riêng và biểu hiện thông qua những cái riêng cụ thể.",
+    "section": "Chương 2, II.2.b Cái riêng và cái chung",
+    "quote": "Thứ nhất, nếu bất cứ cái chung nào cũng chỉ tồn tại trong cái riêng, như một thuộc tính chung của một số cái riêng, nằm trong mối liên hệ chặt chẽ với cái đơn nhất"
+  },
+  {
+    "id": "triet-c2-0174",
+    "textbook_answer": 2,
+    "explanation": "Trong quá trình phát triển và dưới những điều kiện nhất định, cái đơn nhất có thể chuyển hóa thành cái chung và ngược lại cái chung có thể chuyển hóa thành cái đơn nhất (ví dụ một sáng kiến ban đầu là cái đơn nhất sau được nhân rộng thành cái chung).",
+    "section": "Chương 2, II.2.b Cái riêng và cái chung",
+    "quote": "Thứ ba, trong quá trình phát triển của sự vật, trong những điều kiện nhất định “cái đơn nhất” có thể biến thành “cái chung” và ngược lại “cái chung” có thể biến thành “cái đơn nhất”,"
+  },
+  {
+    "id": "triet-c2-0175",
+    "textbook_answer": 3,
+    "explanation": "Cái đơn nhất là đặc điểm chỉ vốn có ở một cái riêng nào đó mà không lặp lại ở cái riêng khác. Trong các phương án, \"con người\", \"quốc gia\", \"văn hóa\" đều là cái chung lặp lại ở nhiều nước, còn \"Hà Nội\" (Thủ đô của Việt Nam) chỉ có ở Việt Nam nên là cái đơn nhất.",
+    "section": "Chương 2, II.2.b Cái riêng và cái chung",
+    "quote": "Cái đơn nhất là phạm trù triết học dùng để chỉ các mặt, các đặc điểm chỉ vốn có ở một sự vật, hiện tượng (một cái riêng) nào đó mà không lặp lại ở sự vật, hiện tượng nào khác."
+  },
+  {
+    "id": "triet-c2-0176",
+    "textbook_answer": 3,
+    "explanation": "Nguyên tắc phát triển đòi hỏi vừa nhận thức sự vật ở trạng thái hiện tại, vừa đặt nó trong sự vận động, chuyển hóa để dự báo khuynh hướng tương lai, đồng thời xem xét đầy đủ các giai đoạn phát triển khác nhau của sự vật.",
+    "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+    "quote": "khi nghiên cứu, cần đặt đối tượng vào sự vận động, phát hiện xu hướng biến đổi của nó để không chỉ nhận thức nó ở trạng thái hiện tại, mà còn dự báo được khuynh hướng phát triển trong tương lai."
+  },
+  {
+    "id": "triet-c2-0177",
+    "textbook_answer": 0,
+    "explanation": "Từ 0°C đến 100°C (ở áp suất bình thường), nước vẫn tồn tại ở trạng thái lỏng dù nhiệt độ (lượng) thay đổi. Khoảng giới hạn đó gọi là độ — nơi sự thay đổi về lượng chưa làm thay đổi căn bản về chất của sự vật.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tổn tại của sự vật, hiện tượng mà trong đó sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất;"
+  },
+  {
+    "id": "triet-c2-0178",
+    "textbook_answer": 3,
+    "explanation": "Mỗi sự vật, hiện tượng là thể thống nhất biện chứng giữa hai mặt đối lập là chất (tương đối ổn định) và lượng (thường xuyên biến đổi); sự tác động qua lại giữa chúng tạo nên quá trình vận động, phát triển.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Mọi đối tượng đều là sự thống nhất của hai mặt đối lập chất và lượng, những sự thay đổi dần dần về lượng vượt quá giới hạn của độ sẽ dẫn đến sự thay đổi căn bản về chất thông qua bước nhảy,"
+  },
+  {
+    "id": "triet-c2-0179",
+    "textbook_answer": 1,
+    "explanation": "Mâu thuẫn chủ yếu là mâu thuẫn nổi lên hàng đầu trong một giai đoạn phát triển nhất định và chi phối, quy định các mâu thuẫn khác trong giai đoạn đó. Còn mâu thuẫn cơ bản tác động xuyên suốt toàn bộ quá trình tồn tại của sự vật.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Mâu thuẫn chủ yếu luôn nổi lên hàng đầu ở mỗi giai đoạn phát triển của sự vật, hiện tượng, có tác dụng quy định đối với các mâu thuẫn khác trong cùng giai đoạn đó của quá trình phát triển."
+  },
+  {
+    "id": "triet-c2-0180",
+    "textbook_answer": 2,
+    "explanation": "Nguyên nhân không phải từng yếu tố đơn lẻ (chỉ nguồn điện hay chỉ dây tóc) mà là sự tác động, tương tác lẫn nhau giữa dòng điện và dây tóc bóng đèn gây ra biến đổi là sự phát sáng.",
+    "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+    "quote": "Nguyên nhân là phạm trù triết học dùng để chỉ sự tương tác lẫn nhau giữa các mặt trong một sự vật, hiện tượng hoặc giữa các sự vật, hiện tượng với nhau gây nên những biến đổi nhất định."
+  },
+  {
+    "id": "triet-c2-0181",
+    "textbook_answer": 0,
+    "explanation": "Kết quả là phạm trù chỉ những biến đổi xuất hiện do sự tác động, tương tác lẫn nhau giữa các yếu tố mang tính nguyên nhân gây nên. Ngược lại, nguyên nhân là chính sự tương tác gây ra biến đổi đó.",
+    "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+    "quote": "Kết quả là phạm trù triết học dùng để chỉ những biến đổi xuất hiện do sự tương tác giữa các yếu tố mang tính nguyên nhân gây nên."
+  },
+  {
+    "id": "triet-c2-0182",
+    "textbook_answer": 0,
+    "explanation": "Tất nhiên là mối liên hệ bản chất do nguyên nhân cơ bản bên trong kết cấu sự vật quy định, nên trong những điều kiện nhất định phải xảy ra đúng như thế chứ không thể khác. Còn ngẫu nhiên do hoàn cảnh bên ngoài quy định, có thể xảy ra hoặc không.",
+    "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+    "quote": "Tất nhiên là phạm trù triết học dùng để chỉ mối liên hệ bản chất, do nguyên nhân cơ bản bên trong sự vật, hiện tượng quy định và trong điều kiện nhất định phải xảy ra đúng như thế chứ không thể khác."
+  },
+  {
+    "id": "triet-c2-0183",
+    "textbook_answer": 1,
+    "explanation": "Hình thức là phương thức tồn tại, liên kết và biểu hiện của nội dung. Với Truyện Kiều, thể thơ lục bát chính là phương thức tổ chức, liên kết và biểu hiện nội dung của tác phẩm nên là hình thức (còn bìa xanh, tác giả hay năm ra đời chỉ là yếu tố bên ngoài hoặc thông tin xuất bản).",
+    "section": "Chương 2, II.2.b Nội dung và hình thức",
+    "quote": "Hình thức là phạm trù triết học dùng để chỉ phương thức tổn tại, biểu hiện và phát triển của sự vật, hiện tượng ấy; là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành nội dung"
+  },
+  {
+    "id": "triet-c2-0184",
+    "textbook_answer": 0,
+    "explanation": "Trong phương thức sản xuất, lực lượng sản xuất là nội dung vật chất thường xuyên vận động, phát triển, còn quan hệ sản xuất là hình thức xã hội tương đối ổn định của quá trình sản xuất (nêu rõ tại Chương 3).",
+    "section": "Chương 3, I.2.a Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+    "quote": "Lực lượng sản xuất là nội dung của quá trình sản xuất có tính năng động, cách mạng, thường xuyên vận động và phát triển;"
+  },
+  {
+    "id": "triet-c2-0185",
+    "textbook_answer": 2,
+    "explanation": "Bản chất là tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong sự vật, quy định sự vận động và phát triển của sự vật. Hiện tượng là sự biểu hiện bên ngoài của bản chất.",
+    "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+    "quote": "Bản chất là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng"
+  },
+  {
+    "id": "triet-c2-0186",
+    "textbook_answer": 2,
+    "explanation": "Hiện tượng là những biểu hiện bên ngoài của các mặt, các mối liên hệ tất nhiên tương đối ổn định, tức là hình thức thể hiện bên ngoài của bản chất đối tượng.",
+    "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+    "quote": "Hiện tượng là phạm trù triết học dùng để chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài; là mặt dễ biến đổi hơn và là hình thức thể hiện của bản chất đối tượng."
+  },
+  {
+    "id": "triet-c2-0187",
+    "textbook_answer": 0,
+    "explanation": "Trong chủ nghĩa tư bản, quan hệ bóc lột giữa giai cấp tư sản và giai cấp công nhân là mối liên hệ tất nhiên, tương đối ổn định bên trong quy định sự vận động của phương thức sản xuất tư bản chủ nghĩa nên đó là bản chất.",
+    "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+    "quote": "Bản chất là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng"
+  },
+  {
+    "id": "triet-c2-0188",
+    "textbook_answer": null,
+    "explanation": "Đáp án gốc chọn C (Hiện tượng và bản chất): theo hình ảnh ví von nổi tiếng của V.I. Lênin trong Bút ký triết học, hiện tượng như bọt nổi ở bên trên dễ biến đổi, còn bản chất như luồng nước sâu bên dưới ổn định hơn. Hình ảnh ví von này không có nguyên văn trong giáo trình hiện hành."
+  },
+  {
+    "id": "triet-c2-0189",
+    "textbook_answer": 2,
+    "explanation": "Khả năng là phạm trù dùng để chỉ những gì hiện chưa có, chưa xảy ra, nhưng sẽ có, sẽ xảy ra khi có các điều kiện tương ứng thích hợp. Còn hiện thực là cái đang có, đang tồn tại.",
+    "section": "Chương 2, II.2.b Khả năng và hiện thực",
+    "quote": "Một cách đơn giản hơn, khả năng là cái hiện chưa xảy ra, nhưng nhất định sẽ xảy ra khi có điều kiện thích hợp."
+  },
+  {
+    "id": "triet-c2-0190",
+    "textbook_answer": 3,
+    "explanation": "Luận điểm D sai vì đặc điểm cơ bản của lượng là tính khách quan: lượng là tính quy định vốn có của sự vật, gắn với vật chất trong không gian và thời gian chứ không phụ thuộc vào ý chí của con người.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Đặc điểm cơ bản của lượng là tính khách quan vì nó là một dạng biểu hiện của vật chất, chiếm một vị trí nhất định trong không gian và tồn tại trong thời gian nhất định."
+  },
+  {
+    "id": "triet-c2-0191",
+    "textbook_answer": 3,
+    "explanation": "Hạt thóc đang tồn tại khách quan nên nó là hiện thực; đồng thời trong bản thân hạt thóc có chứa tiền đề nảy mầm thành cây lúa khi gặp điều kiện đất, nước, nhiệt độ thích hợp nên nó cũng bao hàm khả năng. Vì vậy hạt thóc vừa là hiện thực vừa là khả năng.",
+    "section": "Chương 2, II.2.b Khả năng và hiện thực",
+    "quote": "Hiện thực bao hàm trong mình số lớn các khả năng, nhưng không phải tất cả đều được hiện thực hóa. Sự hiện thực hóa từng khả năng đòi hỏi phải có các điều kiện tương ứng."
+  },
+  {
+    "id": "triet-c2-0192",
+    "textbook_answer": 2,
+    "explanation": "Trong hoạt động nhận thức và thực tiễn (kể cả vạch ra đường lối chính trị), phải dựa vào hiện thực chứ không thể dựa vào khả năng, vì hiện thực là cái đang tồn tại khách quan còn khả năng mới chỉ là tiền đề chưa xảy ra.",
+    "section": "Chương 2, II.2.b Khả năng và hiện thực",
+    "quote": "nên trong hoạt động nhận thức và hoạt động thực tiễn cần dựa vào hiện thực chứ không thể dựa vào khả năng."
+  },
+  {
+    "id": "triet-c2-0193",
+    "textbook_answer": 3,
+    "explanation": "Mâu thuẫn biện chứng không chỉ là hai mặt khác nhau hay tách rời nhau mà là sự liên hệ, thống nhất và đấu tranh giữa các mặt đối lập có khuynh hướng biến đổi trái ngược nhau trong cùng một sự vật, hiện tượng.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Trong mỗi mâu thuẫn, các mặt đối lập vừa thống nhất với nhau, vừa đấu tranh lẫn nhau tạo nên trạng thái ổn định tương đối của sự vật, hiện tượng."
+  },
+  {
+    "id": "triet-c2-0194",
+    "textbook_answer": 3,
+    "explanation": "Độ là giới hạn tồn tại của sự vật, hiện tượng trong đó chất và lượng thống nhất với nhau, sự thay đổi về lượng chưa làm thay đổi căn bản về chất — sự vật vẫn là nó.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "là giới hạn tổn tại của sự vật, hiện tượng mà trong đó sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất; sự vật, hiện tượng vẫn là nó, chưa chuyển hóa thành sự vật, hiện tượng khác."
+  },
+  {
+    "id": "triet-c2-0195",
+    "textbook_answer": 0,
+    "explanation": "Chất là tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố làm cho sự vật là nó mà không phải sự vật khác.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác"
+  },
+  {
+    "id": "triet-c2-0196",
+    "textbook_answer": 1,
+    "explanation": "Lượng là tính quy định vốn có của sự vật, hiện tượng về mặt số lượng, quy mô, trình độ phát triển, tốc độ và nhịp điệu vận động, phát triển của sự vật.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Lượng là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận, ở đại lượng, ở tốc độ và nhịp điệu vận động và phát triển của sự vật, hiện tượng."
+  },
+  {
+    "id": "triet-c2-0197",
+    "textbook_answer": 2,
+    "explanation": "Độ là khoảng giới hạn tồn tại của sự vật, trong đó sự thay đổi về lượng chưa đủ làm thay đổi căn bản về chất của sự vật đó.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tổn tại của sự vật, hiện tượng mà trong đó sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất;"
+  },
+  {
+    "id": "triet-c2-0198",
+    "textbook_answer": 3,
+    "explanation": "Điểm nút là thời điểm giới hạn mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm chất của sự vật thay đổi thành chất mới (bắt đầu xảy ra bước nhảy).",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Điểm giới hạn mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút."
+  },
+  {
+    "id": "triet-c2-0199",
+    "textbook_answer": 2,
+    "explanation": "Bước nhảy là giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó tích lũy đến điểm nút gây ra.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Bước nhảy là khái niệm dùng để chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra, là bước ngoặt cơ bản trong sự biến đổi về lượng."
+  },
+  {
+    "id": "triet-c2-0200",
+    "textbook_answer": 0,
+    "explanation": "Theo nghĩa biện chứng, mâu thuẫn bao gồm các mặt vừa đối lập nhau (bài trừ, phủ định nhau) vừa thống nhất với nhau — cần đến nhau, nương tựa vào nhau và làm tiền đề tồn tại cho nhau.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Thứ nhất, các mặt đối lập cần đến nhau, nương tựa vào nhau, làm tiền đề cho nhau tồn tại, không có mặt này thì không có mặt kia;"
+  },
+  {
+    "id": "triet-c2-0201",
+    "textbook_answer": 1,
+    "explanation": "Theo quy luật thống nhất và đấu tranh của các mặt đối lập, mâu thuẫn biện chứng (sự thống nhất và đấu tranh của các mặt đối lập bên trong sự vật) là nguồn gốc, động lực bên trong của mọi sự vận động và phát triển.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "mâu thuẫn giữa các mặt đối lập trong sự vật, hiện tượng là nguyên nhân, giải quyết mâu thuẫn đó là động lực của sự vận động, phát triển."
+  },
+  {
+    "id": "triet-c2-0202",
+    "textbook_answer": null,
+    "explanation": "Đáp án gốc chọn A (Thực chất): theo câu trích nổi tiếng của V.I. Lênin, sự phân đôi của cái thống nhất và sự nhận thức các bộ phận mâu thuẫn của nó là thực chất của phép biện chứng. Giáo trình hiện hành có nhắc ý \"sự phân đôi của cái thống nhất\" ở tr.199 nhưng không trích nguyên câu chứa từ \"thực chất của phép biện chứng\"."
+  },
+  {
+    "id": "triet-c2-0203",
+    "textbook_answer": 1,
+    "explanation": "Phủ định biện chứng là sự tự phủ định, tự phát triển làm tiền đề và tạo điều kiện cho sự ra đời của sự vật, hiện tượng mới tiến bộ hơn.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "Phủ định biện chứng là khái niệm dùng để chỉ sự phủ định làm tiền để, tạo điều kiện cho sự phát triển."
+  },
+  {
+    "id": "triet-c2-0204",
+    "textbook_answer": 2,
+    "explanation": "Hai nguyên lý cơ bản, có trình độ khái quát và phạm vi ứng dụng phổ quát nhất của phép biện chứng duy vật là nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển.",
+    "section": "Chương 2, II.1.b Khái niệm phép biện chứng duy vật",
+    "quote": "Song ở bất kỳ cấp độ nào của nhận thức, nguyên lý về mối liên hệ phổ biến và về sự phát triển vẫn là những nguyên lý có trình độ khái quát và"
+  },
+  {
+    "id": "triet-c2-0205",
+    "textbook_answer": 1,
+    "explanation": "Cho rằng mối liên hệ giữa các sự vật do cảm giác con người quy định là lập trường của chủ nghĩa duy tâm chủ quan (tiêu biểu là Berkeley), ngược với chủ nghĩa duy tâm khách quan vốn quy về ý niệm tuyệt đối/lực lượng tinh thần khách quan.",
+    "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+    "quote": "còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+  },
+  {
+    "id": "triet-c2-0206",
+    "textbook_answer": 0,
+    "explanation": "Theo định nghĩa, hình thức là phương thức tồn tại, biểu hiện của sự vật; là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành nội dung của sự vật, hiện tượng.",
+    "section": "Chương 2, II.2.b Nội dung và hình thức",
+    "quote": "là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành nội dung của sự vật, hiện tượng"
+  },
+  {
+    "id": "triet-c2-0207",
+    "textbook_answer": 1,
+    "explanation": "Khả năng là phạm trù chỉ cái hiện chưa có, chưa xảy ra, nhưng sẽ có, sẽ xảy ra khi có các điều kiện tương ứng thích hợp. Khác với hiện thực là cái đang có, đang tồn tại.",
+    "section": "Chương 2, II.2.b Khả năng và hiện thực",
+    "quote": "Một cách đơn giản hơn, khả năng là cái hiện chưa xảy ra, nhưng nhất định sẽ xảy ra khi có điều kiện thích hợp."
+  },
+  {
+    "id": "triet-c2-0208",
+    "textbook_answer": 2,
+    "explanation": "Khả năng bị quy định bởi các thuộc tính và mối liên hệ (tương tác) ngẫu nhiên được gọi là khả năng ngẫu nhiên (giáo trình hiện hành gọi là khả năng hình thức), phân biệt với khả năng tất nhiên/khả năng thực do mối liên hệ tất nhiên quy định.",
+    "section": "Chương 2, II.2.b Khả năng và hiện thực",
+    "quote": "còn những khả năng bị quy định bởi các thuộc tính và mối liên hệ ngẫu nhiên là khả năng hình thức."
+  },
+  {
+    "id": "triet-c2-0209",
+    "textbook_answer": 2,
+    "explanation": "Luận điểm C sai vì các mặt đối lập luôn tồn tại khách quan và vốn có trong chính mỗi sự vật, hiện tượng của tự nhiên, xã hội và tư duy, chứ không tách rời khỏi sự vật.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Yếu tố tạo thành mâu thuẫn biện chứng là các mặt đối lập, các bộ phận, các thuộc tính... có khuynh hướng biến đổi trái ngược nhau, nhưng cùng tồn tại khách quan trong mỗi sự vật, hiện tượng của tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": "triet-c2-0210",
+    "textbook_answer": 3,
+    "explanation": "Luận điểm D sai vì mỗi sự vật, hiện tượng tồn tại và phát triển qua nhiều giai đoạn và có nhiều thuộc tính nên không phải chỉ có một chất mà có thể có nhiều chất khác nhau.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Mỗi sự vật, hiện tượng đều có quá trình tổn tại và phát triển qua nhiều giai đoạn, trong mỗi giai đoạn ấy nó lại có chất riêng. Như vậy, mỗi sự vật, hiện tượng không phải chỉ có một chất mà có thể có nhiều chất."
+  },
+  {
+    "id": "triet-c2-0211",
+    "textbook_answer": 0,
+    "explanation": "Trong ba hình thức cơ bản của thực tiễn (sản xuất vật chất, chính trị - xã hội, thực nghiệm khoa học), hoạt động sản xuất vật chất có sớm nhất, cơ bản nhất và quan trọng nhất vì nó là cơ sở cho sự tồn tại của xã hội và các hình thức thực tiễn khác.",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "trong đó, hoạt động sản xuất vật chất là hình thức thực tiễn có sớm nhất, cơ bản nhất, quan trọng nhất, vì ngay từ khi con người mới xuất hiện trên trái đất đã phải tiến hành sản xuất vật chất"
+  },
+  {
+    "id": "triet-c2-0212",
+    "textbook_answer": 2,
+    "explanation": "Theo lý luận nhận thức duy vật biện chứng, thực tiễn là mục đích của nhận thức: nhận thức của con người suy đến cùng là nhằm phục vụ nhu cầu thực tiễn, soi đường và chỉ đạo thực tiễn cải tạo thế giới.",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "Nhận thức của con người là nhằm phục vụ thực tiễn, soi đường, dẫn dắt, chỉ đạo thực tiễn chứ không phải để trang trí hay phục vụ cho những ý tưởng viển vông."
+  }
+]

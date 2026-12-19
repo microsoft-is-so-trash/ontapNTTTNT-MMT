@@ -1,0 +1,756 @@
+[
+ {
+  "question": "Theo giáo trình, sự phát triển mạnh mẽ của lực lượng sản xuất dưới tác động của cuộc cách mạng công nghiệp nửa đầu thế kỷ XIX đã trực tiếp dẫn đến hệ quả nào?",
+  "options": [
+   "Làm cho quan hệ sản xuất tư bản chủ nghĩa được củng cố và thể hiện rõ tính hơn hẳn so với phương thức sản xuất phong kiến",
+   "Xóa bỏ hoàn toàn mọi bất công xã hội và xung đột giai cấp tại châu Âu",
+   "Làm cho giai cấp tư sản ở Anh và Pháp tiếp tục giữ vai trò tiên phong trong cải tạo dân chủ",
+   "Thủ tiêu hoàn toàn các tàn dư của chế độ phong kiến ở Đức ngay từ đầu thế kỷ XIX"
+  ],
+  "answer": 0,
+  "explanation": "Cuộc cách mạng công nghiệp giúp phương thức sản xuất tư bản chủ nghĩa phát triển trên cơ sở vật chất - kỹ thuật của chính mình, củng cố quan hệ sản xuất tư bản chủ nghĩa và chứng tỏ tính hơn hẳn so với phong kiến, nhưng đồng thời cũng làm mâu thuẫn xã hội thêm gay gắt.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Sự phát triển mạnh mẽ của lực lượng sản xuất làm cho quan hệ sản xuất tư bản chủ nghĩa được củng cố, phương thức sản xuất tư bản chủ nghĩa phát triển mạnh mẽ trên cơ sở vật chất - kỹ thuật của chính mình, do đó đã thể hiện rõ tính hơn hẳn của nó so với phương thức sản xuất phong kiến."
+ },
+ {
+  "question": "V.I. Lênin đánh giá phong trào Hiến chương ở Anh vào cuối những năm 30 của thế kỷ XIX là gì?",
+  "options": [
+   "Cuộc đấu tranh tự phát đầu tiên của thợ dệt nhằm đòi cải thiện tiền lương",
+   "Phong trào cách mạng vô sản to lớn đầu tiên, thật sự có tính chất quần chúng và có hình thức chính trị",
+   "Phong trào cải lương ôn hòa do giai cấp tư sản Anh lãnh đạo chống lại quý tộc phong kiến",
+   "Cuộc khởi nghĩa vũ trang lật đổ thành công nhà nước tư sản ở châu Âu"
+  ],
+  "answer": 1,
+  "explanation": "Cùng với khởi nghĩa thợ dệt Lyon (Pháp) và đấu tranh của thợ dệt Xilêdi (Đức), phong trào Hiến chương ở Anh đánh dấu bước trưởng thành của giai cấp vô sản với tính chất quần chúng và hình thức chính trị.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Ở Anh, phong trào Hiến chương vào cuối những năm 30 của thế kỷ XIX là “phong trào cách mạng vô sản to lớn đầu tiên, thật sự có tính chất quần chúng và có hình thức chính trị."
+ },
+ {
+  "question": "Trong điều kiện lịch sử những năm 40 thế kỷ XIX, thái độ của giai cấp tư sản Đức trước sự phát triển của phong trào công nhân là gì?",
+  "options": [
+   "Kiên quyết liên minh với giai cấp vô sản để tiến hành bạo lực cách mạng lật đổ quân chủ phong kiến",
+   "Hoàn toàn ủng hộ các tổ chức cách mạng của giai cấp vô sản Đức",
+   "Tự nguyện từ bỏ địa vị thống trị kinh tế để nhường quyền lãnh đạo xã hội cho công nhân",
+   "Sợ hãi bạo lực cách mạng và mơ tưởng biến đổi nền quân chủ phong kiến thành dân chủ tư sản một cách hòa bình"
+  ],
+  "answer": 3,
+  "explanation": "Giai cấp tư sản Đức vốn đã khiếp sợ bạo lực cách mạng sau Cách mạng tư sản Pháp 1789, nay lại thêm sợ hãi phong trào công nhân nên không còn đóng vai trò giai cấp cách mạng triệt để mà mơ tưởng cải biến hòa bình.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Giai cấp tư sản Đức đang lớn lên trong lòng chế độ phong kiến, vốn đã khiếp sợ bạo lực cách mạng khi nhìn vào cách mạng tư sản Pháp năm 1789, nay lại thêm sợ hãi trước sự phát triển của phong trào công nhân Đức."
+ },
+ {
+  "question": "Giáo trình đã dẫn nhận định của nhà triết học nào khi coi triết học là \"sự nắm bắt thời đại bằng tư tưởng\"?",
+  "options": [
+   "L. Phoiơbắc",
+   "I. Cantơ",
+   "G.W.Ph. Hêghen",
+   "V.I. Lênin"
+  ],
+  "answer": 2,
+  "explanation": "Giáo trình trích cách nói của Hêghen rằng triết học là sự nắm bắt thời đại bằng tư tưởng để lý giải vì sao thực tiễn cách mạng vô sản đòi hỏi phải được soi sáng bởi lý luận và triết học.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Triết học, theo cách nói của Hegel, là sự nắm bắt thời đại bằng tư tưởng. Vì vậy, thực tiễn xã hội nói chung, nhất là thực tiễn cách mạng vô sản, đòi hỏi phải được soi sáng bởi lý luận nói chung và triết học nói riêng."
+ },
+ {
+  "question": "Vì sao lý luận do C. Mác và Ph. Ăngghen sáng tạo ra có khả năng giải đáp bằng lý luận những vấn đề của thời đại đặt ra?",
+  "options": [
+   "Vì lý luận đó hoàn toàn tách rời các cuộc đấu tranh giai cấp để giữ tính trung lập tuyệt đối",
+   "Vì lý luận đó chỉ kế thừa các tư tưởng của chủ nghĩa xã hội tư sản và phong kiến",
+   "Vì lý luận đó chỉ giới hạn ở việc giải thích tự nhiên mà không bàn đến xã hội",
+   "Vì lý luận đó thể hiện thế giới quan của giai cấp cách mạng triệt để nhất, kết hợp hữu cơ tính cách mạng và tính khoa học"
+  ],
+  "answer": 3,
+  "explanation": "Khác với các biến thể chủ nghĩa xã hội phong kiến, tiểu tư sản hay tư sản, học thuyết Mác đứng trên lập trường giai cấp vô sản - giai cấp cách mạng triệt để nhất - nên thống nhất hữu cơ giữa tính khoa học và tính cách mạng.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Đó là lý luận thể hiện thế giới quan cách mạng của giai cấp cách mạng triệt để nhất trong lịch sử, do đó, kết hợp một cách hữu cơ tính cách mạng và tính khoa học trong bản chất của mình; nhờ đó, nó có khả năng giải đáp bằng lý luận những vấn đề của thời đại đặt ra."
+ },
+ {
+  "question": "Khi bàn về nguồn gốc lý luận của chủ nghĩa Mác, V.I. Lênin khẳng định chủ nghĩa Mác KHÔNG giống hiện tượng nào sau đây?",
+  "options": [
+   "Sự thừa kế thẳng và trực tiếp những học thuyết xuất sắc của nhân loại",
+   "\"Chủ nghĩa bè phái\" hiểu theo nghĩa một học thuyết đóng kín và cứng nhắc, nảy sinh ngoài con đường văn minh thế giới",
+   "Kết quả tổng hợp các thành tựu của triết học cổ điển Đức, kinh tế chính trị học và chủ nghĩa xã hội",
+   "Một học thuyết khoa học gắn liền với thực tiễn đấu tranh của giai cấp công nhân"
+  ],
+  "answer": 1,
+  "explanation": "V.I. Lênin nhấn mạnh chủ nghĩa Mác không phải một học thuyết khép kín kiểu bè phái tách khỏi dòng chảy văn minh thế giới, mà kế thừa trực tiếp những thành tựu xuất sắc nhất trong triết học, kinh tế chính trị học và chủ nghĩa xã hội.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "V.I. Lênin viết: “Lịch sử triết học và lịch sử khoa học xã hội chứng tỏ hết sức rõ rằng chủ nghĩa Mác không có gì giống “chủ nghĩa bè phái” hiểu theo nghĩa một học thuyết đóng kín và cứng nhắc, nảy sinh ở ngoài con đường phát triển vĩ đại của văn minh thế giới”"
+ },
+ {
+  "question": "Quan niệm nào sau đây là SAI khi đánh giá về mối quan hệ giữa triết học Mác với chủ nghĩa duy vật của Phoiơbắc và phép biện chứng của Hêghen?",
+  "options": [
+   "Chủ nghĩa duy vật và phép biện chứng trong triết học Mác đều có sự biến đổi về chất so với nguồn gốc của chúng",
+   "C. Mác đã lột bỏ vỏ thần bí duy tâm của phép biện chứng Hêghen để xây dựng phép biện chứng duy vật",
+   "Chủ nghĩa duy vật biện chứng thực chất chỉ là sự lắp ghép cơ học chủ nghĩa duy vật Phoiơbắc với phép biện chứng Hêghen",
+   "C. Mác đã cải tạo chủ nghĩa duy vật cũ, khắc phục tính chất siêu hình và các hạn chế lịch sử của nó"
+  ],
+  "answer": 2,
+  "explanation": "Giáo trình chỉ rõ nếu hiểu chủ nghĩa duy vật biện chứng như sự lắp ghép cơ học triết học Phoiơbắc với phép biện chứng Hêghen thì sẽ không hiểu được triết học Mác, bởi cả hai bộ phận đều đã được cải tạo và biến đổi về chất.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Với tính cách là những bộ phận hợp thành hệ thống lý luận của triết học Mác, chủ nghĩa duy vật và phép biện chứng đều có sự biến đổi về chất so với nguồn gốc của chúng."
+ },
+ {
+  "question": "Nhận định: \"Phương pháp biện chứng của tôi không những khác phương pháp của Hêghen về cơ bản, mà còn đối lập hẳn với phương pháp ấy nữa\" là của ai?",
+  "options": [
+   "C. Mác",
+   "Ph. Ăngghen",
+   "V.I. Lênin",
+   "L. Phoiơbắc"
+  ],
+  "answer": 0,
+  "explanation": "Đây là luận điểm của C. Mác (trong bộ Tư bản), khẳng định phép biện chứng duy vật đã đảo ngược cơ sở duy tâm của phép biện chứng Hêghen.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "C. Mác viết: “Phương pháp biện chứng của tôi không những khác phương pháp của Hêghen về cơ bản, mà còn đối lập hẳn với phương pháp ấy nữa”"
+ },
+ {
+  "question": "Theo giáo trình, việc nghiên cứu kinh tế chính trị học cổ điển Anh (A. Xmít, Đ. Ricácđô) có ý nghĩa trực tiếp như thế nào đối với tư tưởng triết học của C. Mác?",
+  "options": [
+   "Giúp C. Mác giữ nguyên quan điểm duy tâm về lịch sử của Hêghen",
+   "Khiến C. Mác từ bỏ nghiên cứu triết học để chuyển hẳn sang toán học ứng dụng",
+   "Chứng minh mọi vấn đề xã hội đều có thể giải quyết bằng chủ nghĩa xã hội không tưởng",
+   "Giúp C. Mác đi tới hoàn thành quan niệm duy vật lịch sử, đồng thời xây dựng học thuyết kinh tế của mình"
+  ],
+  "answer": 3,
+  "explanation": "Nghiên cứu các vấn đề triết học về xã hội buộc C. Mác phải đi sâu vào kinh tế học, qua việc kế thừa và cải tạo kinh tế chính trị học cổ điển Anh mà hoàn thành quan niệm duy vật lịch sử.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Chính C. Mác đã cho rằng, việc nghiên cứu những vấn đề triết học về xã hội đã khiến ông phải đi vào nghiên cứu kinh tế học và nhờ đó mới có thể đi tới hoàn thành quan niệm duy vật lịch sử, đồng thời xây dựng nên học thuyết về kinh tế của mình."
+ },
+ {
+  "question": "Điền từ thích hợp vào chỗ trống theo nhận định của Ph. Ăngghen: \"Mỗi khi khoa học tự nhiên có những phát minh mang tính vạch thời đại thì [...] không thể không thay đổi hình thức của nó\".",
+  "options": [
+   "Chủ nghĩa duy tâm",
+   "Phép siêu hình",
+   "Chủ nghĩa duy vật",
+   "Chủ nghĩa bất khả tri"
+  ],
+  "answer": 2,
+  "explanation": "Tư duy triết học phải dựa trên cơ sở tri thức của các khoa học cụ thể; do đó, những phát minh vạch thời đại của khoa học tự nhiên tất yếu thúc đẩy chủ nghĩa duy vật phát triển lên hình thức mới.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Vì thế, như Ph. Ăngghen đã chỉ rõ, mỗi khi khoa học tự nhiên có những phát minh mang tính vạch thời đại thì chủ nghĩa duy vật không thể không thay đổi hình thức của nó."
+ },
+ {
+  "question": "Ba phát minh lớn của khoa học tự nhiên nửa đầu thế kỷ XIX (định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa) đã trực tiếp chứng minh điều gì?",
+  "options": [
+   "Tính bất biến, cô lập của các sự vật trong thế giới tự nhiên",
+   "Sự tồn tại tách rời tuyệt đối giữa giới hữu cơ và giới vô cơ",
+   "Tính đúng đắn vĩnh viễn của phương pháp tư duy siêu hình thế kỷ XVII - XVIII",
+   "Mối liên hệ thống nhất giữa các dạng tồn tại, các hình thức vận động trong tính thống nhất vật chất và tính biện chứng của thế giới"
+  ],
+  "answer": 3,
+  "explanation": "Các phát minh này bác bỏ cách nhìn cô lập, bất biến của phương pháp siêu hình, cung cấp cơ sở khoa học tự nhiên cho tư duy biện chứng duy vật.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Với những phát mình đó, khoa học đã vạch ra mối liên hệ thống nhất giữa những dạng tồn tại khác nhau, các hình thức vận động khác nhau trong tính thống nhất vật chất của thế giới, vạch ra tính biện chứng của sự vận động và phát triển của nó."
+ },
+ {
+  "question": "Xuất thân giai cấp của C. Mác và Ph. Ăngghen và lựa chọn con đường sống của hai ông thể hiện nét đặc sắc nào trong nhân tố chủ quan hình thành triết học Mác?",
+  "options": [
+   "Cả hai ông đều xuất thân từ giai cấp nông dân nghèo nên mang sẵn lập trường vô sản từ nhỏ",
+   "Chỉ có C. Mác đứng về phía công nhân, còn Ph. Ăngghen đại diện cho lợi ích của giới chủ xưởng sợi",
+   "Cả hai ông đều xuất thân từ tầng lớp trên của xã hội đương thời nhưng sớm tự nguyện hiến dâng cuộc đời cho cuộc đấu tranh vì hạnh phúc của nhân loại",
+   "Hai ông chỉ nghiên cứu lý luận thuần túy trong phòng thí nghiệm mà không tham gia các tổ chức công nhân"
+  ],
+  "answer": 2,
+  "explanation": "Dù xuất thân từ tầng lớp trên, C. Mác và Ph. Ăngghen đã từ bỏ lợi ích giai cấp cũ, hòa mình vào phong trào công nhân và chuyển hẳn sang lập trường giai cấp công nhân, nhân đạo cộng sản.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "Cả C. Mác và Ph. Ăngghen đều xuất thân từ tầng lớp trên của xã hội đương thời, nhưng hai ông đều sớm tự nguyện hiến dâng cuộc đời mình cho cuộc đấu tranh vì hạnh phúc của nhân loại."
+ },
+ {
+  "question": "Nhân tố chủ quan nào giữ vai trò là động lực sáng tạo giúp C. Mác và Ph. Ăngghen xây dựng nên học thuyết cách mạng và khoa học?",
+  "options": [
+   "Chỉ dựa vào tài năng thiên bẩm và suy tư thuần túy tách rời đời sống",
+   "Gắn chặt hoạt động lý luận với hoạt động thực tiễn đấu tranh cách mạng của giai cấp công nhân, hòa quyện trong tình bạn vĩ đại",
+   "Dựa vào sự tài trợ của nhà nước Phổ và các tổ chức tư sản tiến bộ",
+   "Hoạt động báo chí đơn lẻ, tránh tiếp xúc với phong trào quần chúng"
+  ],
+  "answer": 1,
+  "explanation": "Chính việc gắn bó giữa nghiên cứu khoa học nghiêm túc với thực tiễn phong trào công nhân và sự đồng chí, tình bạn vĩ đại đã tạo nên động lực sáng tạo cho hai ông.",
+  "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "quote": "C. Mác tìm thấy ở Ph. Ăngghen một người cùng tư tưởng, một người bạn nhất mực chung thủy và một người đồng chí trợ lực gắn bó mật thiết trong sự nghiệp chung."
+ },
+ {
+  "question": "Tháng 4/1841, C. Mác đã nhận bằng tiến sĩ triết học tại trường đại học nào?",
+  "options": [
+   "Đại học Tổng hợp Berlin",
+   "Đại học Tổng hợp Bonn",
+   "Đại học Tổng hợp Jena",
+   "Đại học Tổng hợp Paris"
+  ],
+  "answer": 2,
+  "explanation": "Sau khi học luật và triết học ở Bonn và Berlin, tháng 4/1841 C. Mác nhận bằng tiến sĩ triết học tại Đại học Tổng hợp Jena; sau đó vì chính sách phản động của nhà nước Phổ nên ông chuyển sang hoạt động báo chí và chính trị.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Tháng 4/1841, sau khi nhận bằng tiến sĩ triết học tại Đại học Tổng hợp Jena, C. Mác trở về với dự định xin vào giảng dạy triết học ở Trường Đại học Tổng hợp Bonn và sẽ cho xuất bản một tờ tạp chí với tên gọi là Tư liệu của chủ nghĩa vô thần nhưng đã không thực hiện được"
+ },
+ {
+  "question": "Thông qua thực tiễn đấu tranh trên tờ Nhật báo tỉnh Ranh năm 1842 chống chính quyền nhà nước đương thời, C. Mác đã có nhận thức mới mang tính đột phá nào về nhà nước Phổ?",
+  "options": [
+   "Các quan hệ khách quan quyết định hoạt động của nhà nước là những lợi ích, và nhà nước Phổ chỉ là \"cơ quan đại diện đẳng cấp của những lợi ích tư nhân\"",
+   "Nhà nước Phổ là hiện thân của ý niệm tuyệt đối và lợi ích chung của toàn thể nhân dân",
+   "Nhà nước Phổ có thể tự cải tổ thành nền dân chủ vô sản một cách hòa bình",
+   "Nhà nước hoàn toàn độc lập với các quan hệ lợi ích kinh tế trong xã hội"
+  ],
+  "answer": 0,
+  "explanation": "Thực tiễn đấu tranh báo chí đã làm C. Mác nghi ngờ học thuyết duy tâm của Hêghen về nhà nước, nhận ra lợi ích kinh tế - xã hội quyết định hoạt động của nhà nước Phổ, mở đầu bước đột phá theo hướng duy vật.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "nhưng chính thông qua cuộc đấu tranh chống chính quyền nhà nước đương thời, C. Mác cũng đã nhận ra rằng, các quan hệ khách quan quyết định hoạt động của nhà nước là những lợi ích, và nhà nước Phổ chỉ là “cơ quan đại diện đẳng cấp của những lợi ích tư nhân”."
+ },
+ {
+  "question": "Khi viết \"Góp phần phê phán triết học pháp quyền của Hêghen\" (mùa hè 1843), bên cạnh việc tiếp nhận quan niệm duy vật của Phoiơbắc, C. Mác đã sớm nhận ra hạn chế nào của Phoiơbắc?",
+  "options": [
+   "Phoiơbắc lảng tránh những vấn đề chính trị nóng hổi",
+   "Phoiơbắc quá đề cao phép biện chứng duy tâm của Hêghen",
+   "Phoiơbắc hoàn toàn phủ nhận vai trò của cảm giác trong nhận thức",
+   "Phoiơbắc đồng nhất triết học với kinh tế chính trị học"
+  ],
+  "answer": 0,
+  "explanation": "Dù trân trọng chủ nghĩa duy vật và tinh thần nhân văn của Phoiơbắc, C. Mác sớm thấy Phoiơbắc lảng tránh các vấn đề chính trị nóng hổi của thực tiễn đấu tranh cách mạng.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Song, C. Mác cũng sớm nhận thấy những điểm yếu trong triết học của Feuerbach, nhất là việc Feuerbach lắng tránh những vấn đề chính trị nóng hổi."
+ },
+ {
+  "question": "Theo giáo trình, điểm xuất phát của chủ nghĩa cộng sản khoa học được C. Mác xác lập trên tạp chí \"Niên giám Pháp - Đức\" (2/1844) là tư tưởng nào?",
+  "options": [
+   "Tư tưởng về nhà nước phúc lợi do giai cấp tư sản ban phát",
+   "Tư tưởng cải cách tôn giáo để giải phóng tinh thần con người",
+   "Tư tưởng về vai trò lịch sử toàn thế giới của giai cấp vô sản",
+   "Tư tưởng duy vật tự nhiên thuần túy của Phoiơbắc"
+  ],
+  "answer": 2,
+  "explanation": "Trong Lời nói đầu của Góp phần phê phán triết học pháp quyền của Hêghen (đăng trên Niên giám Pháp - Đức 2/1844), C. Mác chỉ ra giai cấp vô sản là lực lượng thực hiện cuộc cách mạng triệt để, đánh dấu sự thống nhất giữa quá trình hình thành triết học DVBC/DVLS với chủ nghĩa cộng sản khoa học.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Tư tưởng về vai trò lịch sử toàn thế giới của giai cấp vô sản là điểm xuất phát của chủ nghĩa cộng sản khoa học. Như vậy, quá trình hình thành và phát triển tư tưởng triết học duy vật biện chứng và triết học duy vật lịch sử cũng đồng thời là quá trình hình thành chủ nghĩa cộng sản khoa học."
+ },
+ {
+  "question": "Nhân tố trực tiếp nào đã dẫn đến bước chuyển căn bản trong thế giới quan của Ph. Ăngghen sang chủ nghĩa duy vật và chủ nghĩa cộng sản trong giai đoạn 1842 - 1844?",
+  "options": [
+   "Thời gian gần hai năm sống ở Manchester (Anh), nghiên cứu kinh tế - chính trị và trực tiếp tham gia phong trào Hiến chương",
+   "Quá trình giảng dạy triết học tại Trường Đại học Tổng hợp Berlin",
+   "Việc tham gia soạn thảo bộ luật dân sự cho Vương quốc Phổ",
+   "Ảnh hưởng từ các tác phẩm duy tâm thần bí của Joseph Schelling"
+  ],
+  "answer": 0,
+  "explanation": "Từ mùa thu 1842, khi sống gần hai năm tại Manchester, Ph. Ăngghen nghiên cứu sâu đời sống kinh tế, chính trị Anh và trực tiếp tham gia phong trào công nhân (phong trào Hiến chương), qua đó hoàn thành bước chuyển lập trường một cách độc lập với C. Mác.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "việc tập trung nghiên cứu đời sống kinh tế và sự phát triển chính trị của nước Anh, nhất là việc trực tiếp tham gia vào phong trào công nhân (phong trào Hiến chương) mới dẫn đến bước chuyển căn bản trong thế giới quan của ông sang chủ nghĩa duy vật và chủ nghĩa cộng sản."
+ },
+ {
+  "question": "Điểm gặp gỡ cốt lõi khiến C. Mác và Ph. Ăngghen thống nhất hoàn toàn về tư tưởng khi gặp nhau ở Pari (8/1844) dù trước đó hoạt động trong những điều kiện khác nhau là gì?",
+  "options": [
+   "Cùng bảo vệ hệ thống triết học pháp quyền của Hêghen",
+   "Cùng chủ trương giải phóng chính trị thông qua cải lương nghị viện tư sản",
+   "Cùng xem tôn giáo là động lực quyết định của lịch sử nhân loại",
+   "Cùng phát hiện ra sứ mệnh lịch sử của giai cấp vô sản, từ đó hình thành quan điểm duy vật biện chứng và tư tưởng cộng sản chủ nghĩa"
+  ],
+  "answer": 3,
+  "explanation": "Dù đi từ những điều kiện thực tiễn khác nhau (Đức - Pháp với Mác, Anh với Ăngghen), hai ông đều gặp nhau ở việc phát hiện sứ mệnh lịch sử của giai cấp vô sản và lập trường duy vật biện chứng, cộng sản chủ nghĩa.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "những kinh nghiệm thực tiễn và kết luận rút ra từ nghiên cứu khoa học của hai ông là thống nhất, đều gặp nhau ở việc phát hiện sứ mệnh lịch sử của giai cấp vô sản, từ đó hình thành quan điểm duy vật biện chứng và tư tưởng cộng sản chủ nghĩa."
+ },
+ {
+  "question": "Trong tác phẩm \"Bản thảo kinh tế - triết học năm 1844\", C. Mác gắn phạm trù \"lao động bị tha hóa\" với cơ sở nào và nêu cách khắc phục ra sao?",
+  "options": [
+   "Gắn với sự phát triển của khoa học tự nhiên; khắc phục bằng giáo dục đạo đức",
+   "Gắn với trình độ nhận thức thấp; khắc phục bằng cải cách tôn giáo",
+   "Gắn với sở hữu tư nhân (phát triển cao độ trong chủ nghĩa tư bản); khắc phục bằng xóa bỏ chế độ sở hữu tư nhân",
+   "Gắn với bản tính tự nhiên bất biến của con người; không thể khắc phục trong lịch sử"
+  ],
+  "answer": 2,
+  "explanation": "C. Mác phân tích sự tha hóa của lao động như một tất yếu lịch sử gắn liền với sở hữu tư nhân, dẫn tới tha hóa con người khỏi con người, và chỉ có thể khắc phục bằng xóa bỏ chế độ sở hữu tư nhân để giải phóng công nhân và con người nói chung.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "C. Mác phân tích phạm trù “lao động tự tha hóa”, xem sự tha hóa của lao động như một tất yếu lịch sử, sự tồn tại và phát triển của “lao động bị tha hóa” gắn liền với sở hữu tư nhân, được phát triển cao độ trong chủ nghĩa tư bản và điều đó dẫn tới “sự tha hóa của con người khỏi con người”."
+ },
+ {
+  "question": "Theo tác phẩm \"Bản thảo kinh tế - triết học năm 1844\", việc khắc phục sự tha hóa lao động đồng nghĩa với quá trình nào?",
+  "options": [
+   "Quay trở lại phương thức sản xuất phong kiến tự cung tự cấp",
+   "Xóa bỏ chế độ sở hữu tư nhân, giải phóng người công nhân và cũng là sự giải phóng con người nói chung",
+   "Duy trì sở hữu tư nhân tư bản chủ nghĩa nhưng tăng tiền lương cho công nhân",
+   "Giải phóng tinh thần bằng cách từ bỏ mọi nhu cầu vật chất"
+  ],
+  "answer": 1,
+  "explanation": "C. Mác khẳng định xóa bỏ sở hữu tư nhân không chỉ giải phóng người công nhân khỏi lao động bị tha hóa dưới chủ nghĩa tư bản mà còn là sự giải phóng con người nói chung.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Việc khắc phục sự tha hóa chính là sự xóa bỏ chế độ sở hữu tư nhân, giải phóng người công nhân khỏi “lao động bị tha hóa” dưới chủ nghĩa tư bản, cũng là sự giải phóng con người nói chung."
+ },
+ {
+  "question": "Tác phẩm nào do C. Mác và Ph. Ăngghen viết chung, xuất bản tháng 2/1845, chứa đựng quan niệm hầu như đã hoàn thành về vai trò cách mạng của giai cấp vô sản và tiến gần tới tư tưởng về quan hệ sản xuất xã hội?",
+  "options": [
+   "Gia đình thần thánh",
+   "Sự khốn cùng của triết học",
+   "Bản thảo kinh tế - triết học năm 1844",
+   "Nội chiến ở Pháp"
+  ],
+  "answer": 0,
+  "explanation": "Tác phẩm Gia đình thần thánh (2/1845) đánh dấu bước tiến gần của C. Mác và Ph. Ăngghen tới tư tưởng cơ bản của toàn bộ hệ thống là tư tưởng về những quan hệ sản xuất xã hội.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Tác phẩm Gia đình thần thánh là công trình của C. Mác và Ph. Ăngghen, được xuất bản tháng 2/1845. Tác phẩm này đã chứa đựng quan niệm hầu như đã hoàn thành của C. Mác về vai trò cách mạng của giai cấp vô sản"
+ },
+ {
+  "question": "Luận điểm nổi tiếng \"Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội\" được C. Mác nêu ra trong văn kiện nào?",
+  "options": [
+   "Hệ tư tưởng Đức (1845 - 1846)",
+   "Tuyên ngôn của Đảng Cộng sản (1848)",
+   "Phê phán Cương lĩnh Gôta (1875)",
+   "Luận cương về Phoiơbắc (1845)"
+  ],
+  "answer": 3,
+  "explanation": "Trong Luận cương về Phoiơbắc (mùa xuân 1845), trên cơ sở quan điểm thực tiễn đúng đắn, C. Mác phê phán chủ nghĩa duy vật cũ và chỉ ra mặt xã hội trong bản chất con người.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "C. Mác đã phê phán toàn bộ chủ nghĩa duy vật trước kia và bác bỏ quan điểm của chủ nghĩa duy tâm, vận dụng quan điểm duy vật biện chứng để chỉ ra mặt xã hội của bản chất con người, với luận điểm: “Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội”."
+ },
+ {
+  "question": "Trong tác phẩm \"Hệ tư tưởng Đức\" (1845 - 1846), C. Mác và Ph. Ăngghen đã phát hiện ra quy luật vận động và phát triển của nền sản xuất vật chất thông qua việc nghiên cứu biện chứng giữa hai yếu tố nào?",
+  "options": [
+   "Ý niệm tuyệt đối và tự nhiên giới",
+   "\"Sức sản xuất của xã hội\" (lực lượng sản xuất) và \"hình thức giao tiếp\" (quan hệ sản xuất)",
+   "Nhà nước pháp quyền và ý thức tôn giáo",
+   "Dân số và điều kiện địa lý tự nhiên"
+  ],
+  "answer": 1,
+  "explanation": "Hệ tư tưởng Đức trình bày một cách hệ thống quan điểm duy vật lịch sử, lấy sản xuất vật chất làm cơ sở và phân tích biện chứng giữa lực lượng sản xuất và quan hệ sản xuất.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Sản xuất vật chất là cơ sở của đời sống xã hội. Với việc nghiên cứu biện chứng giữa những “sức sản xuất của xã hội” (tức là lực lượng sản xuất) và những hình thức giao tiếp (tức là các quan hệ sản xuất), phát hiện ra quy luật vận động và phát triển nền sản xuất vật chất của xã hội."
+ },
+ {
+  "question": "Trong \"Hệ tư tưởng Đức\", C. Mác và Ph. Ăngghen tiếp cận chủ nghĩa cộng sản theo quan điểm khoa học như thế nào?",
+  "options": [
+   "Là một trạng thái lý tưởng trừu tượng được vạch sẵn để ép buộc hiện thực phải khuôn theo",
+   "Là một học thuyết đạo đức thuần túy kêu gọi lòng bác ái của giai cấp thống trị",
+   "Là sự quay trở lại lối sống giản dị thời cổ đại",
+   "Là một phong trào hiện thực, nó xóa bỏ trạng thái hiện nay"
+  ],
+  "answer": 3,
+  "explanation": "Hai ông bác bỏ cách hiểu chủ nghĩa cộng sản như một trạng thái lý tưởng cần sáng tạo từ đầu óc để bắt hiện thực khuôn theo, mà khẳng định đó là một phong trào hiện thực xóa bỏ trạng thái hiện nay.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "“Đối với chúng ta, chủ nghĩa cộng sản không phải là một trạng thái cần phải sáng tạo ra, không phải là một lý tưởng mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào hiện thực, nó xóa bỏ trạng thái hiện nay”"
+ },
+ {
+  "question": "Tác phẩm nào viết năm 1847 được chính C. Mác nhận xét là \"chứa đựng những mầm mống của học thuyết được trình bày trong bộ Tư bản sau hai mươi năm trời lao động\"?",
+  "options": [
+   "Sự khốn cùng của triết học",
+   "Gia đình thần thánh",
+   "Đấu tranh giai cấp ở Pháp 1848 - 1850",
+   "Góp phần phê phán khoa kinh tế chính trị"
+  ],
+  "answer": 0,
+  "explanation": "Năm 1847, C. Mác viết Sự khốn cùng của triết học để tiếp tục đề xuất các nguyên lý triết học và chủ nghĩa cộng sản khoa học, đặt những viên gạch đầu tiên cho bộ Tư bản sau này.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Năm 1847, C. Mác viết tác phẩm Sự khốn cùng của triết học, tiếp tục đề xuất các nguyên lý triết học, chủ nghĩa cộng sản khoa học, như chính C. Mác sau này đã nói: “chứa đựng những mầm mống của học thuyết được trình bày trong bộ Tư bản sau hai mươi năm trời lao động”."
+ },
+ {
+  "question": "Văn kiện nào được xem là văn kiện có tính chất cương lĩnh đầu tiên của chủ nghĩa Mác, trình bày thống nhất hữu cơ cơ sở triết học với các quan điểm kinh tế và chính trị - xã hội?",
+  "options": [
+   "Luận cương về Phoiơbắc",
+   "Tuyên ngôn của Đảng Cộng sản",
+   "Phê phán Cương lĩnh Gôta",
+   "Hệ tư tưởng Đức"
+  ],
+  "answer": 1,
+  "explanation": "Tuyên ngôn của Đảng Cộng sản (1848) do C. Mác và Ph. Ăngghen soạn thảo là văn kiện cương lĩnh đầu tiên của chủ nghĩa Mác, trình bày chỉnh thể cả ba bộ phận lý luận nền tảng.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Tuyên ngôn của Đảng Cộng sản - đây là văn kiện có tính chất cương lĩnh đầu tiên của chủ nghĩa Mác, trong đó cơ sở triết học của chủ nghĩa Mác được trình bày một cách thiên tài, thống nhất hữu cơ với các quan điểm kinh tế và các quan điểm chính trị - xã hội."
+ },
+ {
+  "question": "Hai tác phẩm của C. Mác lần lượt phân tích sâu sắc kinh nghiệm của Công xã Pari (1871) và bàn về con đường, mô hình xã hội cộng sản chủ nghĩa tương lai (1875) là gì?",
+  "options": [
+   "Nội chiến ở Pháp và Phê phán Cương lĩnh Gôta",
+   "Gia đình thần thánh và Hệ tư tưởng Đức",
+   "Chống Đuyrinh và Biện chứng của tự nhiên",
+   "Đấu tranh giai cấp ở Pháp 1848 - 1850 và Ngày 18 tháng Sương mù của Lui Bônapáctơ"
+  ],
+  "answer": 0,
+  "explanation": "Năm 1871 C. Mác viết Nội chiến ở Pháp tổng kết Công xã Pari; năm 1875 viết Phê phán Cương lĩnh Gôta luận giải về hai giai đoạn và mô hình xã hội cộng sản tương lai.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Năm 1871, C. Mác viết tác phẩm Nội chiến ở Pháp, phân tích sâu sắc kinh nghiệm của Công xã Pari. Năm 1875, C. Mác cho ra đời một tác phẩm quan trọng về con đường và mô hình của xã hội tương lai, xã hội cộng sản chủ nghĩa - tác phẩm Phê phán Cương lĩnh Gôta."
+ },
+ {
+  "question": "Ý nghĩa của bộ \"Tư bản\" đối với triết học Mác theo giáo trình và nhận định của V.I. Lênin là gì?",
+  "options": [
+   "Chỉ là một công trình thuần túy về kinh tế học, không liên quan đến triết học",
+   "Là sự từ bỏ phép biện chứng để chuyển sang phương pháp toán kinh tế",
+   "Không chỉ là công trình đồ sộ về kinh tế chính trị học mà còn là sự bổ sung, phát triển triết học Mác và để lại \"lôgích của Tư bản\"",
+   "Chỉ trình bày lại những quan điểm cũ thời 1844 mà không có bước phát triển mới"
+  ],
+  "answer": 2,
+  "explanation": "Bộ Tư bản vận dụng và phát triển toàn diện phép biện chứng duy vật và chủ nghĩa duy vật lịch sử; V.I. Lênin nhận xét dù Mác không viết cuốn Lôgích học riêng nhưng đã để lại lôgích của Tư bản.",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Bộ Tư bản không chỉ là công trình đồ sộ của C. Mác về kinh tế chính trị học mà còn là sự bổ sung, phát triển của triết học Mác nói riêng, của học thuyết Mác nói chung."
+ },
+ {
+  "question": "Trong thời kỳ 1848 - 1895, hai tác phẩm nào của Ph. Ăngghen ra đời nhằm đấu tranh chống lại các trào lưu sai trái và khái quát thành tựu khoa học tự nhiên?",
+  "options": [
+   "Tình cảnh nước Anh và Lược khảo phê phán khoa kinh tế chính trị",
+   "Nội chiến ở Pháp và Sự khốn cùng của triết học",
+   "Bút ký triết học và Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+   "Biện chứng của tự nhiên và Chống Đuyrinh"
+  ],
+  "answer": 3,
+  "explanation": "Trong thời kỳ bổ sung và phát triển toàn diện lý luận triết học, Ph. Ăngghen đã viết Biện chứng của tự nhiên và Chống Đuyrinh, sau đó là Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước (1884) và Lútvích Phoiơbắc và sự cáo chung của triết học cổ điển Đức (1886).",
+  "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+  "quote": "Trong khi đó, Ph. Ăngghen đã phát triển triết học Mác thông qua cuộc đấu tranh chống lại những kẻ thù đủ loại của chủ nghĩa Mác và bằng việc khái quát những thành tựu của khoa học. Tác phẩm Biện chứng của tự nhiên và Chống Đuyrinh lần lượt ra đời trong thời kỳ này."
+ },
+ {
+  "question": "Khi sáng tạo ra chủ nghĩa duy vật biện chứng, C. Mác và Ph. Ăngghen đã khắc phục nhược điểm nào trong quan niệm về con người của chủ nghĩa duy vật Phoiơbắc?",
+  "options": [
+   "Quan điểm coi con người chỉ là sản phẩm của ý niệm tuyệt đối",
+   "Quan điểm triết học nhân bản, xem xét con người tộc loại, phi lịch sử, phi giai cấp",
+   "Quan điểm phủ nhận hoàn toàn mặt sinh học của con người",
+   "Quan điểm tuyệt đối hóa vai trò của đấu tranh giai cấp trong tự nhiên"
+  ],
+  "answer": 1,
+  "explanation": "Phoiơbắc xem xét con người một cách trừu tượng, tộc loại, phi lịch sử và phi giai cấp; trái lại, Mác và Ăngghen xuất phát từ con người hiện thực - con người hoạt động thực tiễn sản xuất vật chất và đấu tranh chính trị - xã hội.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Khắc phục nhược điểm của chủ nghĩa duy vật Feuerbach là quan điểm triết học nhân bản, xem xét con người tộc loại, phi lịch sử, phi giai cấp, C. Mác và Ph. Ăngghen đã xây dựng chủ nghĩa duy vật triết học chân chính khoa học"
+ },
+ {
+  "question": "Theo giáo trình, phép biện chứng duy tâm của Hêghen đã bộc lộ sự bất lực trước lĩnh vực nào?",
+  "options": [
+   "Việc hệ thống hóa các phạm trù lôgích trừu tượng thuần túy",
+   "Việc bàn về sự tha hóa của ý niệm tuyệt đối trong tinh thần",
+   "Phân tích thực tiễn, phân tích sự phát triển của nền sản xuất vật chất và đặc biệt là các sự kiện chính trị",
+   "Việc đề cao trật tự nhà nước quân chủ Phổ đương thời"
+  ],
+  "answer": 2,
+  "explanation": "Do đứng trên lập trường duy tâm và bị trói buộc bởi hệ thống bảo thủ, giáo điều, phép biện chứng của Hêghen bất lực trước việc phân tích thực tiễn sản xuất vật chất và các sự kiện chính trị.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Phép biện chứng duy tâm của Hegel đã bất lực trước sự phân tích thực tiễn, phân tích sự phát triển của nền sản xuất vật chất và đặc biệt là bất lực trước sự phân tích các sự kiện chính trị."
+ },
+ {
+  "question": "Khuyết điểm chủ yếu của các học thuyết duy vật trước C. Mác được chỉ rõ trong mục Thực chất cuộc cách mạng trong triết học là gì?",
+  "options": [
+   "Chưa có quan điểm đúng đắn về thực tiễn, nên thiếu tính triệt để, chỉ duy vật về tự nhiên mà chưa thoát khỏi quan niệm duy tâm về lịch sử xã hội",
+   "Hoàn toàn phủ nhận sự tồn tại của thế giới vật chất tự nhiên",
+   "Đều mang tính duy tâm chủ quan khi giải thích nhận thức cảm tính",
+   "Quá tuyệt đối hóa vai trò của đấu tranh giai cấp trong lịch sử"
+  ],
+  "answer": 0,
+  "explanation": "Các nhà duy vật trước Mác dù đứng trên lập trường duy vật khi giải thích giới tự nhiên nhưng lại rơi vào duy tâm khi giải thích lịch sử xã hội vì chưa hiểu đúng vai trò của thực tiễn.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Tuy vậy, các ông cũng khẳng định rằng, khuyết điểm chủ yếu của các học thuyết duy vật trước C. Mác là chưa có quan điểm đúng đắn về thực tiễn, do đó thiếu tính triệt để, chỉ duy vật về tự nhiên, chưa thoát khỏi quan niệm duy tâm về lịch sử xã hội."
+ },
+ {
+  "question": "Nội dung nào được giáo trình xác định là \"nội dung chủ yếu của bước ngoặt cách mạng mà C. Mác và Ph. Ăngghen đã thực hiện trong triết học\"?",
+  "options": [
+   "Giữ nguyên phép biện chứng Hêghen cho lĩnh vực tinh thần",
+   "Xây dựng triết học thành \"khoa học của mọi khoa học\" bao trùm tất cả các ngành",
+   "Sáng tạo ra chủ nghĩa duy vật lịch sử - một cuộc cách mạng thực sự trong triết học về xã hội",
+   "Tiếp nhận nguyên vẹn chủ nghĩa nhân bản của Phoiơbắc"
+  ],
+  "answer": 2,
+  "explanation": "Bằng việc mở rộng quan điểm duy vật biện chứng từ nhận thức tự nhiên sang nhận thức lịch sử xã hội, việc sáng tạo ra chủ nghĩa duy vật lịch sử là thành tựu vĩ đại nhất và là nội dung chủ yếu của bước ngoặt cách mạng.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Sáng tạo ra chủ nghĩa duy vật lịch sử là một cuộc cách mạng thực sự trong triết học về xã hội - nội dung chủ yếu của bước ngoặt cách mạng mà C. Mác và Ph. Ăngghen đã thực hiện trong triết học."
+ },
+ {
+  "question": "Sự kết hợp nhuần nhuyễn giữa lý luận của chủ nghĩa Mác với phong trào công nhân đã tạo nên bước chuyển biến về chất nào đối với phong trào này?",
+  "options": [
+   "Từ trình độ tự giác quay trở lại trình độ tự phát",
+   "Từ đấu tranh chính trị chuyển hẳn sang đấu tranh kinh tế thuần túy",
+   "Hòa tan phong trào công nhân vào các đảng phái tư sản dân chủ",
+   "Từ trình độ tự phát lên tự giác - điều kiện tiên quyết để thực hiện sứ mệnh lịch sử của giai cấp công nhân"
+  ],
+  "answer": 3,
+  "explanation": "Triết học Mác trở thành vũ khí tinh thần của giai cấp vô sản, giúp phong trào công nhân chuyển từ tự phát lên tự giác để hoàn thành sứ mệnh lịch sử.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Sự kết hợp một cách nhuần nhuyễn giữa lý luận của chủ nghĩa Mác với phong trào công nhân đã tạo nên bước chuyển biến về chất của phong trào từ trình độ tự phát lên tự giác - một điều kiện tiên quyết để thực hiện được sứ mệnh lịch sử của giai cấp công nhân."
+ },
+ {
+  "question": "Đặc trưng về tính sáng tạo của triết học Mác đòi hỏi thái độ vận dụng nào sau đây?",
+  "options": [
+   "Coi các nguyên lý triết học Mác là giáo điều bất biến áp dụng máy móc cho mọi thời đại",
+   "Không được coi các nguyên lý triết học Mác là giáo điều mà là kim chỉ nam cho nhận thức và hành động, vận dụng sáng tạo trong hoàn cảnh cụ thể",
+   "Tùy tiện thay thế lập trường duy vật biện chứng bằng chủ nghĩa chiết trung",
+   "Tách rời việc phát triển triết học khỏi thành tựu của khoa học cụ thể và thực tiễn"
+  ],
+  "answer": 1,
+  "explanation": "Triết học Mác là một hệ thống mở luôn được bổ sung từ thực tiễn và khoa học; các nguyên lý của nó là kim chỉ nam cho nhận thức và hành động chứ không phải giáo điều cứng nhắc.",
+  "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện",
+  "quote": "Không được coi những nguyên lý triết học Mác là những giáo điều, mà là kim chỉ nam cho nhận thức và hành động, cần phải vận dụng một cách sáng tạo trong những điều kiện hoàn cảnh cụ thể."
+ },
+ {
+  "question": "Tác giả của luận điểm \"Chúng ta không hề coi lý luận của Mác như là một cái gì đã xong xuôi hẳn và bất khả xâm phạm; trái lại, chúng ta tin rằng lý luận đó chỉ đặt nền móng cho môn khoa học mà những người xã hội chủ nghĩa cần phải phát triển hơn nữa về mọi mặt\" là ai?",
+  "options": [
+   "V.I. Lênin",
+   "Ph. Ăngghen",
+   "C. Mác",
+   "G.V. Plêkhanốp"
+  ],
+  "answer": 0,
+  "explanation": "Đây là khẳng định của V.I. Lênin, nêu rõ tinh thần phát triển sáng tạo không ngừng chủ nghĩa Mác để không lạc hậu trước cuộc sống.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "V.I. Lênin nhấn mạnh: “Chúng ta không hề coi lý luận của Mác như là một cái gì đã xong xuôi hẳn và bất khả xâm phạm; trái lại, chúng ta tin rằng lý luận đó chỉ đặt nền móng cho môn khoa học mà những người xã hội chủ nghĩa cần phải phát triển hơn nữa"
+ },
+ {
+  "question": "Trong thời đại đế quốc chủ nghĩa, những trào lưu tư tưởng lý luận phản động nào đã xuất hiện nhằm chống lại chủ nghĩa duy vật biện chứng?",
+  "options": [
+   "Thuyết Kant mới, chủ nghĩa thực dụng, chủ nghĩa thực chứng, chủ nghĩa kinh nghiệm phê phán và lý luận về con đường thứ ba",
+   "Triết học tự nhiên Hy Lạp cổ đại và thuyết nguyên tử của Đêmôcrít",
+   "Chủ nghĩa duy vật nhân bản của Phoiơbắc và chủ nghĩa xã hội không tưởng Pháp",
+   "Kinh tế chính trị học cổ điển Anh của A. Xmít và Đ. Ricácđô"
+  ],
+  "answer": 0,
+  "explanation": "Cuối thế kỷ XIX đầu thế kỷ XX, giai cấp tư sản tung ra nhiều trào lưu duy tâm, xét lại như thuyết Kant mới, chủ nghĩa thực dụng, thực chứng, kinh nghiệm phê phán (biến tướng của chủ nghĩa Makhơ), lý luận con đường thứ ba để tấn công chủ nghĩa Mác.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "Rất nhiều trào lưu tư tưởng lý luận phản động xuất hiện: thuyết Kant mới, chủ nghĩa thực dụng, chủ nghĩa thực chứng, chủ nghĩa kinh nghiệm phê phán (biến tướng của chủ nghĩa Makho), lý luận về con đường thứ ba, v.v.."
+ },
+ {
+  "question": "Trong thời kỳ 1893 - 1907, V.I. Lênin đã kiên quyết đấu tranh chống lại chủ nghĩa duy tâm và phương pháp siêu hình của trào lưu nào ở Nga nhằm bảo vệ chủ nghĩa Mác và làm phong phú lý luận hình thái kinh tế - xã hội?",
+  "options": [
+   "Phái Makhơ",
+   "Phái Dân túy",
+   "Phái Đuyrinh",
+   "Phái Hêghen trẻ"
+  ],
+  "answer": 1,
+  "explanation": "Giai đoạn 1893 - 1907, qua các tác phẩm như Những người bạn dân là thế nào..., Nội dung kinh tế của chủ nghĩa dân túy..., V.I. Lênin đã đấu tranh chống phái Dân túy, bảo vệ phép biện chứng duy vật và phát triển chủ nghĩa duy vật lịch sử.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "V.I. Lênin đã đấu tranh chống chủ nghĩa duy tâm, phương pháp siêu hình của phái Dân túy, bảo vệ và phát triển phép biện chứng duy vật, quan tâm nghiên cứu các hiện tượng, quy luật phát triển của xã hội, phát triển nhiều quan điểm về chủ nghĩa duy vật lịch sử"
+ },
+ {
+  "question": "Theo V.I. Lênin, thực chất của cuộc khủng hoảng trong vật lý học cuối thế kỷ XIX đầu thế kỷ XX và con đường thoát khỏi cuộc khủng hoảng đó là gì?",
+  "options": [
+   "Sự khủng hoảng do thiếu công cụ toán học; phải quay về vật lý học cơ giới cổ điển",
+   "Sự khủng hoảng chứng tỏ vật chất đã biến mất; phải chuyển sang chủ nghĩa duy tâm",
+   "Sự khủng hoảng về thế giới quan và phương pháp luận; phải thay thế chủ nghĩa duy vật siêu hình bằng chủ nghĩa duy vật biện chứng",
+   "Sự khủng hoảng của khoa học thực nghiệm; phải tách rời vật lý học khỏi mọi triết học"
+  ],
+  "answer": 2,
+  "explanation": "Trong Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán (1908), V.I. Lênin phân tích rằng những phát minh vật lý mới chỉ bác bỏ giới hạn nhận thức cũ và chủ nghĩa duy vật siêu hình, đòi hỏi phải chuyển sang chủ nghĩa duy vật biện chứng.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "thực chất của cuộc khủng hoảng trong vật lý học vào cuối thế kỷ XIX đầu thế kỷ XX - chính là sự khủng hoảng về thế giới quan và phương pháp luận. V.I. Lênin chỉ rõ, con đường thoát khỏi cuộc khủng hoảng vật lý là phải thay thế chủ nghĩa duy vật siêu hình bằng chủ nghĩa duy vật biện chứng."
+ },
+ {
+  "question": "Trong tác phẩm \"Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán\", V.I. Lênin kịch liệt phê phán sai lầm nào của phái Makhơ khi lý giải đời sống xã hội?",
+  "options": [
+   "Đồng nhất quy luật sinh học với quy luật lịch sử, lấy quy luật sinh học giải thích các hiện tượng của đời sống xã hội",
+   "Thừa nhận vai trò quyết định của phương thức sản xuất đối với sự phát triển xã hội",
+   "Coi ý thức xã hội là hình thức phản ánh của tồn tại xã hội",
+   "Phân biệt rạch ròi giữa quy luật tự nhiên và quy luật xã hội"
+  ],
+  "answer": 0,
+  "explanation": "Phái Makhơ không chỉ phủ nhận vai trò quyết định của phương thức sản xuất và tính phản ánh của ý thức xã hội mà còn sai lầm khi quy giản các hiện tượng xã hội về quy luật sinh học.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "V.I. Lênin kịch liệt phê phán phái Makhơ đồng nhất quy luật sinh học với quy luật lịch sử, lấy quy luật sinh học giải thích các hiện tượng của đời sống xã hội."
+ },
+ {
+  "question": "Trong tác phẩm \"Bút ký triết học\" (1914 - 1916), V.I. Lênin đã bổ sung, phát triển phép biện chứng duy vật với nguyên tắc thống nhất nào sau đây?",
+  "options": [
+   "Thống nhất giữa chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan",
+   "Thống nhất giữa phương pháp siêu hình và chủ nghĩa kinh nghiệm",
+   "Thống nhất giữa quy luật sinh học và quy luật xã hội",
+   "Thống nhất giữa phép biện chứng, lôgích học và lý luận nhận thức"
+  ],
+  "answer": 3,
+  "explanation": "Trong Bút ký triết học, V.I. Lênin coi phép biện chứng là khoa học về sự phát triển, làm rõ nguồn gốc, động lực của sự phát triển và nguyên tắc thống nhất giữa phép biện chứng, lôgích học và lý luận nhận thức.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "V.I. Lênin tập trung phân tích tư tưởng coi phép biện chứng là khoa học về sự phát triển, vấn đề nguồn gốc, động lực của sự phát triển; phát triển các quy luật, phạm trù của phép biện chứng duy vật; về nguyên tắc thống nhất giữa phép biện chứng, lôgích học và lý luận nhận thức"
+ },
+ {
+  "question": "Tác phẩm nào của V.I. Lênin lần đầu tiên đưa ra định nghĩa hoàn chỉnh về giai cấp và khẳng định nâng cao năng suất lao động là cái quan trọng nhất bảo đảm thắng lợi của chế độ xã hội mới?",
+  "options": [
+   "Nhà nước và cách mạng",
+   "Bệnh ấu trĩ \"tả khuynh\" trong phong trào cộng sản",
+   "Sáng kiến vĩ đại",
+   "Cách mạng vô sản và tên phản bội Cauxky"
+  ],
+  "answer": 2,
+  "explanation": "Trong Sáng kiến vĩ đại, V.I. Lênin đưa ra định nghĩa kinh điển về giai cấp làm cơ sở phân rõ các giai cấp trong xã hội và tiếp tục nhấn mạnh vai trò quyết định của năng suất lao động đối với thắng lợi của chủ nghĩa xã hội.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "Trong tác phẩm Sáng kiến vĩ đại, lần đầu tiên V.I. Lênin đưa ra định nghĩa hoàn chỉnh về giai cấp, chỉ ra những đặc trưng chung cơ bản, phổ biến và ổn định nhất của giai cấp - cơ sở khoa học để nhận biết, phân rõ các giai cấp khác nhau trong lịch sử xã hội có giai cấp."
+ },
+ {
+  "question": "Trong tác phẩm \"Bàn về công đoàn\", V.I. Lênin đã khái quát những nguyên tắc cơ bản nào của phép biện chứng duy vật?",
+  "options": [
+   "Nguyên tắc toàn diện, nguyên tắc lịch sử - cụ thể, nguyên tắc phát triển",
+   "Nguyên tắc bất khả tri, nguyên tắc siêu hình, nguyên tắc chiết trung",
+   "Nguyên tắc ngụy biện, nguyên tắc chủ quan, nguyên tắc duy ý chí",
+   "Nguyên tắc nhị nguyên, nguyên tắc trừu tượng hóa, nguyên tắc tĩnh tại"
+  ],
+  "answer": 0,
+  "explanation": "Trong Bàn về công đoàn, V.I. Lênin bàn về lôgích biện chứng và khái quát các nguyên tắc phương pháp luận nền tảng của phép biện chứng duy vật gồm nguyên tắc toàn diện, lịch sử - cụ thể và phát triển.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "Trong tác phẩm Bàn về công đoàn, V.I. Lênin cũng đã đề cập đến những vấn đề cơ bản của lôgích biện chứng, khái quát những nguyên tắc cơ bản của phép biện chứng duy vật như: nguyên tắc toàn diện, nguyên tắc lịch sử - cụ thể, nguyên tắc phát triển, v.v.."
+ },
+ {
+  "question": "Tác phẩm nào được coi như là \"di chúc triết học\" của V.I. Lênin, nêu cơ sở khoa học cho phương hướng, mục tiêu, biện pháp công tác của đảng cộng sản trên mặt trận triết học?",
+  "options": [
+   "Chính sách kinh tế mới",
+   "Về tác dụng của chủ nghĩa duy vật chiến đấu",
+   "Những nhiệm vụ trước mắt của chính quyền Xôviết",
+   "Hai sách lược của Đảng dân chủ - xã hội trong cách mạng dân chủ"
+  ],
+  "answer": 1,
+  "explanation": "Tác phẩm Về tác dụng của chủ nghĩa duy vật chiến đấu được xem là di chúc triết học của V.I. Lênin, định hướng nhiệm vụ tiếp tục bảo vệ và phát triển triết học Mác.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "Tác phẩm Về tác dụng của chủ nghĩa duy vật chiến đấu được coi như là di chúc triết học của V.I. Lênin"
+ },
+ {
+  "question": "Theo giáo trình, trong giai đoạn từ năm 1924 đến nay, một trong những sai lầm chủ quan trở thành trở lực lớn đối với sự phát triển năng lực tư duy lý luận và triết học Mác - Lênin là gì?",
+  "options": [
+   "Quan tâm tổng kết thực tiễn xây dựng chủ nghĩa xã hội và thành tựu khoa học hiện đại",
+   "Phát triển các quan điểm về lực lượng sản xuất và quan hệ sản xuất",
+   "Bệnh chủ quan, duy ý chí và quan niệm giản đơn dẫn đến \"hòa tan\" triết học vào tư tưởng chính trị",
+   "Đấu tranh bảo vệ thế giới quan duy vật biện chứng trước các trào lưu xét lại"
+  ],
+  "answer": 2,
+  "explanation": "Giáo trình chỉ rõ cơ chế tập trung quan liêu, bệnh chủ quan duy ý chí và việc \"hòa tan\" triết học vào tư tưởng chính trị đã cản trở sự phát triển lý luận, góp phần dẫn đến lạc hậu lý luận và khủng hoảng chủ nghĩa xã hội.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "bệnh chủ quan, duy ý chí, quan niệm giản đơn về quan hệ giữa triết học và chính trị dẫn đến “hòa tan” triết học vào tư tưởng chính trị trong giải quyết các vấn đề thực tiễn của cách mạng xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội...; là trở lực lớn đối với sự phát triển năng lực tư duy lý luận"
+ },
+ {
+  "question": "Đường lối nào của Đảng Cộng sản Việt Nam sau năm 1954 được giáo trình đánh giá là một đóng góp quan trọng vào việc phát triển triết học Mác - Lênin?",
+  "options": [
+   "Thực hiện đồng thời hai nhiệm vụ chiến lược: xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh giải phóng dân tộc, thống nhất Tổ quốc ở miền Nam",
+   "Hoàn thành công cuộc cải cách tư sản dân quyền ở cả hai miền rồi mới tiến hành kháng chiến",
+   "Áp dụng rập khuôn mô hình quản lý kinh tế của các nước tư bản phương Tây",
+   "Chỉ tập trung phát triển kinh tế miền Bắc, trì hoãn đấu tranh thống nhất đất nước"
+  ],
+  "answer": 0,
+  "explanation": "Bằng tư duy biện chứng vận dụng sáng tạo vào điều kiện lịch sử cụ thể của Việt Nam sau 1954, Đảng ta đã đề ra đường lối thực hiện đồng thời hai nhiệm vụ chiến lược và giành thắng lợi trọn vẹn năm 1975.",
+  "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+  "quote": "Đặc biệt đường lối thực hiện đồng thời hai nhiệm vụ chiến lược: xây dựng chủ nghĩa xã hội ở miền Bắc; đấu tranh giải phóng dân tộc, thống nhất Tổ quốc ở miền Nam sau năm 1954 là một đóng góp quan trọng của Đảng Cộng sản Việt Nam trong phát triển triết học Mác - Lênin."
+ },
+ {
+  "question": "Theo khái niệm trong giáo trình, vì sao triết học Mác - Lênin được gọi là \"triết học duy vật biện chứng theo nghĩa rộng\"?",
+  "options": [
+   "Vì triết học Mác - Lênin bao hàm cả các học thuyết duy tâm khách quan của Hêghen",
+   "Vì triết học Mác - Lênin dung nạp mọi trường phái triết học từ cổ đại đến hiện đại",
+   "Vì triết học Mác - Lênin thay thế toàn bộ các ngành khoa học tự nhiên và khoa học xã hội",
+   "Vì đó là hệ thống quan điểm duy vật biện chứng cả về tự nhiên, xã hội và tư duy, thống nhất hữu cơ giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử"
+  ],
+  "answer": 3,
+  "explanation": "Trong triết học Mác - Lênin, chủ nghĩa duy vật và phép biện chứng thống nhất hữu cơ với nhau và được quán triệt cả trong tự nhiên lẫn xã hội, tư duy (gồm chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử).",
+  "section": "Chương 1, II.2.a Khái niệm triết học Mác - Lênin",
+  "quote": "Triết học Mác - Lênin là triết học duy vật biện chứng theo nghĩa rộng. Đó là hệ thống quan điểm duy vật biện chứng cả về tự nhiên, xã hội và tư duy; là sự thống nhất hữu cơ giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử."
+ },
+ {
+  "question": "Khi giải quyết mối quan hệ giữa biện chứng khách quan và biện chứng chủ quan, triết học Mác - Lênin khẳng định điều gì?",
+  "options": [
+   "Chỉ có thế giới khách quan tuân theo quy luật biện chứng, còn tư duy chỉ tuân theo quy luật siêu hình",
+   "Cả thế giới khách quan, quá trình nhận thức và tư duy của con người đều tuân theo những quy luật biện chứng; biện chứng chủ quan phản ánh biện chứng khách quan",
+   "Biện chứng chủ quan quyết định và sản sinh ra biện chứng khách quan của thế giới vật chất",
+   "Các quy luật biện chứng vừa khách quan về nội dung vừa khách quan về hình thức phản ánh"
+  ],
+  "answer": 1,
+  "explanation": "Theo giáo trình, các quy luật biện chứng của thế giới có nội dung khách quan nhưng hình thức phản ánh trong tư duy là chủ quan; biện chứng chủ quan là sự phản ánh của biện chứng khách quan.",
+  "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+  "quote": "Triết học Mác - Lênin đồng thời giải quyết đúng đắn mối quan hệ giữa biện chứng khách quan và biện chứng chủ quan. Cả thế giới khách quan, quá trình nhận thức và tư duy của con người đều tuân theo những quy luật biện chứng."
+ },
+ {
+  "question": "Điểm vượt trội của triết học Mác - Lênin trong việc xác định đối tượng nghiên cứu so với các hệ thống triết học khác trong lịch sử là gì?",
+  "options": [
+   "Chỉ nghiên cứu các quy luật vận động của giới tự nhiên vô sinh",
+   "Chỉ tập trung nghiên cứu tư duy thuần túy tách rời thực tiễn",
+   "Nghiên cứu không chỉ quy luật phổ biến của tự nhiên nói chung mà còn bao gồm quy luật phổ biến của bộ phận tự nhiên đã được nhân hóa (lịch sử xã hội) và vấn đề con người",
+   "Từ bỏ việc nghiên cứu vấn đề cơ bản của triết học về quan hệ giữa vật chất và ý thức"
+  ],
+  "answer": 2,
+  "explanation": "Vượt qua hạn chế của triết học cũ vốn chỉ duy vật về tự nhiên hoặc tách rời con người hiện thực, triết học Mác - Lênin bao quát cả quy luật phổ biến của lịch sử xã hội và đặt vấn đề con người vào vị trí trung tâm.",
+  "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+  "quote": "đối tượng nghiên cứu của mình bao gồm không chỉ những quy luật phổ biến của tự nhiên nói chung, mà còn bao gồm cả những quy luật phổ biến của bộ phận tự nhiên đã và đang được nhân hóa - tức là các quy luật phổ biến của lịch sử xã hội."
+ },
+ {
+  "question": "Theo giáo trình, mối quan hệ giữa quy luật của triết học Mác - Lênin và quy luật của các khoa học cụ thể là mối quan hệ nào?",
+  "options": [
+   "Quan hệ giữa cái chung và cái riêng",
+   "Quan hệ đối lập loại trừ lẫn nhau",
+   "Quan hệ đồng nhất hoàn toàn về đối tượng nghiên cứu",
+   "Quan hệ phụ thuộc một chiều, trong đó triết học không cần dữ liệu từ khoa học cụ thể"
+  ],
+  "answer": 0,
+  "explanation": "Khoa học cụ thể nghiên cứu quy luật trong các lĩnh vực riêng biệt và cung cấp dữ liệu cho triết học; triết học khái quát những quy luật chung nhất làm cơ sở thế giới quan, phương pháp luận cho khoa học cụ thể, tạo thành quan hệ giữa cái chung và cái riêng.",
+  "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+  "quote": "Quan hệ giữa quy luật của triết học và quy luật của khoa học cụ thể là quan hệ giữa cái chung và cái riêng. Sự kết hợp giữa hai loại khoa học, hai loại tri thức nói trên là tất yếu."
+ },
+ {
+  "question": "Theo chức năng thế giới quan của triết học Mác - Lênin, thế giới quan đúng đắn giữ vai trò là tiền đề trực tiếp để xác lập yếu tố nào?",
+  "options": [
+   "Chủ nghĩa giáo điều lý luận",
+   "Phương pháp tư duy siêu hình",
+   "Thái độ thụ động trước quy luật khách quan",
+   "Nhân sinh quan tích cực"
+  ],
+  "answer": 3,
+  "explanation": "Thế giới quan duy vật biện chứng giúp con người nhận thức bản chất thế giới và ý nghĩa cuộc sống, nâng cao vai trò tích cực, sáng tạo và là tiền đề xác lập nhân sinh quan tích cực.",
+  "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+  "quote": "Thế giới quan duy vật biện chứng nâng cao vai trò tích cực, sáng tạo của con người. Thế giới quan đúng đắn chính là tiên đề để xác lập nhân sinh quan tích cực."
+ },
+ {
+  "question": "Vì sao giáo trình khẳng định triết học Mác - Lênin không phải là \"đơn thuốc vạn năng\" có thể tự giải quyết mọi vấn đề thực tiễn?",
+  "options": [
+   "Vì triết học Mác - Lênin chỉ có giá trị trong thế kỷ XIX",
+   "Vì ngoài tri thức triết học, con người còn cần phải có tri thức khoa học cụ thể và kinh nghiệm hoạt động thực tiễn xã hội",
+   "Vì triết học Mác - Lênin chỉ thực hiện chức năng phê phán chứ không có chức năng phương pháp luận",
+   "Vì triết học hoàn toàn tách rời với hoạt động nhận thức và cải tạo thế giới"
+  ],
+  "answer": 1,
+  "explanation": "Triết học trang bị phương pháp luận chung nhất ở cấp độ phạm trù, quy luật; để đạt hiệu quả trong từng công việc cụ thể cần kết hợp tri thức triết học với tri thức khoa học chuyên ngành và kinh nghiệm thực tiễn.",
+  "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+  "quote": "Tuy nhiên, triết học Mác - Lênin không phải là “đơn thuốc vạn năng” có thể giải quyết được mọi vấn đề. Để đem lại hiệu quả trong nhận thức và hành động, cùng với tri thức triết học, con người cần phải có tri thức khoa học cụ thể và kinh nghiệm hoạt động thực tiễn xã hội."
+ },
+ {
+  "question": "Nếu tuyệt đối hóa vai trò của phương pháp luận triết học trong nhận thức và hoạt động thực tiễn thì con người sẽ dễ sa vào sai lầm nào?",
+  "options": [
+   "Tình trạng mò mẫm, mất phương hướng",
+   "Chủ nghĩa hoài nghi triết học",
+   "Chủ nghĩa giáo điều và dễ bị vấp váp, thất bại",
+   "Thái độ xem thường lý luận chung"
+  ],
+  "answer": 2,
+  "explanation": "Xem thường phương pháp luận triết học dẫn tới mò mẫm, mất phương hướng; ngược lại, tuyệt đối hóa vai trò của nó dẫn tới chủ nghĩa giáo điều, áp dụng máy móc nguyên lý chung và dễ thất bại.",
+  "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+  "quote": "Nếu xem thường phương pháp luận triết học sẽ sa vào tình trạng mò mẫm, dễ mất phương hướng, thiếu chủ động, sáng tạo trong công tác. Ngược lại, nếu tuyệt đối hóa vai trò của phương pháp luận triết học sẽ sa vào chủ nghĩa giáo điều và dễ bị vấp vấp, thất bại."
+ },
+ {
+  "question": "Qua ví dụ về giải quyết vấn đề tôn giáo trong mục Vai trò của triết học Mác - Lênin, lập trường duy vật biện chứng chỉ ra hướng khắc phục ảnh hưởng tiêu cực của tôn giáo như thế nào?",
+  "options": [
+   "Cấm đoán tôn giáo bằng sức mạnh của ý chí và biện pháp hành chính đơn thuần",
+   "Nghiên cứu kỹ và đấu tranh xóa bỏ những nguyên nhân vật chất đã sản sinh ra tôn giáo (loại trừ áp bức, bất công xã hội), kết hợp tôn trọng tự do tín ngưỡng",
+   "Coi tôn giáo là hiện tượng thuần túy tinh thần không có nguồn gốc xã hội",
+   "Thụ động chờ đợi tôn giáo tự biến mất mà không cần cải tạo xã hội"
+  ],
+  "answer": 1,
+  "explanation": "Trong xã hội có giai cấp, áp bức xã hội là nguồn gốc chủ yếu của tôn giáo; do đó trên lập trường duy vật phải xóa bỏ nguồn gốc vật chất sinh ra tôn giáo thay vì cấm đoán duy tâm bằng ý chí.",
+  "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người trong nhận thức và thực tiễn",
+  "quote": "Trong các xã hội có giai cấp thì chính sách áp bức xã hội là nguồn gốc chủ yếu của tôn giáo. Vì vậy, muốn khắc phục những ảnh hưởng tiêu cực của tôn giáo thì phải nghiên cứu kỹ và xóa bỏ đấu tranh chống những nguyên nhân vật chất đã sản sinh ra tôn giáo."
+ },
+ {
+  "question": "Theo nhận xét của V.I. Lênin được trích trong giáo trình, điều gì sẽ xảy ra nếu một người bắt tay vào giải quyết những vấn đề riêng trước khi giải quyết các vấn đề chung?",
+  "options": [
+   "Sẽ nhanh chóng tìm ra lời giải cụ thể mà không cần đến lý luận triết học",
+   "Trên mỗi bước đi, sẽ không sao tránh khỏi \"vấp phải\" những vấn đề chung đó một cách không tự giác",
+   "Sẽ tránh được mọi sự dao động và giữ vững tính nguyên tắc trong chính sách",
+   "Sẽ đạt được kết quả tối ưu nhờ dựa hoàn toàn vào kinh nghiệm cảm tính"
+  ],
+  "answer": 1,
+  "explanation": "Để giải quyết hiệu quả các vấn đề cụ thể của thực tiễn, không thể lảng tránh các vấn đề chung thuộc tầm thế giới quan, phương pháp luận; nếu không, chính sách dễ dao động và mất tính nguyên tắc.",
+  "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người trong nhận thức và thực tiễn",
+  "quote": "V.I. Lênin đã từng nhận xét: “người nào bắt tay vào những vấn đề riêng trước khi giải quyết các vấn đề chung, thì kẻ đó, trên mỗi bước đi, sẽ không sao tránh khỏi “vấp phải” những vấn đề chung đó một cách không tự giác."
+ },
+ {
+  "question": "Trong hệ thống mâu thuẫn của thế giới thế kỷ XXI dưới tác động của cách mạng khoa học - công nghệ và toàn cầu hóa, giáo trình xác định mâu thuẫn chủ yếu hiện nay là gì?",
+  "options": [
+   "Mâu thuẫn giữa tri thức khoa học hiện đại với toàn bộ triết học cổ điển",
+   "Mâu thuẫn giữa xu thế khu vực hóa với sự phát triển của khoa học tự nhiên",
+   "Mâu thuẫn giữa con người với công cụ lao động thủ công",
+   "Mâu thuẫn giữa lợi ích của giai cấp tư sản với lợi ích của tuyệt đại đa số loài người đang hướng đến hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội"
+  ],
+  "answer": 3,
+  "explanation": "Giáo trình khẳng định thế kỷ XXI vẫn vận động trong hệ thống mâu thuẫn của thời đại, trong đó mâu thuẫn chủ yếu là giữa lợi ích giai cấp tư sản với lợi ích đại đa số loài người hướng tới hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội.",
+  "section": "Chương 1, II.3.b Triết học Mác - Lênin là cơ sở thế giới quan, phương pháp luận khoa học và cách mạng để phân tích xu hướng phát triển của xã hội trong điều kiện cuộc cách mạng khoa học và công nghệ hiện đại phát triển mạnh mẽ",
+  "quote": "Thế giới trong thế kỷ XXI vẫn tổn tại và phát triển trong hệ thống mâu thuẫn đó, trong đó mâu thuẫn chủ yếu là mâu thuẫn giữa lợi ích của giai cấp tư sản với lợi ích của tuyệt đại đa số loài người đang hướng đến mục tiêu hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội."
+ },
+ {
+  "question": "Dựa trên phương pháp luận của triết học Mác - Lênin trong quá trình đổi mới ở Việt Nam, mối quan hệ nào được giáo trình xác định là \"mối quan hệ cốt lõi, mang tính nền tảng cho việc giải quyết các mối quan hệ khác\"?",
+  "options": [
+   "Mối quan hệ giữa tập trung quan liêu và bao cấp",
+   "Mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị",
+   "Mối quan hệ giữa sản xuất nông nghiệp và thương mại quốc tế",
+   "Mối quan hệ giữa khoa học cơ bản và kỹ thuật ứng dụng"
+  ],
+  "answer": 1,
+  "explanation": "Giáo trình nhấn mạnh phương pháp luận của triết học Mác - Lênin giúp Việt Nam giải quyết đúng đắn các mối quan hệ cơ bản của công cuộc đổi mới, trong đó đổi mới kinh tế và đổi mới chính trị là mối quan hệ cốt lõi, mang tính nền tảng.",
+  "section": "Chương 1, II.3.c Triết học Mác - Lênin là cơ sở lý luận khoa học của công cuộc xây dựng chủ nghĩa xã hội trên thế giới và sự nghiệp đổi mới theo định hướng xã hội chủ nghĩa ở Việt Nam",
+  "quote": "chúng ta đã giải quyết tốt các mối quan hệ cơ bản của quá trình đổi mới như: mối quan hệ giữa kinh tế thị trường với chủ nghĩa xã hội; mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị, đây là mối quan hệ cốt lõi, mang tính nền tảng cho việc giải quyết các mối quan hệ khác."
+ }
+]

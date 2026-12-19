@@ -1,0 +1,7 @@
+# Không gửi lên Vercel: thư viện (Vercel tự cài), bản build cũ, bản trích giáo trình/đề gốc
+node_modules
+dist
+tools/.raw
+content/triet/review
+content/triet/work
+.vercel

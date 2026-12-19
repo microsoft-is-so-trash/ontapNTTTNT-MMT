@@ -1,0 +1,575 @@
+{
+ "chapter": 3,
+ "sections": [
+  {
+   "id": "c3-s1",
+   "title": "I. Học thuyết hình thái kinh tế - xã hội",
+   "points": [
+    {
+     "text": "Sản xuất xã hội gồm ba phương diện: sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người; sản xuất vật chất là cơ sở.",
+     "plain": "Xã hội phải vừa làm ra của cải, vừa tạo ra đời sống tinh thần, vừa duy trì nòi giống; trong đó của cải vật chất là nền tảng.",
+     "source": {
+      "section": "Chương 3, I.1",
+      "pdf_page": 288,
+      "quote": "ba phương diện không tách rời nhau là sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người"
+     }
+    },
+    {
+     "text": "Sản xuất vật chất là quá trình con người dùng công cụ lao động tác động vào tự nhiên, cải biến các dạng vật chất để tạo của cải xã hội.",
+     "plain": "Hiểu đơn giản: con người lao động để biến đổi tự nhiên thành thứ phục vụ đời sống.",
+     "source": {
+      "section": "Chương 3, I.1",
+      "pdf_page": 288,
+      "quote": "Sản xuất vật chất là quá trình mà trong đó con người sử dụng công cụ lao động tác động trực tiếp hoặc gián tiếp vào tự nhiên, cải biến các dạng vật chất của giới tự nhiên"
+     }
+    },
+    {
+     "text": "Vai trò của sản xuất vật chất: (1) tiền đề trực tiếp tạo ra tư liệu sinh hoạt; (2) tiền đề của mọi hoạt động lịch sử; (3) điều kiện chủ yếu sáng tạo ra bản thân con người.",
+     "plain": "Ba vai trò cần nhớ theo thứ tự trong sơ đồ: duy trì sự sống, là gốc của mọi hoạt động xã hội, và tạo nên con người.",
+     "source": {
+      "section": "Chương 3, I.1",
+      "pdf_page": 290,
+      "quote": "Sản xuất vật chất là điều kiện chủ yếu sáng tạo ra bản thân con người."
+     }
+    },
+    {
+     "text": "Phương thức sản xuất là cách thức con người tiến hành sản xuất vật chất ở một giai đoạn lịch sử; là sự thống nhất giữa lực lượng sản xuất với một trình độ nhất định và quan hệ sản xuất tương ứng.",
+     "plain": "Phương thức sản xuất = lực lượng sản xuất + quan hệ sản xuất đi cùng nhau.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 291,
+      "quote": "Phương thức sản xuất là sự thống nhất giữa lực lượng sản xuất với một trình độ nhất định và quan hệ sản xuất tương ứng."
+     }
+    },
+    {
+     "text": "Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất; thể hiện quan hệ giữa con người với tự nhiên.",
+     "plain": "Là \"sức mạnh làm ra của cải\" của xã hội, gồm người lao động và tư liệu sản xuất.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 291,
+      "quote": "với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội"
+     }
+    },
+    {
+     "text": "Tư liệu sản xuất gồm tư liệu lao động (công cụ lao động, phương tiện lao động) và đối tượng lao động; công cụ lao động là yếu tố động nhất, cách mạng nhất.",
+     "plain": "Máy móc, công cụ luôn đổi mới nhanh nhất nên kéo cả nền sản xuất đổi theo.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 293,
+      "quote": "Công cụ lao động là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất, là nguyên nhân sâu xa của mọi biến đổi kinh tế - xã hội trong lịch sử"
+     }
+    },
+    {
+     "text": "Trong lực lượng sản xuất, người lao động là nhân tố hàng đầu, nguồn gốc của mọi sáng tạo; hiện nay khoa học trở thành lực lượng sản xuất trực tiếp, kinh tế tri thức nổi lên.",
+     "plain": "Con người sáng tạo và dùng công cụ nên giữ vai trò quyết định; tri thức ngày càng thành sức sản xuất.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 294,
+      "quote": "Người lao động là nguồn gốc của mọi sáng tạo trong sản xuất vật chất, nguồn gốc của sự phát triển sản xuất."
+     }
+    },
+    {
+     "text": "Quan hệ sản xuất là tổng hợp các quan hệ kinh tế - vật chất giữa người với người trong sản xuất, gồm: sở hữu tư liệu sản xuất, tổ chức quản lý, phân phối sản phẩm.",
+     "plain": "Là \"quan hệ giữa người với người\" khi làm ra của cải; ba mặt: ai sở hữu, ai quản lý, ai hưởng.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 296,
+      "quote": "Quan hệ sản xuất bao gồm quan hệ về sở hữu đối với tư liệu sản xuất, quan hệ trong tổ chức quản lý và trao đổi hoạt động với nhau, quan hệ về phân phối sản phẩm lao động."
+     }
+    },
+    {
+     "text": "Trong ba mặt của quan hệ sản xuất, quan hệ sở hữu tư liệu sản xuất là xuất phát, cơ bản, trung tâm, quyết định các quan hệ còn lại.",
+     "plain": "Ai nắm tư liệu sản xuất thì quyết định việc quản lý và phân phối.",
+     "source": {
+      "section": "Chương 3, I.2.a",
+      "pdf_page": 297,
+      "quote": "Quan hệ sở hữu về tư liệu sản xuất là quan hệ xuất phát, cơ bản, trung tâm của quan hệ sản xuất"
+     }
+    },
+    {
+     "text": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất: lực lượng sản xuất quyết định quan hệ sản xuất, quan hệ sản xuất tác động trở lại; đây là quy luật cơ bản nhất của sự vận động, phát triển xã hội.",
+     "plain": "Lực lượng sản xuất phát triển trước, quan hệ sản xuất phải đổi theo cho phù hợp.",
+     "source": {
+      "section": "Chương 3, I.2.b",
+      "pdf_page": 298,
+      "quote": "Đây là quy luật cơ bản nhất của sự vận động và phát triển xã hội."
+     }
+    },
+    {
+     "text": "Vai trò quyết định của lực lượng sản xuất: lực lượng sản xuất là nội dung, năng động, cách mạng; quan hệ sản xuất là hình thức xã hội, tương đối ổn định; sự biến đổi của phương thức sản xuất bắt đầu từ lực lượng sản xuất.",
+     "plain": "Nội dung luôn thay đổi trước, hình thức thay đổi sau nên sinh ra mâu thuẫn.",
+     "source": {
+      "section": "Chương 3, I.2.b",
+      "pdf_page": 298,
+      "quote": "Sự vận động và phát triển của phương thức sản xuất bắt đầu từ sự biến đổi của lực lượng sản xuất."
+     }
+    },
+    {
+     "text": "Quan hệ sản xuất tác động trở lại theo hai chiều: phù hợp thì thúc đẩy, không phù hợp (đi sau hay vượt trước) thì kìm hãm lực lượng sản xuất.",
+     "plain": "Quan hệ sản xuất lỗi thời trở thành \"xiềng xích\"; quan hệ sản xuất quá vượt trước cũng gây hại.",
+     "source": {
+      "section": "Chương 3, I.2.b",
+      "pdf_page": 301,
+      "quote": "Sự tác động của quan hệ sản xuất đối với lực lượng sản xuất diễn ra theo hai chiều hướng, đó là thúc đẩy hoặc kìm hãm sự phát triển của lực lượng sản xuất."
+     }
+    },
+    {
+     "text": "Ý nghĩa: muốn phát triển kinh tế phải bắt đầu từ phát triển lực lượng sản xuất; xóa bỏ quan hệ sản xuất cũ phải căn cứ trình độ lực lượng sản xuất; chống chủ quan, duy ý chí. Kinh tế thị trường định hướng xã hội chủ nghĩa là sự vận dụng quy luật này ở Việt Nam.",
+     "plain": "Không thể \"ra lệnh\" đổi quan hệ sản xuất khi lực lượng sản xuất chưa tới trình độ đó.",
+     "source": {
+      "section": "Chương 3, I.2.b",
+      "pdf_page": 303,
+      "quote": "Trong thực tiễn, muốn phát triển kinh tế phải bắt đầu từ phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động."
+     }
+    },
+    {
+     "text": "Cơ sở hạ tầng là toàn bộ quan hệ sản xuất của một xã hội hợp thành cơ cấu kinh tế; gồm quan hệ sản xuất thống trị, tàn dư, mầm mống (quan hệ sản xuất thống trị đặc trưng cho cơ sở hạ tầng).",
+     "plain": "Là \"móng\" kinh tế của xã hội.",
+     "source": {
+      "section": "Chương 3, I.3.a",
+      "pdf_page": 304,
+      "quote": "Cơ sở hạ tầng là toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực của chúng hợp thành cơ cấu kinh tế của xã hội đó."
+     }
+    },
+    {
+     "text": "Kiến trúc thượng tầng là toàn bộ quan điểm, tư tưởng xã hội cùng thiết chế xã hội tương ứng và quan hệ nội tại của chúng, hình thành trên một cơ sở hạ tầng nhất định; nhà nước là bộ phận quyền lực mạnh nhất.",
+     "plain": "Là \"phần nhà\" dựng trên móng: chính trị, pháp luật, đạo đức, tôn giáo, nghệ thuật, triết học, kèm các thiết chế như nhà nước, đảng phái.",
+     "source": {
+      "section": "Chương 3, I.3.a",
+      "pdf_page": 305,
+      "quote": "là toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng cùng những quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định."
+     }
+    },
+    {
+     "text": "Cơ sở hạ tầng quyết định kiến trúc thượng tầng (nguồn gốc, cơ cấu, tính chất, sự vận động); kiến trúc thượng tầng tác động trở lại theo hai chiều, trong đó kiến trúc thượng tầng chính trị quan trọng nhất.",
+     "plain": "Kinh tế quyết định chính trị, nhưng chính trị tác động ngược lại rất mạnh.",
+     "source": {
+      "section": "Chương 3, I.3.b",
+      "pdf_page": 307,
+      "quote": "Cơ sở hạ tầng và kiến trúc thượng tầng là hai mặt cơ bản của xã hội gắn bó hữu cơ, có quan hệ biện chứng, trong đó cơ sở hạ tầng quyết định kiến trúc thượng tầng, còn kiến trúc thượng tầng tác động trở lại to lớn, mạnh mẽ đối với cơ sở hạ tầng."
+     }
+    },
+    {
+     "text": "Ý nghĩa: nhận thức đúng quan hệ kinh tế - chính trị; tách rời hoặc tuyệt đối hóa một yếu tố đều sai (duy vật tầm thường hoặc duy tâm, duy ý chí). Việt Nam đổi mới kinh tế là trung tâm, đổi mới chính trị từng bước.",
+     "plain": "Không bỏ qua chính trị, cũng không đặt chính trị lên trên kinh tế.",
+     "source": {
+      "section": "Chương 3, I.3.b",
+      "pdf_page": 314,
+      "quote": "Kinh tế và chính trị tác động biện chứng, trong đó kinh tế quyết định chính trị, chính trị tác động trở lại to lớn, mạnh mẽ đối với kinh tế."
+     }
+    },
+    {
+     "text": "Hình thái kinh tế - xã hội là phạm trù chỉ xã hội ở một nấc thang lịch sử với kiểu quan hệ sản xuất đặc trưng, phù hợp một trình độ lực lượng sản xuất và một kiến trúc thượng tầng tương ứng.",
+     "plain": "Một \"lát cắt\" của xã hội gồm ba yếu tố: lực lượng sản xuất, quan hệ sản xuất, kiến trúc thượng tầng.",
+     "source": {
+      "section": "Chương 3, I.4.a",
+      "pdf_page": 316,
+      "quote": "Hình thái kinh tế - xã hội là một phạm trù cơ bản của chủ nghĩa duy vật lịch sử dùng để chỉ xã hội ở từng nấc thang lịch sử nhất định với một kiểu quan hệ sản xuất đặc trưng cho xã hội đó"
+     }
+    },
+    {
+     "text": "Sự phát triển các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên: kế tiếp từ thấp đến cao (cộng sản nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa), do quy luật khách quan chi phối, xét đến cùng là sự phát triển của lực lượng sản xuất.",
+     "plain": "Lịch sử diễn ra theo quy luật khách quan chứ không do ý muốn chủ quan.",
+     "source": {
+      "section": "Chương 3, I.4.b",
+      "pdf_page": 318,
+      "quote": "Tôi coi sự phát triển của những hình thái kinh tế xã hội là một quá trình lịch sử - tự nhiên"
+     }
+    },
+    {
+     "text": "Thống nhất giữa lôgích và lịch sử: có sự phát triển tuần tự và có thể \"bỏ qua\" một hay vài hình thái kinh tế - xã hội ở một số quốc gia; bản chất là rút ngắn các giai đoạn, cốt lõi là tăng trưởng nhảy vọt của lực lượng sản xuất.",
+     "plain": "Nước đi sau có thể rút ngắn nhờ kế thừa thành tựu của nhân loại, nhưng còn phụ thuộc nhân tố chủ quan.",
+     "source": {
+      "section": "Chương 3, I.4.b",
+      "pdf_page": 320,
+      "quote": "Bản chất của việc “bỏ qua” một hay vài hình thái kinh tế - xã hội, sự phát triển rút ngắn xã hội đó là rút ngắn các giai đoạn, bước đi của nền văn minh loài người"
+     }
+    },
+    {
+     "text": "Giá trị của học thuyết: là hòn đá tảng của khoa học xã hội, cơ sở xác định con đường quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam; muốn cải tạo xã hội phải tác động cả ba yếu tố cơ bản.",
+     "plain": "Quá độ bỏ qua tư bản chủ nghĩa là bỏ qua việc xác lập quan hệ sản xuất, kiến trúc thượng tầng tư bản chủ nghĩa nhưng vẫn kế thừa thành tựu của nhân loại.",
+     "source": {
+      "section": "Chương 3, I.4.c",
+      "pdf_page": 322,
+      "quote": "Quá độ lên chủ nghĩa xã hội, bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là phù hợp với quy luật phát triển rút ngắn trong lịch sử loài người."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3-s2",
+   "title": "II. Giai cấp và dân tộc",
+   "points": [
+    {
+     "text": "Định nghĩa giai cấp (Lênin): những tập đoàn người to lớn, khác nhau về địa vị trong một hệ thống sản xuất xã hội, về quan hệ với tư liệu sản xuất, về vai trò trong tổ chức lao động và cách thức hưởng của cải; tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác.",
+     "plain": "Điểm then chốt là quan hệ với tư liệu sản xuất; thực chất là quan hệ bóc lột và bị bóc lột.",
+     "source": {
+      "section": "Chương 3, II.1.a",
+      "pdf_page": 331,
+      "quote": "Giai cấp là những tập đoàn người, mà một tập đoàn có thể chiếm đoạt lao động của các tập đoàn khác, do địa vị khác nhau của họ trong một chế độ kinh tế xã hội nhất định"
+     }
+    },
+    {
+     "text": "Nguồn gốc giai cấp: nguyên nhân sâu xa là lực lượng sản xuất phát triển, năng suất tăng, xuất hiện \"của dư\"; nguyên nhân trực tiếp là chế độ tư hữu về tư liệu sản xuất.",
+     "plain": "Có của dư và tư hữu thì người này mới chiếm đoạt được lao động của người khác.",
+     "source": {
+      "section": "Chương 3, II.1.a",
+      "pdf_page": 338,
+      "quote": "Nguyên nhân trực tiếp đưa tới sự ra đời của giai cấp là xã hội xuất hiện chế độ tư hữu về tư liệu sản xuất."
+     }
+    },
+    {
+     "text": "Kết cấu xã hội - giai cấp là tổng thể các giai cấp và quan hệ giữa chúng trong một giai đoạn lịch sử; luôn gồm hai giai cấp cơ bản, các giai cấp không cơ bản và tầng lớp trung gian.",
+     "plain": "Ví dụ giai cấp cơ bản: chủ nô - nô lệ, địa chủ - nông dân, tư sản - vô sản.",
+     "source": {
+      "section": "Chương 3, II.1.a",
+      "pdf_page": 339,
+      "quote": "Trong một kết cấu xã hội - giai cấp bao giờ cũng gồm hai giai cấp cơ bản và những giai cấp không cơ bản, hoặc các tầng lớp xã hội trung gian."
+     }
+    },
+    {
+     "text": "Đấu tranh giai cấp (Lênin): cuộc đấu tranh của quần chúng bị tước quyền, bị áp bức chống bọn có đặc quyền, áp bức, ăn bám; của công nhân làm thuê chống giai cấp tư sản.",
+     "plain": "Đấu tranh giai cấp là hiện tượng lịch sử khách quan, không do ai nghĩ ra.",
+     "source": {
+      "section": "Chương 3, II.1.b",
+      "pdf_page": 341,
+      "quote": "là đấu tranh của bộ phận nhân dân này chống một bộ phận khác, cuộc đấu tranh của quần chúng bị tước hết quyền, bị áp bức và lao động"
+     }
+    },
+    {
+     "text": "Tính tất yếu: đấu tranh giai cấp tất yếu do sự đối lập về lợi ích căn bản không thể điều hòa giữa các giai cấp.",
+     "plain": "Còn áp bức, bóc lột thì còn đấu tranh giai cấp.",
+     "source": {
+      "section": "Chương 3, II.1.b",
+      "pdf_page": 342,
+      "quote": "Đấu tranh giai cấp là tất yếu, do sự đối lập về lợi ích căn bản không thể điều hòa được giữa các giai cấp."
+     }
+    },
+    {
+     "text": "Vai trò: trong xã hội có giai cấp, đấu tranh giai cấp là động lực trực tiếp, quan trọng của lịch sử, nhưng không phải động lực sâu xa và duy nhất.",
+     "plain": "Động lực sâu xa vẫn là lực lượng sản xuất; đấu tranh giai cấp là động lực trực tiếp.",
+     "source": {
+      "section": "Chương 3, II.1.b",
+      "pdf_page": 347,
+      "quote": "Đấu tranh giai cấp là động lực phát triển của xã hội, nhưng không phải là động lực sâu xa và động lực duy nhất mà là một động lực trực tiếp và quan trọng."
+     }
+    },
+    {
+     "text": "Đấu tranh giai cấp của giai cấp vô sản trước khi có chính quyền có ba hình thức cơ bản: kinh tế, chính trị, tư tưởng; đấu tranh chính trị là cao nhất.",
+     "plain": "Kinh tế bảo vệ lợi ích hằng ngày; chính trị nhằm giành chính quyền; tư tưởng nhằm giác ngộ.",
+     "source": {
+      "section": "Chương 3, II.1.c",
+      "pdf_page": 349,
+      "quote": "đã khái quát và chỉ ra ba hình thức đấu tranh cơ bản, đó là đấu tranh kinh tế, đấu tranh chính trị và đấu tranh tư tưởng"
+     }
+    },
+    {
+     "text": "Thời kỳ quá độ lên chủ nghĩa xã hội: đấu tranh giai cấp vẫn tất yếu, về thực chất là cuộc đấu tranh \"ai thắng ai\" giữa hai con đường xã hội chủ nghĩa và tư bản chủ nghĩa; ở Việt Nam diễn ra hằng ngày trên mọi lĩnh vực.",
+     "plain": "Hai nhiệm vụ chiến lược ở Việt Nam: xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc xã hội chủ nghĩa.",
+     "source": {
+      "section": "Chương 3, II.1.c",
+      "pdf_page": 354,
+      "quote": "Về thực chất, đây là cuộc đấu tranh “ai thắng ai” giữa hai con đường xã hội chủ nghĩa và tư bản chủ nghĩa."
+     }
+    },
+    {
+     "text": "Các hình thức cộng đồng người: thị tộc, bộ lạc, bộ tộc, dân tộc; dân tộc là hình thức cao nhất và phổ biến nhất hiện nay; bộ tộc hình thành khi xã hội có giai cấp.",
+     "plain": "Thị tộc và bộ lạc dựa trên huyết thống; bộ tộc và dân tộc dựa trên lãnh thổ, kinh tế, văn hóa.",
+     "source": {
+      "section": "Chương 3, II.2.a",
+      "pdf_page": 363,
+      "quote": "Bộ tộc là hình thức cộng đồng người hình thành khi xã hội có sự phân chia thành giai cấp."
+     }
+    },
+    {
+     "text": "Khái niệm dân tộc: hai nghĩa - nghĩa rộng (nation) là quốc gia, nghĩa hẹp (ethnic) là cộng đồng tộc người; dân tộc là cộng đồng ổn định, hình thành trong lịch sử trên cơ sở lãnh thổ, ngôn ngữ, kinh tế, văn hóa - tâm lý, với nhà nước và pháp luật thống nhất.",
+     "plain": "Ví dụ: \"dân tộc Việt Nam\" là nghĩa rộng, \"dân tộc Tày\" là nghĩa hẹp.",
+     "source": {
+      "section": "Chương 3, II.2.b",
+      "pdf_page": 366,
+      "quote": "Dân tộc là một cộng đồng người ổn định, được hình thành trong lịch sử trên cơ sở một lãnh thổ, một ngôn ngữ, một nền kinh tế thống nhất, một nền văn hóa và tâm lý, tính cách bền vững, với một nhà nước và pháp luật thống nhất."
+     }
+    },
+    {
+     "text": "Đặc trưng của dân tộc: lãnh thổ thống nhất; ngôn ngữ thống nhất; kinh tế thống nhất; văn hóa, tâm lý, tính cách bền vững; nhà nước và pháp luật thống nhất.",
+     "plain": "Năm đặc trưng cần thuộc lòng theo đúng thứ tự giáo trình.",
+     "source": {
+      "section": "Chương 3, II.2.b",
+      "pdf_page": 371,
+      "quote": "Dân tộc - quốc gia - nhà nước là thống nhất không thể tách rời. Dân tộc nào cũng có một nhà nước nhất định và nhà nước nào cũng của một dân tộc nhất định."
+     }
+    },
+    {
+     "text": "Dân tộc ở châu Âu hình thành gắn với chủ nghĩa tư bản (hai phương thức); ở phương Đông như Việt Nam dân tộc hình thành rất sớm, không gắn với sự ra đời của chủ nghĩa tư bản.",
+     "plain": "Dân tộc Việt Nam gắn với nhu cầu dựng nước và giữ nước.",
+     "source": {
+      "section": "Chương 3, II.2.b",
+      "pdf_page": 372,
+      "quote": "ở châu Âu dân tộc hình thành theo hai phương thức chủ yếu gắn liền với sự hình thành và phát triển của chủ nghĩa tư bản"
+     }
+    },
+    {
+     "text": "Quan hệ giai cấp - dân tộc: giai cấp quyết định dân tộc (khuynh hướng và tính chất); dân tộc ảnh hưởng tới giai cấp; đấu tranh giải phóng dân tộc là điều kiện, tiền đề cho giải phóng giai cấp (theo Hồ Chí Minh ở nước thuộc địa).",
+     "plain": "Ở nước thuộc địa phải giải phóng dân tộc trước, gắn lợi ích dân tộc với lợi ích giai cấp.",
+     "source": {
+      "section": "Chương 3, II.3.a",
+      "pdf_page": 376,
+      "quote": "Đấu tranh giải phóng dân tộc là điều kiện, tiền đề cho đấu tranh giải phóng giai cấp."
+     }
+    },
+    {
+     "text": "Quan hệ giai cấp - dân tộc - nhân loại: nhân loại là toàn thể cộng đồng người trên trái đất; ba phạm trù có quan hệ biện chứng; giai cấp công nhân có lợi ích phù hợp với dân tộc và nhân loại nên giải phóng mình đồng thời giải phóng dân tộc và nhân loại.",
+     "plain": "Lợi ích nhân loại không tách rời lợi ích giai cấp và dân tộc, nhưng nhân loại cũng tác động trở lại.",
+     "source": {
+      "section": "Chương 3, II.3.b",
+      "pdf_page": 380,
+      "quote": "Giai cấp, dân tộc và nhân loại có mối quan hệ biện chứng với nhau."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3-s3",
+   "title": "III. Nhà nước và cách mạng xã hội",
+   "points": [
+    {
+     "text": "Nguồn gốc nhà nước: nguyên nhân sâu xa là lực lượng sản xuất phát triển dẫn tới dư thừa của cải, tư hữu; nguyên nhân trực tiếp là mâu thuẫn giai cấp gay gắt không thể điều hòa.",
+     "plain": "Có mâu thuẫn giai cấp không điều hòa được thì nhà nước xuất hiện để giữ xã hội trong vòng \"trật tự\".",
+     "source": {
+      "section": "Chương 3, III.1.a",
+      "pdf_page": 386,
+      "quote": "còn nguyên nhân trực tiếp dẫn tới sự xuất hiện nhà nước là do mâu thuẫn giai cấp trong xã hội gay gắt không thể điều hòa được."
+     }
+    },
+    {
+     "text": "Bản chất nhà nước: tổ chức chính trị của giai cấp thống trị về kinh tế, nhằm bảo vệ trật tự hiện hành và đàn áp sự phản kháng của giai cấp khác.",
+     "plain": "Nhà nước luôn mang bản chất giai cấp, không đứng trên hay ngoài giai cấp.",
+     "source": {
+      "section": "Chương 3, III.1.b",
+      "pdf_page": 388,
+      "quote": "về bản chất, nhà nước là một tổ chức chính trị của một giai cấp thống trị về mặt kinh tếnhằm bảo vệ trật tự hiện hành và đàn áp sự phản kháng của các giai cấp khác."
+     }
+    },
+    {
+     "text": "Ba đặc trưng cơ bản của nhà nước: quản lý cư dân theo lãnh thổ; có hệ thống cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế; có hệ thống thuế khóa nuôi bộ máy.",
+     "plain": "Khác thị tộc, bộ lạc là chia dân cư theo lãnh thổ chứ không theo huyết thống.",
+     "source": {
+      "section": "Chương 3, III.1.c",
+      "pdf_page": 391,
+      "quote": "Ba là, nhà nước có hệ thống thuế khóa để nuôi bộ máy chính quyền."
+     }
+    },
+    {
+     "text": "Chức năng cơ bản: thống trị chính trị và xã hội; đối nội và đối ngoại. Chức năng thống trị chính trị giữ vai trò quyết định; chức năng đối nội giữ vai trò chủ yếu.",
+     "plain": "Cặp chức năng nào đặt cạnh nhau cần nhớ: (thống trị chính trị - xã hội), (đối nội - đối ngoại).",
+     "source": {
+      "section": "Chương 3, III.1.d",
+      "pdf_page": 392,
+      "quote": "chức năng thống trị chính trị của nhà nước giữ vai trò quyết định, chi phối và định hướng chức năng xã hội của nhà nước."
+     }
+    },
+    {
+     "text": "Bốn kiểu nhà nước: chủ nô quý tộc, phong kiến, tư sản, vô sản; hình thức nhà nước là cách thức tổ chức, thực hiện quyền lực của giai cấp thống trị. Nhà nước vô sản là nhà nước đặc biệt, của số đông thống trị số ít.",
+     "plain": "Kiểu nhà nước phân theo tính chất giai cấp; hình thức (quân chủ, cộng hòa...) chỉ là cách tổ chức quyền lực.",
+     "source": {
+      "section": "Chương 3, III.1.đ",
+      "pdf_page": 395,
+      "quote": "bốn kiểu nhà nước trong lịch sử: nhà nước chủ nô quý tộc, nhà nước phong kiến, nhà nước tư sản, nhà nước vô sản"
+     }
+    },
+    {
+     "text": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam: của nhân dân, do nhân dân, vì nhân dân; nguyên tắc \"Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ\".",
+     "plain": "Xây dựng, hoàn thiện nhà nước pháp quyền là nhiệm vụ trọng tâm của đổi mới hệ thống chính trị.",
+     "source": {
+      "section": "Chương 3, III.1.đ",
+      "pdf_page": 402,
+      "quote": "Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ"
+     }
+    },
+    {
+     "text": "Cách mạng xã hội là sự thay đổi căn bản về chất toàn bộ các lĩnh vực của đời sống xã hội; nguồn gốc sâu xa là mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời. Khác với tiến hóa, cải cách, đảo chính.",
+     "plain": "Cách mạng: nhảy vọt về chất; tiến hóa: thay đổi dần dần; cải cách: thay đổi bộ phận; đảo chính: chỉ đổi người cầm quyền.",
+     "source": {
+      "section": "Chương 3, III.2.b",
+      "pdf_page": 405,
+      "quote": "cách mạng xã hội là sự thay đổi căn bản về chất toàn bộ các lĩnh vực của đời sống xã hội."
+     }
+    },
+    {
+     "text": "Điều kiện nổ ra cách mạng: điều kiện khách quan (tình thế cách mạng) và nhân tố chủ quan; khi khách quan chín muồi thì nhân tố chủ quan quyết định thành bại; phải chọn đúng thời cơ cách mạng.",
+     "plain": "Có tình thế cách mạng vẫn cần giai cấp cách mạng đủ sức hành động mới thành cách mạng.",
+     "source": {
+      "section": "Chương 3, III.2.b",
+      "pdf_page": 411,
+      "quote": "Không có tình thế cách mạng thì cách mạng xã hội không thể nổ ra được."
+     }
+    },
+    {
+     "text": "Phương pháp cách mạng: cách mạng bạo lực là hình thức khá phổ biến, giành chính quyền bằng bạo lực của lực lượng cách mạng dưới sự lãnh đạo của giai cấp lãnh đạo.",
+     "plain": "Cách mạng Tháng Tám 1945 là ví dụ vận dụng đúng thời cơ và lực lượng.",
+     "source": {
+      "section": "Chương 3, III.2.c",
+      "pdf_page": 413,
+      "quote": "Phương pháp cách mạng bạo lực là hình thức cách mạng khá phổ biến."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3-s4",
+   "title": "IV. Ý thức xã hội",
+   "points": [
+    {
+     "text": "Tồn tại xã hội là toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất của xã hội; yếu tố cơ bản nhất là phương thức sản xuất vật chất (cùng điều kiện tự nhiên, hoàn cảnh địa lý, dân số).",
+     "plain": "Là \"đời sống vật chất\" của xã hội, nền tảng để ý thức xã hội phản ánh.",
+     "source": {
+      "section": "Chương 3, IV.1",
+      "pdf_page": 419,
+      "quote": "trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất"
+     }
+    },
+    {
+     "text": "Ý thức xã hội là mặt tinh thần của đời sống xã hội, là bộ phận của văn hóa tinh thần; gồm tâm lý xã hội và hệ tư tưởng; xét theo trình độ có ý thức thông thường và ý thức lý luận.",
+     "plain": "Tâm lý xã hội: tình cảm, thói quen, tâm trạng; hệ tư tưởng: sự nhận thức lý luận về tồn tại xã hội.",
+     "source": {
+      "section": "Chương 3, IV.2.a",
+      "pdf_page": 421,
+      "quote": "Ý thức xã hội bao gồm tâm lý xã hội và hệ tư tưởng xã hội."
+     }
+    },
+    {
+     "text": "Tính giai cấp của ý thức xã hội: trong xã hội có giai cấp, các giai cấp có điều kiện vật chất, lợi ích khác nhau nên ý thức xã hội cũng khác nhau; tư tưởng thống trị là tư tưởng của giai cấp thống trị.",
+     "plain": "Giai cấp nắm tư liệu sản xuất vật chất cũng chi phối tư liệu sản xuất tinh thần.",
+     "source": {
+      "section": "Chương 3, IV.2.c",
+      "pdf_page": 425,
+      "quote": "Trong mọi thời đại, những tư tưởng của giai cấp thống trị là những tư tưởng thống trị."
+     }
+    },
+    {
+     "text": "Các hình thái ý thức xã hội: chính trị, pháp quyền, đạo đức, thẩm mỹ (nghệ thuật), tôn giáo, lý luận (khoa học), triết học.",
+     "plain": "Bảy hình thái; ý thức chính trị giữ vai trò chủ đạo, gần cơ sở kinh tế nhất cùng ý thức pháp quyền.",
+     "source": {
+      "section": "Chương 3, IV.2.d",
+      "pdf_page": 426,
+      "quote": "ý thức chính trị, ý thức pháp quyền, ý thức đạo đức, ý thức thẩm mỹ (hay ý thức nghệ thuật), ý thức tôn giáo, ý thức lý luận (hay ý thức khoa học), ý thức triết học"
+     }
+    },
+    {
+     "text": "Tồn tại xã hội quyết định ý thức xã hội: quyết định nội dung, tính chất, đặc điểm, xu hướng vận động và sự phát triển của các hình thái ý thức; tồn tại xã hội thay đổi thì ý thức xã hội sớm muộn cũng thay đổi.",
+     "plain": "Đây là nội dung nguyên lý \"không phải ý thức quyết định tồn tại, mà tồn tại quyết định ý thức\".",
+     "source": {
+      "section": "Chương 3, IV.3",
+      "pdf_page": 439,
+      "quote": "quyết định nội dung, tính chất, đặc điểm, xu hướng vận động, sự biến đổi và sự phát triển của các hình thái ý thức xã hội"
+     }
+    },
+    {
+     "text": "Tính độc lập tương đối của ý thức xã hội: thường lạc hậu hơn tồn tại xã hội; có thể vượt trước; có tính kế thừa; tác động qua lại giữa các hình thái; tác động trở lại tồn tại xã hội.",
+     "plain": "Năm biểu hiện, nên nhớ đủ để chọn đúng khi đề hỏi \"không phải biểu hiện\".",
+     "source": {
+      "section": "Chương 3, IV.3",
+      "pdf_page": 441,
+      "quote": "Triết học Mác - Lênin thừa nhận rằng, ý thức xã hội thường lạc hậu hơn tổn tại xã hội nhưng cũng có thể vượt trước tổn tại xã hội"
+     }
+    },
+    {
+     "text": "Ý thức xã hội tác động trở lại theo hai chiều (thúc đẩy hoặc kìm hãm), hiệu quả phụ thuộc điều kiện lịch sử cụ thể, quan hệ kinh tế, trình độ phản ánh, sức lan tỏa và vai trò lịch sử của giai cấp đại diện.",
+     "plain": "Phản đối cả duy tâm (tuyệt đối hóa ý thức) lẫn duy vật tầm thường (phủ nhận vai trò ý thức).",
+     "source": {
+      "section": "Chương 3, IV.3",
+      "pdf_page": 445,
+      "quote": "Những tiền đề và điều kiện kinh tế, rốt cục giữ vai trò quyết định."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3-s5",
+   "title": "V. Triết học về con người",
+   "points": [
+    {
+     "text": "Con người là một sinh vật có tính xã hội ở trình độ phát triển cao nhất của giới tự nhiên và lịch sử xã hội, là chủ thể của lịch sử; là thực thể sinh học - xã hội.",
+     "plain": "Con người vừa có mặt tự nhiên (sinh học) vừa có mặt xã hội, không tách rời hai mặt này.",
+     "source": {
+      "section": "Chương 3, V.1.a",
+      "pdf_page": 446,
+      "quote": "con người là một sinh vật có tính xã hội ỏ trình độ phát triển cao nhất của giới tự nhiên và của lịch sử xã hội, là chủ thể của lịch sử, sáng tạo nên tất cả các thành tựu của văn minh và văn hóa"
+     }
+    },
+    {
+     "text": "Con người khác con vật ngay từ khi bắt đầu sản xuất ra tư liệu sinh hoạt; lao động là điều kiện quyết định sự hình thành và phát triển của con người.",
+     "plain": "Sự khác biệt căn bản dựa trên nền tảng sản xuất vật chất.",
+     "source": {
+      "section": "Chương 3, V.1.b",
+      "pdf_page": 449,
+      "quote": "Bản thân con người bắt đầu bằng tự phân biệt với súc vật ngay khi con người bắt đầu sản xuất ra những tư liệu sinh hoạt của mình"
+     }
+    },
+    {
+     "text": "Con người vừa là sản phẩm của lịch sử và của chính bản thân mình, vừa là chủ thể sáng tạo ra lịch sử.",
+     "plain": "Con người làm ra lịch sử nhưng dựa trên điều kiện do thế hệ trước để lại.",
+     "source": {
+      "section": "Chương 3, V.1.c",
+      "pdf_page": 452,
+      "quote": "lao động và sáng tạo là thuộc tính xã hội tối cao của con người"
+     }
+    },
+    {
+     "text": "Bản chất con người: trong tính hiện thực, là tổng hòa những quan hệ xã hội; quan hệ xã hội thay đổi thì bản chất con người cũng thay đổi theo.",
+     "plain": "Phải xem xét con người cụ thể trong tổng thể các quan hệ xã hội của họ.",
+     "source": {
+      "section": "Chương 3, V.1.đ",
+      "pdf_page": 66,
+      "quote": "Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội"
+     }
+    },
+    {
+     "text": "Tha hóa con người: thực chất là lao động bị tha hóa, sản phẩm lao động biến thành lực lượng đối lập, nô dịch con người; nguyên nhân là chế độ tư hữu về tư liệu sản xuất, cao nhất trong chủ nghĩa tư bản.",
+     "plain": "Lao động vốn để phát triển con người lại quay sang trói buộc con người.",
+     "source": {
+      "section": "Chương 3, V.2.a",
+      "pdf_page": 457,
+      "quote": "Nguyên nhân gây nên hiện tượng tha hóa con người là chế độ tư hữu về tư liệu sản xuất."
+     }
+    },
+    {
+     "text": "Giải phóng con người: xóa bỏ tư hữu tư bản chủ nghĩa, khắc phục tha hóa; điều kiện là xóa bỏ giai cấp, tư hữu và sức sản xuất phát triển rất cao; mục tiêu cuối cùng là giải phóng con người trên mọi phương diện; sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của mọi người.",
+     "plain": "Giải phóng giai cấp, dân tộc, nhân loại gắn với giải phóng từng cá nhân.",
+     "source": {
+      "section": "Chương 3, V.2.b",
+      "pdf_page": 461,
+      "quote": "Mục tiêu cuối cùng trong tư tưởng về con người của chủ nghĩa Mác - Lênin là giải phóng con người trên tất cả các nội dung và các phương điện: lao động, chính trị, kinh tế, xã hội, năng lực, con người cá nhân, con người giai cấp, con người dân tộc, con người nhân loại, v.v.."
+     }
+    },
+    {
+     "text": "Quan hệ cá nhân - xã hội: không tách rời, là tiền đề, điều kiện tồn tại và phát triển của cả hai; tránh đề cao quá mức cá nhân hoặc xã hội.",
+     "plain": "Cá nhân chỉ trở thành \"cá nhân\" khi có quan hệ xã hội và ý thức.",
+     "source": {
+      "section": "Chương 3, V.3.a",
+      "pdf_page": 465,
+      "quote": "Cá nhân và xã hội không tách rời nhau. Xã hội do các cá nhân cụ thể hợp thành, mỗi cá nhân là một phần tử của xã hội"
+     }
+    },
+    {
+     "text": "Quần chúng nhân dân là chủ thể sáng tạo chân chính, động lực phát triển của lịch sử (sản xuất vật chất, cách mạng, sáng tạo văn hóa tinh thần); lãnh tụ có vai trò hết sức to lớn; quan hệ giữa lãnh tụ và quần chúng là thống nhất biện chứng.",
+     "plain": "Quần chúng quyết định, lãnh tụ dẫn dắt; chống cả sùng bái cá nhân lẫn xem nhẹ vai trò lãnh tụ.",
+     "source": {
+      "section": "Chương 3, V.3.b",
+      "pdf_page": 472,
+      "quote": "Quần chúng nhân dân là chủ thể sáng tạo chân chính, là động lực phát triển của lịch sử."
+     }
+    },
+    {
+     "text": "Tư tưởng Hồ Chí Minh về con người: vận dụng sáng tạo lý luận Mác - Lênin; giải phóng nhân dân lao động, giai cấp, dân tộc; con người vừa là mục tiêu vừa là động lực của cách mạng; phát triển con người toàn diện (đức là gốc).",
+     "plain": "Đảng ta xem con người vừa là mục tiêu, vừa là nguồn gốc, động lực của sự phát triển xã hội.",
+     "source": {
+      "section": "Chương 3, V.4",
+      "pdf_page": 483,
+      "quote": "Con người vừa là mục tiêu, vừa là nguồn gốc, động lực của sự phát triển xã hội."
+     }
+    }
+   ]
+  }
+ ]
+}

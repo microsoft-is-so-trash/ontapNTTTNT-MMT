@@ -1,0 +1,828 @@
+{
+ "chapter": 2,
+ "sections": [
+  {
+   "title": "I.1. Vật chất và các hình thức tồn tại của vật chất",
+   "points": [
+    {
+     "text": "V.I. Lênin định nghĩa: Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác.",
+     "plain": "Đây là định nghĩa kinh điển cần thuộc lòng: vật chất không phải một vật thể cụ thể mà là toàn bộ thực tại khách quan tồn tại độc lập với ý thức con người.",
+     "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+     "quote": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tổn tại không lệ thuộc vào cảm giác"
+    },
+    {
+     "text": "Để định nghĩa vật chất, V.I. Lênin dùng phương pháp đối lập vật chất với ý thức trên phương diện nhận thức luận cơ bản, qua đó bác bỏ cả chủ nghĩa duy tâm, thuyết bất khả tri và chủ nghĩa duy vật siêu hình.",
+     "plain": "Vì vật chất là phạm trù rộng nhất nên không thể quy vào khái niệm rộng hơn, chỉ có thể chỉ ra cái nào có trước (vật chất) và cái nào có sau (ý thức).",
+     "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+     "quote": "Định nghĩa vật chất của V.I. Lênin đã giải quyết hai mặt vấn đề cơ bản của triết học trên lập trường của chủ nghĩa duy vật biện chứng"
+    },
+    {
+     "text": "Vận động là thuộc tính cố hữu và là phương thức tồn tại của vật chất, bao gồm mọi sự biến đổi nói chung, diễn ra theo năm hình thức cơ bản từ thấp đến cao: cơ học, vật lý, hóa học, sinh học và xã hội.",
+     "plain": "Không có vật chất nào không vận động; hình thức vận động cao bao hàm hình thức thấp nhưng khác về chất nên không thể quy cái cao về cái thấp.",
+     "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+     "quote": "Thông qua các hình thức cơ bản của vận động cho thấy, vật chất tồn tại hiện hữu dưới dạng là một đối tượng cơ học, hay vật lý, hóa học, sinh học hoặc xã hội."
+    },
+    {
+     "text": "Vận động là tuyệt đối, vĩnh viễn; đứng im là tương đối, tạm thời — là trạng thái ổn định về chất của sự vật trong những mối quan hệ và điều kiện cụ thể.",
+     "plain": "Đứng im thực chất là vận động trong thăng bằng; nhờ có đứng im tương đối mà sự vật giữ được bản chất của mình để con người nhận thức được.",
+     "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+     "quote": "Vận động và đứng im tạo nên sự thống nhất biện chứng của các mặt đối lập trong sự phát sinh, tổn tại và phát triển của mọi sự vật, hiện tượng, nhưng vận động là tuyệt đối, còn đứng im là tương đối."
+    },
+    {
+     "text": "Không gian và thời gian là những hình thức tồn tại khách quan của vật chất vận động; thế giới thống nhất ở tính vật chất của nó (chỉ có một thế giới duy nhất là thế giới vật chất).",
+     "plain": "Mọi bộ phận của thế giới tự nhiên và xã hội đều là những dạng cụ thể của vật chất, có liên hệ và chịu chi phối bởi quy luật khách quan.",
+     "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+     "quote": "Căn cứ vào đời sống thực tiễn và sự phát triển lâu dài của triết học và khoa học, chủ nghĩa duy vật biện chứng khẳng định bản chất của thế giới là vật chất, thế giới thống nhất ở tính vật chất."
+    }
+   ]
+  },
+  {
+   "title": "I.2. Nguồn gốc, bản chất và kết cấu của ý thức",
+   "points": [
+    {
+     "text": "Nguồn gốc tự nhiên của ý thức là sự xuất hiện con người với bộ óc người có cấu trúc đặc biệt và thế giới khách quan tác động vào bộ óc thông qua thuộc tính phản ánh.",
+     "plain": "Phản ánh tiến hóa từ thấp đến cao: phản ánh vật lý - hóa học (vô sinh) -> phản ánh sinh học (kích thích, phản xạ, tâm lý) -> ý thức (riêng có ở người).",
+     "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+     "quote": "Như vậy, sự xuất hiện con người và hình thành bộ óc của con người có năng lực phản ánh hiện thực khách quan là nguồn gốc tự nhiên của ý thức."
+    },
+    {
+     "text": "Nguồn gốc xã hội là nguồn gốc trực tiếp quyết định sự ra đời của ý thức, gồm hai nhân tố chủ yếu là lao động và ngôn ngữ.",
+     "plain": "Nguồn gốc tự nhiên là điều kiện cần, còn lao động và ngôn ngữ trong hoạt động thực tiễn là điều kiện đủ để tâm lý động vật chuyển hóa thành ý thức người.",
+     "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+     "quote": "Hoạt động thực tiễn của loài người mới là nguồn gốc trực tiếp quyết định sự ra đời của ý thức."
+    },
+    {
+     "text": "Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người và mang bản chất xã hội.",
+     "plain": "Nội dung phản ánh là khách quan, còn hình thức phản ánh là chủ quan; sáng tạo là đặc trưng bản chất nhất giúp ý thức không chỉ chép lại mà còn mô hình hóa và cải biến hiện thực.",
+     "section": "Chương 2, I.2.b Bản chất của ý thức",
+     "quote": "Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phần ánh tích cực, sáng tạo hiện thực khách quan của óc người"
+    },
+    {
+     "text": "Kết cấu ý thức gồm các lớp cấu trúc (tri thức, tình cảm, niềm tin, ý chí — trong đó tri thức là nội dung và phương thức tồn tại cơ bản) và các cấp độ (tự ý thức, tiềm thức, vô thức).",
+     "plain": "Tri thức là cốt lõi của ý thức, nhưng tình cảm, niềm tin và ý chí là động lực; còn tự ý thức, tiềm thức, vô thức phản ánh chiều sâu nội tâm con người.",
+     "section": "Chương 2, I.2.c Kết cấu của ý thức",
+     "quote": "Do đó, nội dung và phương thức tổn tại cơ bản của ý thức phải là tri thức. Ý thức mà không bao hàm tr1 thức, không dựa vào tri thức thì ý thức đó là một sự trừu tượng trống rỗng"
+    },
+    {
+     "text": "Trí tuệ nhân tạo và người máy thông minh chỉ là quá trình vật lý được con người lập trình mô phỏng thao tác tư duy, khác về bản chất với ý thức mang bản chất xã hội của con người.",
+     "plain": "Máy móc dù hiện đại đến đâu cũng không có ý thức vì nó chỉ là kết cấu kỹ thuật, không có năng lực phản ánh sáng tạo gắn với thực tiễn xã hội.",
+     "section": "Chương 2, I.2.c Kết cấu của ý thức",
+     "quote": "Ý thức và máy tính điện tử là hai quá trình khác nhau về bản chất. “Người máy thông minh” thực ra chỉ là một quá trình vật lý."
+    }
+   ]
+  },
+  {
+   "title": "I.3. Mối quan hệ biện chứng giữa vật chất và ý thức",
+   "points": [
+    {
+     "text": "Vật chất quyết định ý thức trên bốn phương diện: nguồn gốc của ý thức, nội dung của ý thức, bản chất của ý thức, và sự vận động, phát triển của ý thức.",
+     "plain": "Vật chất là cái có trước, sinh ra bộ óc và thực tiễn; vật chất biến đổi thì sớm muộn ý thức cũng biến đổi theo.",
+     "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+     "quote": "Theo quan điểm triết học Mác - Lênin, vật chất và ý thức có mối quan hệ biện chứng, trong đó vật chất quyết định ý thức, còn ý thức tác động tích cực trỏ lại vật chất."
+    },
+    {
+     "text": "Ý thức có tính độc lập tương đối và tác động trở lại vật chất thông qua hoạt động thực tiễn của con người: thúc đẩy phát triển nếu phản ánh đúng, hoặc kìm hãm nếu phản ánh sai lạc.",
+     "plain": "Tự bản thân ý thức không làm thay đổi hiện thực, mà phải thông qua con người hành động thực tiễn dựa trên tri thức và ý chí.",
+     "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+     "quote": "Thứ hai, sự tác động của ý thức đối với vật chất phải thông qua hoạt động thực tiễn của con người."
+    },
+    {
+     "text": "Ý nghĩa phương pháp luận: quán triệt nguyên tắc tôn trọng tính khách quan kết hợp phát huy tính năng động chủ quan; chống bệnh chủ quan duy ý chí lẫn thái độ thụ động, ỷ lại.",
+     "plain": "Mọi chủ trương, kế hoạch phải xuất phát từ điều kiện vật chất hiện có và quy luật khách quan, đồng thời coi trọng tri thức, giáo dục và ý chí con người.",
+     "section": "Chương 2, I.3.b Ý nghĩa phương pháp luận",
+     "quote": "Từ mối quan hệ giữa vật chất và ý thức trong triết học Mác - Lênin, rút ra nguyên tắc phương pháp luận là tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan."
+    }
+   ]
+  },
+  {
+   "title": "II.1. Hai loại hình biện chứng và hai nguyên lý cơ bản",
+   "points": [
+    {
+     "text": "Biện chứng gồm biện chứng khách quan (của bản thân thế giới độc lập với ý thức) và biện chứng chủ quan (sự phản ánh biện chứng khách quan vào tư duy); biện chứng khách quan quy định biện chứng chủ quan.",
+     "plain": "Thế giới tự vận động biện chứng (khách quan), còn tư duy biện chứng (chủ quan) phản ánh đúng sự vận động ấy nhưng vẫn có tính độc lập tương đối.",
+     "section": "Chương 2, II.1.a Hai loại hình biện chứng",
+     "quote": "Biện chứng khách quan là khái niệm dùng để chỉ biện chứng của bản thân thế giới tôn tại khách quan, độc lập với ý thức con người."
+    },
+    {
+     "text": "Phép biện chứng duy vật là khoa học về mối liên hệ phổ biến và sự phát triển, gồm 2 nguyên lý, 6 cặp phạm trù và 3 quy luật cơ bản, giữ chức năng phương pháp luận chung nhất.",
+     "plain": "2 nguyên lý khái quát tính biện chứng chung; 6 cặp phạm trù làm rõ các mối liên hệ đặc thù; 3 quy luật vạch ra cách thức, nguồn gốc và khuynh hướng phát triển.",
+     "section": "Chương 2, II.1.b Khái niệm phép biện chứng duy vật",
+     "quote": "Hai nguyên lý khái quát chung tính biện chứng của thế giới; các cặp phạm trù phản ánh mối liên hệ, sự tác động biện chứng phổ biến nhất giữa các mặt của sự vật, hiện tượng có tính quy luật trong từng cặp"
+    },
+    {
+     "text": "Nguyên lý về mối liên hệ phổ biến khẳng định mọi sự vật, hiện tượng tồn tại trong sự ràng buộc, quy định, thâm nhập và chuyển hóa lẫn nhau, với 3 tính chất: khách quan, phổ biến, đa dạng phong phú.",
+     "plain": "Không sự vật nào tồn tại cô lập hoàn toàn; cơ sở của mọi mối liên hệ là tính thống nhất vật chất của thế giới.",
+     "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+     "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+    },
+    {
+     "text": "Từ nguyên lý mối liên hệ phổ biến rút ra nguyên tắc toàn diện (kết hợp quan điểm lịch sử - cụ thể): xem xét sự vật trong chỉnh thể các mối liên hệ, tìm mặt bản chất và chống phiến diện, dàn trải, ngụy biện, chiết trung.",
+     "plain": "Nhìn nhiều mặt nhưng không cào bằng mà phải tìm ra mối liên hệ tất yếu, đồng thời đặt sự vật vào không gian, thời gian cụ thể.",
+     "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+     "quote": "Mỗi sự vật, hiện tượng tên tại trong nhiều mối liên hệ, tác động qua lại với nhau; do vậy, khi nghiên cứu đối tượng cụ thể cần tuân thủ nguyên tắc toàn diện."
+    },
+    {
+     "text": "Nguyên lý về sự phát triển khẳng định phát triển là vận động đi lên từ thấp đến cao, cái mới hợp quy luật thay thế cái cũ; có tính khách quan, phổ biến, kế thừa, đa dạng; đòi hỏi nguyên tắc phát triển.",
+     "plain": "Phát triển không diễn ra theo đường thẳng mà quanh co theo đường xoáy ốc; cần ủng hộ cái mới, kế thừa cái tích cực và chống bảo thủ, trì trệ.",
+     "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+     "quote": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn."
+    }
+   ]
+  },
+  {
+   "title": "II.2. Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+   "points": [
+    {
+     "text": "Cái riêng và cái chung: cái chung chỉ tồn tại trong cái riêng và liên hệ với cái đơn nhất; trong điều kiện nhất định cái đơn nhất và cái chung có thể chuyển hóa cho nhau.",
+     "plain": "Áp dụng cái chung phải cá biệt hóa cho phù hợp từng cái riêng, đồng thời tạo điều kiện để cái đơn nhất có lợi trở thành cái chung.",
+     "section": "Chương 2, II.2.b Cái riêng và cái chung",
+     "quote": "Còn cái chung và cái đơn nhất đều chỉ tổn tại trong cái riêng, như là các mặt của cái riêng."
+    },
+    {
+     "text": "Nguyên nhân và kết quả: nguyên nhân là sự tương tác gây biến đổi, có trước kết quả; kết quả có thể tác động ngược lại nguyên nhân và chuyển hóa thành nguyên nhân của quá trình khác.",
+     "plain": "Một kết quả có thể do nhiều nguyên nhân sinh ra; muốn loại bỏ hậu quả xấu phải tìm và xóa nguyên nhân bên trong, chủ yếu sinh ra nó.",
+     "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+     "quote": "Nguyên nhân là phạm trù triết học dùng để chỉ sự tương tác lẫn nhau giữa các mặt trong một sự vật, hiện tượng hoặc giữa các sự vật, hiện tượng với nhau gây nên những biến đổi nhất định."
+    },
+    {
+     "text": "Tất nhiên và ngẫu nhiên: tất nhiên do nguyên nhân bản chất bên trong quy định nên phải xảy ra; ngẫu nhiên do hoàn cảnh bên ngoài, là hình thức biểu hiện và bổ sung cho tất nhiên.",
+     "plain": "Hoạt động thực tiễn phải dựa vào tất nhiên nhưng không bỏ qua ngẫu nhiên mà cần có phương án dự phòng rủi ro bất ngờ.",
+     "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+     "quote": "Tất nhiên và ngẫu nhiên đều tôn tại khách quan trong sự thống nhất hữu cơ thể hiện ở chỗ, tất nhiên bao giờ cũng vạch đường đi cho mình thông qua vô số ngẫu nhiên"
+    },
+    {
+     "text": "Nội dung và hình thức: nội dung là tổng thể các yếu tố tạo nên sự vật; hình thức là phương thức tồn tại và cấu trúc liên kết; nội dung quyết định hình thức và hình thức tác động trở lại nội dung.",
+     "plain": "Hình thức phù hợp sẽ thúc đẩy nội dung, lạc hậu sẽ kìm hãm; muốn đổi mới sự vật trước hết phải tác động thay đổi nội dung.",
+     "section": "Chương 2, II.2.b Nội dung và hình thức",
+     "quote": "Nội dung và hình thức của sự vật, hiện tượng tổn tại thống nhất chặt chẽ trong mối liên hệ phụ thuộc lẫn nhau, nhưng nội dung giữ vai trò quyết định."
+    },
+    {
+     "text": "Bản chất và hiện tượng: bản chất là tổng thể mối liên hệ tất nhiên, ổn định bên trong; hiện tượng là biểu hiện bên ngoài dễ biến đổi, có thể phản ánh đúng hoặc cải biến, xuyên tạc bản chất.",
+     "plain": "Không được dừng lại ở bề ngoài mà phải đi sâu qua nhiều hiện tượng để nắm bản chất bên trong.",
+     "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+     "quote": "Bản chất là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng"
+    },
+    {
+     "text": "Khả năng và hiện thực: hiện thực là cái đang tồn tại, khả năng là tiền đề cho cái sẽ có khi đủ điều kiện; trong thực tiễn cần dựa vào hiện thực, đồng thời tính đến các khả năng và tạo điều kiện biến khả năng thực thành hiện thực.",
+     "plain": "Phải phân biệt khả năng thực (gắn với tất nhiên) với khả năng hình thức, khả năng cụ thể với trừu tượng để lập kế hoạch sát thực tế.",
+     "section": "Chương 2, II.2.b Khả năng và hiện thực",
+     "quote": "Vì thế khả năng là tổng thể các tiển đề của sự biến đổi, sự hình thành của hiện thực mới, là cái có thể có, nhưng ngay lúc này còn chưa có."
+    }
+   ]
+  },
+  {
+   "title": "II.3. Các quy luật cơ bản của phép biện chứng duy vật",
+   "points": [
+    {
+     "text": "Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại chỉ ra cách thức chung nhất của sự vận động và phát triển.",
+     "plain": "Trong giới hạn của Độ, lượng đổi chưa làm chất đổi; khi lượng tích lũy tới Điểm nút sẽ diễn ra Bước nhảy làm chất đổi, rồi chất mới lại quy định lượng mới.",
+     "section": "Chương 2, II.2.c Quy luật lượng - chất",
+     "quote": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển, khi cho thấy sự thay đổi về chất chỉ xảy ra khi sự vật, hiện tượng đã tích lũy những thay đổi về lượng đạt đến ngưỡng nhất định."
+    },
+    {
+     "text": "Ý nghĩa phương pháp luận quy luật lượng - chất: kiên trì tích lũy lượng, chủ động thực hiện bước nhảy khi đủ điều kiện; chống nôn nóng đốt cháy giai đoạn và bảo thủ trì trệ; chú ý phương thức liên kết các yếu tố.",
+     "plain": "Chất đổi không chỉ do thêm bớt số lượng mà còn do thay đổi cấu trúc liên kết (như kim cương và than chì cùng cacbon).",
+     "section": "Chương 2, II.2.c Quy luật lượng - chất",
+     "quote": "Thứ nhất, trong hoạt động nhận thức và hoạt động thực tiễn phải biết tích lũy về lượng để có biến đối về chất; không được nôn nóng cũng như không được bảo thủ."
+    },
+    {
+     "text": "Quy luật thống nhất và đấu tranh của các mặt đối lập là hạt nhân của phép biện chứng duy vật, chỉ ra nguồn gốc, động lực bên trong của mọi sự tự thân vận động và phát triển.",
+     "plain": "Trong mâu thuẫn biện chứng, sự thống nhất của các mặt đối lập mang tính tương đối, tạm thời; còn đấu tranh giữa chúng mang tính tuyệt đối.",
+     "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+     "quote": "Quy luật thống nhất và đấu tranh của các mặt đối lập thể hiện bản chất, là hạt nhân của phép biện chứng duy vật, bởi quy luật đề cập tới vấn đề cơ bản và quan trọng nhất của phép biện chứng duy vật"
+    },
+    {
+     "text": "Ý nghĩa phương pháp luận quy luật mâu thuẫn: thừa nhận tính khách quan của mâu thuẫn, phân tích cụ thể từng loại mâu thuẫn (cơ bản/không cơ bản, chủ yếu/thứ yếu, bên trong/bên ngoài, đối kháng/không đối kháng) và giải quyết bằng đấu tranh.",
+     "plain": "Không né tránh hay điều hòa mâu thuẫn, cũng không giải quyết nóng vội khi điều kiện chưa chín muồi.",
+     "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+     "quote": "Thứ ba, phải nắm vững nguyên tắc giải quyết mâu thuẫn bằng đấu tranh giữa các mặt đối lập, không điều hòa mâu thuẫn cũng không nóng vội hay bảo thủ"
+    },
+    {
+     "text": "Quy luật phủ định của phủ định chỉ ra khuynh hướng (đi lên), hình thức (đường xoáy ốc) và kết quả của sự phát triển; cái mới ra đời từ cái cũ qua phủ định biện chứng mang tính khách quan và kế thừa.",
+     "plain": "Phủ định biện chứng không xóa sạch trơn mà lọc bỏ mặt lỗi thời, giữ lại và cải tạo yếu tố tích cực thông qua khâu trung gian.",
+     "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+     "quote": "Là một trong ba quy luật của phép biện chứng duy vật, quy luật phủ định của phủ định chỉ ra khuynh hướng (đi lên), hình thức (xoáy ốc), kết quả (sự vật, hiện tượng mới ra đời từ sự vật, hiện tượng cũ) của sự phát triển"
+    },
+    {
+     "text": "Ý nghĩa phương pháp luận quy luật phủ định của phủ định: thấy rõ xu hướng phát triển tiến lên nhưng quanh co, phức tạp; biết phát hiện, ủng hộ cái mới và kế thừa có chọn lọc những giá trị tích cực của cái cũ.",
+     "plain": "Chu kỳ phát triển qua ít nhất hai lần phủ định dường như lặp lại điểm xuất phát nhưng trên cơ sở mới cao hơn.",
+     "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+     "quote": "do vậy, sự phát triển của các sự vật, hiện tượng có quỹ đạo tiến lên như đường xoáy ốc."
+    }
+   ]
+  },
+  {
+   "title": "III.1. Nguyên tắc, bản chất nhận thức và vai trò của thực tiễn",
+   "points": [
+    {
+     "text": "Ba nguyên tắc của lý luận nhận thức duy vật biện chứng: thừa nhận thế giới khách quan độc lập với ý thức; cảm giác, ý thức là hình ảnh chủ quan của thế giới khách quan; thực tiễn là tiêu chuẩn kiểm tra chân lý.",
+     "plain": "Ba nguyên tắc này tách triết học Mác - Lênin khỏi thuyết bất khả tri, chủ nghĩa duy tâm và chủ nghĩa duy vật trực quan thụ động.",
+     "section": "Chương 2, III.1 Các nguyên tắc xây dựng lý luận nhận thức của chủ nghĩa duy vật biện chứng",
+     "quote": "Chủ nghĩa duy vật biện chứng khẳng định các sự vật tôn tại khách quan, độc lập với ý thức, với cảm giác của con người và loài người nói chung, mặc dù người ta có thể chưa biết đến chúng."
+    },
+    {
+     "text": "Nhận thức là quá trình phản ánh hiện thực khách quan một cách tích cực, chủ động, sáng tạo vào bộ óc con người trên cơ sở thực tiễn mang tính lịch sử - xã hội cụ thể.",
+     "plain": "Con người có thể nhận thức được thế giới; không có cái không thể biết, chỉ có cái đã biết và cái chưa biết.",
+     "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+     "quote": "Có thể thấy, nhận thức là quá trình phản ánh hiện thực khách quan một cách tích cực, chủ động, sáng tạo bởi con người trên cơ sở thực tiễn mang tính lịch sử cụ thể."
+    },
+    {
+     "text": "Thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội, có mục đích cải tạo tự nhiên và xã hội; gồm 3 hình thức cơ bản: sản xuất vật chất (cơ bản nhất), chính trị - xã hội và thực nghiệm khoa học.",
+     "plain": "Hoạt động tinh thần thuần túy hay bản năng động vật không phải thực tiễn; sản xuất vật chất quyết định các hình thức thực tiễn khác.",
+     "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+     "quote": "Theo quan điểm của triết học Mác - Lênin, thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
+    },
+    {
+     "text": "Thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý (vừa mang tính tuyệt đối vừa mang tính tương đối), đòi hỏi phải quán triệt quan điểm thực tiễn.",
+     "plain": "Học đi đôi với hành, lý luận gắn với thực tiễn và luôn tổng kết thực tiễn để bổ sung, hoàn thiện lý luận.",
+     "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+     "quote": "Theo triết học Mác - Lênin, thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý."
+    }
+   ]
+  },
+  {
+   "title": "III.2. Các giai đoạn nhận thức và chân lý",
+   "points": [
+    {
+     "text": "Con đường biện chứng của sự nhận thức chân lý (V.I. Lênin): từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn — lặp lại theo vòng khâu ngày càng sâu sắc hơn.",
+     "plain": "Một vòng nhận thức bắt đầu từ thực tiễn, đi qua cảm tính và lý tính rồi quay về kiểm nghiệm trong thực tiễn.",
+     "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+     "quote": "Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn - đó là con đường biện chứng của sự nhận thức chân lý, của sự nhận thức thực tại khách quan"
+    },
+    {
+     "text": "Nhận thức cảm tính (trực quan sinh động) phản ánh trực tiếp khách thể qua các giác quan dưới ba hình thức: cảm giác, tri giác và biểu tượng (khâu trung gian chuyển lên nhận thức lý tính).",
+     "plain": "Cảm giác cho từng thuộc tính riêng lẻ; tri giác tổng hợp thành hình ảnh trọn vẹn; biểu tượng tái hiện hình ảnh khi sự vật không còn tác động trực tiếp.",
+     "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+     "quote": "Ở giai đoạn này, nhận thức của con người phản ánh trực tiếp khách thể thông qua các giác quan, được diễn ra dưới ba hình thức: cảm giác, tri giác và biểu tượng."
+    },
+    {
+     "text": "Nhận thức lý tính (tư duy trừu tượng) phản ánh gián tiếp, khái quát bản chất sự vật qua khái niệm, phán đoán và suy lý (quy nạp, diễn dịch); cần thống nhất với nhận thức cảm tính, tránh duy cảm và duy lý.",
+     "plain": "Nhận thức cảm tính là cơ sở cho lý tính, còn nhận thức lý tính giúp vươn tới bản chất nhưng phải được thực tiễn kiểm chứng.",
+     "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+     "quote": "Nhận thức cảm tính và nhận thức lý tính là hai giai đoạn khác nhau về chất nhưng lại thống nhất với nhau, liên hệ, bổ sung cho nhau trong quá trình nhận thức của con người."
+    },
+    {
+     "text": "Chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm; chân lý có ba tính chất: tính khách quan, tính tương đối và tính tuyệt đối, và tính cụ thể.",
+     "plain": "Không có chân lý trừu tượng ngoài điều kiện không gian, thời gian xác định; mọi chân lý cụ thể là mắt khâu tiến tới chân lý tuyệt đối.",
+     "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+     "quote": "Theo quan điểm triết học Mác - Lênin, chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm."
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "V.I. Lênin đưa ra định nghĩa vật chất trong tác phẩm nào?",
+   "back": "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
+   "plain": "Tác phẩm kinh điển bảo vệ chủ nghĩa duy vật trước khủng hoảng vật lý học cuối thế kỷ XIX - đầu XX.",
+   "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+   "quote": "Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, V.]. Lênin đã đưa ra định nghĩa về vật chất như sau:"
+  },
+  {
+   "front": "Phát biểu nguyên văn định nghĩa vật chất của V.I. Lênin?",
+   "back": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác.",
+   "plain": "Thuộc tính duy nhất của vật chất là tồn tại khách quan bên ngoài ý thức.",
+   "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+   "quote": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tổn tại không lệ thuộc vào cảm giác"
+  },
+  {
+   "front": "Vì sao V.I. Lênin định nghĩa vật chất bằng cách đối lập với cảm giác (ý thức)?",
+   "back": "Vì vật chất và ý thức là hai phạm trù rộng nhất về mặt nhận thức luận, không thể quy về khái niệm rộng hơn, chỉ có thể chỉ rõ cái nào có trước.",
+   "plain": "Đối lập về mặt nhận thức luận để xác định tính thứ nhất của vật chất.",
+   "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+   "quote": "V.I. Lênin đã định nghĩa vật chất với tư cách là một phạm trù triết học và bằng cách đem đối lập với phạm trù ý thức trên phương điện nhận thức luận cơ bản."
+  },
+  {
+   "front": "Sai lầm nếu tuyệt đối hóa tính hiện thực cụ thể hoặc tuyệt đối hóa tính trừu tượng của phạm trù vật chất?",
+   "back": "Tuyệt đối hóa tính trừu tượng rơi vào chủ nghĩa duy tâm; tuyệt đối hóa tính cụ thể sẽ đồng nhất vật chất với vật thể (duy vật trước Mác).",
+   "plain": "Cần thống nhất giữa tính trừu tượng của phạm trù và tính hiện thực cụ thể của các dạng vật chất.",
+   "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+   "quote": "Tuyệt đối hóa tính trừu tượng của phạm trù này sẽ không thấy vật chất, sẽ rơi vào quan điểm duy tâm. Ngược lại, nếu tuyệt đối hóa tính hiện thực cụ thể của phạm trù này sẽ đồng nhất vật chất với vật thể"
+  },
+  {
+   "front": "Nội dung thứ hai và thứ ba trong định nghĩa vật chất của V.I. Lênin khẳng định điều gì?",
+   "back": "Vật chất tác động vào giác quan gây ra cảm giác; ý thức chẳng qua chỉ là sự phản ánh của vật chất nên con người nhận thức được thế giới (bác bỏ thuyết bất khả tri).",
+   "plain": "Chỉ có những cái chưa biết chứ không có cái gì không thể biết.",
+   "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+   "quote": "Trong thế giới vật chất không có gì là không thể biết, chỉ có những cái đã biết và những cái chưa biết, do hạn chế của con người trong từng giai đoạn lịch sử nhất định."
+  },
+  {
+   "front": "Vận động theo nghĩa triết học (Ph. Ăngghen) là gì?",
+   "back": "Là phương thức tồn tại và thuộc tính cố hữu của vật chất, bao gồm mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ từ thay đổi vị trí đến tư duy.",
+   "plain": "Mọi sự biến đổi nói chung, do tác động qua lại bên trong sự vật gây ra (tự thân vận động).",
+   "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+   "quote": "Với tư cách là một khái niệm triết học, vận động theo nghĩa chung nhất là mọi sự biến đối nói chung."
+  },
+  {
+   "front": "Kể tên năm hình thức vận động cơ bản của vật chất theo Ph. Ăngghen (từ thấp đến cao)?",
+   "back": "Cơ học, vật lý, hóa học, sinh học và xã hội.",
+   "plain": "Hình thức cao nảy sinh từ hình thức thấp, bao hàm hình thức thấp nhưng khác về chất.",
+   "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+   "quote": "vật chất thành năm hình thức cơ bản: cơ học, vật lý, hóa học, sinh học và xã hội."
+  },
+  {
+   "front": "Sai lầm của chủ nghĩa cơ giới và chủ nghĩa Đácuyn xã hội là gì?",
+   "back": "Quy hình thức vận động phức tạp thành giản đơn (cơ giới quy mọi vận động về cơ học; Đácuyn xã hội quy vận động xã hội về sinh học).",
+   "plain": "Không thấy sự khác nhau về chất giữa các trình độ vận động.",
+   "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+   "quote": "Việc quy hình thức vận động phức tạp thành hình thức vận động giản đơn được gọi là chủ nghĩa cơ giới."
+  },
+  {
+   "front": "Đứng im là gì? Quan hệ giữa vận động và đứng im?",
+   "back": "Đứng im là trạng thái ổn định về chất của sự vật trong những mối quan hệ và điều kiện cụ thể; vận động là tuyệt đối, đứng im là tương đối, tạm thời.",
+   "plain": "Đứng im là một dạng của vận động trong thăng bằng, là điều kiện để sự vật tồn tại và chuyển hóa.",
+   "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+   "quote": "đứng im chỉ là sự biểu hiện của một trạng thái vận động - vận động trong thăng bằng, trong sự ổn định tương đối."
+  },
+  {
+   "front": "Không gian và thời gian được chủ nghĩa duy vật biện chứng quan niệm như thế nào?",
+   "back": "Là hình thức tồn tại khách quan của vật chất vận động; không gian xét về quảng tính, kết cấu, trật tự; thời gian xét về độ dài diễn biến, sự kế tiếp.",
+   "plain": "Không có không gian, thời gian thuần túy tách rời vật chất; vật chất có 3 chiều không gian và 1 chiều thời gian.",
+   "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+   "quote": "xem không gian và thời gian là hình thức tổn tại của vật chất vận động; trong đó, không gian là hình thức tồn tại của vật chất xét về mặt quảng tính, sự cùng tồn tại, trật tự, kết cấu và sự tác động lẫn nhau."
+  },
+  {
+   "front": "Tính thống nhất của thế giới nằm ở đâu? Tiền đề của nó là gì?",
+   "back": "Tồn tại của thế giới là tiền đề, còn cơ sở thống nhất của thế giới là tính vật chất của nó.",
+   "plain": "Chỉ có một thế giới duy nhất là thế giới vật chất, bao gồm cả tự nhiên và xã hội.",
+   "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+   "quote": "Vì thế, tổn tại của thế giới là tiền đề cho sự thống nhất của thế giới. Song, tính thống nhất của thế giới không phải ở sự tổn tại của nó."
+  },
+  {
+   "front": "Nguồn gốc tự nhiên của ý thức là gì?",
+   "back": "Sự xuất hiện con người và hình thành bộ óc người có năng lực phản ánh hiện thực khách quan tác động lên bộ óc.",
+   "plain": "Bộ óc người là khí quan vật chất của ý thức; ý thức là chức năng của bộ óc hoạt động bình thường.",
+   "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+   "quote": "Bộ óc người là khí quan vật chất của ý thức. Ý thức là chức năng của bộ óc người."
+  },
+  {
+   "front": "Thứ tự các trình độ phản ánh của thế giới vật chất từ thấp đến cao?",
+   "back": "Phản ánh vật lý - hóa học (giới vô sinh) -> phản ánh sinh học (kích thích ở thực vật, phản xạ ở động vật có hệ thần kinh, tâm lý ở động vật bậc cao) -> ý thức (con người).",
+   "plain": "Phản ánh là thuộc tính phổ biến của mọi dạng vật chất.",
+   "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+   "quote": "Đó là trình độ phản ánh sinh học trong các cơ thể sống có tính định hướng, lựa chọn, giúp cho các cơ thể sống thích nghi với môi trường để tổn tại."
+  },
+  {
+   "front": "Hai nhân tố xã hội trực tiếp thúc đẩy sự ra đời của ý thức theo Ph. Ăngghen?",
+   "back": "Trước hết là lao động; sau lao động và đồng thời với lao động là ngôn ngữ.",
+   "plain": "Lao động giúp cải tạo thế giới và bộc lộ quy luật; ngôn ngữ ra đời từ nhu cầu giao tiếp trong lao động.",
+   "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+   "quote": "“Trước hết là lao động; sau lao động và đồng thời với lao động là ngôn ngữ; đó là hai sức kích thích chủ yếu đã ảnh hưởng đến bộ óc của con vượn"
+  },
+  {
+   "front": "Vai trò của ngôn ngữ đối với sự hình thành và phát triển của ý thức?",
+   "back": "Là 'vỏ vật chất' của tư duy, vừa là phương tiện giao tiếp vừa là công cụ của tư duy giúp khái quát, trừu tượng hóa và lưu giữ tri thức.",
+   "plain": "Không có ngôn ngữ thì ý thức không thể hình thành và phát triển.",
+   "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+   "quote": "Ngôn ngữ là hệ thống tín hiệu vật chất mang nội dung ý thức. Ngôn ngữ xuất hiện trở thành “vỏ vật chất” của tư duy; là hiện thực trực tiếp của ý thức"
+  },
+  {
+   "front": "Bản chất của ý thức là gì?",
+   "back": "Là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người và mang bản chất xã hội.",
+   "plain": "Sáng tạo là đặc trưng bản chất nhất để phân biệt ý thức người với tâm lý động vật.",
+   "section": "Chương 2, I.2.b Bản chất của ý thức",
+   "quote": "Như vậy, sáng tạo là đặc trưng bản chất nhất của ý thức."
+  },
+  {
+   "front": "Quá trình phản ánh ý thức là sự thống nhất của ba mặt nào?",
+   "back": "(1) Trao đổi thông tin hai chiều có chọn lọc; (2) Mô hình hóa đối tượng trong tư duy; (3) Chuyển hóa mô hình từ tư duy ra hiện thực khách quan qua thực tiễn.",
+   "plain": "Phản ánh và sáng tạo là hai mặt không tách rời trong bản chất ý thức.",
+   "section": "Chương 2, I.2.b Bản chất của ý thức",
+   "quote": "Sự phản ánh ý thức là quá trình thống nhất của ba mặt: Một là, trao đổi thông tin giữa chủ thể và đối tượng phản ánh."
+  },
+  {
+   "front": "Các lớp cấu trúc của ý thức gồm những yếu tố nào? Yếu tố nào là cơ bản nhất?",
+   "back": "Tri thức, tình cảm, niềm tin và ý chí; trong đó tri thức là nội dung và phương thức tồn tại cơ bản của ý thức.",
+   "plain": "Tình cảm là động lực, kết hợp tri thức tạo nên niềm tin và ý chí vượt khó khăn.",
+   "section": "Chương 2, I.2.c Kết cấu của ý thức",
+   "quote": "Nhận rõ vị trí, vai trò của các nhân tố cấu thành ý thức và mối quan hệ giữa các yếu tố đó, đòi hỏi mỗi chủ thể phải luôn tích cực học tập, rèn luyện, bồi dưỡng nâng cao tri thức, tình cảm, niềm tin, ý chí"
+  },
+  {
+   "front": "Ba cấp độ của ý thức theo chiều sâu nội tâm con người?",
+   "back": "Tự ý thức (ý thức về bản thân mình), tiềm thức (tri thức tầng sâu gần như kỹ năng tự động), vô thức (hiện tượng tâm lý ngoài kiểm soát lý trí).",
+   "plain": "Trong các cấp độ đó, ý thức vẫn giữ vai trò chủ đạo điều khiển hành vi con người.",
+   "section": "Chương 2, I.2.c Kết cấu của ý thức",
+   "quote": "Khi xem xét ý thức theo chiều sâu của thế giới nội tâm con người, cần nhận thức được các yếu tố: tự ý thức, tiểm thức, vô thức..."
+  },
+  {
+   "front": "Vì sao máy tính điện tử và 'trí tuệ nhân tạo' không có ý thức như con người?",
+   "back": "Vì chúng chỉ là quá trình vật lý được con người lập trình mô phỏng thao tác tư duy, không phải thực thể xã hội và không có phản ánh sáng tạo.",
+   "plain": "Ý thức mang bản chất xã hội, gắn với bộ óc người và thực tiễn cải tạo thế giới.",
+   "section": "Chương 2, I.2.c Kết cấu của ý thức",
+   "quote": "Sự phản ánh sáng tạo, tái tạo lại hiện thực chỉ có ở ý thức của con người với tư cách là một thực thể xã hội, hoạt động cải tạo thế giới khách quan."
+  },
+  {
+   "front": "Vật chất quyết định ý thức ở bốn khía cạnh nào?",
+   "back": "(1) Nguồn gốc của ý thức; (2) Nội dung của ý thức; (3) Bản chất của ý thức; (4) Sự vận động, phát triển của ý thức.",
+   "plain": "Trong đời sống xã hội, vai trò này thể hiện ở kinh tế quyết định chính trị, tồn tại xã hội quyết định ý thức xã hội.",
+   "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+   "quote": "Thứ nhất, vật chất quyết định nguồn gốc của ý thức."
+  },
+  {
+   "front": "Sự đối lập giữa vật chất và ý thức có tính tuyệt đối khi nào và tương đối khi nào?",
+   "back": "Tuyệt đối chỉ trong phạm vi nhận thức luận cơ bản (cái nào có trước, cái nào có sau); ngoài phạm vi đó, sự đối lập là tương đối.",
+   "plain": "Trong hoạt động thực tiễn, ý thức con người tác động biến đổi vật chất tạo ra 'giới tự nhiên thứ hai'.",
+   "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+   "quote": "sự đối lập giữa vật chất và ý thức chỉ có ý nghĩa tuyệt đối trong những phạm vi hết sức hạn chế: trong trường hợp này, chỉ giới hạn trong vấn đề nhận thức luận cơ bản là thừa nhận cái gì là cái có trước và cái gì là cái có sau?"
+  },
+  {
+   "front": "Tính độc lập tương đối của ý thức thể hiện như thế nào?",
+   "back": "Ý thức có đời sống, quy luật riêng (thường biến đổi chậm hơn vật chất) và tác động trở lại vật chất thông qua hoạt động thực tiễn của con người.",
+   "plain": "Ý thức đúng định hướng thành công; ý thức sai làm hoạt động thất bại.",
+   "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+   "quote": "ý thức là sự phản ánh thế giới vật chất vào trong đầu óc con người, do vật chất sinh ra, nhưng khi đã ra đời thì ý thức có “đời sống” riêng, có quy luật vận động, phát triển riêng"
+  },
+  {
+   "front": "Nguyên tắc phương pháp luận rút ra từ mối quan hệ biện chứng giữa vật chất và ý thức?",
+   "back": "Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan; chống chủ quan duy ý chí lẫn thụ động, ỷ lại.",
+   "plain": "Xuất phát từ thực tế khách quan đồng thời đề cao tri thức khoa học, giáo dục tư tưởng và ý chí sáng tạo.",
+   "section": "Chương 2, I.3.b Ý nghĩa phương pháp luận",
+   "quote": "Cần phải tránh chủ nghĩa chủ quan, bệnh chủ quan duy ý chí; chủ nghĩa duy vật tầm thường, chủ nghĩa thực dụng, chủ nghĩa khách quan."
+  },
+  {
+   "front": "Phân biệt biện chứng khách quan và biện chứng chủ quan?",
+   "back": "Biện chứng khách quan là biện chứng của bản thân thế giới độc lập với ý thức; biện chứng chủ quan là sự phản ánh biện chứng khách quan vào tư duy con người.",
+   "plain": "Biện chứng khách quan quy định biện chứng chủ quan.",
+   "section": "Chương 2, II.1.a Hai loại hình biện chứng",
+   "quote": "Biện chứng chủ quan chính là sự phản ánh biện chứng khách quan vào đầu óc của con người, là biện chứng của chính quá trình nhận thức"
+  },
+  {
+   "front": "Phép biện chứng duy vật là gì theo định nghĩa của Ph. Ăngghen?",
+   "back": "Là khoa học về sự liên hệ phổ biến và về những quy luật phổ biến của sự vận động và phát triển của tự nhiên, xã hội loài người và tư duy.",
+   "plain": "Cả 3 lĩnh vực tự nhiên, xã hội, tư duy đều chịu chi phối bởi các quy luật phổ biến này.",
+   "section": "Chương 2, II.1.b Khái niệm phép biện chứng duy vật",
+   "quote": "phép biện chứng chẳng qua chỉ là môn khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy"
+  },
+  {
+   "front": "V.I. Lênin định nghĩa vắn tắt phép biện chứng như thế nào để chỉ ra hạt nhân của nó?",
+   "back": "Là học thuyết về sự thống nhất của các mặt đối lập.",
+   "plain": "Nắm được thống nhất và đấu tranh các mặt đối lập là nắm được nguồn gốc tự vận động.",
+   "section": "Chương 2, II.1.b Khái niệm phép biện chứng duy vật",
+   "quote": "Có thể định nghĩa vắn tắt phép biện chứng là học thuyết về sự thống nhất của các mặt đối lập. Như thế là nắm được hạt nhân của phép biện chứng"
+  },
+  {
+   "front": "'Mối liên hệ' và 'cô lập' được hiểu như thế nào?",
+   "back": "Mối liên hệ chỉ sự ràng buộc tương hỗ, quy định và ảnh hưởng lẫn nhau; cô lập là trạng thái thay đổi của vật này không làm vật khác thay đổi. Mọi vật vừa liên hệ vừa cô lập.",
+   "plain": "Liên hệ và cô lập luôn tồn tại cùng nhau trong mọi quan hệ cụ thể.",
+   "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+   "quote": "“Mối liên hệ” là một phạm trù triết học dùng để chỉ các mối ràng buộc tương hỗ, quy định và ảnh hưởng lẫn nhau giữa các yếu tố, bộ phận trong một đối tượng hoặc giữa các đối tượng với nhau."
+  },
+  {
+   "front": "Ba tính chất của mối liên hệ phổ biến là gì?",
+   "back": "Tính khách quan, tính phổ biến (có ở cả tự nhiên, xã hội và tư duy) và tính đa dạng, phong phú.",
+   "plain": "Cơ sở khách quan của mọi mối liên hệ là tính thống nhất vật chất của thế giới.",
+   "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+   "quote": "Tính phổ biến của các mối liên hệ thể hiện ở chỗ, bất kỳ ở đâu, trong tự nhiên, xã hội và tư duy đều có vô vàn các mối liên hệ đa dạng"
+  },
+  {
+   "front": "Nguyên tắc toàn diện yêu cầu điều gì và đối lập với những sai lầm nào?",
+   "back": "Đặt sự vật trong chỉnh thể các mối liên hệ, rút ra mối liên hệ tất yếu và đặt trong không gian - thời gian cụ thể; chống phiến diện, dàn trải, ngụy biện và chiết trung.",
+   "plain": "Ngụy biện là đánh tráo cái cơ bản và không cơ bản; chiết trung là lắp ghép vô nguyên tắc các mặt trái ngược.",
+   "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+   "quote": "Thứ tư, quan điểm toàn diện đối lập với quan điểm phiến diện, một chiều, chỉ thấy mặt này mà không thấy mặt khác; hoặc chú ý đến nhiều mặt nhưng lại xem xét dàn trải"
+  },
+  {
+   "front": "Phát triển là gì? Phân biệt phát triển với vận động nói chung?",
+   "back": "Phát triển là trường hợp đặc biệt của vận động: quá trình vận động theo khuynh hướng đi lên từ thấp đến cao, kém hoàn thiện đến hoàn thiện hơn, chất cũ đến chất mới cao hơn.",
+   "plain": "Không phải mọi vận động đều là phát triển (còn có vận động thụt lùi hoặc tuần hoàn).",
+   "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+   "quote": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn."
+  },
+  {
+   "front": "Phân biệt 'tiến hóa' và 'tiến bộ'?",
+   "back": "Tiến hóa là dạng phát triển từ từ, thường biến đổi hình thức từ đơn giản đến phức tạp để thích nghi; tiến bộ là quá trình biến đổi mang giá trị tích cực hướng tới hoàn thiện hơn.",
+   "plain": "Tiến bộ gắn với tiêu chí giá trị tích cực đánh giá mức độ trưởng thành xã hội.",
+   "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+   "quote": "Tiến hóa là một dạng của phát triển, diễn ra theo cách từ từ và thường là sự biến đổi hình thức của tồn tại xã hội từ đơn giản đến phức tạp."
+  },
+  {
+   "front": "Bốn tính chất của sự phát triển là gì?",
+   "back": "Tính khách quan, tính phổ biến, tính kế thừa (có chọn lọc, không phủ định sạch trơn) và tính đa dạng, phong phú.",
+   "plain": "Nguồn gốc phát triển nằm trong mâu thuẫn bên trong bản thân sự vật.",
+   "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+   "quote": "Phát triển có tính kế thừa, sự vật, hiện tượng mới ra đời không thể là sự phủ định tuyệt đối, phủ định sạch trơn, đoạn tuyệt một cách siêu hình đối với sự vật, hiện tượng cũ."
+  },
+  {
+   "front": "Nguyên tắc phát triển đòi hỏi gì trong nhận thức và thực tiễn?",
+   "back": "Xem xét sự vật trong sự vận động và dự báo tương lai; tìm phương pháp tác động phù hợp từng giai đoạn; ủng hộ cái mới hợp quy luật, kế thừa tích cực và chống bảo thủ, trì trệ.",
+   "plain": "Cần phát hiện và vun đắp cho cái mới ngay từ khi còn non yếu.",
+   "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+   "quote": "Thứ ba, phải sớm phát hiện và ủng hộ đối tượng mới hợp quy luật, tạo điều kiện cho nó phát triển; chống lại quan điểm bảo thủ, trì trệ, định kiến."
+  },
+  {
+   "front": "Phân biệt cái riêng, cái chung và cái đơn nhất?",
+   "back": "Cái riêng chỉ một sự vật, hiện tượng nhất định; cái chung chỉ thuộc tính lặp lại ở nhiều cái riêng; cái đơn nhất chỉ đặc điểm chỉ có ở một cái riêng không lặp lại ở cái khác.",
+   "plain": "Mỗi cái riêng là một thể thống nhất vừa có cái chung vừa có cái đơn nhất.",
+   "section": "Chương 2, II.2.b Cái riêng và cái chung",
+   "quote": "Cái riêng là phạm trù triết học dùng để chỉ một sự vật, hiện tượng nhất định. Cái đơn nhất là phạm trù triết học dùng để chỉ các mặt, các đặc điểm chỉ vốn có ở một sự vật, hiện tượng (một cái riêng) nào đó"
+  },
+  {
+   "front": "Mối quan hệ biện chứng giữa cái riêng, cái chung và cái đơn nhất?",
+   "back": "Chỉ cái riêng tồn tại độc lập; cái chung và cái đơn nhất đều nằm trong cái riêng; cái riêng là cái toàn bộ còn cái chung là bộ phận; cái đơn nhất và cái chung có thể chuyển hóa lẫn nhau.",
+   "plain": "Cái chung không lơ lửng ngoài cái riêng; mọi cái riêng đều phong phú hơn cái chung.",
+   "section": "Chương 2, II.2.b Cái riêng và cái chung",
+   "quote": "Như vậy, cái riêng là cái toàn bộ, cái chung chỉ là bộ phận, bởi bên cạnh cái chung thì bất cứ đối tượng (cái riêng) nào cũng còn có cái đơn nhất"
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù cái riêng - cái chung?",
+   "back": "Vận dụng quy luật chung phải cá biệt hóa cho phù hợp từng trường hợp cụ thể; tạo điều kiện cho cái đơn nhất có lợi thành cái chung và cái chung bất lợi thành cái đơn nhất.",
+   "plain": "Không áp dụng rập khuôn kinh nghiệm từ nơi này sang nơi khác.",
+   "section": "Chương 2, II.2.b Cái riêng và cái chung",
+   "quote": "tạo điểu kiện thuận lợi để “cái đơn nhất” có lợi cho con người trở thành “cái chung” và “cái chung” bất lợi trở thành “cái đơn nhất”."
+  },
+  {
+   "front": "Nguyên nhân và kết quả là gì? Phân biệt nguyên nhân với điều kiện?",
+   "back": "Nguyên nhân là sự tương tác gây nên biến đổi nhất định; kết quả là những biến đổi xuất hiện do sự tương tác đó gây nên (kết quả còn phụ thuộc vào điều kiện, hoàn cảnh nhất định).",
+   "plain": "Mối liên hệ nhân quả có tính khách quan, phổ biến và tất yếu.",
+   "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+   "quote": "Kết quả là phạm trù triết học dùng để chỉ những biến đổi xuất hiện do sự tương tác giữa các yếu tố mang tính nguyên nhân gây nên."
+  },
+  {
+   "front": "Mối quan hệ biện chứng giữa nguyên nhân và kết quả?",
+   "back": "Nguyên nhân có trước và sinh ra kết quả; kết quả tác động ngược lại nguyên nhân; trong chuỗi nhân quả, nguyên nhân và kết quả chuyển hóa lẫn nhau (kết quả trở thành nguyên nhân tiếp theo).",
+   "plain": "Tuy nhiên, kết quả không thể là nguyên nhân của chính nguyên nhân đã sinh ra nó.",
+   "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+   "quote": "Trong quá trình vận động, phát triển, nguyên nhân có thể chuyển hóa thành kết quả. Cái mà ở thời điểm hoặc trong mối quan hệ này là nguyên nhân thì ở thời điểm hoặc trong mối quan hệ khác lại là kết quả"
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù nguyên nhân - kết quả?",
+   "back": "Muốn nhận thức hay loại bỏ sự vật phải tìm và xử lý nguyên nhân xảy ra trước đó; vì một kết quả do nhiều nguyên nhân, cần dựa vào nguyên nhân chủ yếu và bên trong.",
+   "plain": "Phân biệt đúng nguyên nhân chủ yếu, thứ yếu và bên trong, bên ngoài.",
+   "section": "Chương 2, II.2.b Nguyên nhân và kết quả",
+   "quote": "Trong số các nguyên nhân sinh ra một sự vật, hiện tượng có nguyên nhân chủ yếu và nguyên nhân thứ yếu, nguyên nhân bên trong và nguyên nhân bên ngoài, nên trong nhận thức và hành động cần dựa vào nguyên nhân chủ yếu và nguyên nhân bên trong."
+  },
+  {
+   "front": "Định nghĩa tất nhiên và ngẫu nhiên?",
+   "back": "Tất nhiên là mối liên hệ bản chất, do nguyên nhân cơ bản bên trong quy định và nhất định xảy ra như thế; ngẫu nhiên là mối liên hệ không bản chất, do hoàn cảnh bên ngoài nên có thể xảy ra hoặc không.",
+   "plain": "Tất nhiên chi phối xu hướng phát triển, còn ngẫu nhiên làm nó diễn ra nhanh hay chậm.",
+   "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+   "quote": "Tất nhiên là phạm trù triết học dùng để chỉ mối liên hệ bản chất, do nguyên nhân cơ bản bên trong sự vật, hiện tượng quy định và trong điều kiện nhất định phải xảy ra đúng như thế chứ không thể khác."
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù tất nhiên - ngẫu nhiên?",
+   "back": "Thực tiễn phải dựa vào tất nhiên nhưng muốn tìm tất nhiên phải nghiên cứu qua các ngẫu nhiên; không bỏ qua ngẫu nhiên mà phải có phương án dự phòng sự cố bất ngờ.",
+   "plain": "Ranh giới tất nhiên - ngẫu nhiên là tương đối nên có thể tạo điều kiện chuyển hóa chúng.",
+   "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+   "quote": "Thứ hai, tất nhiên không tổn tại dưới dạng thuần túy nên trong hoạt động nhận thức chỉ có thể chỉ ra được tất nhiên bằng cách nghiên cứu những ngẫu nhiên mà tất nhiên phải đi qua."
+  },
+  {
+   "front": "Định nghĩa nội dung và hình thức?",
+   "back": "Nội dung là tổng thể tất cả các mặt, yếu tố tạo nên sự vật; hình thức là phương thức tồn tại, biểu hiện và hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố của nội dung.",
+   "plain": "Hình thức vừa là cái biểu hiện bên ngoài vừa là cấu trúc bên trong của sự vật.",
+   "section": "Chương 2, II.2.b Nội dung và hình thức",
+   "quote": "Nội dung là phạm trù triết học dùng để chỉ tổng thể tất cả các mặt, yếu tố tạo nên sự vật, hiện tượng."
+  },
+  {
+   "front": "Quan hệ biện chứng giữa nội dung và hình thức (quy luật phù hợp)?",
+   "back": "Nội dung giữ vai trò quyết định, thường xuyên biến đổi; hình thức tương đối ổn định và tác động trở lại: thúc đẩy khi phù hợp, kìm hãm khi không phù hợp với nội dung mới.",
+   "plain": "Cùng một nội dung có thể có nhiều hình thức thể hiện và ngược lại.",
+   "section": "Chương 2, II.2.b Nội dung và hình thức",
+   "quote": "Khi hình thức phù hợp với nội dung, nó là động cơ thúc đẩy nội dung phát triển, còn khi không phù hợp, hình thức cản trở sự phát triển đó của nội dung."
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù nội dung - hình thức?",
+   "back": "Muốn biến đổi sự vật trước hết phải thay đổi nội dung; chủ động đổi mới hình thức khi nó trở nên lỗi thời kìm hãm nội dung; tận dụng đa dạng cả hình thức cũ và mới phục vụ nội dung mới.",
+   "plain": "Tránh bảo thủ giữ hình thức cũ hoặc nóng vội thay hình thức một cách tùy tiện.",
+   "section": "Chương 2, II.2.b Nội dung và hình thức",
+   "quote": "do vậy, muốn biến đổi sự vật, hiện tượng thì trước hết phải tác động, làm thay đổi nội dung của nó."
+  },
+  {
+   "front": "Định nghĩa bản chất và hiện tượng? Vì sao không thể đồng nhất chúng?",
+   "back": "Bản chất là tổng thể mối liên hệ tất nhiên, tương đối ổn định bên trong; hiện tượng là biểu hiện bên ngoài dễ biến đổi. Hiện tượng có thể cải biến, xuyên tạc bản chất.",
+   "plain": "Nếu hiện tượng và bản chất trực tiếp đồng nhất với nhau thì mọi khoa học đều trở nên thừa (C. Mác).",
+   "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+   "quote": "Tuy vậy, “nếu hình thái biểu hiện và bản chất của sự vật trực tiếp đồng nhất với nhau, thì mọi khoa học sẽ trở nên thừa”"
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù bản chất - hiện tượng?",
+   "back": "Không dừng lại ở biểu hiện bên ngoài mà phải đi sâu tìm bản chất ẩn giấu bên trong; khi bản chất sự vật đã thay đổi thì phải đổi phương pháp hoạt động cho phù hợp.",
+   "plain": "Bản chất gắn liền với cái phổ biến và quy luật.",
+   "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+   "quote": "không thể chỉ nhận biết sự biểu hiện bên ngoài (hiện tượng), mà cần đi sâu vào bên trong để tìm hiểu và làm sáng tỏ bản chất thường ẩn giấu mình sau hiện tượng"
+  },
+  {
+   "front": "Định nghĩa khả năng và hiện thực?",
+   "back": "Khả năng là tổng thể tiền đề của sự biến đổi, cái có thể có khi đủ điều kiện nhưng hiện chưa xảy ra; hiện thực là cái đang có, đang tồn tại, là sự thực hiện khả năng.",
+   "plain": "Hiện thực vừa là kết quả của khả năng trước đó vừa sinh ra những khả năng mới.",
+   "section": "Chương 2, II.2.b Khả năng và hiện thực",
+   "quote": "Một cách đơn giản hơn, khả năng là cái hiện chưa xảy ra, nhưng nhất định sẽ xảy ra khi có điều kiện thích hợp."
+  },
+  {
+   "front": "Phân biệt khả năng thực và khả năng hình thức; khả năng cụ thể và khả năng trừu tượng?",
+   "back": "Khả năng thực do thuộc tính tất nhiên quy định (trái với khả năng hình thức do ngẫu nhiên); khả năng cụ thể là khả năng hiện đã có đủ điều kiện thực hiện (trái với khả năng trừu tượng).",
+   "plain": "Hoạt động có kế hoạch phải dựa vào khả năng thực và khả năng cụ thể.",
+   "section": "Chương 2, II.2.b Khả năng và hiện thực",
+   "quote": "Những khả năng bị quy định bởi những thuộc tính và mối liên hệ tất nhiên của đối tượng được gọi là khả năng thực; còn những khả năng bị quy định bởi các thuộc tính và mối liên hệ ngẫu nhiên là khả năng hình thức."
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của cặp phạm trù khả năng - hiện thực?",
+   "back": "Hoạt động phải xuất phát từ hiện thực nhưng phải tính đến mọi khả năng để dự kiến phương án; ưu tiên khả năng gần, tất nhiên và tạo đủ điều kiện để khả năng thành hiện thực.",
+   "plain": "Trong xã hội, khả năng không tự động thành hiện thực mà cần hoạt động thực tiễn của con người.",
+   "section": "Chương 2, II.2.b Khả năng và hiện thực",
+   "quote": "trong hoạt động nhận thức và hoạt động thực tiễn cần dựa vào hiện thực chứ không thể dựa vào khả năng. Tuy nhiên, vì khả năng biểu hiện khuynh hướng phát triển của sự vật, hiện tượng trong tương lai nên khi đề ra kế hoạch, phải tính đến mọi khả năng"
+  },
+  {
+   "front": "Quy luật lượng - chất khái quát phương diện nào của sự vận động, phát triển?",
+   "back": "Chỉ ra cách thức chung nhất và tính chất (tuần tự kết hợp nhảy vọt) của sự vận động và phát triển.",
+   "plain": "Ba quy luật cơ bản: lượng-chất (cách thức), mâu thuẫn (nguồn gốc/động lực), phủ định của phủ định (khuynh hướng/hình thức).",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "Quy luật cũng chỉ ra tính chất của sự vận động và phát triển, khi cho thấy sự thay đổi về lượng của sự vật, hiện tượng diễn ra từ từ kết hợp với sự thay đổi nhảy vọt về chất"
+  },
+  {
+   "front": "Định nghĩa Chất và Lượng?",
+   "back": "Chất là tính quy định khách quan vốn có làm sự vật là nó (thống nhất thuộc tính cơ bản và phương thức liên kết); Lượng là tính quy định về quy mô, trình độ, số lượng, tốc độ vận động.",
+   "plain": "Chất tương đối ổn định, lượng dễ biến đổi hơn; phân biệt chất và lượng mang tính tương đối tùy mối quan hệ.",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác"
+  },
+  {
+   "front": "Thay đổi về chất của sự vật phụ thuộc vào những yếu tố nào?",
+   "back": "Không chỉ phụ thuộc vào sự thay đổi các yếu tố cấu thành (thêm/bớt lượng) mà còn phụ thuộc vào phương thức liên kết giữa các yếu tố ấy.",
+   "plain": "Ví dụ kinh điển: kim cương và than chì đều từ nguyên tố cacbon nhưng khác kết cấu liên kết nên chất khác hẳn.",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "Từ đó có thể thấy sự thay đổi về chất của sự vật vừa phụ thuộc vào sự thay đổi các yếu tố cấu thành sự vật, vừa phụ thuộc vào sự thay đổi phương thức liên kết giữa các yếu tố ấy."
+  },
+  {
+   "front": "Phân biệt Độ, Điểm nút và Bước nhảy?",
+   "back": "Độ là giới hạn trong đó lượng đổi chưa làm chất đổi; Điểm nút là điểm giới hạn mà tại đó lượng đổi làm phá vỡ độ cũ để bắt đầu bước nhảy; Bước nhảy là giai đoạn chuyển hóa cơ bản về chất.",
+   "plain": "Độ được giới hạn bởi hai điểm nút; bước nhảy kết thúc một giai đoạn tích lũy về lượng.",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "Điểm giới hạn mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút."
+  },
+  {
+   "front": "Các hình thức bước nhảy được phân loại như thế nào?",
+   "back": "Theo quy mô và nhịp độ: bước nhảy toàn bộ và bước nhảy cục bộ; theo thời gian và cơ chế: bước nhảy tức thời và bước nhảy dần dần.",
+   "plain": "Mọi bước nhảy đều là kết quả của quá trình tích lũy về lượng trước đó.",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "Căn cứ vào quy mô và nhịp độ của bước nhảy, có bước nhảy toàn bộ và bước nhảy cục bộ."
+  },
+  {
+   "front": "Hai thái cực sai lầm cần tránh theo ý nghĩa phương pháp luận quy luật lượng - chất?",
+   "back": "Tư tưởng nôn nóng (muốn nhảy vọt khi chưa đủ tích lũy lượng) và tư tưởng bảo thủ (không dám thực hiện bước nhảy khi lượng đã đạt điểm nút).",
+   "plain": "Ngoài ra phải biết lựa chọn phương pháp tác động vào phương thức liên kết để đổi chất.",
+   "section": "Chương 2, II.2.c Quy luật lượng - chất",
+   "quote": "ngược lại, tư tưởng bảo thủ thường biểu hiện ở chỗ không dám thực hiện bước nhảy, coi sự phát triển chỉ là những thay đổi về lượng. Do vậy, cần khắc phục cả hai biểu hiện trên."
+  },
+  {
+   "front": "Quy luật thống nhất và đấu tranh của các mặt đối lập có vị trí gì trong phép biện chứng duy vật?",
+   "back": "Là hạt nhân của phép biện chứng duy vật, giải đáp vấn đề nguồn gốc, nguyên nhân và động lực bên trong của sự vận động, phát triển.",
+   "plain": "Nhờ mâu thuẫn bên trong mà sự vật tự thân vận động, không cần cú hích bên ngoài.",
+   "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "quote": "Mối quan hệ giữa các khái niệm của quy luật chỉ ra xằng, mâu thuẫn giữa các mặt đối lập trong sự vật, hiện tượng là nguyên nhân, giải quyết mâu thuẫn đó là động lực của sự vận động, phát triển."
+  },
+  {
+   "front": "Thế nào là mâu thuẫn biện chứng và mặt đối lập?",
+   "back": "Mặt đối lập là những mặt, thuộc tính có khuynh hướng biến đổi trái ngược nhau cùng tồn tại trong sự vật; mâu thuẫn biện chứng là sự liên hệ vừa thống nhất, vừa đấu tranh, vừa chuyển hóa giữa chúng.",
+   "plain": "Mâu thuẫn biện chứng tồn tại khách quan trong tự nhiên, xã hội và tư duy.",
+   "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "quote": "Yếu tố tạo thành mâu thuẫn biện chứng là các mặt đối lập, các bộ phận, các thuộc tính... có khuynh hướng biến đổi trái ngược nhau, nhưng cùng tồn tại khách quan trong mỗi sự vật, hiện tượng của tự nhiên, xã hội và tư duy."
+  },
+  {
+   "front": "So sánh tính chất của 'thống nhất' và 'đấu tranh' giữa các mặt đối lập?",
+   "back": "Thống nhất (nương tựa, cân bằng, đồng nhất) có tính tạm thời, tương đối, có điều kiện; còn đấu tranh (bài trừ, phủ định lẫn nhau) có tính tuyệt đối.",
+   "plain": "Đấu tranh tuyệt đối phá vỡ ổn định cũ làm sự vật chuyển hóa về chất.",
+   "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "quote": "So với đấu tranh giữa các mặt đối lập thì thống nhất giữa chúng có tính tạm thời, tương đối, có điều kiện, nghĩa là sự thống nhất đó chỉ tổn tại trong trạng thái đứng im tương đối của sự vật, hiện tượng; còn đấu tranh có tính tuyệt đối"
+  },
+  {
+   "front": "Phân biệt mâu thuẫn chủ yếu - thứ yếu và mâu thuẫn đối kháng - không đối kháng?",
+   "back": "Chủ yếu nổi lên hàng đầu quy định một giai đoạn phát triển (khác thứ yếu); đối kháng là giữa các giai cấp có lợi ích cơ bản đối lập không thể điều hòa (khác không đối kháng).",
+   "plain": "Giải quyết mâu thuẫn chủ yếu sẽ mở đường giải quyết các mâu thuẫn khác trong giai đoạn đó.",
+   "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "quote": "Mâu thuẫn chủ yếu luôn nổi lên hàng đầu ở mỗi giai đoạn phát triển của sự vật, hiện tượng, có tác dụng quy định đối với các mâu thuẫn khác trong cùng giai đoạn đó của quá trình phát triển."
+  },
+  {
+   "front": "Ý nghĩa phương pháp luận của quy luật mâu thuẫn?",
+   "back": "Thừa nhận tính khách quan của mâu thuẫn; phân tích cụ thể từng loại mâu thuẫn và điều kiện chuyển hóa; giải quyết mâu thuẫn bằng đấu tranh, không điều hòa, không nóng vội hay bảo thủ.",
+   "plain": "Mâu thuẫn cụ thể đòi hỏi phương pháp giải quyết cụ thể.",
+   "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "quote": "Phải biết phân tích cụ thể một mâu thuẫn cụ thể và để ra được phương pháp giải quyết mâu thuẫn đó."
+  },
+  {
+   "front": "Quy luật phủ định của phủ định chỉ ra những phương diện nào của sự phát triển?",
+   "back": "Chỉ ra khuynh hướng (đi lên), hình thức (đường xoáy ốc) và kết quả (sự vật mới ra đời từ sự vật cũ) của sự phát triển.",
+   "plain": "Khẳng định cái mới tất yếu thay thế cái cũ qua ít nhất hai lần phủ định biện chứng.",
+   "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+   "quote": "quy luật phủ định của phủ định phản ánh mối liên hệ, sự kế thừa thông qua khâu trung gian giữa cái bị phủ định và cái phủ định; do có kế thừa nên phủ định biện chứng không phải là sự phủ định sạch trơn"
+  },
+  {
+   "front": "Phủ định biện chứng là gì và có những tính chất nào?",
+   "back": "Là sự tự phủ định tạo tiền đề cho sự phát triển; có tính khách quan, tính kế thừa, tính phổ biến và tính đa dạng, phong phú.",
+   "plain": "Phủ định biện chứng là mắt xích trong sợi dây chuyền phát triển, đối lập với phủ định siêu hình sạch trơn.",
+   "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+   "quote": "Phủ định biện chứng là khái niệm dùng để chỉ sự phủ định làm tiền để, tạo điều kiện cho sự phát triển."
+  },
+  {
+   "front": "Kế thừa biện chứng khác kế thừa siêu hình ở điểm nào?",
+   "back": "Kế thừa biện chứng giữ lại có chọn lọc và cải tạo yếu tố tích cực, loại bỏ yếu tố lỗi thời; kế thừa siêu hình giữ nguyên xi cả những yếu tố lạc hậu gây cản trở.",
+   "plain": "Kế thừa biện chứng đảm bảo sự liên thông từ cũ sang mới qua khâu trung gian.",
+   "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+   "quote": "Kế thừa biện chứng là khái niệm dùng để chỉ sự vật, hiện tượng mới ra đời vẫn giữ lại có chọn lọc và cải tạo yếu tố còn thích hợp để chuyển sang chúng; loại bỏ các yếu tố không còn thích hợp của sự vật, hiện tượng cũ"
+  },
+  {
+   "front": "Hình thức 'đường xoáy ốc' của quy luật phủ định của phủ định biểu thị điều gì?",
+   "back": "Sự phát triển không đi theo đường thẳng mà quanh co, dường như lặp lại giai đoạn đã qua nhưng trên cơ sở mới cao hơn, vừa kế thừa vừa tiến lên vô tận.",
+   "plain": "Mỗi chu kỳ đòi hỏi ít nhất hai lần phủ định để hoàn thành và mở ra chu kỳ mới.",
+   "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+   "quote": "Đường xoáy ốc là hình thức diễn đạt rõ nhất đặc trưng của quá trình phát triển biện chứng ở tính kế thừa qua khâu trung gian, tính lặp lại, nhưng không quay lại và tính tiến lên của sự phát triển."
+  },
+  {
+   "front": "Ba nguyên tắc xây dựng lý luận nhận thức của chủ nghĩa duy vật biện chứng?",
+   "back": "(1) Thừa nhận sự vật khách quan độc lập với ý thức; (2) Cảm giác, ý thức là hình ảnh chủ quan của thế giới khách quan; (3) Thực tiễn là tiêu chuẩn kiểm tra hình ảnh đúng, sai.",
+   "plain": "Quan điểm về đời sống, về thực tiễn là quan điểm thứ nhất và cơ bản của lý luận nhận thức.",
+   "section": "Chương 2, III.1 Các nguyên tắc xây dựng lý luận nhận thức của chủ nghĩa duy vật biện chứng",
+   "quote": "Do vậy, “Quan điểm về đời sống, về thực tiễn, phải là quan điểm thứ nhất và cơ bản của lý luận về nhận thức”."
+  },
+  {
+   "front": "Phân biệt chủ thể nhận thức và khách thể nhận thức?",
+   "back": "Chủ thể nhận thức là con người hiện thực đang sống và hoạt động thực tiễn; khách thể nhận thức là bộ phận của hiện thực khách quan nằm trong miền hoạt động nhận thức của chủ thể.",
+   "plain": "Khách thể nhận thức có thể là vật chất hoặc tinh thần, và rộng hơn đối tượng nhận thức.",
+   "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+   "quote": "Theo triết học Mác - Lênin, khách thể nhận thức không đồng nhất với toàn bộ hiện thực khách quan mà chỉ là một bộ phận, một lĩnh vực của hiện thực khách quan, nằm trong miền hoạt động nhận thức"
+  },
+  {
+   "front": "Phân biệt nhận thức kinh nghiệm và nhận thức lý luận?",
+   "back": "Nhận thức kinh nghiệm dựa trên quan sát trực tiếp hay thực nghiệm; nhận thức lý luận phản ánh gián tiếp bằng tư duy trừu tượng (khái niệm, phán đoán, suy luận) để khái quát bản chất, quy luật.",
+   "plain": "Cả hai có quan hệ biện chứng, bổ sung cho nhau trong quá trình nhận thức.",
+   "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+   "quote": "Nhận thức lý luận là nhận thức sự vật, hiện tượng một cách gián tiếp dựa trên các hình thức tư duy trừu tượng như khái niệm, phán đoán, suy luận để khái quát tính bản chất, quy luật, tính tất yếu của các sự vật, hiện tượng."
+  },
+  {
+   "front": "Định nghĩa thực tiễn và ba đặc trưng cơ bản của thực tiễn?",
+   "back": "Thực tiễn là toàn bộ hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ.",
+   "plain": "Ba đặc trưng: (1) vật chất - cảm tính; (2) lịch sử - xã hội; (3) có mục đích cải tạo tự nhiên, xã hội.",
+   "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+   "quote": "Thứ ba, thực tiễn là hoạt động có tính mục đích nhằm cải tạo tự nhiên và xã hội phục vụ con người."
+  },
+  {
+   "front": "Ba hình thức cơ bản của thực tiễn? Hình thức nào giữ vai trò quyết định nhất?",
+   "back": "Sản xuất vật chất, hoạt động chính trị - xã hội và thực nghiệm khoa học; trong đó hoạt động sản xuất vật chất là sớm nhất, cơ bản nhất, quyết định các hình thức khác.",
+   "plain": "Ngày nay thực nghiệm khoa học ngày càng giữ vai trò đặc biệt quan trọng.",
+   "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+   "quote": "trong đó, hoạt động sản xuất vật chất là hình thức thực tiễn có sớm nhất, cơ bản nhất, quan trọng nhất"
+  },
+  {
+   "front": "Thực tiễn có những vai trò gì đối với nhận thức?",
+   "back": "(1) Cơ sở, động lực của nhận thức; (2) Mục đích của nhận thức; (3) Tiêu chuẩn khách quan duy nhất để kiểm tra chân lý.",
+   "plain": "Không có thực tiễn thì không có nhận thức, khoa học hay lý luận, và cũng không kiểm nghiệm được đúng sai.",
+   "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+   "quote": "Hoạt động thực tiễn của con người là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn để kiểm tra chân lý"
+  },
+  {
+   "front": "Vì sao thực tiễn là tiêu chuẩn chân lý vừa có tính tuyệt đối vừa có tính tương đối?",
+   "back": "Tuyệt đối vì là tiêu chuẩn khách quan duy nhất kiểm tra chân lý; tương đối vì thực tiễn luôn vận động, phát triển nên không thể xác nhận hay bác bỏ hoàn toàn một biểu tượng ở một thời điểm chật hẹp.",
+   "plain": "Xem xét thực tiễn trong không gian càng rộng, thời gian càng dài thì càng rõ đúng sai.",
+   "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+   "quote": "Tuy nhiên thực tiễn là tiêu chuẩn của chân lý vừa có tính chất tuyệt đối, vừa có tính chất tương đối."
+  },
+  {
+   "front": "V.I. Lênin khái quát con đường biện chứng của sự nhận thức chân lý như thế nào?",
+   "back": "Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn.",
+   "plain": "Chu trình này lặp đi lặp lại theo các vòng khâu ngày càng sâu sắc hơn và không có điểm cuối.",
+   "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+   "quote": "“Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn - đó là con đường biện chứng của sự nhận thức chân lý, của sự nhận thức thực tại khách quan”"
+  },
+  {
+   "front": "Ba hình thức của nhận thức cảm tính và vai trò của 'biểu tượng'?",
+   "back": "Cảm giác (thuộc tính riêng lẻ), tri giác (tổng hợp thành hình ảnh trọn vẹn), biểu tượng (tái hiện khi vật không còn tác động trực tiếp — khâu trung gian lên nhận thức lý tính).",
+   "plain": "Nhận thức cảm tính chưa nắm được bản chất và quy luật bên trong sự vật.",
+   "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+   "quote": "Do đó, biểu tượng chưa phải là hình thức của nhận thức lý tính, mà như là khâu trung gian chuyển từ nhận thức cảm tính lên nhận thức lý tính."
+  },
+  {
+   "front": "Ba hình thức của nhận thức lý tính? Phân biệt quy nạp và diễn dịch trong suy lý?",
+   "back": "Khái niệm, phán đoán, suy lý; trong suy lý, quy nạp đi từ đơn nhất đến cái chung, còn diễn dịch đi từ cái chung đến cái đơn nhất (cái riêng).",
+   "plain": "Nhận thức lý tính phản ánh gián tiếp, khái quát bản chất nhưng cần được thực tiễn kiểm tra.",
+   "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+   "quote": "Bắt nguồn từ trực quan sinh động, thông qua tư duy trừu tượng, con người phản ánh sự vật một cách gián tiếp, khái quát hơn, đầy đủ hơn dưới các hình thức: khái niệm, phán đoán và suy lý."
+  },
+  {
+   "front": "Hai sai lầm cần tránh trong mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính?",
+   "back": "Tuyệt đối hóa nhận thức cảm tính dẫn đến chủ nghĩa duy cảm; tuyệt đối hóa nhận thức lý tính dẫn đến chủ nghĩa duy lý.",
+   "plain": "Hai giai đoạn khác nhau về chất nhưng thống nhất, bổ sung cho nhau.",
+   "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+   "quote": "Trong thực tiễn, cần tránh cường điệu, tuyệt đối hóa vai trò của nhận thức cảm tính, hạ thấp và phủ nhận vai trò của nhận thức lý tính. Như vậy sẽ rơi vào chủ nghĩa duy cảm."
+  },
+  {
+   "front": "Định nghĩa chân lý theo quan điểm triết học Mác - Lênin?",
+   "back": "Chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm.",
+   "plain": "Chân lý là một quá trình vận động và phát triển cùng hiện thực.",
+   "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+   "quote": "Theo quan điểm triết học Mác - Lênin, chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm."
+  },
+  {
+   "front": "Ba tính chất của chân lý là gì?",
+   "back": "Tính khách quan, tính tương đối và tính tuyệt đối, và tính cụ thể của chân lý.",
+   "plain": "Không có chân lý trừu tượng chung chung; chân lý luôn gắn với điều kiện không gian, thời gian xác định.",
+   "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+   "quote": "Không có chân lý trừu tượng, chung chung, chân lý luôn là cụ thể bởi lẽ, chân lý là tri thức phản ánh đúng hiện thực khách quan và được thực tiễn kiểm nghiệm."
+  },
+  {
+   "front": "Tính cụ thể của chân lý đòi hỏi nguyên tắc gì trong nhận thức và hành động?",
+   "back": "Phải có quan điểm lịch sử - cụ thể, gắn nhận thức với điều kiện, hoàn cảnh cụ thể và sáng tạo trong hoạt động thực tiễn.",
+   "plain": "Thoát ly điều kiện cụ thể thì chân lý có thể trở thành sai lầm.",
+   "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+   "quote": "Do đó, chân lý luôn phản ánh sự vật, hiện tượng ở trong một điều kiện cụ thể với những hoàn cảnh lịch sử cụ thể trong một không gian và thời gian xác định."
+  }
+ ]
+}

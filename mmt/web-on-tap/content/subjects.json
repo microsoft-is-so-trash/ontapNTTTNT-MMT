@@ -1,0 +1,4 @@
+[
+  { "id": "triet", "code": "BAS1150", "name": "Triết học Mác - Lênin", "ready": true },
+  { "id": "mmt", "code": "", "name": "Mạng máy tính", "ready": false }
+]

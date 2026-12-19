@@ -1,0 +1,93 @@
+export type SubjectId = 'triet' | 'mmt';
+
+export interface Source {
+  section: string;
+  pdf_page: number;
+  quote: string;
+}
+
+export interface Question {
+  id: string;
+  subject: SubjectId;
+  chapter: number;
+  question: string;
+  options: string[];
+  /** Index (0-based) của phương án đúng. */
+  answer: number;
+  explanation: string | null;
+  source: Source | null;
+  origin: string[];
+  /** "key": đáp án lấy từ file nguồn; "textbook": tự xác định từ giáo trình; "generated": câu mới soạn. */
+  answer_basis: 'key' | 'textbook' | 'generated';
+  note: string | null;
+}
+
+export interface Chapter {
+  number: number;
+  title: string;
+}
+
+export interface Subject {
+  id: SubjectId;
+  code: string;
+  name: string;
+  ready: boolean;
+}
+
+export interface FixedExam {
+  id: number;
+  seed: number;
+  questionIds: string[];
+}
+
+export type AttemptMode = 'practice' | 'exam';
+
+export interface Attempt {
+  id: string;
+  subject: SubjectId;
+  title: string;
+  mode: AttemptMode;
+  questionIds: string[];
+  /** Thứ tự phương án hiển thị cho từng câu (index gốc), khi có xáo đáp án. */
+  optionOrder: Record<string, number[]>;
+  /** Index phương án GỐC người dùng chọn. */
+  answers: Record<string, number>;
+  flagged: string[];
+  current: number;
+  startedAt: number;
+  /** Thời lượng thi (giây); null với luyện tập. */
+  durationSec: number | null;
+  submittedAt: number | null;
+  /** Nguồn tạo bài, để "Làm lại". */
+  origin: { kind: 'chapter'; chapter: number } | { kind: 'fixed'; examId: number } | { kind: 'random' } | { kind: 'retry'; fromAttempt: string };
+}
+
+export interface Score {
+  total: number;
+  correct: number;
+  wrong: number;
+  blank: number;
+  /** Thang 10, làm tròn 1 chữ số. */
+  score: number;
+}
+
+export interface SummaryPoint {
+  text: string;
+  /** Giải thích dễ hiểu */
+  plain: string;
+  source: Source | null;
+}
+
+export interface SummaryChapter {
+  chapter: number;
+  sections: { id: string; title: string; points: SummaryPoint[] }[];
+}
+
+export interface Flashcard {
+  id: string;
+  chapter: number;
+  front: string;
+  back: string;
+  plain: string;
+  source: Source | null;
+}

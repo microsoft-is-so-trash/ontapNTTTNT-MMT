@@ -1,0 +1,535 @@
+[
+ {
+  "question": "Theo giáo trình, nhìn chung các nhà duy vật thời cổ đại quan niệm vật chất như thế nào?",
+  "options": [
+   "Quy vật chất về một hay một vài dạng cụ thể, hữu hình và xem đó là khởi nguyên của thế giới",
+   "Coi vật chất là thực tại khách quan được cảm giác chép lại, chụp lại",
+   "Đồng nhất vật chất với khối lượng và các định luật cơ học",
+   "Coi vật chất là cái phi vật chất đang vận động"
+  ],
+  "answer": 0,
+  "explanation": "Người cổ đại gắn vật chất với những vật thể cụ thể như nước, lửa, không khí, kim - mộc - thủy - hỏa - thổ. Quan niệm này còn chất phác, chưa phải định nghĩa triết học về vật chất.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "các nhà duy vật thời cổ đại quy vật chất về một hay một vài dạng cụ thể và xem chúng là khởi nguyên của thế giới"
+ },
+ {
+  "question": "Theo Anaximander, cơ sở đầu tiên của mọi vật trong vũ trụ là gì?",
+  "options": [
+   "Nước",
+   "Apeirôn - một dạng vật chất đơn nhất, vô định, vô hạn và tồn tại vĩnh viễn",
+   "Nguyên tử",
+   "Lửa"
+  ],
+  "answer": 1,
+  "explanation": "Nước là quan niệm của Thales, lửa của Heraclitus, nguyên tử của Leucippus và Democritos. Anaximander đưa ra Apeirôn, một bước tiến nhưng vẫn chưa vượt khỏi quan niệm cũ vì coi nó ở giữa nước và không khí.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "Anaximander cho rằng, cơ sở đầu tiên của mọi vật trong vũ trụ là một dạng vật chất đơn nhất, vô định, vô hạn và tổn tại vĩnh viễn"
+ },
+ {
+  "question": "Theo thuyết nguyên tử của Leucippus và Democritos, nguyên tử có đặc điểm nào sau đây là KHÔNG đúng?",
+  "options": [
+   "Là những hạt nhỏ nhất, không thể phân chia",
+   "Tồn tại vĩnh viễn",
+   "Không khác nhau về chất",
+   "Khác nhau về chất, quy định tính muôn vẻ của vạn vật"
+  ],
+  "answer": 3,
+  "explanation": "Theo hai ông, nguyên tử không khác nhau về chất; chỉ sự phong phú về hình dạng, tư thế, trật tự sắp xếp mới quy định tính muôn vẻ của vạn vật.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "Nguyên tử theo họ là những hạt nhỏ nhất, không thể phân chia, không khác nhau về chất, tổn tại vĩnh viễn"
+ },
+ {
+  "question": "Hạn chế chung của các nhà duy vật thời kỳ cận đại (thế kỷ XVII - XVIII) trong quan niệm về vật chất là gì?",
+  "options": [
+   "Phủ nhận sự tồn tại khách quan của giới tự nhiên",
+   "Cho rằng vật chất do tinh thần thế giới tha hóa mà ra",
+   "Coi vật chất là cái phi vật chất",
+   "Đồng nhất vật chất với khối lượng, coi các định luật cơ học là chân lý không thể thêm bớt"
+  ],
+  "answer": 3,
+  "explanation": "Do còn phương pháp tư duy siêu hình, máy móc, họ giải thích mọi hiện tượng theo chuẩn mực cơ học thuần túy và đồng nhất vật chất với khối lượng.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "Họ thường đồng nhất vật chất với khối lượng, coi những định luật cơ học như những chân lý không thể thêm bớt"
+ },
+ {
+  "question": "Năm 1897, nhà vật lý J. J. Thomson (Tômxơn) đã có phát minh quan trọng nào?",
+  "options": [
+   "Phát hiện ra điện tử",
+   "Phát hiện ra tia X",
+   "Phát hiện ra hiện tượng phóng xạ của nguyên tố urani",
+   "Khám phá ra chất phóng xạ pôlôni và rađium"
+  ],
+  "answer": 0,
+  "explanation": "Tia X do Rơnghen (1895), phóng xạ urani do Béccơren (1896), pôlôni và rađium do vợ chồng Curie (1898 - 1902). Còn Thomson phát hiện điện tử năm 1897.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "Năm 1897, Joseph John Thomson (Tômxơn), phát hiện ra điện tử"
+ },
+ {
+  "question": "Các phát hiện về tia X, phóng xạ, điện tử cuối thế kỷ XIX - đầu thế kỷ XX chứng tỏ điều gì về nguyên tử?",
+  "options": [
+   "Nguyên tử là phần tử nhỏ nhất, không thể phân chia",
+   "Nguyên tử không tồn tại trong thực tế",
+   "Nguyên tử không phải là phần tử nhỏ nhất mà có thể bị phân chia, chuyển hóa",
+   "Nguyên tử là sản phẩm của ý thức con người"
+  ],
+  "answer": 2,
+  "explanation": "Chính điều này làm sụp đổ quan niệm cho rằng nguyên tử là đơn vị cuối cùng của vật chất, khiến một số nhà khoa học hoang mang cho rằng vật chất biến mất.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "chứng tỏ rằng, nguyên tử không phải là phần tử nhỏ nhất mà nó có thể bị phân chia, chuyển hóa"
+ },
+ {
+  "question": "Thuyết tương đối của A. Einstein đã chứng minh điều gì?",
+  "options": [
+   "Vật chất có thể biến mất khi nguyên tử phân rã",
+   "Không gian, thời gian, khối lượng luôn biến đổi cùng với sự vận động của vật chất",
+   "Không gian và thời gian tồn tại tuyệt đối, độc lập với vật chất",
+   "Khối lượng của vật chất là bất biến"
+  ],
+  "answer": 1,
+  "explanation": "Thuyết tương đối bác bỏ quan niệm siêu hình coi không gian, thời gian, khối lượng là bất biến, tách rời vật chất vận động.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "Không gian, thời gian, khối lượng luôn biến đổi cùng với sự vận động của vật chất."
+ },
+ {
+  "question": "Điền vào chỗ trống theo V.I. Lênin: \"Điện tử cũng vô cùng tận như ..., tự nhiên là vô tận\".",
+  "options": [
+   "vũ trụ",
+   "nguyên tử",
+   "ý thức",
+   "thời gian"
+  ],
+  "answer": 1,
+  "explanation": "Lênin dùng nhận định này để khẳng định khoa học càng khám phá cấu trúc vật chất thì càng thấy vật chất vô tận, không hề biến mất.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "Điện tử cũng vô cùng tận như nguyên tử; tự nhiên là vô tận"
+ },
+ {
+  "question": "Nhà khoa học nào sau đây phủ nhận tính hiện thực khách quan của điện tử?",
+  "options": [
+   "W. Ostwald (Ốtvan)",
+   "H. Bergson (Becxơn)",
+   "E. Mach (Makhơ)",
+   "M. Curie (Mari Scôlôđốpsca)"
+  ],
+  "answer": 2,
+  "explanation": "Mach phủ nhận tính hiện thực khách quan của điện tử; Ostwald phủ nhận sự tồn tại thực tế của nguyên tử và phân tử; Bergson cho vật chất là cái phi vật chất đang vận động.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "Theo đó, Brnst Mach (E. Makhơ) phủ nhận tính hiện thực khách quan của điện tử"
+ },
+ {
+  "question": "V.I. Lênin gọi hiện tượng nhiều nhà khoa học tự nhiên trượt từ chủ nghĩa duy vật máy móc sang chủ nghĩa tương đối rồi rơi vào chủ nghĩa duy tâm là gì?",
+  "options": [
+   "Chủ nghĩa duy tâm vật lý học",
+   "Chủ nghĩa duy vật tự phát",
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa hoài nghi cổ đại"
+  ],
+  "answer": 0,
+  "explanation": "Lênin coi đây chỉ là bước ngoặt nhất thời, \"chứng bệnh của sự trưởng thành\"; để khắc phục, chủ nghĩa duy vật biện chứng phải thay thế chủ nghĩa duy vật siêu hình.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "trượt từ chủ nghĩa duy vật máy móc, siêu hình sang chủ nghĩa tương đối, rồi rơi vào chủ nghĩa duy tâm"
+ },
+ {
+  "question": "Theo Ph. Ăngghen, vật chất với tính cách là vật chất (phạm trù triết học) có đặc điểm nào?",
+  "options": [
+   "Có sự tồn tại cảm tính như các vật thể cụ thể",
+   "Đồng nhất với một dạng vật thể nhất định như nước, lửa",
+   "Là hình ảnh chủ quan trong đầu óc con người",
+   "Không có sự tồn tại cảm tính, là một sự trừu tượng của tư duy"
+  ],
+  "answer": 3,
+  "explanation": "Ph. Ăngghen phân biệt phạm trù vật chất với các sự vật, hiện tượng cụ thể: chỉ các vật thể cụ thể mới tồn tại cảm tính, còn vật chất nói chung là kết quả trừu tượng hóa.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "khác với những vật chất nhất định và đang tồn tại, vật chất, với tính cách là vật chất, không có sự tổn tại cảm tính"
+ },
+ {
+  "question": "V.I. Lênin đưa ra định nghĩa kinh điển về vật chất trong tác phẩm nào?",
+  "options": [
+   "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+   "Biện chứng của tự nhiên",
+   "Nhà nước và cách mạng",
+   "Bút ký triết học"
+  ],
+  "answer": 0,
+  "explanation": "Trong tác phẩm này Lênin định nghĩa vật chất là một phạm trù triết học, bằng cách đối lập nó với ý thức trên phương diện nhận thức luận cơ bản.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán"
+ },
+ {
+  "question": "Điền vào chỗ trống trong định nghĩa vật chất của Lênin: \"... được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại ...\"",
+  "options": [
+   "phụ thuộc vào ý thức xã hội",
+   "không lệ thuộc vào cảm giác",
+   "nhờ sự tác động của tinh thần thế giới",
+   "lệ thuộc vào cảm giác"
+  ],
+  "answer": 1,
+  "explanation": "Cụm \"tồn tại không lệ thuộc vào cảm giác\" khẳng định vật chất có trước và độc lập với ý thức, chứ không phải do cảm giác sinh ra.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tổn tại không lệ thuộc vào cảm giác"
+ },
+ {
+  "question": "Nội dung thứ nhất trong định nghĩa vật chất của V.I. Lênin là gì?",
+  "options": [
+   "Vật chất là cái mà ý thức chẳng qua chỉ là sự phản ánh của nó",
+   "Vật chất là cái mà khi tác động vào giác quan thì đem lại cảm giác",
+   "Vật chất là tổng số các vật thể có thể cảm biết được",
+   "Vật chất là thực tại khách quan, tồn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức"
+  ],
+  "answer": 3,
+  "explanation": "Đây là nội dung đầu tiên (thứ nhất) của định nghĩa; hai nội dung còn lại ở phương án A và B lần lượt là nội dung thứ ba và thứ hai.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "vật chất là thực tại khách quan - cái tôn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức"
+ },
+ {
+  "question": "Một sự vật hiện nay chưa có dụng cụ khoa học nào phát hiện được nhưng nó tồn tại khách quan ngoài ý thức con người. Theo quan điểm duy vật biện chứng, sự vật đó:",
+  "options": [
+   "Chưa phải vật chất vì chưa được nhận biết",
+   "Là sản phẩm của tư duy",
+   "Vẫn là vật chất",
+   "Chỉ là vật chất khi con người đã có dụng cụ để đo"
+  ],
+  "answer": 2,
+  "explanation": "Tiêu chí của vật chất là tồn tại khách quan, không phụ thuộc vào việc con người đã biết hay chưa biết, đã có dụng cụ hay chưa.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "nếu nó tổn tại khách quan, hiện thực ở bên ngoài, độc lập, không phụ thuộc vào ý thức của con người thì nó vẫn là vật chất"
+ },
+ {
+  "question": "Theo giáo trình, nếu tuyệt đối hóa tính hiện thực cụ thể của phạm trù vật chất thì sẽ rơi vào quan điểm nào?",
+  "options": [
+   "Đồng nhất vật chất với vật thể, như chủ nghĩa duy vật trước C. Mác",
+   "Chủ nghĩa duy tâm chủ quan",
+   "Thuyết bất khả tri",
+   "Chủ nghĩa duy vật biện chứng"
+  ],
+  "answer": 0,
+  "explanation": "Tuyệt đối hóa tính trừu tượng thì không thấy vật chất, rơi vào duy tâm; ngược lại tuyệt đối hóa tính hiện thực cụ thể thì đồng nhất vật chất với vật thể như duy vật cũ.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "nếu tuyệt đối hóa tính hiện thực cụ thể của phạm trù này sẽ đồng nhất vật chất với vật thể, và đó là thực chất quan điểm của chủ nghĩa duy vật trước C. Mác về vấn đề này"
+ },
+ {
+  "question": "Luận điểm \"trong thế giới vật chất không có gì là không thể biết\" của quan niệm duy vật biện chứng nhằm bác bỏ học thuyết nào?",
+  "options": [
+   "Thuyết nguyên tử",
+   "Thuyết bất khả tri",
+   "Thuyết tương đối",
+   "Thuyết ê-te"
+  ],
+  "answer": 1,
+  "explanation": "Vì ý thức phản ánh được hiện thực khách quan nên về nguyên tắc con người nhận thức được thế giới; chỉ có cái đã biết và cái chưa biết.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Trong thế giới vật chất không có gì là không thể biết, chỉ có những cái đã biết và những cái chưa biết"
+ },
+ {
+  "question": "Chủ nghĩa duy tâm khách quan quan niệm như thế nào về giới tự nhiên?",
+  "options": [
+   "Thừa nhận giới tự nhiên tồn tại hiện thực nhưng cho rằng nguồn gốc của nó là do tinh thần thế giới tha hóa",
+   "Phủ nhận hoàn toàn sự tồn tại của giới tự nhiên",
+   "Cho rằng giới tự nhiên chỉ là phức hợp những cảm giác của con người",
+   "Lấy bản thân giới tự nhiên để giải thích tự nhiên"
+  ],
+  "answer": 0,
+  "explanation": "Duy tâm chủ quan coi sự vật tồn tại lệ thuộc chủ quan (phức hợp cảm giác); phương án D là quan điểm nhất quán của các nhà duy vật.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "Chủ nghĩa duy tâm khách quan thừa nhận sự tổn tại hiện thực của giới tự nhiên, nhưng lại cho rằng nguồn gốc của nó là do"
+ },
+ {
+  "question": "Theo chủ nghĩa duy vật biện chứng, cách thức tồn tại (phương thức tồn tại) của vật chất là gì?",
+  "options": [
+   "Không gian",
+   "Vận động",
+   "Thời gian",
+   "Đứng im"
+  ],
+  "answer": 1,
+  "explanation": "Vận động vừa là cách thức vừa là hình thức tồn tại của vật chất; còn không gian và thời gian là hình thức tồn tại của vật chất.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+  "quote": "Vận động là cách thức tổn tại, đồng thời là hình thức tổn tại của vật chất; không gian, thời gian là hình thức tổn tại của vật chất."
+ },
+ {
+  "question": "Với tư cách là một khái niệm triết học, vận động theo nghĩa chung nhất là gì?",
+  "options": [
+   "Sự thay đổi vị trí của vật thể trong không gian",
+   "Mọi sự biến đổi nói chung",
+   "Sự chuyển hóa của hạt thành trường",
+   "Sự thay đổi chỉ xảy ra ở giới sinh vật"
+  ],
+  "answer": 1,
+  "explanation": "Phạm vi của vận động rất rộng: từ sự thay đổi vị trí đơn giản cho đến tư duy, mọi sự thay đổi và mọi quá trình đều là vận động.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Với tư cách là một khái niệm triết học, vận động theo nghĩa chung nhất là mọi sự biến đối nói chung"
+ },
+ {
+  "question": "Nhận định nào sau đây thể hiện quan điểm duy vật biện chứng về quan hệ giữa vật chất và vận động?",
+  "options": [
+   "Có vận động mà không có vật chất",
+   "Vật chất có thể tồn tại ở trạng thái hoàn toàn không vận động",
+   "Không ở đâu và ở nơi nào lại có thể có vật chất không vận động",
+   "Vận động chỉ có ở giới sinh vật, giới vô cơ thì không"
+  ],
+  "answer": 2,
+  "explanation": "Vận động là thuộc tính cố hữu của vật chất, nên không thể có vật chất không vận động; phương án A là quan điểm của duy tâm và tôn giáo.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Trước hết, vận động là thuộc tính cố hữu của vật chất. Không ở đâu và ở nơi nào lại có thể có vật chất không vận động."
+ },
+ {
+  "question": "Quan điểm \"có vận động mà không có vật chất, tức là có lực lượng phi vật chất vận động bên ngoài thế giới vật chất\" là của:",
+  "options": [
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII",
+   "Chủ nghĩa duy tâm và tôn giáo",
+   "Phép biện chứng duy vật"
+  ],
+  "answer": 2,
+  "explanation": "Duy tâm và tôn giáo tách vận động khỏi vật chất, thậm chí viện dẫn khoa học để nói khối lượng biến thành năng lượng phi vật chất; Lênin gọi đó là ngụy trang cho sai lầm cũ về nhận thức luận.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Chủ nghĩa duy tâm và tôn giáo cho rằng, có vận động mà không có vật chất, tức là có lực lượng phi vật chất vận động bên ngoài thế giới vật chất."
+ },
+ {
+  "question": "\"Bảo toàn về lượng của vận động\" theo quy luật bảo toàn và chuyển hóa năng lượng có nghĩa là gì?",
+  "options": [
+   "Mỗi hình thức vận động cụ thể tồn tại vĩnh viễn",
+   "Tổng số vận động của vũ trụ là không thay đổi",
+   "Các hình thức vận động không thể chuyển hóa cho nhau",
+   "Vận động của từng sự vật luôn giữ nguyên"
+  ],
+  "answer": 1,
+  "explanation": "Lượng vận động của sự vật này mất đi thì bằng lượng vận động mà các sự vật khác nhận được. Một hình thức vận động cụ thể có thể mất đi để chuyển thành hình thức khác.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Bảo toàn về lượng của vận động có nghĩa là tổng số vận động của vũ trụ là không thay đổi"
+ },
+ {
+  "question": "Ph. Ăngghen chia vận động của vật chất thành mấy hình thức cơ bản, gồm những hình thức nào?",
+  "options": [
+   "Bốn hình thức: cơ học, vật lý, hóa học, sinh học",
+   "Năm hình thức: cơ học, vật lý, hóa học, sinh học và xã hội",
+   "Năm hình thức: cơ học, vật lý, hóa học, sinh học và tâm lý",
+   "Sáu hình thức: cơ học, vật lý, hóa học, sinh học, xã hội và tư duy"
+  ],
+  "answer": 1,
+  "explanation": "Dựa trên thành tựu khoa học thời mình, Ph. Ăngghen chia vận động thành năm hình thức cơ bản từ thấp đến cao: cơ học, vật lý, hóa học, sinh học, xã hội.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Những hình thức vận động cơ bản",
+  "quote": "vật chất thành năm hình thức cơ bản: cơ học, vật lý, hóa học, sinh học và xã hội."
+ },
+ {
+  "question": "Theo nguyên tắc phân chia các hình thức vận động cơ bản, mối quan hệ giữa hình thức vận động cao và thấp là:",
+  "options": [
+   "Hình thức cao chỉ là tổng số cơ học của các hình thức thấp",
+   "Hình thức cao nảy sinh trên cơ sở và bao hàm hình thức thấp, nhưng khác về chất và không quy về hình thức thấp",
+   "Hình thức cao và thấp hoàn toàn tách biệt, không liên hệ với nhau",
+   "Hình thức thấp là sự phát triển tiếp của hình thức cao"
+  ],
+  "answer": 1,
+  "explanation": "Chính vì vừa liên hệ vừa khác về chất nên phải vừa thấy mối liên hệ, vừa phân biệt sự khác nhau về chất giữa các hình thức vận động.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Những hình thức vận động cơ bản",
+  "quote": "hình thức vận động cao nảy sinh trên cơ sở của những hình thức vận động thấp và bao hàm hình thức vận động thấp"
+ },
+ {
+  "question": "Việc các nhà duy vật thế kỷ XVII - XVIII quy mọi hình thức vận động phức tạp thành vận động cơ học giản đơn được giáo trình gọi là gì?",
+  "options": [
+   "Chủ nghĩa Đácuyn xã hội",
+   "Chủ nghĩa duy tâm vật lý học",
+   "Chủ nghĩa cơ giới",
+   "Thuyết bất khả tri"
+  ],
+  "answer": 2,
+  "explanation": "Chủ nghĩa cơ giới coi hoạt động của tự nhiên và con người như một cỗ máy nên không giải thích được sự biến đổi của thế giới sinh vật và xã hội.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Những hình thức vận động cơ bản",
+  "quote": "Việc quy hình thức vận động phức tạp thành hình thức vận động giản đơn được gọi là chủ nghĩa cơ giới"
+ },
+ {
+  "question": "Sai lầm của chủ nghĩa Đácuyn xã hội, một biến tướng của chủ nghĩa cơ giới, là gì?",
+  "options": [
+   "Phủ nhận thuyết tiến hóa của Darwin trong sinh học",
+   "Quy vận động xã hội thành vận động sinh học, coi con người như một sinh vật thuần túy",
+   "Quy vận động sinh học thành vận động hóa học",
+   "Tách rời hoàn toàn vận động xã hội khỏi vật chất"
+  ],
+  "answer": 1,
+  "explanation": "Giáo trình khẳng định thuyết tiến hóa của Darwin là khoa học chân chính, còn chủ nghĩa Đácuyn xã hội mới là sai lầm vì hạ con người xuống hàng con vật.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Những hình thức vận động cơ bản",
+  "quote": "quy vận động xã hội thành vận động sinh học, coi con người như là một sinh vật thuần túy"
+ },
+ {
+  "question": "Theo quan điểm duy vật biện chứng, đứng im là:",
+  "options": [
+   "Sự phủ định hoàn toàn vận động",
+   "Trạng thái tuyệt đối, vĩnh viễn của sự vật",
+   "Một dạng của vận động, trong đó sự vật chưa thay đổi căn bản về chất",
+   "Hiện tượng chỉ có ở giới vô cơ"
+  ],
+  "answer": 2,
+  "explanation": "Đứng im là vận động trong thăng bằng, ổn định tương đối: sự vật \"còn là nó\" chứ chưa chuyển hóa thành cái khác, nên chỉ có tính tạm thời.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động và đứng im",
+  "quote": "đứng im là một dạng của vận động, trong đó sự vật chưa thay đổi căn bản về chất, nó còn là nó chứ chưa chuyển hóa thành cái khác"
+ },
+ {
+  "question": "Một chiếc bàn nằm yên trong phòng suốt nhiều năm. Theo phép biện chứng duy vật, trạng thái này thể hiện:",
+  "options": [
+   "Vật chất có lúc không vận động",
+   "Đứng im tương đối, tạm thời, vẫn nằm trong sự vận động của vật chất",
+   "Đứng im tuyệt đối vì chiếc bàn không đổi",
+   "Sự phủ định tính phổ biến của vận động"
+  ],
+  "answer": 1,
+  "explanation": "Vận động là tuyệt đối còn đứng im là tương đối. Chiếc bàn chỉ đứng im trong một mối quan hệ nhất định (so với căn phòng), còn các phân tử của nó và cả Trái Đất vẫn vận động.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động và đứng im",
+  "quote": "nhưng vận động là tuyệt đối, còn đứng im là tương đối"
+ },
+ {
+  "question": "Điền vào chỗ trống theo Ph. Ăngghen: \"Vận động riêng biệt có xu hướng chuyển thành ..., vận động toàn bộ lại phá hoại sự ... riêng biệt\".",
+  "options": [
+   "tiến hóa - tiến hóa",
+   "cân bằng - cân bằng",
+   "mâu thuẫn - mâu thuẫn",
+   "đứng im - tuyệt đối"
+  ],
+  "answer": 1,
+  "explanation": "Vận động cá biệt hướng tới ổn định (cân bằng), nhưng sự tác động qua lại của vô số sự vật làm vận động toàn bộ phá vỡ cân bằng riêng biệt, nên đứng im chỉ tương đối.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động và đứng im",
+  "quote": "vận động riêng biệt có xu hướng chuyển thành cân bằng, vận động toàn bộ lại phá hoại sự cân bằng riêng biệt"
+ },
+ {
+  "question": "Theo giáo trình, thời gian là hình thức tồn tại của vật chất vận động xét về mặt nào?",
+  "options": [
+   "Quảng tính, sự cùng tồn tại",
+   "Trật tự và kết cấu",
+   "Sự tác động lẫn nhau giữa các sự vật",
+   "Độ dài diễn biến, sự kế tiếp của các quá trình"
+  ],
+  "answer": 3,
+  "explanation": "Ba phương án đầu là các mặt của không gian (quảng tính, cùng tồn tại, trật tự, kết cấu, tác động lẫn nhau); thời gian thể hiện độ dài diễn biến và sự kế tiếp.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Không gian và thời gian",
+  "quote": "không gian là hình thức tồn tại của vật chất xét về mặt quảng tính, sự cùng tồn tại, trật tự, kết cấu và sự tác động lẫn nhau"
+ },
+ {
+  "question": "V.I. Lênin viết: \"Trong thế giới, không có gì ngoài vật chất đang vận động và vật chất đang vận động không thể vận động ở đâu ngoài ...\"",
+  "options": [
+   "ý thức và tư duy",
+   "không gian và thời gian",
+   "nguyên tử và điện tử",
+   "đứng im và cân bằng"
+  ],
+  "answer": 1,
+  "explanation": "Câu nói khẳng định không gian, thời gian không tách rời vật chất vận động; không có không gian và thời gian thuần túy.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Không gian và thời gian",
+  "quote": "không có gì ngoài vật chất đang vận động và vật chất đang vận động không thể vận động ở đâu ngoài không gian và thời gian"
+ },
+ {
+  "question": "Quan niệm sai lầm của nhà khoa học nào về một không gian, thời gian thuần túy, đồng nhất đã bị triết học và khoa học bác bỏ?",
+  "options": [
+   "Einstein",
+   "Darwin",
+   "Newton",
+   "Lênin"
+  ],
+  "answer": 2,
+  "explanation": "Thuyết tương đối của Einstein cho thấy không gian, thời gian khả biến, phụ thuộc vào tốc độ, khối lượng, trường hấp dẫn; vật chất vận động quy định không gian, thời gian chứ không phải cái \"thùng rỗng\" bất biến.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Không gian và thời gian",
+  "quote": "Sự phát triển của triết học và khoa học đã bác bỏ quan niệm sai lầm của Newton về một không gian, thời gian thuần túy, đồng nhất"
+ },
+ {
+  "question": "Nhận định nào sau đây về tính vô tận của không gian và thời gian là đúng theo giáo trình?",
+  "options": [
+   "Không gian, thời gian của vật chất nói chung là vô tận, còn của một sự vật, hiện tượng cụ thể là có tận cùng và hữu hạn",
+   "Không gian, thời gian của mọi sự vật đều vô tận",
+   "Không gian, thời gian của vật chất nói chung là hữu hạn",
+   "Không gian, thời gian chỉ là sản phẩm của cảm giác nên không có giới hạn"
+  ],
+  "answer": 0,
+  "explanation": "Phải phân biệt vật chất nói chung (vô tận) với từng sự vật cụ thể (hữu hạn, có sinh ra và mất đi).",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Không gian và thời gian",
+  "quote": "Không gian và thời gian của một sự vật, hiện tượng cụ thể là có tận cùng và hữu hạn."
+ },
+ {
+  "question": "Quan niệm \"không gian và thời gian là hình thức trực quan tiên nghiệm, là sự sắp xếp các cảm giác\" là của ai và thuộc lập trường nào?",
+  "options": [
+   "Newton - duy vật siêu hình",
+   "Kant - chủ nghĩa duy tâm chủ quan",
+   "Einstein - chủ nghĩa duy vật biện chứng",
+   "Hê-ghen - chủ nghĩa duy tâm khách quan"
+  ],
+  "answer": 1,
+  "explanation": "Giáo trình nêu quan niệm của Kant (và của E. Mach) như đại diện cho duy tâm chủ quan; Lênin gọi đó là điều vô lý duy tâm nảy sinh từ học thuyết cho vật thể là phức hợp cảm giác.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Không gian và thời gian",
+  "quote": "không gian và thời gian là hình thức trực quan tiên nghiệm, là sự sắp xếp các cảm giác mà con người thu được theo một trật tự nhất định (quan niệm của Kant)"
+ },
+ {
+  "question": "Theo nghĩa chung nhất, \"tồn tại\" là phạm trù dùng để chỉ điều gì?",
+  "options": [
+   "Tính vật chất của sự vật",
+   "Tính có thực của thế giới xung quanh con người",
+   "Sự vận động không ngừng của thế giới",
+   "Sự phản ánh của ý thức về thế giới"
+  ],
+  "answer": 1,
+  "explanation": "Khẳng định tồn tại là gạt bỏ nghi ngờ về tính không thực, hư vô. Tồn tại của thế giới mới chỉ là tiền đề, chưa phải cơ sở của tính thống nhất.",
+  "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+  "quote": "Theo nghĩa chung nhất, tồn tại là phạm trù dùng để chỉ tính có thực của thế giới xung quanh con người."
+ },
+ {
+  "question": "Sự khác nhau về nguyên tắc giữa quan niệm duy vật và duy tâm về tính thống nhất của thế giới nằm ở chỗ nào?",
+  "options": [
+   "Duy vật thừa nhận còn duy tâm phủ nhận tính thống nhất của thế giới",
+   "Duy vật cho rằng cơ sở của sự thống nhất của thế giới là ở tính vật chất của nó",
+   "Duy vật cho rằng cơ sở thống nhất là sự tồn tại của thế giới",
+   "Duy vật cho rằng cơ sở thống nhất là ý thức con người"
+  ],
+  "answer": 1,
+  "explanation": "Cả hai đều nói về tính thống nhất; điểm khác là cơ sở của sự thống nhất: duy vật cho là tính vật chất, còn duy tâm cho là tinh thần.",
+  "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+  "quote": "chủ nghĩa duy vật cho rằng, cơ sở của sự thống nhất của thế giới là ở tính vật chất của nó"
+ },
+ {
+  "question": "Theo chủ nghĩa duy vật biện chứng, nhận định nào sau đây KHÔNG phản ánh tính thống nhất vật chất của thế giới?",
+  "options": [
+   "Thế giới vật chất không do ai sinh ra và không tự mất đi",
+   "Mọi bộ phận của thế giới đều là dạng cụ thể của vật chất, cùng chịu sự chi phối của quy luật khách quan",
+   "Có một thế giới siêu nhiên tồn tại độc lập ngoài thế giới vật chất",
+   "Chỉ có một thế giới duy nhất là thế giới vật chất"
+  ],
+  "answer": 2,
+  "explanation": "Thiên văn học, vũ trụ học... khẳng định không có thế giới siêu nhiên nào ngoài thế giới vật chất.",
+  "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+  "quote": "Thế giới vật chất không do ai sinh ra và cũng không tự mất đi, tồn tại vĩnh viễn, vô hạn và vô tận"
+ },
+ {
+  "question": "Điền vào chỗ trống theo Ph. Ăngghen: \"Tính thống nhất thực sự của thế giới là ở ... của nó\".",
+  "options": [
+   "tính tinh thần",
+   "tính vận động",
+   "tính vật chất",
+   "tính khả tri"
+  ],
+  "answer": 2,
+  "explanation": "Ăngghen cho rằng tính vật chất ấy được chứng minh bằng sự phát triển lâu dài và khó khăn của triết học và khoa học tự nhiên, không phải bằng lời lẽ khéo léo.",
+  "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+  "quote": "Tính thống nhất thực sự của thế giới là ở tính vật chất của nó, và tính vật chất này được chứng minh"
+ },
+ {
+  "question": "Theo giáo trình, xã hội loài người có vị trí như thế nào trong thế giới vật chất?",
+  "options": [
+   "Nằm ngoài thế giới vật chất vì có yếu tố ý thức",
+   "Là cấp độ đặc biệt của tổ chức vật chất và là cấp độ cao nhất của cấu trúc vật chất",
+   "Là cấp độ thấp nhất của tổ chức vật chất",
+   "Là sản phẩm thuần túy của ý thức con người"
+  ],
+  "answer": 1,
+  "explanation": "Dù nhân tố hoạt động là những con người có ý thức, xã hội vẫn có nền tảng vật chất, kết cấu và quy luật vận động khách quan không lệ thuộc ý thức của chính con người.",
+  "section": "Chương 2, I.1.đ Tính thống nhất vật chất của thế giới",
+  "quote": "Xã hội loài người suy cho cùng cũng là cấp độ đặc biệt của tổ chức vật chất và là cấp độ cao nhất của cấu trúc vật chất"
+ },
+ {
+  "question": "Theo giáo trình, nhiệm vụ của mọi khoa học, suy đến cùng và xét về thực chất, là gì?",
+  "options": [
+   "Chứng minh sự tồn tại của ý thức",
+   "Nghiên cứu sự vận động của vật chất trong các phạm vi, lĩnh vực, trình độ, kết cấu khác nhau",
+   "Tìm ra đơn vị cuối cùng, không thể phân chia của vật chất",
+   "Tách không gian và thời gian khỏi vật chất để dễ đo đạc"
+  ],
+  "answer": 1,
+  "explanation": "Vì vật chất chỉ tồn tại bằng vận động nên nhận thức vận động của sự vật chính là nhận thức bản thân sự vật đó.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Nhiệm vụ của mọi khoa học, suy đến cùng và xét về thực chất là nghiên cứu sự vận động của vật chất"
+ }
+]

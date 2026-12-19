@@ -1,0 +1,756 @@
+[
+ {
+  "question": "Hạn chế chủ yếu của các nhà triết học duy tâm trước C. Mác khi lý giải nguyên nhân sự phát triển lịch sử xã hội là gì?",
+  "options": [
+   "Quy bản chất con người vào bản tính sinh học và hoàn cảnh địa lý tự nhiên",
+   "Phủ nhận hoàn toàn vai trò của ý thức và tư tưởng trong đời sống xã hội",
+   "Tìm nguyên nhân phát triển lịch sử ở tư tưởng, cá nhân anh hùng và tìm biện pháp cải tạo xã hội ở lĩnh vực tinh thần",
+   "Chỉ chú trọng vào hoạt động sản xuất vật chất mà xem nhẹ đời sống tinh thần"
+  ],
+  "answer": 2,
+  "explanation": "Các nhà duy tâm trước C. Mác quy tính tích cực của con người vào hoạt động tinh thần và coi tư tưởng hay cá nhân anh hùng là động lực quyết định lịch sử.",
+  "section": "Chương 3, Mở đầu - Chủ nghĩa duy vật lịch sử",
+  "quote": "các nhà triết học duy tâm trước C. Mác đã đi tìm nguyên nhân của sự phát triển lịch sử ở tư tưởng; coi cá nhân anh hùng quyết định sự phát triển lịch sử. Từ đó, họ quy tính tích cực của con người vào hoạt động tỉnh thần và tìm biện pháp cải tạo xã hội ở lĩnh vực tỉnh thần."
+ },
+ {
+  "question": "Khuyết điểm chung của các nhà triết học duy vật trước C. Mác khi xem xét bản chất con người và xã hội là gì?",
+  "options": [
+   "Có phương pháp tư duy siêu hình, quy bản chất con người vào bản tính tự nhiên và thiếu tính thực tiễn",
+   "Coi lịch sử phát triển tuân theo các quy luật biện chứng khách quan của sản xuất vật chất",
+   "Tuyệt đối hóa vai trò của đấu tranh giai cấp và cách mạng xã hội",
+   "Coi cá nhân anh hùng là lực lượng sáng tạo duy nhất ra lịch sử"
+  ],
+  "answer": 0,
+  "explanation": "Do tư duy siêu hình, họ quy bản chất con người vào bản tính tự nhiên, tộc loại, tuyệt đối hóa hoàn cảnh địa lý hoặc quy luật sinh học và không hiểu vai trò hoạt động thực tiễn cách mạng.",
+  "section": "Chương 3, Mở đầu - Chủ nghĩa duy vật lịch sử",
+  "quote": "Đối với các nhà triết học duy vật trước C. Mác, khuyết điểm chung của họ là phương pháp tư duy siêu hình trong xem xét bản chất con người và xã hội. Họ quy bản chất con người vào bản tính tự nhiên, tộc loại của các cá nhân riêng biệt."
+ },
+ {
+  "question": "Theo quan điểm duy vật lịch sử, động lực thúc đẩy con người hoạt động trong tiến trình lịch sử trước hết là gì?",
+  "options": [
+   "Ý thức hệ tôn giáo và khát vọng tinh thần thuần túy",
+   "Các quy luật sinh học bẩm sinh của loài vật",
+   "Sự phát triển tự thân của các khái niệm triết học",
+   "Nhu cầu và lợi ích, trước hết là nhu cầu vật chất"
+  ],
+  "answer": 3,
+  "explanation": "Ph. Ăngghen nhấn mạnh sự thật hiển nhiên là trước hết con người phải ăn, uống, ở và mặc, nghĩa là phải lao động trước khi hoạt động chính trị, tôn giáo hay triết học.",
+  "section": "Chương 3, Mở đầu - Chủ nghĩa duy vật lịch sử",
+  "quote": "Động lực thúc đẩy con người hoạt động trong tiến trình lịch sử là nhu cầu và lợi ích, trước hết là nhu cầu vật chất. Ph. Ăngghen nhấn mạnh rằng, “cái sự thật hiển nhiên... là trước hết con người cần phải ăn, uống, ở và mặc, nghĩa là phải lao động"
+ },
+ {
+  "question": "Trong thư bàn về quan điểm duy vật lịch sử, Ph. Ăngghen đã phê phán cách xuyên tạc nào sau đây?",
+  "options": [
+   "Phủ nhận hoàn toàn tác động của sản xuất vật chất đối với xã hội",
+   "Coi nhân tố kinh tế là nhân tố quyết định duy nhất trong quá trình lịch sử",
+   "Coi sản xuất tinh thần phụ thuộc vào sản xuất vật chất",
+   "Thừa nhận vai trò quyết định xét đến cùng của sản xuất và tái sản xuất ra đời sống hiện thực"
+  ],
+  "answer": 1,
+  "explanation": "C. Mác và Ph. Ăngghen chỉ khẳng định sản xuất và tái sản xuất ra đời sống hiện thực là nhân tố quyết định xét đến cùng, chứ không phải nhân tố kinh tế là nhân tố quyết định duy nhất.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "nhân tố quyết định trong quá trình lịch sử xét đến cùng là sản xuất và tái sản xuất ra đời sống hiện thực. Cả tôi lẫn Mác chưa bao giờ khẳng định gì hơn thế."
+ },
+ {
+  "question": "Trong ba phương diện của sản xuất xã hội, sự sản xuất ra bản thân con người ở phạm vi xã hội được hiểu là gì?",
+  "options": [
+   "Hoạt động sáng tạo ra các giá trị văn hóa, nghệ thuật phục vụ đời sống tinh thần",
+   "Việc sinh đẻ và nuôi dạy con cái trong từng hộ gia đình để duy trì nòi giống",
+   "Sự tăng trưởng dân số, phát triển con người với tư cách là thực thể sinh học - xã hội",
+   "Quá trình sử dụng công cụ lao động tác động vào tự nhiên để tạo ra của cải vật chất"
+  ],
+  "answer": 2,
+  "explanation": "Giáo trình phân biệt: ở phạm vi cá nhân, gia đình là việc sinh đẻ và nuôi dạy con cái; còn ở phạm vi xã hội là sự tăng trưởng dân số và phát triển con người với tư cách thực thể sinh học - xã hội.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "Sự sản xuất ra bản thân con người ở phạm vi cá nhân, gia đình là việc sinh đẻ và nuôi dạy con cái để duy trì nòi giống; ở phạm vi xã hội là sự tăng trưởng dân số, phát triển con người với tư cách là thực thể sinh học - xã hội."
+ },
+ {
+  "question": "Luận điểm nào của C. Mác nhấn mạnh vai trò sống còn của lao động sản xuất vật chất đối với mỗi dân tộc?",
+  "options": [
+   "Bất kể dân tộc nào cũng sẽ diệt vong nếu như nó ngừng lao động chỉ mấy tuần thôi",
+   "Một dân tộc chỉ diệt vong khi ngừng sáng tạo các giá trị nghệ thuật và tôn giáo",
+   "Sự phát triển của dân tộc hoàn toàn phụ thuộc vào điều kiện địa lý thuận lợi",
+   "Dân tộc chỉ tồn tại được khi có một nhà nước quân sự hùng mạnh"
+  ],
+  "answer": 0,
+  "explanation": "Sản xuất vật chất là tiền đề trực tiếp tạo ra tư liệu sinh hoạt nhằm duy trì sự tồn tại và phát triển của con người nói chung cũng như từng cá thể.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "C. Mác khẳng định: “Đứa trẻ nào cũng biết rằng bất kể dân tộc nào cũng sẽ diệt vong, nếu như nó ngừng lao động, không phải một năm, mà chỉ mấy tuần thô”."
+ },
+ {
+  "question": "Theo chủ nghĩa duy vật lịch sử, điều kiện cơ bản và quyết định nhất đối với sự hình thành, phát triển các phẩm chất xã hội của con người (ngôn ngữ, tư duy, đạo đức) là gì?",
+  "options": [
+   "Sự tiến hóa sinh học thuần túy của não bộ",
+   "Hoạt động sản xuất vật chất",
+   "Hoạt động sinh hoạt tôn giáo và tín ngưỡng",
+   "Môi trường tự nhiên và khí hậu ôn hòa"
+  ],
+  "answer": 1,
+  "explanation": "Nhờ lao động sản xuất vật chất mà con người hình thành ngôn ngữ, nhận thức, tư duy, tình cảm, đạo đức; Ph. Ăngghen khẳng định lao động đã sáng tạo ra bản thân con người.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "Sản xuất vật chất là điều kiện cơ bản, quyết định nhất đối với sự hình thành, phát triển phẩm chất xã hội của con người."
+ },
+ {
+  "question": "Ý nghĩa phương pháp luận trực tiếp nào được rút ra từ nguyên lý sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội?",
+  "options": [
+   "Phải bắt đầu từ việc cải biến tâm lý và hệ tư tưởng trước khi cải tạo kinh tế",
+   "Có thể dùng đời sống tinh thần để giải thích đầy đủ mọi biến đổi của đời sống tinh thần",
+   "Chỉ cần hoàn thiện bộ máy nhà nước và pháp luật thì kinh tế tự khắc phát triển",
+   "Để nhận thức và cải tạo xã hội phải xuất phát từ đời sống sản xuất vật chất, không thể dùng tinh thần giải thích đời sống tinh thần"
+  ],
+  "answer": 3,
+  "explanation": "Vì sản xuất vật chất xét đến cùng quyết định toàn bộ đời sống xã hội nên muốn phát triển xã hội phải bắt đầu từ phát triển đời sống kinh tế - vật chất.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "Để nhận thức và cải tạo xã hội phải xuất phát từ đời sống sản xuất, từ nền sản xuất vật chất xã hội. Xét đến cùng, không thể dùng tỉnh thần để giải thích đời sống tỉnh thần; để phát triển xã hội phải bắt đầu từ phát triển đời sống kinh tế - vật chất."
+ },
+ {
+  "question": "Lực lượng sản xuất và quan hệ sản xuất là các khái niệm dùng để chỉ hai mối quan hệ \"song trùng\" nào của nền sản xuất vật chất xã hội?",
+  "options": [
+   "Quan hệ giữa con người với tự nhiên và quan hệ giữa người với người trong quá trình sản xuất vật chất",
+   "Quan hệ giữa kinh tế với chính trị và quan hệ giữa tinh thần với vật chất",
+   "Quan hệ giữa giai cấp thống trị với giai cấp bị trị và quan hệ giữa dân tộc với nhân loại",
+   "Quan hệ giữa sản xuất tinh thần với sản xuất vật chất và quan hệ giữa cung với cầu"
+  ],
+  "answer": 0,
+  "explanation": "Con người muốn sản xuất phải tác động vào giới tự nhiên (lực lượng sản xuất) đồng thời phải liên kết, trao đổi hoạt động với nhau (quan hệ sản xuất).",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Lực lượng sản xuất và quan hệ sản xuất là các khái niệm chỉ ha! mối quan hệ “song trùng” của nền sản xuất vật chất xã hội, đó là quan hệ giữa con người với tự nhiên và quan hệ giữa người với người trong quá trình sản xuất vật chất."
+ },
+ {
+  "question": "Trong lực lượng sản xuất, người lao động giữ vị trí đặc biệt nào đối với của cải vật chất xã hội?",
+  "options": [
+   "Chỉ là nhân tố thụ động sử dụng công cụ lao động có sẵn",
+   "Chỉ là người tiêu dùng sản phẩm do máy móc tạo ra",
+   "Vừa là chủ thể sáng tạo, vừa là chủ thể tiêu dùng mọi của cải vật chất xã hội",
+   "Là yếu tố phụ thuộc hoàn toàn vào đối tượng lao động tự nhiên"
+  ],
+  "answer": 2,
+  "explanation": "Người lao động là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất, vừa trực tiếp sáng tạo ra của cải (tạo giá trị mới lớn hơn hao phí ban đầu), vừa là chủ thể tiêu dùng.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất."
+ },
+ {
+  "question": "Trong tư liệu sản xuất, yếu tố nào được giáo trình gọi là \"khí quan\" của bộ óc, là tri thức được vật thể hóa và là yếu tố \"trung gian\", \"truyền dẫn\" giữa người lao động với đối tượng lao động?",
+  "options": [
+   "Phương tiện lao động",
+   "Công cụ lao động",
+   "Đối tượng lao động",
+   "Tư liệu sinh hoạt"
+  ],
+  "answer": 1,
+  "explanation": "Công cụ lao động là những phương tiện vật chất con người trực tiếp sử dụng để tác động vào đối tượng lao động, giữ vai trò quyết định năng suất lao động.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Công cụ lao động là yếu tố vật chất “trung gian”, “truyền dẫn” giữa người lao động và đối tượng lao động trong tiến hành sản xuất. Đây chính là “khí quan” của bộ óc, là tri thức được vật thể hóa do con người sáng tạo ra và được con người sử dụng làm phương tiện vật chất của quá trình sản xuất."
+ },
+ {
+  "question": "Nhận định nào sau đây là KHÔNG đúng khi phân biệt tính chất và trình độ của lực lượng sản xuất?",
+  "options": [
+   "Sự phát triển của lực lượng sản xuất là phát triển ở cả tính chất và trình độ",
+   "Tính chất của lực lượng sản xuất nói lên tính chất cá nhân hoặc xã hội hóa trong việc sử dụng tư liệu sản xuất",
+   "Trình độ của lực lượng sản xuất thể hiện ở trình độ công cụ lao động, tổ chức lao động, kỹ năng người lao động và ứng dụng khoa học",
+   "Tính chất và trình độ của lực lượng sản xuất là hai mặt tách rời nhau, không liên quan đến nhau trong thực tế"
+  ],
+  "answer": 3,
+  "explanation": "Trong thực tế, tính chất và trình độ phát triển của lực lượng sản xuất không tách rời nhau; khi lực lượng sản xuất phát triển lên trình độ cao thì tính chất xã hội hóa của nó cũng tăng lên.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Trong thực tế, tính chất và trình độ phát triển của lực lượng sản xuất không tách rời nhau."
+ },
+ {
+  "question": "Trong cuộc cách mạng khoa học và công nghệ hiện đại, biểu hiện nào sau đây cho thấy khoa học đã trở thành lực lượng sản xuất trực tiếp?",
+  "options": [
+   "Khoa học có khả năng phát triển \"vượt trước\" và thâm nhập vào tất cả các yếu tố của sản xuất, trở thành mắt khâu bên trong của quá trình sản xuất",
+   "Khoa học tồn tại hoàn toàn độc lập bên ngoài quá trình sản xuất vật chất",
+   "Khoa học chỉ phục vụ lĩnh vực nhận thức lý luận thuần túy mà không tạo ra hàng hóa đặc biệt",
+   "Khoảng cách từ phát minh, sáng chế đến ứng dụng vào sản xuất ngày càng bị kéo dài hơn trước"
+  ],
+  "answer": 0,
+  "explanation": "Khoa học trực tiếp giải quyết yêu cầu của sản xuất, rút ngắn thời gian từ phát minh đến ứng dụng và được kết tinh, \"vật hóa\" vào người lao động, người quản lý, công cụ và đối tượng lao động.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Khoa học kịp thời giải quyết những mâu thuẫn, những yêu cầu do sản xuất đặt ra; có khả năng phát triển “vượt trước” và thâm nhập vào tất cả các yếu tố của sản xuất, trở thành mắt khâu bên trong của quá trình sản xuất."
+ },
+ {
+  "question": "Trong cấu trúc của quan hệ sản xuất, mặt quan hệ nào được ví như \"chất xúc tác\" kinh tế kích thích trực tiếp lợi ích con người, thúc đẩy hoặc kìm hãm sản xuất?",
+  "options": [
+   "Quan hệ sở hữu đối với tư liệu sản xuất",
+   "Quan hệ về tổ chức và quản lý sản xuất",
+   "Quan hệ về phân phối sản phẩm lao động",
+   "Quan hệ giữa người lao động và đối tượng lao động"
+  ],
+  "answer": 2,
+  "explanation": "Quan hệ phân phối quyết định cách thức và quy mô của cải vật chất mà các tập đoàn người được hưởng, từ đó kích thích trực tiếp lợi ích hoặc làm trì trệ sản xuất.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Quan hệ này có vai trò đặc biệt quan trọng, kích thích trực tiếp lợi ích con người; là “chất xúc tác” kinh tế thúc đẩy tốc độ, nhịp điệu sản xuất, làm năng động hóa toàn bộ đời sống kinh tế - xã hội. Hoặc ngược lại, có thể làm trì trệ, kìm hãm quá trình sản xuất."
+ },
+ {
+  "question": "Khi một quốc gia nóng vội áp đặt hình thức công hữu toàn bộ tư liệu sản xuất trong khi lực lượng sản xuất còn nhỏ bé, phân tán, hiện tượng này minh họa cho trường hợp nào theo quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất?",
+  "options": [
+   "Sự phù hợp tuyệt đối và vĩnh viễn giữa quan hệ sản xuất và lực lượng sản xuất",
+   "Quan hệ sản xuất \"vượt trước\" trình độ phát triển của lực lượng sản xuất nên không phù hợp và kìm hãm sản xuất",
+   "Lực lượng sản xuất đi sau và hoàn toàn phụ thuộc thụ động vào ý thức chính trị",
+   "Quan hệ sản xuất tự động kéo lực lượng sản xuất phát triển vượt bậc ngay lập tức"
+  ],
+  "answer": 1,
+  "explanation": "Cả khi quan hệ sản xuất \"đi sau\" lẫn khi \"vượt trước\" trình độ phát triển của lực lượng sản xuất đều là không phù hợp, vì sự phù hợp chỉ có tính tương đối và gắn với trình độ thực tế của lực lượng sản xuất.",
+  "section": "Chương 3, I.2.b Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "quote": "Nếu quan hệ sản xuất “đi sau” hay “vượt trước” trình độ phát triển của lực lượng sản xuất đều là không phù hợp. Sự phù hợp không có nghĩa là đồng nhất tuyệt đối mà chỉ là tương đối, trong đó chứa đựng cả sự khác biệt."
+ },
+ {
+  "question": "Khi quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất, nó có vai trò nào sau đây đối với nền sản xuất xã hội?",
+  "options": [
+   "Xóa bỏ hoàn toàn mọi mâu thuẫn trong quá trình sản xuất xã hội",
+   "Thay thế hoàn toàn vai trò của công cụ lao động và người lao động",
+   "Làm cho quan hệ sở hữu trở nên bất biến qua mọi thời đại lịch sử",
+   "Quy định mục đích, xu hướng phát triển nền sản xuất và hình thành hệ thống động lực thúc đẩy sản xuất"
+  ],
+  "answer": 3,
+  "explanation": "Sự phù hợp của quan hệ sản xuất tạo địa bàn đầy đủ cho lực lượng sản xuất phát triển, quy định mục đích, xu hướng và mang lại năng suất, chất lượng, hiệu quả cho nền sản xuất.",
+  "section": "Chương 3, I.2.b Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "quote": "Sự phù hợp của quan hệ sản xuất với lực lượng sản xuất quy định mục đích, xu hướng phát triển của nền sản xuất xã hội; hình thành hệ thống động lực thúc đẩy sản xuất phát triển; đem lại năng suất, chất lượng, hiệu quả của nền sản xuất."
+ },
+ {
+  "question": "Dưới chủ nghĩa xã hội, quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất có đặc điểm tác động riêng nào sau đây?",
+  "options": [
+   "Sự phù hợp không diễn ra \"tự động\" mà đòi hỏi trình độ tự giác cao, có thể bị \"biến dạng\" nếu vận dụng không đúng",
+   "Sự phù hợp diễn ra hoàn toàn tự phát, không cần vai trò nhận thức và lãnh đạo chủ quan",
+   "Quan hệ sản xuất luôn đi trước và quyết định hoàn toàn lực lượng sản xuất bất kể trình độ công cụ",
+   "Quy luật này không còn tác động trong phương thức sản xuất xã hội chủ nghĩa"
+  ],
+  "answer": 0,
+  "explanation": "Trong xã hội xã hội chủ nghĩa, việc nhận thức và vận dụng sai quy luật (như chủ quan, duy ý chí) có thể làm quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất bị \"biến dạng\".",
+  "section": "Chương 3, I.2.b Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "quote": "Sự phù hợp không diễn ra “tự động”, đòi hỏi trình độ tự giác cao trong nhận thức và vận dụng quy luật. Quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất trong xã hội xã hội chủ nghĩa có thể bị “biến dạng” do nhận thức và vận dụng không đúng quy luật."
+ },
+ {
+  "question": "Mô hình kinh tế tổng quát nào được xác định là sự vận dụng quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất ở Việt Nam hiện nay?",
+  "options": [
+   "Nền kinh tế kế hoạch hóa tập trung bao cấp",
+   "Nền kinh tế tự cung tự cấp khép kín",
+   "Nền kinh tế thị trường định hướng xã hội chủ nghĩa",
+   "Nền kinh tế tư bản chủ nghĩa thuần túy"
+  ],
+  "answer": 2,
+  "explanation": "Trong sự nghiệp đổi mới, Đảng Cộng sản Việt Nam vận dụng sáng tạo quy luật này thông qua xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+  "section": "Chương 3, I.2.b Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "quote": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát, là sự vận dụng quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất trong phát triển kinh tế ở Việt Nam hiện nay."
+ },
+ {
+  "question": "Theo giáo trình, nền kinh tế tri thức đang hình thành trong cuộc Cách mạng công nghiệp lần thứ tư là nền kinh tế mà yếu tố nào đóng vai trò quyết định nhất đối với sự phát triển kinh tế?",
+  "options": [
+   "Số lượng lao động cơ bắp thủ công truyền thống",
+   "Sự sản sinh, phổ cập và sử dụng tri thức của con người",
+   "Việc khai thác tài nguyên khoáng sản thô",
+   "Quy mô diện tích đất canh tác nông nghiệp"
+  ],
+  "answer": 1,
+  "explanation": "Trong kinh tế tri thức, cả người lao động và công cụ lao động đều được trí tuệ hóa, với công nghệ cao, công nghệ thông tin và trí tuệ nhân tạo được ứng dụng rộng rãi.",
+  "section": "Chương 3, I.2.a Phương thức sản xuất",
+  "quote": "Đó là nền kinh tế mà trong đó sự sản sinh, phổ cập và sử dụng tri thức của con người đóng vai trò quyết định nhất đối với sự phát triển kinh tế, từ đó tạo ra của cải vật chất và nâng cao chất lượng cuộc sống con người."
+ },
+ {
+  "question": "Trong kiến trúc thượng tầng của xã hội, nhóm yếu tố nào sau đây có mối liên hệ GIÁN TIẾP với cơ sở hạ tầng đã sinh ra nó?",
+  "options": [
+   "Kiến trúc thượng tầng chính trị và pháp lý",
+   "Bộ máy nhà nước và hệ thống luật pháp hiện hành",
+   "Quan hệ sở hữu và quan hệ tổ chức quản lý sản xuất",
+   "Triết học, nghệ thuật, tôn giáo, đạo đức"
+  ],
+  "answer": 3,
+  "explanation": "Không phải mọi yếu tố của kiến trúc thượng tầng đều liên hệ như nhau với cơ sở hạ tầng: chính trị và pháp lý liên hệ trực tiếp, còn triết học, nghệ thuật, tôn giáo, đạo đức liên hệ gián tiếp.",
+  "section": "Chương 3, I.3.a Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Một số bộ phận như kiến trúc thượng tầng chính trị và pháp lý có mối liên hệ trực tiếp với cơ sở hạ tầng, còn các yếu tố khác như triết học, nghệ thuật, tôn giáo, đạo đức, v.v. lại có liên hệ gián tiếp với cơ sở hạ tầng sinh ra nó."
+ },
+ {
+  "question": "Trong xã hội có đối kháng giai cấp, tính chất đối kháng của kiến trúc thượng tầng được thể hiện như thế nào?",
+  "options": [
+   "Ngoài bộ phận chủ yếu là công cụ của giai cấp thống trị còn có tư tưởng, quan điểm và tổ chức chính trị của giai cấp bị thống trị",
+   "Kiến trúc thượng tầng chỉ chứa đựng duy nhất hệ tư tưởng của giai cấp bị bóc lột",
+   "Mọi bộ phận của kiến trúc thượng tầng đều thống nhất tuyệt đối về lợi ích giai cấp",
+   "Kiến trúc thượng tầng không phản ánh những mâu thuẫn kinh tế trong cơ sở hạ tầng"
+  ],
+  "answer": 0,
+  "explanation": "Tính đối kháng của kiến trúc thượng tầng phản ánh tính đối kháng của cơ sở hạ tầng, biểu hiện qua sự xung đột và đấu tranh tư tưởng giữa các giai cấp đối lập.",
+  "section": "Chương 3, I.3.a Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Thực tế cho thấy, trong kiến trúc thượng tầng của các xã hội có đối kháng giai cấp, ngoài bộ phận chủ yếu có vai trò là công cụ của giai cấp thống trị còn có những yếu tố, bộ phận đối lập với nó, đó là những tư tưởng, quan điểm và các tổ chức chính trị của gia! cấp bị thống trị, bị bóc lột."
+ },
+ {
+  "question": "Vì sao giai cấp thống trị về kinh tế cần nắm giữ nhà nước trong kiến trúc thượng tầng?",
+  "options": [
+   "Vì nhà nước là yếu tố liên hệ gián tiếp nhất với cơ sở hạ tầng",
+   "Vì nhà nước là bộ phận có quyền lực mạnh nhất, giúp tư tưởng giai cấp thống trị trở thành sức mạnh thống trị toàn xã hội",
+   "Vì nhà nước thay thế hoàn toàn vai trò của mọi quan hệ sản xuất trong xã hội",
+   "Vì nhà nước tự phát hình thành tách rời mọi lợi ích kinh tế của các giai cấp"
+  ],
+  "answer": 1,
+  "explanation": "Nhà nước là công cụ quyền lực chính trị đặc biệt của giai cấp thống trị; nhờ có nhà nước, tư tưởng của giai cấp thống trị mới chi phối đời sống tinh thần và định hướng toàn bộ kiến trúc thượng tầng.",
+  "section": "Chương 3, I.3.a Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Bộ phận có quyền lực mạnh nhất trong kiến trúc thượng tầng của xã hội có đối kháng giai cấp là nhà nước công cụ quyền lực chính trị đặc biệt của giai cấp thống trị. Chính nhờ có nhà nước mà tư tưởng của giai cấp thống trị mới trở thành một sức mạnh thống trị toàn bộ đời sống xã hội."
+ },
+ {
+  "question": "Nhận định nào sau đây phản ánh đúng đặc điểm biến đổi của kiến trúc thượng tầng khi cơ sở hạ tầng thay đổi?",
+  "options": [
+   "Mọi yếu tố của kiến trúc thượng tầng đều thay đổi cùng một tốc độ và bị xóa bỏ sạch trơn ngay lập tức",
+   "Chỉ có tôn giáo và nghệ thuật thay đổi nhanh chóng, còn chính trị và luật pháp thay đổi rất chậm",
+   "Chính trị, luật pháp thay đổi nhanh chóng; tôn giáo, nghệ thuật thay đổi chậm hơn và có thể có sự kế thừa nhân tố cũ",
+   "Kiến trúc thượng tầng hoàn toàn không thay đổi khi cơ sở hạ tầng chuyển sang hình thái mới"
+  ],
+  "answer": 2,
+  "explanation": "Sự thay đổi của kiến trúc thượng tầng diễn ra phức tạp, không đồng loạt: bộ phận gắn trực tiếp với cơ sở hạ tầng như chính trị, luật pháp đổi nhanh hơn các yếu tố như tôn giáo, nghệ thuật.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Cũng có những nhân tố nào đó của kiến trúc thượng tâng cũ vẫn được kế thừa để xây dựng kiến trúc thượng tầng mới."
+ },
+ {
+  "question": "Vì sao kiến trúc thượng tầng có thể tác động trở lại to lớn đối với cơ sở hạ tầng?",
+  "options": [
+   "Vì kiến trúc thượng tầng quyết định nguồn gốc và tính chất của lực lượng sản xuất",
+   "Vì cơ sở hạ tầng chỉ là sản phẩm phụ thuộc thụ động vào ý thức xã hội",
+   "Vì lĩnh vực tinh thần hoàn toàn không chịu sự chi phối của các quan hệ kinh tế",
+   "Vì kiến trúc thượng tầng có tính độc lập tương đối, có quy luật nội tại và có sức mạnh của bộ máy tổ chức - thể chế"
+  ],
+  "answer": 3,
+  "explanation": "Vai trò tác động trở lại của kiến trúc thượng tầng thể hiện tính tích cực, tự giác của ý thức tư tưởng kết hợp với sức mạnh vật chất của các thiết chế như nhà nước, pháp luật.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Bởi vì kiến trúc thượng tầng có tính độc lập tương đối so với cơ sở hạ tầng. Lãnh vực ý thức, tinh thần khi ra đời, tồn tại thì có quy luật vận động nội tại của nó. Vai trò của kiến trúc thượng tầng chính là vai trò tích cực, tự giác của ý thức, tư tưởng."
+ },
+ {
+  "question": "Theo Ph. Ăngghen, khi quyền lực nhà nước ngăn cản một vài hướng phát triển nào đó của nền kinh tế và thúc đẩy nó theo hướng khác, thì kết cục cuối cùng sẽ như thế nào?",
+  "options": [
+   "Rốt cuộc cũng dẫn đến một trong hai trường hợp: hoặc thúc đẩy kinh tế phát triển nhanh hơn, hoặc kìm hãm sự phát triển kinh tế",
+   "Tạo ra một phương thức sản xuất hoàn toàn đứng ngoài quy luật kinh tế khách quan",
+   "Làm cho lực lượng sản xuất ngừng vận động vĩnh viễn",
+   "Xóa bỏ hoàn toàn vai trò quyết định của cơ sở hạ tầng đối với chính trị"
+  ],
+  "answer": 0,
+  "explanation": "Nếu hướng mới phù hợp quy luật kinh tế khách quan thì thúc đẩy kinh tế phát triển nhanh hơn; ngược lại, nếu trái quy luật sẽ kìm hãm sự phát triển kinh tế.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "và nó có thể ngăn cản một vài hướng phát triển nào đấy của nền kinh tế, thúc đẩy sự phát triển đó theo những hướng khác - trong trường hợp này theo Ph. Ăngghen, rốt cuộc nó cũng dẫn đến một trong hai trường hợp trên."
+ },
+ {
+  "question": "Các bộ phận của kiến trúc thượng tầng như triết học, đạo đức, tôn giáo, nghệ thuật thường phát huy hiệu lực tác động đối với cơ sở hạ tầng bằng con đường nào?",
+  "options": [
+   "Trực tiếp thay thế hoàn toàn chức năng của công cụ lao động",
+   "Thông qua nhà nước, pháp luật và các thể chế tương ứng",
+   "Chỉ thông qua tâm lý cá nhân mà không cần bất kỳ thể chế xã hội nào",
+   "Trực tiếp xóa bỏ ngay lập tức quan hệ sở hữu cũ mà không qua đấu tranh chính trị"
+  ],
+  "answer": 1,
+  "explanation": "Dù mọi yếu tố của kiến trúc thượng tầng đều ảnh hưởng lẫn nhau và ảnh hưởng đến cơ sở kinh tế, chúng thường phải thông qua nhà nước, pháp luật và các thể chế tương ứng để phát huy hiệu lực.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Song thường thường những sự tác động đó phải thông qua nhà nước, pháp luật, các thể chế tương ứng và chỉ qua đó chúng mới phát huy được hiệu lực đối với cơ sở hạ tầng, cũng như đối với toàn xã hội."
+ },
+ {
+  "question": "Quá trình hình thành cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa có điểm khác biệt căn bản nào so với các hình thái kinh tế - xã hội trước đó?",
+  "options": [
+   "Cơ sở hạ tầng xã hội chủ nghĩa tự phát hình thành đầy đủ ngay trong lòng xã hội tư bản",
+   "Kiến trúc thượng tầng xã hội chủ nghĩa chỉ ra đời sau khi đã hoàn thành xong chủ nghĩa cộng sản",
+   "Không hình thành tự phát trong lòng xã hội cũ; phải xóa bỏ cơ sở hạ tầng cũ thông qua cách mạng xã hội chủ nghĩa",
+   "Kiến trúc thượng tầng chính trị xã hội chủ nghĩa không cần thiết cho việc xây dựng cơ sở hạ tầng mới"
+  ],
+  "answer": 2,
+  "explanation": "Khác với quan hệ sản xuất tư bản từng nảy sinh tự phát trong lòng phong kiến, cơ sở hạ tầng xã hội chủ nghĩa đòi hỏi thiết lập kiến trúc thượng tầng chính trị xã hội chủ nghĩa làm tiền đề sau cách mạng.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa không hình thành tự phát trong lòng xã hội cũ. Để xác lập cơ sở hạ tầng xã hội chủ nghĩa thì đòi hỏi tất yếu là phải xóa bỏ cơ sở hạ tầng cũ thông qua cuộc cách mạng xã hội chủ nghĩa."
+ },
+ {
+  "question": "Trong sự nghiệp đổi mới ở Việt Nam, Đảng Cộng sản Việt Nam vận dụng quy luật cơ sở hạ tầng - kiến trúc thượng tầng để giải quyết quan hệ giữa đổi mới kinh tế và đổi mới chính trị như thế nào?",
+  "options": [
+   "Chỉ tập trung đổi mới chính trị triệt để trước rồi mới bắt đầu đổi mới kinh tế",
+   "Chỉ đổi mới kinh tế mà giữ nguyên hoàn toàn bộ máy chính trị cũ",
+   "Tiến hành đổi mới chính trị ồ ạt, bất chấp trình độ phát triển kinh tế",
+   "Đổi mới toàn diện cả kinh tế và chính trị, lấy đổi mới kinh tế làm trung tâm, đồng thời đổi mới chính trị từng bước thận trọng, vững chắc"
+  ],
+  "answer": 3,
+  "explanation": "Đường lối này tránh cả sai lầm duy vật kinh tế (hạ thấp chính trị) lẫn sai lầm duy ý chí (tuyệt đối hóa chính trị), bảo đảm hài hòa giữa đổi mới, ổn định và phát triển.",
+  "section": "Chương 3, I.3.b Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "quote": "Trong thời kỳ đổi mới đất nước, Đảng Cộng sản Việt Nam chủ trương đổi mới toàn diện cả kinh tế và chính trị, trong đó đổi mới kinh tế là trung tâm, đồng thời đổi mới chính trị từng bước thận trọng vững chắc bằng những hình thức, bước đi thích hợp"
+ },
+ {
+  "question": "Trong ba yếu tố cơ bản cấu thành hình thái kinh tế - xã hội, yếu tố nào là tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau?",
+  "options": [
+   "Lực lượng sản xuất",
+   "Quan hệ sản xuất",
+   "Kiến trúc thượng tầng",
+   "Điều kiện địa lý tự nhiên"
+  ],
+  "answer": 1,
+  "explanation": "Lực lượng sản xuất là tiêu chuẩn khách quan phân biệt các thời đại kinh tế; kiến trúc thượng tầng tiêu biểu cho bộ mặt tinh thần; còn quan hệ sản xuất là tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội.",
+  "section": "Chương 3, I.4.a Phạm trù hình thái kinh tế - xã hội",
+  "quote": "Quan hệ sẵn xuất là quan hệ khách quan, cơ bản, chi phối và quyết định mọi quan hệ xã hội, đồng thời là tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau."
+ },
+ {
+  "question": "Nhận định nào sau đây là đúng về đặc điểm phương pháp luận của phạm trù hình thái kinh tế - xã hội?",
+  "options": [
+   "Chỉ mang tính trừu tượng thuần túy, không thể vận dụng để nghiên cứu các quốc gia cụ thể",
+   "Chỉ mô tả lịch sử các quốc gia châu Âu mà không áp dụng cho phương Đông",
+   "Vừa mang tính trừu tượng vừa mang tính cụ thể, cho phép xem xét xã hội ở từng quốc gia, dân tộc trong từng giai đoạn lịch sử cụ thể",
+   "Chỉ đề cập đến đời sống tinh thần mà bỏ qua cơ sở kinh tế - kỹ thuật của xã hội"
+  ],
+  "answer": 2,
+  "explanation": "Phạm trù này vừa khái quát những yếu tố chung nhất của mọi xã hội, vừa xác định các tiêu chí cụ thể về lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng của mỗi xã hội cụ thể.",
+  "section": "Chương 3, I.4.a Phạm trù hình thái kinh tế - xã hội",
+  "quote": "Phạm trù hình thái kinh tế xã hội không chỉ mang tính trừu tượng, mà còn mang tính cụ thể, cho phép xem xét xã hội ở từng quốc gia, dân tộc, trong từng giai đoạn lịch sử cụ thể"
+ },
+ {
+  "question": "Sự thống nhất giữa lôgích và lịch sử trong tiến trình lịch sử - tự nhiên của xã hội loài người bao hàm nội dung nào sau đây?",
+  "options": [
+   "Cả sự phát triển tuần tự đối với lịch sử toàn thế giới và sự phát triển \"bỏ qua\" một hay vài hình thái kinh tế - xã hội ở một số quốc gia, dân tộc cụ thể",
+   "Mọi quốc gia trên thế giới đều bắt buộc phải trải qua tuần tự mọi hình thái kinh tế - xã hội giống hệt nhau",
+   "Sự phát triển lịch sử hoàn toàn ngẫu nhiên, không tuân theo bất kỳ quy luật chung nào",
+   "Các quốc gia phát triển nhanh đều không thể kế thừa thành tựu của các quốc gia khác"
+  ],
+  "answer": 0,
+  "explanation": "Xét toàn nhân loại, lịch sử đi tuần tự từ thấp đến cao; nhưng ở từng quốc gia cụ thể, do đặc điểm không gian, thời gian và điều kiện lịch sử, có thể có bước quanh co hoặc phát triển bỏ qua.",
+  "section": "Chương 3, I.4.b Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "quote": "Sự thống nhất giữa lôgích và lịch sử trong tiến trình lịch sử - tự nhiên của xã hội loài người bao hàm cả sự phát triển tuần tự đối với lịch sử phát triển toàn thế giới và sự phát triển “bỏ qua” một hay vài hình thái kinh tế - xã hội đối với một số quốc gia, dân tộc cụ thể."
+ },
+ {
+  "question": "Theo giáo trình, cốt lõi của việc một quốc gia phát triển rút ngắn, \"bỏ qua\" một hay vài hình thái kinh tế - xã hội là gì?",
+  "options": [
+   "Xóa bỏ hoàn toàn các quy luật kinh tế khách quan bằng mệnh lệnh hành chính",
+   "Từ bỏ việc phát triển công cụ lao động và khoa học kỹ thuật hiện đại",
+   "Sao chép nguyên vẹn kiến trúc thượng tầng của xã hội phong kiến",
+   "Rút ngắn các giai đoạn, bước đi của nền văn minh loài người với sự tăng trưởng nhảy vọt của lực lượng sản xuất"
+  ],
+  "answer": 3,
+  "explanation": "Phát triển rút ngắn không phải là đốt cháy giai đoạn chủ quan mà là rút ngắn các bước đi dựa trên sự tăng trưởng nhảy vọt của lực lượng sản xuất.",
+  "section": "Chương 3, I.4.b Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "quote": "Bản chất của việc “bỏ qua” một hay vài hình thái kinh tế - xã hội, sự phát triển rút ngắn xã hội đó là rút ngắn các giai đoạn, bước đi của nền văn minh loài người mà cốt lõi là sự tăng trưởng nhảy vọt của lực lượng sẵn xuất."
+ },
+ {
+  "question": "Nhận định nào sau đây là KHÔNG đúng khi lý giải khả năng phát triển \"bỏ qua\" một hay vài hình thái kinh tế - xã hội ở một số nước đi sau?",
+  "options": [
+   "Do sự giao lưu, hợp tác quốc tế giữa các trung tâm phát triển cao hơn với các nước đi sau",
+   "Chỉ phụ thuộc hoàn toàn vào ý muốn chủ quan, không cần điều kiện khách quan của thời đại",
+   "Do quy luật phát triển không đều giữa các khu vực, quốc gia trên thế giới",
+   "Do quy luật kế thừa sự phát triển lịch sử cho phép bỏ qua các giai đoạn không cần thiết"
+  ],
+  "answer": 1,
+  "explanation": "Khả năng phát triển bỏ qua phụ thuộc vào cả điều kiện khách quan của thời đại (giao lưu, hợp tác quốc tế, quy luật kế thừa) lẫn nhân tố chủ quan của mỗi quốc gia, không phải ý muốn chủ quan thuần túy.",
+  "section": "Chương 3, I.4.b Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "quote": "Do sự giao lưu, hợp tác quốc tế mà giữa các trung tâm, các khu vực, các quốc gia xuất hiện khả năng một số nước đi sau có thể rút ngắn tiến trình lịch sử. Quy luật kế thừa sự phát triển lịch sử luôn luôn cho phép các quốc gia, dân tộc có thể bỏ qua các giai đoạn phát triển không cần thiết"
+ },
+ {
+  "question": "Theo Văn kiện Đảng Cộng sản Việt Nam được trích dẫn trong giáo trình, con đường quá độ lên chủ nghĩa xã hội \"bỏ qua chế độ tư bản chủ nghĩa\" ở Việt Nam có thực chất là gì?",
+  "options": [
+   "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu thành tựu kinh tế và khoa học công nghệ nhân loại",
+   "Phủ nhận và loại bỏ toàn bộ mọi thành tựu kinh tế, khoa học công nghệ mà nhân loại đạt được dưới chủ nghĩa tư bản",
+   "Xác lập vị trí thống trị của quan hệ sản xuất tư bản chủ nghĩa làm mục tiêu cuối cùng của thời kỳ quá độ",
+   "Quá độ trực tiếp từ một nước tư bản phát triển cao lên chủ nghĩa xã hội"
+  ],
+  "answer": 0,
+  "explanation": "Việt Nam bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, song tiếp thu, kế thừa những thành tựu tiến bộ để phát triển nhanh lực lượng sản xuất.",
+  "section": "Chương 3, I.4.c Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "quote": "Con đường đi lên chủ nghĩa xã hội ở Việt Nam là sự phát triển quá độ lên chủ nghĩa xã hội, bổ qua chế độ (hình thái kinh tế - xã hội) tư bản chủ nghĩa, bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa"
+ },
+ {
+  "question": "Trong tác phẩm *Sự kết thúc của lịch sử và con người cuối cùng*, học giả F. Fukuyama đã đưa ra luận điểm nào nhằm bảo vệ chế độ tư bản phương Tây?",
+  "options": [
+   "Chủ nghĩa tư bản tất yếu sẽ bị thay thế bởi hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+   "Nguyên nhân căn bản của mọi xung đột quốc tế tương lai là sự va chạm giữa 7 nền văn minh",
+   "Chế độ tự do dân chủ kiểu phương Tây là điểm cuối cùng của sự phát triển hình thái ý thức con người và hình thức thống trị cuối cùng của nhân loại",
+   "Lịch sử nhân loại chia thành ba làn sóng văn minh là nông nghiệp, công nghiệp và hậu công nghiệp"
+  ],
+  "answer": 2,
+  "explanation": "Fukuyama coi sự sụp đổ của Liên Xô, Đông Âu là sự cáo chung của lịch sử; thực tế các khủng hoảng tài chính toàn cầu và bất bình đẳng sau đó đã bác bỏ tín điều này. Ba phương án còn lại là của C. Mác, Huntington và Toffler.",
+  "section": "Chương 3, I.4.c Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "quote": "Fukuyama khẳng định chế độ tự do dân chủ kiểu phương Tây, mặc dù chưa phải là hoàn mỹ, song là điểm cuối cùng của sự phát triển hình thái ý thức con người, cũng là hình thức thống trị cuối cùng của nhân loại."
+ },
+ {
+  "question": "Học giả Samuel P. Huntington trong học thuyết \"Sự va chạm của các nền văn minh\" đã mắc sai lầm nào khi lý giải xu hướng vận động của thế giới hiện đại?",
+  "options": [
+   "Coi đấu tranh giai cấp là động lực trực tiếp duy nhất của mọi biến đổi xã hội",
+   "Phủ nhận hoàn toàn sự tồn tại của các nền văn hóa và tôn giáo trên thế giới",
+   "Cho rằng toàn cầu hóa sẽ xóa nhòa mọi sự khác biệt văn minh ngay lập tức",
+   "Quá đề cao yếu tố văn minh, coi văn hóa là nguyên nhân căn bản của xung đột mà xem nhẹ kinh tế, chính trị và quân sự"
+  ],
+  "answer": 3,
+  "explanation": "Huntington quy xung đột toàn cầu về văn hóa giữa các nền văn minh, bỏ qua xung đột ngay trong một nền văn minh hay một quốc gia và xem nhẹ vai trò của kinh tế, chính trị, quân sự.",
+  "section": "Chương 3, I.4.c Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "quote": "Huntington đã quá đề cao yếu tố văn minh trong khi nói đến xu hướng vận động của xã hội, đặc biệt trong xã hội hiện đại mà xem nhẹ các yếu tố khác cũng vô cùng quan trọng là kinh tế, chính trị và quân sự."
+ },
+ {
+  "question": "Theo giáo trình, việc một số người dùng cách tiếp cận \"ba làn sóng\" (nền văn minh) của Alvin Toffler để thay thế học thuyết hình thái kinh tế - xã hội mắc sai lầm cơ bản nào?",
+  "options": [
+   "Tuyệt đối hóa yếu tố kiến trúc thượng tầng mà phủ nhận vai trò của khoa học công nghệ",
+   "Tuyệt đối hóa yếu tố lực lượng sản xuất, xem nhẹ quan hệ sản xuất và kiến trúc thượng tầng",
+   "Chỉ nghiên cứu chế độ chiếm hữu nô lệ mà bỏ qua văn minh công nghiệp",
+   "Phủ nhận sự tồn tại của nền văn minh nông nghiệp và văn minh tin học"
+  ],
+  "answer": 1,
+  "explanation": "Cách tiếp cận nền văn minh cập nhật được khoa học - công nghệ nhưng khi thay thế hình thái kinh tế - xã hội sẽ bỏ qua quan hệ sản xuất và kiến trúc thượng tầng, không thấy được động lực phát triển xã hội.",
+  "section": "Chương 3, I.4.c Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "quote": "Học thuyết hình thái kinh tế - xã hội cũng là cơ sở lý luận khoa học để phê phán quan điểm tuyệt đối hóa cách tiếp cận xã hội bằng các nền văn minh của Alvin Toffler."
+ },
+ {
+  "question": "Trong thư gửi G. Vâyđơmayơ ngày 5/3/1852, C. Mác đã khẳng định điểm mới nào trong lý luận của mình về giai cấp?",
+  "options": [
+   "Sự tồn tại của giai cấp chỉ gắn với giai đoạn lịch sử nhất định của sản xuất; đấu tranh giai cấp tất yếu dẫn đến chuyên chính vô sản để tiến tới xã hội không có giai cấp",
+   "Các giai cấp tồn tại vĩnh viễn cùng với lịch sử loài người và không bao giờ bị thủ tiêu",
+   "Chính C. Mác là người đầu tiên phát hiện ra sự tồn tại thực tế của các giai cấp và đấu tranh giai cấp trong lịch sử",
+   "Nền chuyên chính vô sản là mục đích cuối cùng nhằm duy trì vĩnh viễn sự phân chia giai cấp"
+  ],
+  "answer": 0,
+  "explanation": "C. Mác khái quát ba điểm mới: giai cấp gắn với giai đoạn sản xuất nhất định; đấu tranh giai cấp tất yếu dẫn đến chuyên chính vô sản; chuyên chính vô sản là bước quá độ tiến tới xã hội không còn giai cấp.",
+  "section": "Chương 3, II.1 Giai cấp và đấu tranh giai cấp",
+  "quote": "1) sự tồn tại của các giai cấp chỉ gắn với những giai đoạn phát triển lịch sử nhất định của sản xuất, 2) đấu tranh giai cấp tất yếu dẫn đến chuyên chính vô sản, 3) bản thân nền chuyên chính này chỉ là bước quá độ tiến tới thủ tiêu mọi giai cấp và tiến tới xã hội không có giai cấp"
+ },
+ {
+  "question": "Thực chất hạn chế của các lý thuyết xã hội học tư sản khi định nghĩa về giai cấp là gì?",
+  "options": [
+   "Gắn chặt khái niệm giai cấp với chế độ tư hữu tư liệu sản xuất",
+   "Chỉ nghiên cứu các giai cấp trong xã hội cộng sản nguyên thủy",
+   "Dùng những tiêu chuẩn chủ quan như mức sống, uy tín xã hội và lẩn tránh vấn đề sở hữu tư liệu sản xuất chủ yếu",
+   "Thừa nhận sự bóc lột lao động giữa các tập đoàn người trong sản xuất"
+  ],
+  "answer": 2,
+  "explanation": "Các học thuyết tư sản dựa trên tiêu chuẩn lựa chọn chủ quan nhằm làm mờ sự khác biệt và đối kháng giai cấp, qua đó biện hộ cho sự tồn tại của các giai cấp thống trị, bóc lột.",
+  "section": "Chương 3, II.1.a Giai cấp",
+  "quote": "Các lý thuyết đó dựa trên những tiêu chuẩn lựa chọn một cách chủ quan để thay thế cho những đặc trưng khách quan của giai cấp. Về thực chất, họ tránh đụng đến các vấn đề cơ bản, đặc biệt là vấn đề sở hữu tư liệu sản xuất chủ yếu của xã hội"
+ },
+ {
+  "question": "Theo phân tích của giáo trình dựa trên định nghĩa giai cấp của V.I. Lênin, khẳng định nào sau đây là ĐÚNG về quan hệ giữa phương thức sản xuất và giai cấp?",
+  "options": [
+   "Bất kỳ phương thức sản xuất nào trong lịch sử cũng đều sản sinh ra các giai cấp đối kháng",
+   "Giai cấp ra đời ngẫu nhiên do yếu tố tâm lý và uy tín cá nhân, không liên quan đến phương thức sản xuất",
+   "Trong xã hội cộng sản nguyên thủy đã tồn tại hai giai cấp đối kháng là chủ nô và nô lệ",
+   "Chỉ những phương thức sản xuất chứa đựng điều kiện vật chất tạo ra sự đối lập về lợi ích mới sản sinh ra giai cấp"
+  ],
+  "answer": 3,
+  "explanation": "Trong lịch sử, cộng sản nguyên thủy không có giai cấp; chỉ các phương thức sản xuất chiếm hữu nô lệ, phong kiến và tư bản chủ nghĩa mới có điều kiện vật chất sinh ra các giai cấp đối kháng.",
+  "section": "Chương 3, II.1.a Giai cấp",
+  "quote": "Tuy nhiên, không phải bất cứ phương thức sản xuất nào trong lịch sử cũng sản sinh ra giai cấp, mà chỉ có những phương thức sản xuất chứa đựng những điều kiện vật chất tạo ra sự đối lập về lợi ích giữa các tập đoàn người mới sản sinh ra giai cấp."
+ },
+ {
+  "question": "Trong kết cấu xã hội - giai cấp ở buổi đầu xã hội tư bản chủ nghĩa, địa chủ và nông nô thuộc bộ phận nào?",
+  "options": [
+   "Hai giai cấp cơ bản gắn với phương thức sản xuất thống trị",
+   "Những giai cấp không cơ bản gắn với phương thức sản xuất tàn dư",
+   "Những giai cấp không cơ bản gắn với phương thức sản xuất mầm mống",
+   "Các tầng lớp trung gian hoàn toàn đứng ngoài mọi quan hệ sản xuất"
+  ],
+  "answer": 1,
+  "explanation": "Trong buổi đầu xã hội tư bản, hai giai cấp cơ bản là tư sản và vô sản; còn địa chủ và nông nô là giai cấp không cơ bản gắn với phương thức sản xuất phong kiến tàn dư và sẽ tàn lụi dần.",
+  "section": "Chương 3, II.1.a Giai cấp",
+  "quote": "Những giai cấp không cơ bản là những giai cấp gắn với phương thức sản xuất tàn dư, hoặc mầm mống trong xã hội. Những giai cấp không cơ bản gắn với phương thức sản xuất tàn dư, như nô lệ trong buổi đầu xã hội phong kiến; địa chủ và nông nô trong buổi đầu xã hội tư bản..."
+ },
+ {
+  "question": "Theo giáo trình, đặc điểm của các tầng lớp, nhóm xã hội trung gian (như trí thức, nhân sĩ, giới tu hành) trong xã hội có giai cấp là gì?",
+  "options": [
+   "Không có địa vị kinh tế độc lập, luôn bị phân hóa và tùy điều kiện lịch sử cụ thể có thể phục vụ cho giai cấp này hoặc giai cấp khác",
+   "Luôn giữ địa vị kinh tế độc lập và thống trị toàn bộ phương thức sản xuất",
+   "Hoàn toàn không chịu tác động của sự vận động nền sản xuất vật chất xã hội",
+   "Là hai giai cấp cơ bản đặc trưng cho mọi hình thái kinh tế - xã hội"
+  ],
+  "answer": 0,
+  "explanation": "Dù không có địa vị kinh tế độc lập, các tầng lớp trung gian vẫn có vai trò quan trọng trong sự phát triển xã hội và luôn phân hóa dưới tác động của nền sản xuất vật chất.",
+  "section": "Chương 3, II.1.a Giai cấp",
+  "quote": "Mặc dù các tầng lớp, nhóm xã hội không có địa vị kinh tế độc lập, song nó có vai trò quan trọng trong sự phát triển của xã hội nói chung và tùy thuộc vào điều kiện lịch sử cụ thể mà nó có thể phục vụ cho giai cấp này, hoặc giai cấp khác."
+ },
+ {
+  "question": "Theo quan điểm duy vật lịch sử, mục đích cao nhất mà một cuộc đấu tranh giai cấp cần đạt được là gì?",
+  "options": [
+   "Tiêu diệt về mặt sinh học mọi thành viên của giai cấp đối lập",
+   "Thay thế sự thống trị của một cá nhân này bằng một cá nhân khác mà giữ nguyên quan hệ sản xuất cũ",
+   "Giải phóng lực lượng sản xuất khỏi sự kìm hãm của những quan hệ sản xuất lỗi thời để phát triển lực lượng sản xuất và xã hội",
+   "Duy trì vĩnh viễn sự đối kháng giữa các tập đoàn người trong sản xuất"
+  ],
+  "answer": 2,
+  "explanation": "Đấu tranh giai cấp là phương thức giải quyết mâu thuẫn giữa lực lượng sản xuất phát triển với quan hệ sản xuất lỗi thời; đánh đổ giai cấp thống trị chỉ là bước tất yếu để mở đường cho lực lượng sản xuất.",
+  "section": "Chương 3, II.1.b Đấu tranh giai cấp",
+  "quote": "Mục đích cao nhất mà một cuộc đấu tranh giai cấp cần đạt được không phải là đánh đổ một giai cấp cụ thể, mà là giải phóng lực lượng sản xuất khỏi sự kìm hãm của những quan hệ sản xuất đã lỗi thời, tạo điều kiện để đẩy nhanh sự phát triển của lực lượng sản xuất và phát triển xã hội."
+ },
+ {
+  "question": "Điền vào chỗ trống theo giáo trình: \"Liên minh giai cấp có tính chiến lược lâu dài khi các giai cấp có lợi ích căn bản thống nhất với nhau. Ngược lại, sẽ là ... khi dựa trên cơ sở sự thống nhất về những lợi ích trước mắt không cơ bản.\"",
+  "options": [
+   "đối kháng không thể điều hòa",
+   "liên minh tự phát",
+   "sách lược vô thời hạn",
+   "sách lược tạm thời"
+  ],
+  "answer": 3,
+  "explanation": "Cơ sở của liên minh giai cấp là sự thống nhất về lợi ích: thống nhất lợi ích căn bản tạo nên liên minh chiến lược lâu dài, còn thống nhất lợi ích trước mắt không cơ bản chỉ là sách lược tạm thời.",
+  "section": "Chương 3, II.1.b Đấu tranh giai cấp",
+  "quote": "Ngược lại, sẽ là sách lược tạm thời khi dựa trên cơ sở sự thống nhất về những lợi ích trước mắt không cơ bản."
+ },
+ {
+  "question": "Nhận định nào sau đây là KHÔNG đúng về vai trò động lực của đấu tranh giai cấp trong lịch sử xã hội có giai cấp?",
+  "options": [
+   "Đấu tranh giai cấp là động lực trực tiếp và quan trọng của sự phát triển xã hội có giai cấp",
+   "Đấu tranh giai cấp chỉ có vai trò trong thời điểm nổ ra cách mạng, không có tác dụng trong thời kỳ tiến hóa xã hội",
+   "Đấu tranh giai cấp không những cải tạo xã hội mà còn cải tạo bản thân các giai cấp cách mạng",
+   "Đấu tranh giai cấp của giai cấp vô sản là \"đòn bẩy vĩ đại nhất\" trong lịch sử xã hội có giai cấp"
+  ],
+  "answer": 1,
+  "explanation": "Ngay trong thời kỳ tiến hóa xã hội (trong phạm vi vận động của một hình thái kinh tế - xã hội), đấu tranh giai cấp vẫn thường xuyên thúc đẩy kinh tế, chính trị, văn hóa, tư tưởng phát triển.",
+  "section": "Chương 3, II.1.b Đấu tranh giai cấp",
+  "quote": "Vai trò là động lực của đấu tranh giai cấp còn được thể hiện trong những thời kỳ tiến hóa xã hội. Ngay trong phạm vi vận động của một hình thái kinh tế - xã hội, đấu tranh giai cấp thường xuyên tác động thúc đẩy sự phát triển mọi mặt của đời sống xã hội."
+ },
+ {
+  "question": "Khi giai cấp vô sản chưa giành được chính quyền, mục đích chủ yếu của hình thức đấu tranh tư tưởng là gì?",
+  "options": [
+   "Đòi tăng lương, giảm giờ làm và cải thiện điều kiện sinh hoạt hằng ngày cho công nhân",
+   "Tham gia nghị viện tư sản để tổ chức bãi công chính trị giành chính quyền",
+   "Đập tan hệ tư tưởng tư sản, khắc phục tư tưởng lạc hậu và vũ trang cho quần chúng chủ nghĩa Mác - Lênin",
+   "Quản lý trực tiếp bộ máy nhà nước pháp quyền xã hội chủ nghĩa"
+  ],
+  "answer": 2,
+  "explanation": "Đấu tranh đòi tăng lương, giảm giờ làm là đấu tranh kinh tế; tham gia nghị viện hay bãi công chính trị thuộc đấu tranh chính trị; còn đấu tranh tư tưởng nhằm truyền bá hệ tư tưởng khoa học và chống các trào lưu lệch lạc.",
+  "section": "Chương 3, II.1.c Đấu tranh giai cấp của giai cấp vô sản",
+  "quote": "Đấu tranh tư tưởng có mục đích đập tan hệ tư tưởng của giai cấp tư sản, khắc phục những ảnh hưởng của tư tưởng, tâm lý, tập quán lạc hậu trong phong trào cách mạng; vũ trang cho họ hệ tư tưởng cách mạng và khoa học của giai cấp công nhân, đó là chủ nghĩa Mác - Lênin."
+ },
+ {
+  "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay, những tiêu cực tư tưởng, tâm lý lạc hậu cần đấu tranh loại bỏ KHÔNG chỉ là tàn dư của xã hội cũ mà còn nảy sinh từ yếu tố nào?",
+  "options": [
+   "Chế độ công hữu về tư liệu sản xuất đã hoàn thiện tuyệt đối",
+   "Mặt trái của quá trình phát triển kinh tế thị trường",
+   "Việc xóa bỏ hoàn toàn nền sản xuất nhỏ từ lâu",
+   "Sự thống nhất hoàn toàn về lợi ích giữa mọi lực lượng trong và ngoài nước"
+  ],
+  "answer": 1,
+  "explanation": "Bên cạnh tàn dư phong kiến, tư sản, thực dân, các tư tưởng và tâm lý lạc hậu còn nảy sinh từ mặt trái của kinh tế thị trường; chúng không tự động mất đi mà phải loại bỏ qua đấu tranh giai cấp.",
+  "section": "Chương 3, II.1.c Đấu tranh giai cấp của giai cấp vô sản",
+  "quote": "Mặt khác, còn có các tư tưởng, tâm lý lạc hậu nảy sinh chính trong điều kiện phát triển kinh tế thị trường, đó là những tiêu cực do mặt trái của kinh tế thị trường sinh ra."
+ },
+ {
+  "question": "Trong thiết chế xã hội thị tộc, quyền lực của tù trưởng, tộc trưởng và lãnh tụ quân sự có đặc điểm nào sau đây?",
+  "options": [
+   "Được bảo đảm bằng bộ máy nhà nước, quân đội và pháp luật cưỡng chế chuyên nghiệp",
+   "Được truyền ngôi cha truyền con nối suốt đời và không thể bị thay thế",
+   "Gắn với quyền tư hữu tuyệt đối về đất đai và công cụ sản xuất của thị tộc",
+   "Dựa trên uy tín, đạo đức cá nhân; do các thành viên bầu ra và có thể bị bãi miễn"
+  ],
+  "answer": 3,
+  "explanation": "Thị tộc là thiết chế xã hội đầu tiên khi chưa có giai cấp và nhà nước; mọi thành viên đều bình đẳng về quyền lợi và nghĩa vụ, có quyền bầu và bãi miễn người đứng đầu.",
+  "section": "Chương 3, II.2.a Các hình thức cộng đồng người trước khi hình thành dân tộc",
+  "quote": "Quyển lực của tù trưởng, tộc trưởng, lãnh tụ quân sự được thực hiện dựa trên cơ sở của uy tín, đạo đức cá nhân của họ. Tù trưởng, tộc trưởng, lãnh tụ quân sự là do các thành viên của thị tộc bầu ra và họ có thể bị bãi miễn nếu không thực hiện được vai trò của mình."
+ },
+ {
+  "question": "So với thị tộc và bộ lạc, sự ra đời của bộ tộc đánh dấu bước chuyển biến căn bản nào trong lịch sử các hình thức cộng đồng người?",
+  "options": [
+   "Lần đầu tiên xuất hiện cộng đồng người hình thành không theo huyết thống mà dựa trên liên hệ về kinh tế, lãnh thổ và văn hóa",
+   "Lần đầu tiên xóa bỏ hoàn toàn sự phân chia giai cấp và nhà nước trong xã hội",
+   "Lần đầu tiên mọi thành viên đều có chung một tổ tiên huyết thống duy nhất",
+   "Lần đầu tiên hình thành nền kinh tế tư bản chủ nghĩa thống nhất trên phạm vi toàn cầu"
+  ],
+  "answer": 0,
+  "explanation": "Bộ tộc hình thành khi xã hội có giai cấp và nhà nước, do nhiều bộ lạc không cùng huyết thống liên kết trên một lãnh thổ ổn định, dựa trên mối liên hệ kinh tế, lãnh thổ và văn hóa.",
+  "section": "Chương 3, II.2.a Các hình thức cộng đồng người trước khi hình thành dân tộc",
+  "quote": "Với sự ra đời của bộ tộc, lần đầu tiên trong lịch sử nhân loại có một hình thức cộng đồng người được hình thành không theo huyết thống mà dựa trên những mối liên hệ về kinh tế, lãnh thổ và văn hóa, mặc dù những mối liên hệ đó còn chưa thực sự phát triển."
+ },
+ {
+  "question": "Khái niệm \"dân tộc\" được sử dụng theo hai nghĩa rộng và hẹp như thế nào trong giáo trình?",
+  "options": [
+   "Nghĩa rộng chỉ thị tộc và bộ lạc; nghĩa hẹp chỉ bộ tộc",
+   "Nghĩa rộng chỉ các cộng đồng tộc người thiểu số; nghĩa hẹp chỉ liên minh các quốc gia",
+   "Nghĩa rộng (nation) chỉ quốc gia - dân tộc; nghĩa hẹp (ethnic group) chỉ các cộng đồng tộc người đa số và thiểu số trong một quốc gia",
+   "Nghĩa rộng chỉ các giai cấp thống trị; nghĩa hẹp chỉ các tầng lớp trung gian"
+  ],
+  "answer": 2,
+  "explanation": "Quốc gia - dân tộc (như Việt Nam, Anh, Pháp) được cấu thành từ các cộng đồng tộc người đa số và thiểu số (như Kinh, Tày, Nùng, Êđê, Khmer).",
+  "section": "Chương 3, II.2.b Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "quote": "Khái niệm dân tộc được sử dụng theo hai nghĩa: Theo nghĩa rộng (nation) dùng để chỉ quốc gia - các quốc gia, dân tộc trên thế giới (như Việt Nam, Campuchia, Anh, Pháp...). Theo nghĩa hẹp (ethnle, ethnic group) dùng để chỉ cộng đồng tộc người - các dân tộc đa số và thiểu số trong một quốc gia"
+ },
+ {
+  "question": "Điền cụm từ thích hợp vào chỗ trống theo luận điểm của Ph. Ăngghen: \"Tác nhân cơ bản dẫn tới việc chuyển từ hình thức cộng đồng trước dân tộc sang dân tộc là ...\"",
+  "options": [
+   "tác nhân huyết thống",
+   "tác nhân kinh tế",
+   "tác nhân tôn giáo",
+   "tác nhân địa lý tự nhiên"
+  ],
+  "answer": 1,
+  "explanation": "Chính những mối liên hệ kinh tế thường xuyên, mạnh mẽ và đặc biệt là mối liên hệ thị trường đã phá vỡ sự cát cứ, gắn kết cộng đồng người thành dân tộc thống nhất và bền vững.",
+  "section": "Chương 3, II.2.b Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "quote": "Ph. Ăngghen đã chứng minh rằng, tác nhân cơ bản dẫn tới việc chuyển từ hình thức cộng đồng trước dân tộc sang dân tộc là tác nhân kinh tế."
+ },
+ {
+  "question": "Trong các đặc trưng cơ bản của dân tộc, đặc trưng nào dùng để phân biệt dân tộc - quốc gia với dân tộc theo nghĩa các cộng đồng tộc người (đa số hay thiểu số)?",
+  "options": [
+   "Có phong tục, tập quán riêng",
+   "Có tiếng nói riêng của cộng đồng",
+   "Có chung nguồn gốc lịch sử lâu đời",
+   "Có một nhà nước và pháp luật thống nhất"
+  ],
+  "answer": 3,
+  "explanation": "Mỗi tộc người trong một quốc gia đa dân tộc có thể có tiếng nói, văn hóa riêng nhưng không có nhà nước và pháp luật riêng; đặc trưng có một nhà nước và pháp luật thống nhất thuộc về dân tộc - quốc gia.",
+  "section": "Chương 3, II.2.b Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "quote": "Đây là một đặc trưng của dân tộc - quốc gia để phân biệt với dân tộc theo nghĩa là các dân tộc - tộc người (đa số hay thiểu số)."
+ },
+ {
+  "question": "Điểm đặc thù trong sự hình thành dân tộc ở Việt Nam (và một số nước phương Đông như Trung Quốc, Ấn Độ) so với Tây Âu là gì?",
+  "options": [
+   "Dân tộc được hình thành rất sớm trong lịch sử, không gắn với sự ra đời của chủ nghĩa tư bản",
+   "Dân tộc chỉ hình thành sau khi chủ nghĩa tư bản phát triển mạnh mẽ và xóa bỏ chế độ phong kiến",
+   "Dân tộc ra đời muộn hơn nhiều so với cuộc cách mạng công nghiệp ở châu Âu",
+   "Quá trình hình thành dân tộc tách rời hoàn toàn nhu cầu chống ngoại xâm và cải tạo thiên nhiên"
+  ],
+  "answer": 0,
+  "explanation": "Khác với Tây Âu gắn với sự phát triển của chủ nghĩa tư bản, dân tộc Việt Nam hình thành rất sớm gắn với yêu cầu dựng nước, giữ nước, chống ngoại xâm và cải tạo thiên nhiên.",
+  "section": "Chương 3, II.2.b Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "quote": "Sự hình thành các quốc gia, dân tộc ở phương Đông có tính đặc thù riêng. Thực tiễn lịch sử cho thấy, ở Trung Quốc, Ấn Độ, Việt Nam... dân tộc được hình thành rất sớm, không gắn với sự ra đời của chủ nghĩa tư bản."
+ },
+ {
+  "question": "Khi so sánh tiến trình lịch sử tồn tại của giai cấp và dân tộc, khẳng định nào sau đây là ĐÚNG?",
+  "options": [
+   "Dân tộc xuất hiện trước giai cấp hàng nghìn năm và mất đi đồng thời với giai cấp",
+   "Giai cấp có trước dân tộc hàng nghìn năm; khi giai cấp mất đi, dân tộc vẫn còn tồn tại lâu dài",
+   "Mỗi dân tộc chỉ bao gồm duy nhất một giai cấp và một giai cấp chỉ tồn tại trong một dân tộc",
+   "Giai cấp và dân tộc xuất hiện cùng một thời điểm trong xã hội cộng sản nguyên thủy"
+  ],
+  "answer": 1,
+  "explanation": "Giai cấp ra đời từ xã hội chiếm hữu nô lệ, sớm hơn dân tộc hàng nghìn năm; trong tương lai khi xã hội không còn giai cấp, cộng đồng dân tộc vẫn tồn tại lâu dài.",
+  "section": "Chương 3, II.3.a Quan hệ giai cấp - dân tộc",
+  "quote": "Trong lịch sử nhân loại, giai cấp có trước dân tộc hàng nghìn năm. Khi giai cấp mất đi, dân tộc vẫn còn tổn tại lâu dài."
+ },
+ {
+  "question": "Vì sao chủ nghĩa Mác khẳng định muốn xóa bỏ triệt để ách áp bức dân tộc thì phải xóa bỏ chế độ người bóc lột người?",
+  "options": [
+   "Vì vấn đề dân tộc hoàn toàn độc lập với mọi quan hệ giai cấp và sở hữu kinh tế",
+   "Vì áp bức dân tộc là nguyên nhân duy nhất sinh ra mọi giai cấp trong xã hội",
+   "Vì áp bức giai cấp là nguyên nhân căn bản của áp bức dân tộc",
+   "Vì giai cấp tư sản sau khi thống trị luôn đặt lợi ích dân tộc bị áp bức lên trên lợi nhuận"
+  ],
+  "answer": 2,
+  "explanation": "Khi giai cấp thống trị trở nên lỗi thời và tìm kiếm lợi nhuận qua xâm lược, lợi ích giai cấp của nó đối lập với lợi ích dân tộc; do đó xóa bỏ bóc lột giai cấp mới giải quyết tận gốc áp bức dân tộc.",
+  "section": "Chương 3, II.3.a Quan hệ giai cấp - dân tộc",
+  "quote": "Áp bức giai cấp là nguyên nhân căn bản của áp bức dân tộc. Vì vậy, đánh đổ giai cấp tư sản không những chỉ vì lợi ích của giai cấp vô sản và nhân dân lao động mà còn vì lợi ích của dân tộc."
+ },
+ {
+  "question": "Từ những năm 20 của thế kỷ XX, Chủ tịch Hồ Chí Minh đã chỉ ra chân lý nào về mối quan hệ giữa giải phóng giai cấp và giải phóng dân tộc ở các nước thuộc địa và phụ thuộc?",
+  "options": [
+   "Phải chờ cách mạng vô sản ở chính quốc thành công trước thì thuộc địa mới có thể tự giải phóng",
+   "Chỉ cần giải phóng giai cấp công nhân trước mà không cần giải quyết nhiệm vụ độc lập dân tộc",
+   "Giải phóng dân tộc ở thuộc địa hoàn toàn tách rời con đường cách mạng vô sản",
+   "Sự nghiệp giải phóng giai cấp ở thuộc địa phải được bắt đầu từ sự nghiệp giải phóng dân tộc"
+  ],
+  "answer": 3,
+  "explanation": "Khi dân tộc mất độc lập thì công nhân và nhân dân lao động cũng chịu ách nô lệ ngoại bang; vì vậy ở thuộc địa phải đi từ giải phóng dân tộc gắn với con đường cách mạng vô sản.",
+  "section": "Chương 3, II.3.a Quan hệ giai cấp - dân tộc",
+  "quote": "Từ những năm 20 của thế kỷ XX, Chủ tịch Hồ Chí Minh đã chỉ rõ một chân lý là ở các nước thuộc địa và phụ thuộc, sự nghiệp giải phóng giai cấp phải được bắt đầu từ sự nghiệp giải phóng dân tộc"
+ },
+ {
+  "question": "Theo chủ nghĩa duy vật lịch sử, cơ sở đích thực của sự thống nhất cộng đồng nhân loại là gì?",
+  "options": [
+   "Bản chất xã hội của con người và loài người",
+   "Bản tính sinh học tộc loại trừu tượng tách rời lịch sử",
+   "Ý chí chủ quan của các tập đoàn người đặc quyền, đặc lợi",
+   "Sự đồng nhất về ngôn ngữ và lãnh thổ của toàn cầu"
+  ],
+  "answer": 0,
+  "explanation": "Khác với quan niệm duy vật cũ hay tư sản phi lịch sử chỉ dừng ở bản chất tộc loại trừu tượng, chủ nghĩa duy vật lịch sử lấy bản chất xã hội của con người làm tiêu chí phân biệt với loài vật và làm cơ sở thống nhất nhân loại.",
+  "section": "Chương 3, II.3.b Quan hệ giai cấp, dân tộc với nhân loại",
+  "quote": "Chủ nghĩa duy vật lịch sử đã chỉ ra bản chất xã hội của con người và loài người, coi đó là tiêu chí cơ bản để phân biệt loài người với loài vật và là cơ sở của sự thống nhất cộng đồng nhân loại."
+ },
+ {
+  "question": "Trong mối quan hệ biện chứng giữa giai cấp, dân tộc và nhân loại hiện nay, vì sao sự nghiệp giải phóng của giai cấp công nhân không chỉ mang ý nghĩa giải phóng một giai cấp?",
+  "options": [
+   "Vì giai cấp công nhân chỉ bảo vệ lợi ích riêng của quốc gia mình, tách rời lợi ích nhân loại",
+   "Vì lợi ích của giai cấp công nhân đối lập hoàn toàn với lợi ích của dân tộc",
+   "Vì giai cấp công nhân có lợi ích phù hợp với lợi ích căn bản của dân tộc và nhân loại nên giải phóng mình phải đồng thời giải phóng dân tộc và toàn nhân loại",
+   "Vì giai cấp công nhân duy trì chế độ tư hữu để giải quyết các vấn đề toàn cầu"
+  ],
+  "answer": 2,
+  "explanation": "Lợi ích căn bản của giai cấp công nhân thống nhất với lợi ích của dân tộc và tiến bộ nhân loại, nên cuộc đấu tranh của giai cấp công nhân là sự nghiệp giải phóng xã hội và giải phóng con người nói chung.",
+  "section": "Chương 3, II.3.b Quan hệ giai cấp, dân tộc với nhân loại",
+  "quote": "Giai cấp công nhân là giai cấp có lợi ích phù hợp với lợi ích căn bản của dân tộc và nhân loại hiện nay, do vậy muốn giải phóng mình giai cấp công nhân phải đồng thời giải phóng dân tộc và giải phóng toàn nhân loại."
+ }
+]
