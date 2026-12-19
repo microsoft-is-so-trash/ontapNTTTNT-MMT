@@ -1,0 +1,467 @@
+[
+ {
+  "id": "triet-c2-0089",
+  "textbook_answer": 3,
+  "explanation": "Khả năng là phạm trù chỉ cái hiện chưa xảy ra, chưa tồn tại trong thực tế nhưng sẽ xuất hiện và tồn tại thực sự khi có điều kiện thích hợp. Khác với hiện thực là cái đang có, và tất nhiên/ngẫu nhiên là các mối liên hệ quy định xu hướng xảy ra.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Khả năng và hiện thực)",
+  "quote": "Một cách đơn giản hơn, khả năng là cái hiện chưa xảy ra, nhưng nhất định sẽ xảy ra khi có điều kiện thích hợp."
+ },
+ {
+  "id": "triet-c2-0090",
+  "textbook_answer": 1,
+  "explanation": "Hiện thực là phạm trù dùng để chỉ những cái đang có, đang tồn tại trong thực tế (bao gồm cả sự vật vật chất tồn tại khách quan và các hiện tượng chủ quan tồn tại trong ý thức), không chỉ riêng hiện thực khách quan.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Khả năng và hiện thực)",
+  "quote": "Hiện thực là cái đang có, đang tồn tại, gồm tất cả các sự vật, hiện tượng vật chất đang tổn tại khách quan trong thực tế và các hiện tượng chủ quan đang tổn tại trong ý thức"
+ },
+ {
+  "id": "triet-c2-0091",
+  "textbook_answer": 2,
+  "explanation": "Chủ nghĩa duy tâm chủ quan (như Berkeley) coi cảm giác của con người là nền tảng quyết định mối liên hệ giữa các đối tượng, khác với chủ nghĩa duy tâm khách quan quy về \"ý niệm tuyệt đối\".",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về mối liên hệ phổ biến)",
+  "quote": "Trước đây, các nhà duy tâm rút các mối liên hệ giữa các sự vật ra từ ý thức, tinh thần (Hegel cho rằng, ý niệm tuyệt đối là nền tảng của các mối liên hệ; còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+ },
+ {
+  "id": "triet-c2-0092",
+  "textbook_answer": 0,
+  "explanation": "Theo quy luật lượng - chất, chất của sự vật, hiện tượng là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên nó, làm cho nó là chính nó và phân biệt với sự vật, hiện tượng khác.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác"
+ },
+ {
+  "id": "triet-c2-0093",
+  "textbook_answer": 2,
+  "explanation": "Theo phép biện chứng duy vật, các cặp phạm trù là hình thức phản ánh những mối liên hệ phổ biến của thế giới khách quan, được hình thành và phát triển trong quá trình hoạt động nhận thức và thực tiễn cải tạo tự nhiên, xã hội của con người.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+  "quote": "Các cặp phạm trù hình thành và phát triển trong hoạt động nhận thức, hoạt động cải tạo tự nhiên, cải tạo xã hội của con người."
+ },
+ {
+  "id": "triet-c2-0094",
+  "textbook_answer": 2,
+  "explanation": "Lượng chỉ tính quy định vốn có của sự vật, hiện tượng về các phương diện như số lượng các yếu tố, quy mô tồn tại, trình độ phát triển, tốc độ và nhịp điệu vận động, phát triển.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Lượng là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận, ở đại lượng, ở tốc độ và nhịp điệu vận động và phát triển của sự vật, hiện tượng."
+ },
+ {
+  "id": "triet-c2-0095",
+  "textbook_answer": 2,
+  "explanation": "Theo quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại, sự thay đổi dần dần về lượng vượt quá giới hạn độ (tới điểm nút) sẽ dẫn đến sự chuyển hóa căn bản về chất thông qua bước nhảy.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Mọi đối tượng đều là sự thống nhất của hai mặt đối lập chất và lượng, những sự thay đổi dần dần về lượng vượt quá giới hạn của độ sẽ dẫn đến sự thay đổi căn bản về chất thông qua bước nhảy, chất mới ra đời tiếp tục tác động trở lại duy trì sự thay đổi của lượng."
+ },
+ {
+  "id": "triet-c2-0096",
+  "textbook_answer": 1,
+  "explanation": "Cái riêng không tồn tại cô lập mà luôn tồn tại trong mối liên hệ đưa đến cái chung, thông qua hàng nghìn sự chuyển hóa liên hệ với những cái riêng khác.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Cái riêng và cái chung)",
+  "quote": "Cái riêng “chỉ tồn tại trong mối liên hệ đưa đến cái chung” và có khả năng chuyển hóa ở những điều kiện phù hợp thành cái riêng bất kỳ khác."
+ },
+ {
+  "id": "triet-c2-0097",
+  "textbook_answer": 1,
+  "explanation": "Biện chứng khách quan dùng để chỉ biện chứng của bản thân thế giới vật chất tồn tại khách quan, độc lập với ý thức con người; còn biện chứng của tư duy phản ánh thế giới đó là biện chứng chủ quan.",
+  "section": "Chương 2, II.1.a Hai loại hình biện chứng",
+  "quote": "Biện chứng khách quan là khái niệm dùng để chỉ biện chứng của bản thân thế giới tôn tại khách quan, độc lập với ý thức con người."
+ },
+ {
+  "id": "triet-c2-0098",
+  "textbook_answer": 1,
+  "explanation": "Điểm nút là điểm giới hạn mà tại đó sự tích lũy thay đổi về lượng đã đạt tới chỗ phá vỡ độ cũ, làm chất của sự vật, hiện tượng thay đổi và bắt đầu xảy ra bước nhảy.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Điểm giới hạn mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút."
+ },
+ {
+  "id": "triet-c2-0099",
+  "textbook_answer": 3,
+  "explanation": "Giáo trình định nghĩa điểm nút là \"điểm giới hạn\" mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm chất biến đổi và bắt đầu xảy ra bước nhảy.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Điểm giới hạn mà tại đó sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút."
+ },
+ {
+  "id": "triet-c2-0100",
+  "textbook_answer": 2,
+  "explanation": "Bước nhảy là khái niệm chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra, kết thúc một giai đoạn biến đổi về lượng.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Bước nhảy là khái niệm dùng để chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra, là bước ngoặt cơ bản trong sự biến đổi về lượng."
+ },
+ {
+  "id": "triet-c2-0101",
+  "textbook_answer": 2,
+  "explanation": "Căn cứ vào quy mô và nhịp độ, bước nhảy được chia thành bước nhảy toàn bộ (làm thay đổi tất cả các mặt, bộ phận) và bước nhảy cục bộ (chỉ làm thay đổi một số mặt, bộ phận). Còn tức thời và dần dần là phân loại theo thời gian và cơ chế.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Căn cứ vào quy mô và nhịp độ của bước nhảy, có bước nhảy toàn bộ và bước nhảy cục bộ."
+ },
+ {
+  "id": "triet-c2-0102",
+  "textbook_answer": 2,
+  "explanation": "Trong quá trình phát triển của sự vật, hiện tượng, trong những điều kiện xác định, cái đơn nhất có thể chuyển hóa thành cái chung và ngược lại cái chung có thể chuyển hóa thành cái đơn nhất.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Cái riêng và cái chung)",
+  "quote": "Thứ ba, trong quá trình phát triển của sự vật, trong những điều kiện nhất định “cái đơn nhất” có thể biến thành “cái chung” và ngược lại “cái chung” có thể biến thành “cái đơn nhất”"
+ },
+ {
+  "id": "triet-c2-0103",
+  "textbook_answer": 0,
+  "explanation": "Theo phép biện chứng duy vật, không có cái riêng nào tồn tại tách rời tuyệt đối mà cái riêng chỉ tồn tại trong mối liên hệ đưa đến cái chung.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Cái riêng và cái chung)",
+  "quote": "Cái riêng “chỉ tồn tại trong mối liên hệ đưa đến cái chung” và có khả năng chuyển hóa ở những điều kiện phù hợp thành cái riêng bất kỳ khác."
+ },
+ {
+  "id": "triet-c2-0104",
+  "textbook_answer": 2,
+  "explanation": "Theo giáo trình, sự phát triển có 4 tính chất cơ bản: tính khách quan, tính phổ biến, tính kế thừa và tính đa dạng, phong phú.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về sự phát triển)",
+  "quote": "Phát triển có tính phổ biến, sự phát triển có mặt ở khắp mọi nơi trong các lĩnh vực tự nhiên, xã hội và tư duy. Phát triển có tính kế thừa, sự vật, hiện tượng mới ra đời không thể là sự phủ định tuyệt đối, phủ định sạch trơn, đoạn tuyệt một cách siêu hình đối với sự vật, hiện tượng cũ."
+ },
+ {
+  "id": "triet-c2-0105",
+  "textbook_answer": 1,
+  "explanation": "Theo nguyên lý về mối liên hệ phổ biến, mối liên hệ có 3 tính chất cơ bản: tính khách quan, tính phổ biến và tính đa dạng, phong phú.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về mối liên hệ phổ biến)",
+  "quote": "Phép biện chứng duy vật khẳng định tính khách quan của các mối liên hệ, tác động trong thế giới."
+ },
+ {
+  "id": "triet-c2-0106",
+  "textbook_answer": 1,
+  "explanation": "Căn cứ vào thời gian của sự thay đổi về chất và cơ chế của sự thay đổi đó, bước nhảy được chia thành bước nhảy tức thời và bước nhảy dần dần.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Căn cứ vào thời gian của sự thay đổi về chất và dựa trên cơ chế của sự thay đổi đó, có bước nhảy tức thời và bước nhảy dần dần."
+ },
+ {
+  "id": "triet-c2-0107",
+  "textbook_answer": 0,
+  "explanation": "Nếu không chú ý tích lũy đủ về lượng mà muốn thực hiện ngay các bước nhảy liên tục về chất sẽ rơi vào tư tưởng nôn nóng, đốt cháy giai đoạn (tả khuynh); ngược lại, ngại thực hiện bước nhảy khi lượng đã đủ là bảo thủ, trì trệ.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "tư tưởng nôn nóng thường biểu hiện ở chỗ không chú ý thỏa đáng đến sự tích lũy về lượng mà cho rằng sự phát triển của sự vật, hiện tượng chỉ là những bước nhảy liên tục"
+ },
+ {
+  "id": "triet-c2-0108",
+  "textbook_answer": 0,
+  "explanation": "Vì nội dung giữ vai trò quyết định đối với hình thức, nên về mặt phương pháp luận, muốn biến đổi sự vật, hiện tượng thì trước hết phải tác động làm thay đổi nội dung của nó.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Nội dung và hình thức)",
+  "quote": "do vậy, muốn biến đổi sự vật, hiện tượng thì trước hết phải tác động, làm thay đổi nội dung của nó."
+ },
+ {
+  "id": "triet-c2-0109",
+  "textbook_answer": 0,
+  "explanation": "Trong ba hình thức cơ bản của thực tiễn, hoạt động sản xuất vật chất là hình thức có sớm nhất, cơ bản nhất và quan trọng nhất vì nó quyết định sự tồn tại của con người và làm cơ sở cho các hình thức thực tiễn khác.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "trong đó, hoạt động sản xuất vật chất là hình thức thực tiễn có sớm nhất, cơ bản nhất, quan trọng nhất, vì ngay từ khi con người mới xuất hiện trên trái đất đã phải tiến hành sản xuất vật chất dù là giản đơn để tổn tại."
+ },
+ {
+  "id": "triet-c2-0110",
+  "textbook_answer": 1,
+  "explanation": "Ba hình thức cơ bản của thực tiễn gồm: hoạt động sản xuất vật chất, hoạt động chính trị - xã hội và hoạt động thực nghiệm khoa học. Các phương án còn lại không phải hình thức cơ bản của thực tiễn.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Thực tiễn tổn tại dưới nhiều hình thức khác nhau, ở những lĩnh vực khác nhau, nhưng gồm những hình thức cơ bản sau: hoạt động sản xuất vật chất; hoạt động chính trị xã hội và hoạt động thực nghiệm khoa học"
+ },
+ {
+  "id": "triet-c2-0111",
+  "textbook_answer": 3,
+  "explanation": "Mâu thuẫn bên trong là sự tác động qua lại giữa các mặt, các khuynh hướng đối lập nằm ngay trong chính mỗi sự vật, hiện tượng, giữ vai trò quy định trực tiếp quá trình vận động và phát triển của nó.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Mầu thuẫn bên trong là sự tác động qua lại giữa các mặt, các khuynh hướng... đối lập nằm trong chính mỗi sự vật, hiện tượng; có vai trò quy định trực tiếp quá trình vận động và phát triển của sự vật, hiện tượng."
+ },
+ {
+  "id": "triet-c2-0112",
+  "textbook_answer": 2,
+  "explanation": "Mâu thuẫn bên ngoài xuất hiện trong mối liên hệ giữa các sự vật, hiện tượng với nhau; nó ảnh hưởng đến sự phát triển nhưng phải thông qua mâu thuẫn bên trong mới phát huy tác dụng.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Mâu thuẫn bên ngoài xuất hiện trong mối liên hệ giữa các sự vật, hiện tượng với nhau; tuy cũng ảnh hưởng đến sự tổn tại và phát triển của chúng, nhưng phải thông qua mâu thuẫn bên trong mới phát huy tác dụng."
+ },
+ {
+  "id": "triet-c2-0113",
+  "textbook_answer": 3,
+  "explanation": "Mâu thuẫn đối kháng là mâu thuẫn giữa các giai cấp, tập đoàn người, lực lượng xã hội có lợi ích cơ bản đối lập nhau và không thể điều hòa được (như giữa giai cấp bóc lột và bị bóc lột).",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Mâu thuẫn đối kháng là mâu thuẫn giữa các giai cấp, tập đoàn người, lực lượng, xu hướng xã hội... có lợi ích cơ bản đối lập nhau và không thể điều hòa được."
+ },
+ {
+  "id": "triet-c2-0114",
+  "textbook_answer": 2,
+  "explanation": "Theo quan điểm duy vật biện chứng, phát triển là vận động đi lên từ thấp đến cao, từ chất cũ đến chất mới ở trình độ cao hơn, bao hàm cả sự thay đổi về lượng dẫn đến biến đổi về chất chứ không chỉ tăng giảm thuần túy về lượng.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về sự phát triển)",
+  "quote": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn."
+ },
+ {
+  "id": "triet-c2-0115",
+  "textbook_answer": null,
+  "explanation": "Theo đáp án gốc là \"Tính nhân quả\" (1), nhấn mạnh vai trò tất yếu của mối liên hệ nhân quả đối với các quy luật tự nhiên; tuy nhiên giáo trình không trích nguyên văn câu nói này của Ph. Ăngghen nên không đủ căn cứ kiểm chứng trực tiếp."
+ },
+ {
+  "id": "triet-c2-0116",
+  "textbook_answer": 1,
+  "explanation": "Tình huống trên thể hiện chuỗi quan hệ nhân quả: hoàn cảnh gia đình nghèo và sự nỗ lực chu cấp của cha mẹ là nguyên nhân thúc đẩy sinh viên cố gắng học tập để đạt kết quả là việc làm thu nhập cao.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Nguyên nhân và kết quả)",
+  "quote": "Nguyên nhân là phạm trù triết học dùng để chỉ sự tương tác lẫn nhau giữa các mặt trong một sự vật, hiện tượng hoặc giữa các sự vật, hiện tượng với nhau gây nên những biến đổi nhất định."
+ },
+ {
+  "id": "triet-c2-0117",
+  "textbook_answer": 1,
+  "explanation": "Phủ định biện chứng tạo tiền đề, điều kiện cho sự phát triển tiếp theo của sự vật (mang tính khách quan, phổ biến, tự thân và kế thừa), chứ không chấm dứt hoàn toàn quá trình phát triển như phủ định siêu hình.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật phủ định của phủ định)",
+  "quote": "Phủ định biện chứng là khái niệm dùng để chỉ sự phủ định làm tiền để, tạo điều kiện cho sự phát triển."
+ },
+ {
+  "id": "triet-c2-0118",
+  "textbook_answer": 0,
+  "explanation": "Quan điểm biện chứng duy vật khẳng định các sự vật, hiện tượng tồn tại trong mối liên hệ tác động qua lại, quy định, thâm nhập và chuyển hóa lẫn nhau một cách khách quan, phổ biến, đa dạng.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về mối liên hệ phổ biến)",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0119",
+  "textbook_answer": 3,
+  "explanation": "Chất của sự vật là sự thống nhất hữu cơ của các thuộc tính, yếu tố cơ bản tạo nên sự vật, quy định nó là chính nó và phân biệt với các sự vật khác.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng"
+ },
+ {
+  "id": "triet-c2-0120",
+  "textbook_answer": 1,
+  "explanation": "Phủ định biện chứng là vòng khâu tất yếu tạo tiền đề cho sự phát triển đi lên có tính kế thừa, không phải sự phủ định sạch trơn làm chấm dứt sự phát triển.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật phủ định của phủ định)",
+  "quote": "Phủ định biện chứng là khái niệm dùng để chỉ sự phủ định làm tiền để, tạo điều kiện cho sự phát triển."
+ },
+ {
+  "id": "triet-c2-0121",
+  "textbook_answer": 0,
+  "explanation": "Câu trích của Ph. Ăngghen (trong phần chủ nghĩa duy vật lịch sử, Chương 3) khẳng định vai trò quyết định của lao động: trên một ý nghĩa nào đó, lao động đã sáng tạo ra bản thân con người.",
+  "section": "Chương 3, I.1 Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "quote": "Ph. Ăngghen khẳng định rằng, trên một ý nghĩa cao nhất, “lao động đã sáng tạo ra bản thân con người”."
+ },
+ {
+  "id": "triet-c2-0122",
+  "textbook_answer": 2,
+  "explanation": "Đáp án gốc là \"Chủ thể\" (0) là sai so với giáo trình. Giáo trình trích nguyên văn luận điểm của V.I. Lênin khẳng định: \"Nhận thức là sự tiến gần mãi mãi và vô tận của tư duy đến khách thể\", do đó đáp án đúng phải là \"Tư duy\" (2).",
+  "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+  "quote": "Nhận thức là sự tiến gần mãi mãi và vô tận của tư duy đến khách thể."
+ },
+ {
+  "id": "triet-c2-0123",
+  "textbook_answer": 1,
+  "explanation": "Triết học Mác - Lênin định nghĩa thực tiễn là toàn bộ những hoạt động vật chất - cảm tính có mục đích, mang tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội, chứ không bao gồm hoạt động tinh thần thuần túy.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Theo quan điểm của triết học Mác - Lênin, thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
+ },
+ {
+  "id": "triet-c2-0124",
+  "textbook_answer": null,
+  "explanation": "Theo đáp án gốc là \"Trường đại học\" (3), minh họa cho vai trò động lực của thực tiễn đối với sự phát triển khoa học; tuy nhiên câu trích cụ thể này của Ph. Ăngghen không xuất hiện trong giáo trình."
+ },
+ {
+  "id": "triet-c2-0125",
+  "textbook_answer": 0,
+  "explanation": "Thực tiễn chỉ bao gồm những hoạt động vật chất - cảm tính có mục đích, mang tính lịch sử - xã hội nhằm cải tạo thế giới khách quan (tự nhiên và xã hội), không đồng nhất với hoạt động tinh thần hay \"thực tế\" chung chung.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Theo quan điểm của triết học Mác - Lênin, thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
+ },
+ {
+  "id": "triet-c2-0126",
+  "textbook_answer": 1,
+  "explanation": "Bản chất của nhận thức theo triết học Mác - Lênin không phải sự phản ánh thụ động hay hồi tưởng ý niệm, mà là quá trình phản ánh hiện thực khách quan một cách tích cực, chủ động, sáng tạo của chủ thể trên cơ sở thực tiễn.",
+  "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+  "quote": "Có thể thấy, nhận thức là quá trình phản ánh hiện thực khách quan một cách tích cực, chủ động, sáng tạo bởi con người trên cơ sở thực tiễn mang tính lịch sử cụ thể."
+ },
+ {
+  "id": "triet-c2-0127",
+  "textbook_answer": 2,
+  "explanation": "Giai đoạn trực quan sinh động (nhận thức cảm tính) gồm ba hình thức kế tiếp: cảm giác, tri giác và biểu tượng, trong đó cảm giác là hình thức đầu tiên, giản đơn nhất.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Cảm giác là hình thức đầu tiên, giản đơn nhất của quá trình nhận thức ở giai đoạn cảm tính, được nảy sinh do sự tác động trực tiếp của khách thể lên các giác quan của con người"
+ },
+ {
+  "id": "triet-c2-0128",
+  "textbook_answer": 3,
+  "explanation": "Trong giai đoạn tư duy trừu tượng (nhận thức lý tính), phán đoán là hình thức liên hệ các khái niệm lại với nhau để khẳng định hay phủ định một thuộc tính nào đó của sự vật.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Phán đoán là hình thức liên hệ các khái niệm, phản ánh mối liên hệ giữa các sự vật, hiện tượng của thế giới trong ý thức con người."
+ },
+ {
+  "id": "triet-c2-0129",
+  "textbook_answer": 0,
+  "explanation": "Theo triết học Mác - Lênin, thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý, không thể lấy tri thức hay số đông làm tiêu chuẩn kiểm nghiệm.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Theo triết học Mác - Lênin, thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý."
+ },
+ {
+  "id": "triet-c2-0130",
+  "textbook_answer": 0,
+  "explanation": "Giai đoạn tư duy trừu tượng gồm ba hình thức theo thứ tự là khái niệm, phán đoán và suy lý; trong đó khái niệm là hình thức cơ bản đầu tiên làm cơ sở để liên kết thành phán đoán và suy lý.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Bắt nguồn từ trực quan sinh động, thông qua tư duy trừu tượng, con người phản ánh sự vật một cách gián tiếp, khái quát hơn, đầy đủ hơn dưới các hình thức: khái niệm, phán đoán và suy lý."
+ },
+ {
+  "id": "triet-c2-0131",
+  "textbook_answer": 3,
+  "explanation": "Suy lý (suy luận) là hình thức của tư duy trừu tượng liên kết các phán đoán đã biết làm tiền đề để rút ra phán đoán mới (kết luận).",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Suy lý (suy luận) cũng là một hình thức của tư duy trừu tượng, trong đó các phán đoán đã liên kết với nhau theo quy tắc: phán đoán cuối cùng (kết luận) được suy ra từ những phán đoán đã biết làm tiền để."
+ },
+ {
+  "id": "triet-c2-0132",
+  "textbook_answer": 2,
+  "explanation": "Quan niệm \"Thực tiễn là hoạt động vật chất và tinh thần của con người\" là sai vì thực tiễn không phải toàn bộ hoạt động mà chỉ là những hoạt động vật chất - cảm tính có mục đích, mang tính lịch sử - xã hội.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Thứ nhất, thực tiễn không phải là toàn bộ hoạt động của con người mà chỉ là những hoạt động vật chất - cảm tính, như lời của C. Mác, đó là những hoạt động vật chất của con người cảm giác được"
+ },
+ {
+  "id": "triet-c2-0133",
+  "textbook_answer": 1,
+  "explanation": "Thông qua hoạt động thực tiễn, con người tác động vào thế giới khách quan buộc chúng bộc lộ thuộc tính, quy luật và tổng kết thực tiễn để bổ sung, hoàn thiện tri thức ngày càng đầy đủ hơn.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Bằng và thông qua hoạt động thực tiễn, con người tác động vào thế giới khách quan, buộc chúng phải bộc lộ những thuộc tính, những quy luật để con người nhận thức."
+ },
+ {
+  "id": "triet-c2-0134",
+  "textbook_answer": 3,
+  "explanation": "Theo định nghĩa của triết học Mác - Lênin, chân lý không chỉ phù hợp với hiện thực khách quan mà còn phải được thực tiễn kiểm nghiệm là đúng.",
+  "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+  "quote": "Theo quan điểm triết học Mác - Lênin, chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm."
+ },
+ {
+  "id": "triet-c2-0135",
+  "textbook_answer": 0,
+  "explanation": "Trong ba hình thức cơ bản của thực tiễn, hoạt động sản xuất vật chất giữ vai trò cơ bản nhất, quan trọng nhất vì nó duy trì sự tồn tại của loài người và là nền tảng cho các hoạt động thực tiễn khác.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "trong đó, hoạt động sản xuất vật chất là hình thức thực tiễn có sớm nhất, cơ bản nhất, quan trọng nhất, vì ngay từ khi con người mới xuất hiện trên trái đất đã phải tiến hành sản xuất vật chất dù là giản đơn để tổn tại."
+ },
+ {
+  "id": "triet-c2-0136",
+  "textbook_answer": 0,
+  "explanation": "Thực tiễn giữ vai trò là cơ sở, nguồn gốc của nhận thức vì nó cung cấp tài liệu cho nhận thức và mọi tri thức xét đến cùng đều nảy sinh từ thực tiễn.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Không có thực tiễn thì không có nhận thức, không có khoa học, không có lý luận, bởi lẽ tri thức của con người xét đến cùng là được nảy sinh từ thực tiễn."
+ },
+ {
+  "id": "triet-c2-0137",
+  "textbook_answer": 2,
+  "explanation": "Căn cứ vào sự tồn tại và phát triển của toàn bộ sự vật, hiện tượng, mâu thuẫn được chia thành mâu thuẫn cơ bản (tác động suốt quá trình tồn tại) và mâu thuẫn không cơ bản (chỉ quy định một số mặt).",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Căn cứ vào sự tổn tại và phát triển của toàn bộ sự vật, hiện tượng, có mâu thuẫn cơ bản và mâu thuẫn không cơ bản."
+ },
+ {
+  "id": "triet-c2-0138",
+  "textbook_answer": 3,
+  "explanation": "Căn cứ vào quan hệ giữa các mặt đối lập trong một sự vật hoặc giữa các sự vật với nhau, mâu thuẫn được phân chia thành mâu thuẫn bên trong và mâu thuẫn bên ngoài.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Căn cứ vào quan hệ giữa các mặt đối lập với một sự vật, hiện tượng, có mâu thuẫn bên trong và mâu thuẫn bên ngoài."
+ },
+ {
+  "id": "triet-c2-0139",
+  "textbook_answer": 1,
+  "explanation": "Căn cứ vào vai trò của mâu thuẫn đối với sự tồn tại và phát triển của sự vật, hiện tượng trong mỗi giai đoạn nhất định, có mâu thuẫn chủ yếu và mâu thuẫn thứ yếu.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Căn cứ vào vai trò của mâu thuẫn đối với sự tổn tại và phát triển của sự vật, hiện tượng trong mỗi giai đoạn nhất định, có thể phân chia thành mâu thuẫn chủ yếu và mâu thuẫn thứ yếu."
+ },
+ {
+  "id": "triet-c2-0140",
+  "textbook_answer": 1,
+  "explanation": "Căn cứ vào tính chất đối lập về lợi ích cơ bản giữa các giai cấp trong xã hội ở một giai đoạn lịch sử nhất định, mâu thuẫn được chia thành mâu thuẫn đối kháng và mâu thuẫn không đối kháng.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật mâu thuẫn)",
+  "quote": "Căn cứ vào tính chất của lợi ích cơ bản là đối lập nhau trong mối quan hệ giữa các giai cấp ở một giai đoạn lịch sử nhất định, trong xã hội có mâu thuẫn đối kháng và mâu thuẫn không đối kháng."
+ },
+ {
+  "id": "triet-c2-0141",
+  "textbook_answer": 2,
+  "explanation": "Cảm giác là hình thức đầu tiên, giản đơn nhất của nhận thức cảm tính, làm cơ sở cho các nhận thức tiếp theo và được hình thành do sự tác động trực tiếp của khách thể lên các giác quan con người.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Cảm giác là hình thức đầu tiên, giản đơn nhất của quá trình nhận thức ở giai đoạn cảm tính, được nảy sinh do sự tác động trực tiếp của khách thể lên các giác quan của con người"
+ },
+ {
+  "id": "triet-c2-0142",
+  "textbook_answer": 1,
+  "explanation": "Tri giác là sự tổng hợp nhiều cảm giác, hình thành từ sự tác động trực tiếp của sự vật đồng thời lên nhiều giác quan của con người, cho hình ảnh trọn vẹn hơn cảm giác.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Tri giác là kết quả của sự tác động trực tiếp của sự vật đồng thời lên nhiều giác quan của con người."
+ },
+ {
+  "id": "triet-c2-0143",
+  "textbook_answer": 1,
+  "explanation": "Khái niệm là hình thức cơ bản của tư duy trừu tượng, phản ánh khái quát, gián tiếp một hoặc một số thuộc tính chung có tính bản chất của nhóm sự vật, hiện tượng và được biểu thị bằng từ hoặc cụm từ.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Khái niệm là hình thức cơ bản của tư duy trừu tượng, phản ánh khái quát, gián tiếp một hoặc một số thuộc tính chung có tính bản chất nào đó của một nhóm sự vật, hiện tượng được biểu thị bằng một từ hay một cụm từ."
+ },
+ {
+  "id": "triet-c2-0144",
+  "textbook_answer": 2,
+  "explanation": "Trong ba quy luật cơ bản, quy luật lượng - chất chỉ ra cách thức, quy luật mâu thuẫn chỉ ra nguồn gốc động lực, còn quy luật phủ định của phủ định chỉ ra khuynh hướng (đi lên theo đường xoáy ốc) của sự vận động, phát triển.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật phủ định của phủ định)",
+  "quote": "quy luật phủ định của phủ định chỉ ra khuynh hướng (đi lên), hình thức (xoáy ốc), kết quả (sự vật, hiện tượng mới ra đời từ sự vật, hiện tượng cũ) của sự phát triển của chúng"
+ },
+ {
+  "id": "triet-c2-0145",
+  "textbook_answer": 1,
+  "explanation": "Quan điểm biện chứng thừa nhận các sự vật, hiện tượng tồn tại trong mối liên hệ qua lại, quy định, tác động và chuyển hóa lẫn nhau, đối lập với quan điểm siêu hình xem xét sự vật tách rời, cô lập.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật (Nguyên lý về mối liên hệ phổ biến)",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0146",
+  "textbook_answer": 0,
+  "explanation": "\"Năng nhặt chặt bị\", \"Góp gió thành bão\" thể hiện quá trình tích lũy dần dần về lượng để đạt tới sự biến đổi về chất, phù hợp với quy luật lượng - chất.",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "Thứ nhất, trong hoạt động nhận thức và hoạt động thực tiễn phải biết tích lũy về lượng để có biến đối về chất; không được nôn nóng cũng như không được bảo thủ."
+ },
+ {
+  "id": "triet-c2-0147",
+  "textbook_answer": 1,
+  "explanation": "Cái riêng là cái toàn bộ vì ngoài những thuộc tính chung lặp lại (cái chung là bộ phận), mỗi cái riêng còn bao hàm cả cái đơn nhất không lặp lại.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật (Cái riêng và cái chung)",
+  "quote": "Như vậy, cái riêng là cái toàn bộ, cái chung chỉ là bộ phận, bởi bên cạnh cái chung thì bất cứ đối tượng (cái riêng) nào cũng còn có cái đơn nhất"
+ },
+ {
+  "id": "triet-c2-0148",
+  "textbook_answer": 1,
+  "explanation": "Tư tưởng nôn nóng (tả khuynh) biểu hiện ở việc không chú trọng tích lũy về lượng mà chỉ muốn thực hiện những bước nhảy liên tục về chất; trái ngược với bảo thủ (hữu khuynh).",
+  "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật (Quy luật lượng - chất)",
+  "quote": "tư tưởng nôn nóng thường biểu hiện ở chỗ không chú ý thỏa đáng đến sự tích lũy về lượng mà cho rằng sự phát triển của sự vật, hiện tượng chỉ là những bước nhảy liên tục"
+ },
+ {
+  "id": "triet-c2-0149",
+  "textbook_answer": 1,
+  "explanation": "Theo chủ nghĩa duy vật biện chứng, thế giới vật chất tồn tại khách quan, độc lập với con người là nguồn gốc \"duy nhất và cuối cùng\" của nhận thức.",
+  "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+  "quote": "Không phải ý thức của con người sản sinh ra thế giới mà thế giới vật chất tồn tại độc lập với con người, đó là nguồn gốc “duy nhất và cuối cùng” của nhận thức."
+ },
+ {
+  "id": "triet-c2-0150",
+  "textbook_answer": 1,
+  "explanation": "Hạn chế chung của các nhà duy vật trước C. Mác là quy vật chất về một hay một vài dạng vật thể cụ thể hoặc đồng nhất vật chất với khối lượng, chưa khái quát được đặc tính thực tại khách quan.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Ngược lại, nếu tuyệt đối hóa tính hiện thực cụ thể của phạm trù này sẽ đồng nhất vật chất với vật thể, và đó là thực chất quan điểm của chủ nghĩa duy vật trước C. Mác về vấn đề này."
+ },
+ {
+  "id": "triet-c2-0152",
+  "textbook_answer": 2,
+  "explanation": "Theo chủ nghĩa duy vật biện chứng, không gian và thời gian là hai thuộc tính khách quan, hai hình thức tồn tại gắn liền với vật chất vận động, chứ không phải mô thức chủ quan hay một dạng vật thể riêng.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất",
+  "quote": "Không gian và thời gian là hai thuộc tính, hai hình thức tôn tại khác nhau của vật chất vận động, nhưng chúng không tách rời nhau."
+ },
+ {
+  "id": "triet-c2-0153",
+  "textbook_answer": 3,
+  "explanation": "Hai nhà triết học Hy Lạp cổ đại Lơxíp và Đêmôcrít quan niệm vật chất là nguyên tử — những hạt nhỏ nhất, không thể phân chia và tồn tại vĩnh viễn.",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác về phạm trù vật chất",
+  "quote": "Bước tiến quan trọng nhất của sự phát triển phạm trù vật chất là định nghĩa vật chất của hai nhà triết học Hy Lạp cổ đại là Leucippus (Løxíp, khoảng 500 - 440 trước Công nguyên) và Democritos (Đêmôcrít) (khoảng 460 - 370 trước Công nguyên). Cả hai ông đều cho rằng, vật chất là nguyên tử."
+ },
+ {
+  "id": "triet-c2-0154",
+  "textbook_answer": 1,
+  "explanation": "Theo định nghĩa của V.I. Lênin, vật chất dùng để chỉ thực tại khách quan — tất cả những gì đã và đang hiện hữu thực sự bên ngoài và không lệ thuộc vào ý thức con người (tức toàn bộ thế giới khách quan).",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Thứ nhất, vật chất là thực tại khách quan - cái tôn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức."
+ },
+ {
+  "id": "triet-c2-0155",
+  "textbook_answer": 3,
+  "explanation": "Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của bộ óc người.",
+  "section": "Chương 2, I.2.b Bản chất của ý thức",
+  "quote": "Bản chất của ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phần ánh tích cực, sáng tạo hiện thực khách quan của óc người"
+ },
+ {
+  "id": "triet-c2-0156",
+  "textbook_answer": 1,
+  "explanation": "Bên cạnh nguồn gốc tự nhiên (bộ óc người và thế giới khách quan), nguồn gốc xã hội trực tiếp quyết định sự hình thành và phát triển của ý thức là lao động và ngôn ngữ.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Lao động và ngôn ngữ là sự kích thích chủ yếu làm chuyển biến dần bộ óc của loài vượn người thành bộ óc con người và tâm lý động vật thành ý thức con người."
+ }
+]

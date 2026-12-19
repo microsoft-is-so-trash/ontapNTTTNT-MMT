@@ -1,0 +1,76 @@
+[
+ {
+  "question": "Điền vào chỗ trống ............. là những học thuyết khẳng định khả năng nhận thức của con người đối với thế giới.",
+  "options": [
+   "Thuyết có thể biết",
+   "Thuyết không thể biết",
+   "Thuyết hoài nghi",
+   "Thuyết bất khả tri"
+  ],
+  "answer": 0,
+  "chapter": 1,
+  "origin": [
+   "sieupham#c1-44",
+   "sieupham#c1-45"
+  ],
+  "conflicts": [
+   "sieupham#c1-45: đáp án \"Thuyết không thể biết\""
+  ]
+ },
+ {
+  "question": "Theo chủ nghĩa duy vật lịch sử, nếu quan hệ sản xuất không phù hợp với trình độ phát triển của lực lượng sản xuất, thì...",
+  "options": [
+   "Thúc đẩy sự phát triển của lực lượng sản xuất",
+   "Kìm hãm sự phát triển của lực lượng sản xuất",
+   "Không làm thay đổi sự phát triển của lực lượng sản xuất",
+   "Vừa thúc đẩy và vừa kìm hãm sự phát triển của lực lượng sản xuất"
+  ],
+  "answer": 1,
+  "chapter": 3,
+  "origin": [
+   "sieupham#c3-60",
+   "sieupham#c3-124",
+   "sieupham#c3-133"
+  ],
+  "conflicts": [
+   "sieupham#c3-124: đáp án \"Thúc đẩy sự phát triển của lực lượng sản xuất\""
+  ]
+ },
+ {
+  "question": "Triết học Mác ra đời vào thời gian nào?",
+  "options": [
+   "Những năm 20 của thế kỷ XIX",
+   "Những năm 30 của thế kỷ XIX",
+   "Nhửng năm 40 của thế kỷ XIX",
+   "Những năm 50 của thế kỷ XIX"
+  ],
+  "answer": 2,
+  "chapter": 1,
+  "origin": [
+   "docx#c1-20",
+   "300cau#166",
+   "chuong2#23"
+  ],
+  "conflicts": [
+   "300cau#166: đáp án \"Những năm 40 của thế kỷ XIX.\""
+  ]
+ },
+ {
+  "question": "Yếu tố nào trong kiến trúc thượng tầng có quan hệ trực tiếp đến cơ sở hạ tầng?",
+  "options": [
+   "Chính trị, pháp luật",
+   "Triết học, tôn giáo",
+   "Chính trị, giáo dục",
+   "Pháp luật và triết học"
+  ],
+  "answer": 0,
+  "chapter": 3,
+  "origin": [
+   "docx#c3-177",
+   "docx#c3-178"
+  ],
+  "conflicts": [
+   "docx#c3-178: đáp án \"Triết học, tôn giáo\""
+  ]
+ }
+]

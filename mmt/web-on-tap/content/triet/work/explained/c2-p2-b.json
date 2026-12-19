@@ -1,0 +1,507 @@
+[
+ {
+  "id": "triet-c2-0235",
+  "textbook_answer": 2,
+  "explanation": "Giáo trình khẳng định tất nhiên giữ vai trò chi phối sự phát triển còn ngẫu nhiên ảnh hưởng đến nhịp độ nhanh hay chậm, nên thực tiễn cơ bản phải căn cứ vào cái tất nhiên nhưng vẫn phải tính đến cái ngẫu nhiên (có phương án dự phòng).",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản - Tất nhiên và ngẫu nhiên",
+  "quote": "Tất nhiên và ngẫu nhiên đều có vai trò nhất định trong quá trình phát triển của sự vật, hiện tượng; nhưng tất nhiên đóng vai trò chi phối sự phát triển, còn ngẫu nhiên có thể làm cho sự phát triển ấy diễn ra nhanh hay chậm."
+ },
+ {
+  "id": "triet-c2-0236",
+  "textbook_answer": 2,
+  "explanation": "Các nhà duy vật trước Mác vẫn thừa nhận khả năng nhận thức thế giới và coi thế giới khách quan là đối tượng nhận thức (nên A, B sai), nhưng do tính siêu hình, trực quan nên họ hiểu nhận thức như sự phản ánh thụ động, giản đơn, không phải quá trình biện chứng.",
+  "section": "Chương 2, III.1 Quan niệm về nhận thức trong lịch sử triết học",
+  "quote": "Theo nhận thức chỉ như một sự phản ánh thụ động, giản đơn, không có quá trình vận động, biến đổi, nảy sinh mâu thuẫn và giải quyết mâu thuẫn, không phải là quá trình biện chứng."
+ },
+ {
+  "id": "triet-c2-0237",
+  "textbook_answer": 3,
+  "explanation": "Trong ba hình thức cơ bản của thực tiễn, sản xuất vật chất là hình thức sớm nhất, cơ bản nhất, còn hoạt động thực nghiệm khoa học là hình thức đặc biệt vì con người chủ động tạo ra điều kiện không có sẵn trong tự nhiên để nghiên cứu.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Hoạt động thực nghiệm khoa học là hình thức đặc biệt của hoạt động thực tiễn, vì trong hoạt động thực nghiệm khoa học, con người chủ động tạo ra những điều kiện không có sẵn trong tự nhiên để tiến hành thực nghiệm khoa học theo mục đích mà mình đã đề ra."
+ },
+ {
+  "id": "triet-c2-0238",
+  "textbook_answer": 2,
+  "explanation": "Nhận thức cảm tính là cơ sở của nhận thức lý tính, còn nhận thức lý tính giúp đi sâu nắm bắt bản chất sự vật; chúng khác nhau về chất nhưng thống nhất, liên hệ và bổ sung cho nhau trong quá trình nhận thức.",
+  "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+  "quote": "Nhận thức cảm tính và nhận thức lý tính là hai giai đoạn khác nhau về chất nhưng lại thống nhất với nhau, liên hệ, bổ sung cho nhau trong quá trình nhận thức của con người."
+ },
+ {
+  "id": "triet-c2-0239",
+  "textbook_answer": 1,
+  "explanation": "Thực tiễn là mục đích của nhận thức: mọi tri thức khoa học chỉ có ý nghĩa khi được áp dụng vào đời sống thực tiễn một cách trực tiếp hay gián tiếp để phục vụ con người.",
+  "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "quote": "Mọi tri thức khoa học - kết quả của nhận thức chỉ có ý nghĩa khi được ấp dụng vào đời sống thực tiễn một cách trực tiếp hay gián tiếp để phục vụ con người."
+ },
+ {
+  "id": "triet-c2-0240",
+  "textbook_answer": 0,
+  "explanation": "Nhận thức không phải hành động nhất thời một lần là xong mà là một quá trình biện chứng có vận động, phát triển từ chưa biết đến biết, từ biết ít đến biết nhiều và đầy đủ hơn.",
+  "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+  "quote": "Nhận thức là một quá trình biện chứng có vận động và phát triển, là quá trình đi từ chưa biết đến biết, từ biết ít tới biết nhiều hơn, từ biết chưa đầy đủ đến đầy đủ hơn."
+ },
+ {
+  "id": "triet-c2-0241",
+  "textbook_answer": 1,
+  "explanation": "Theo Chương 1 (Mục I.3.a), phương pháp biện chứng nhận thức đối tượng trong các mối liên hệ phổ biến và trong trạng thái luôn vận động, biến đổi, phát triển (trái ngược với phương pháp siêu hình xem xét cô lập, tĩnh tại).",
+  "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+  "quote": "Phương pháp biện chứng nhận thức đối tượng ở trạng thái luôn vận động biến đổi, nằm trong khuynh hướng phổ quát là phát triển."
+ },
+ {
+  "id": "triet-c2-0242",
+  "textbook_answer": 0,
+  "explanation": "Xét về nguồn gốc tự nhiên, ý thức là thuộc tính riêng của một dạng vật chất sống có tổ chức cao nhất là bộ óc người; bộ óc người là khí quan vật chất của ý thức và không thể tách rời ý thức khỏi bộ óc.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Bộ óc người là khí quan vật chất của ý thức. Ý thức là chức năng của bộ óc người."
+ },
+ {
+  "id": "triet-c2-0243",
+  "textbook_answer": 2,
+  "explanation": "Chủ nghĩa duy tâm khách quan (như Plato, Hegel) coi ý niệm hay ý niệm tuyệt đối là bản thể có trước và coi ý thức con người chỉ là sự hồi tưởng hoặc tự ý thức lại ý niệm tuyệt đối đó (các phương án còn lại đều là quan điểm duy vật).",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Ý thức của con người chỉ là sự “hồi tưởng” về “ý niệm”, hay “tự ý thức” lại “ý niệm tuyệt đối”."
+ },
+ {
+  "id": "triet-c2-0244",
+  "textbook_answer": 3,
+  "explanation": "Trên lập trường duy tâm chủ quan, Berkeley cho rằng cảm giác là nền tảng của mối liên hệ giữa các đối tượng (khác với duy tâm khách quan quy về lực lượng tinh thần bên ngoài và duy vật biện chứng coi liên hệ có tính khách quan).",
+  "section": "Chương 2, II.2.a Hai nguyên lý - Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trước đây, các nhà duy tâm rút các mối liên hệ giữa các sự vật ra từ ý thức, tinh thần (Hegel cho rằng, ý niệm tuyệt đối là nền tảng của các mối liên hệ; còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+ },
+ {
+  "id": "triet-c2-0245",
+  "textbook_answer": 0,
+  "explanation": "Trong chủ nghĩa duy vật chất phác cổ đại Hy Lạp, Heraclitus (Hêraclít) coi lửa là bản nguyên, tức là vật chất (còn Thales coi là nước, Anaximenes là không khí, Democritus là nguyên tử).",
+  "section": "Chương 2, I.1.a Quan niệm của chủ nghĩa duy tâm và chủ nghĩa duy vật trước C. Mác",
+  "quote": "các nhà duy vật thời cổ đại quy vật chất về một hay một vài dạng cụ thể và xem chúng là khởi nguyên của thế giới, tức là quy vật chất về những vật thể hữu hình, cảm tính đang tổn tại ở thế giới bên ngoài, chẳng hạn: nước (Thales), lửa (Heraclitus)"
+ },
+ {
+  "id": "triet-c2-0247",
+  "textbook_answer": 3,
+  "explanation": "Các phát hiện khoa học cuối thế kỷ XIX - đầu XX (tia X, điện tử, thuyết tương đối) chỉ là dịp làm bộc lộ sự bất lực của chủ nghĩa duy vật siêu hình; nguyên nhân sâu xa của cuộc khủng hoảng là quan niệm đồng nhất vật chất với nguyên tử/khối lượng và tách rời vật chất khỏi vận động, không gian, thời gian.",
+  "section": "Chương 2, I.1.a Chủ nghĩa duy vật thế kỷ XV - XVIII",
+  "quote": "Họ thường đồng nhất vật chất với khối lượng, coi những định luật cơ học như những chân lý không thể thêm bớt và giải thích mọi hiện tượng của thế giới theo những chuẩn mực thuần túy cơ học; xem vật chất, vận động, không gian, thời gian như những thực thể khác nhau, không có mối liên hệ nội tại với nhau"
+ },
+ {
+  "id": "triet-c2-0248",
+  "textbook_answer": 3,
+  "explanation": "Chủ nghĩa duy tâm coi ý thức, tinh thần là nguyên thể có trước, tồn tại vĩnh viễn và sinh thành, quyết định toàn bộ thế giới vật chất (các phương án A, B, C đều thuộc lập trường duy vật biện chứng).",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Khi lý giải nguồn gốc ra đời của ý thức, các nhà triết học duy tâm cho rằng, ý thức là nguyên thể đầu tiên, tổn tại vĩnh viễn, là nguyên nhân sinh thành, chi phối sự tồn tại, biến đối của toàn bộ thế giới vật chất."
+ },
+ {
+  "id": "triet-c2-0249",
+  "textbook_answer": 3,
+  "explanation": "Vận động là phương thức tồn tại của vật chất có nghĩa là mọi dạng vật chất chỉ tồn tại bằng cách vận động và thông qua vận động mà biểu hiện sự tồn tại phong phú của mình.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Vật chất chỉ có thể tổn tại bằng cách vận động và thông qua vận động mà biểu hiện sự tên tại của nó với các hình dạng phong phú, muôn vẻ, vô tận."
+ },
+ {
+  "id": "triet-c2-0250",
+  "textbook_answer": 0,
+  "explanation": "Theo chủ nghĩa duy vật biện chứng, vật chất quyết định ý thức nhưng ý thức có tính độc lập tương đối và tác động trở lại vật chất thông qua hoạt động thực tiễn của con người (các phương án còn lại là quan điểm siêu hình hoặc duy tâm).",
+  "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+  "quote": "Thứ hai, sự tác động của ý thức đối với vật chất phải thông qua hoạt động thực tiễn của con người. Nhờ hoạt động thực tiễn, ý thức có thể làm biến đổi những điều kiện, hoàn cảnh vật chất, thậm chí còn tạo ra “thiên nhiên thứ hai” phục vụ cho cuộc sống của con người."
+ },
+ {
+  "id": "triet-c2-0251",
+  "textbook_answer": 0,
+  "explanation": "Chủ nghĩa duy vật siêu hình thời cận đại xem vật chất, vận động, không gian, thời gian là những thực thể tách rời nhau, không có mối liên hệ nội tại (trong khi các phương án còn lại thuộc duy tâm hoặc duy vật biện chứng).",
+  "section": "Chương 2, I.1.a Chủ nghĩa duy vật thế kỷ XV - XVIII",
+  "quote": "Họ thường đồng nhất vật chất với khối lượng, coi những định luật cơ học như những chân lý không thể thêm bớt và giải thích mọi hiện tượng của thế giới theo những chuẩn mực thuần túy cơ học; xem vật chất, vận động, không gian, thời gian như những thực thể khác nhau, không có mối liên hệ nội tại với nhau"
+ },
+ {
+  "id": "triet-c2-0252",
+  "textbook_answer": 3,
+  "explanation": "Ý thức chỉ đạo hoạt động thực tiễn của con người và tùy thuộc việc phản ánh đúng hay sai hiện thực khách quan mà có thể thúc đẩy (tạo thành công) hoặc kìm hãm (gây thất bại) sự phát triển của điều kiện vật chất.",
+  "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+  "quote": "Thứ ba, vai trò của ý thức thể hiện ở chỗ chỉ đạo hoạt động, bành động của con người; nó có thể quyết định làm cho hoạt động của con người đúng hay sai, thành công hay thất bại."
+ },
+ {
+  "id": "triet-c2-0253",
+  "textbook_answer": 3,
+  "explanation": "Ý thức là sản phẩm, chức năng của bộ óc người (vật chất có tổ chức cao), là hình ảnh chủ quan phản ánh thế giới khách quan trên cơ sở thực tiễn xã hội với lao động và ngôn ngữ, nên cả ba nhận định đều đúng.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Ý thức là sự phản ánh hiện thực khách quan bởi bộ óc của con người, nhưng không phải cứ có thế giới khách quan và bộ óc người là có ý thức, mà phải đặt chúng trong mối quan hệ với thực tiễn xã hội. Ý thức là sản phẩm xã hội, một hiện tượng xã hội đặc trưng của loài người."
+ },
+ {
+  "id": "triet-c2-0254",
+  "textbook_answer": null,
+  "explanation": "Theo đáp án gốc là cả ba chức năng ghi nhớ, tư duy/suy nghĩ và điều khiển đều đúng; tuy nhiên giáo trình phân tích bản chất phản ánh sáng tạo, kết cấu (tri thức, tình cảm, ý chí) và vai trò chỉ đạo hoạt động của ý thức chứ không liệt kê trực tiếp ba chức năng này."
+ },
+ {
+  "id": "triet-c2-0255",
+  "textbook_answer": 1,
+  "explanation": "Theo nghĩa triết học duy vật biện chứng, vận động là mọi sự biến đổi nói chung, không chỉ là sự dịch chuyển cơ học (phương án A), cũng không phải hình thức tồn tại duy nhất hay có nguyên nhân từ bên ngoài.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Với tư cách là một khái niệm triết học, vận động theo nghĩa chung nhất là mọi sự biến đối nói chung."
+ },
+ {
+  "id": "triet-c2-0256",
+  "textbook_answer": 0,
+  "explanation": "Định nghĩa vật chất của V.I. Lênin khẳng định vật chất tồn tại không lệ thuộc vào cảm giác, nên nội dung \"tồn tại phụ thuộc vào cảm giác\" là sai (không có trong định nghĩa).",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tổn tại không lệ thuộc vào cảm giác"
+ },
+ {
+  "id": "triet-c2-0257",
+  "textbook_answer": 3,
+  "explanation": "Ý thức hình thành từ sự thống nhất của nguồn gốc tự nhiên (bộ óc người và thế giới khách quan được phản ánh) và nguồn gốc xã hội (lao động và ngôn ngữ là hai sức kích thích chủ yếu), nên cả ba phương án đều đúng.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Lao động và ngôn ngữ là sự kích thích chủ yếu làm chuyển biến dần bộ óc của loài vượn người thành bộ óc con người và tâm lý động vật thành ý thức con người."
+ },
+ {
+  "id": "triet-c2-0259",
+  "textbook_answer": 3,
+  "explanation": "Vận động là thuộc tính cố hữu của vật chất vì mọi sự vật đều là thể thống nhất của các nhân tố đối lập luôn tác động qua lại lẫn nhau từ bên trong, tạo nên sự tự thân vận động; do đó cả ba phương án đều đúng.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Như thế, vận động của vật chất là tự thân vận động và mang tính phổ biến."
+ },
+ {
+  "id": "triet-c2-0260",
+  "textbook_answer": 3,
+  "explanation": "Việc xem vật chất, vận động, không gian và thời gian như những thực thể tách rời nhau, không liên hệ nội tại là đặc trưng của lập trường chủ nghĩa duy vật siêu hình (cận đại thế kỷ XV - XVIII).",
+  "section": "Chương 2, I.1.a Chủ nghĩa duy vật thế kỷ XV - XVIII",
+  "quote": "Họ thường đồng nhất vật chất với khối lượng, coi những định luật cơ học như những chân lý không thể thêm bớt và giải thích mọi hiện tượng của thế giới theo những chuẩn mực thuần túy cơ học; xem vật chất, vận động, không gian, thời gian như những thực thể khác nhau, không có mối liên hệ nội tại với nhau"
+ },
+ {
+  "id": "triet-c2-0261",
+  "textbook_answer": 3,
+  "explanation": "Mọi sự vật cụ thể đều tồn tại khách quan ngoài ý thức (có thuộc tính tồn tại khách quan trong vô số thuộc tính khác), đồng thời chỉ tồn tại hữu hạn, có sinh ra, phát triển và mất đi để chuyển hóa thành sự vật khác.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Nói đến vật chất là nói đến tất cả những gì đã và đang hiện hữu thực sự bên ngoài ý thức của con người. Vật chất là hiện thực chứ không phải là hư vô và hiện thực này mang tính khách quan chứ không phải hiện thực chú quan."
+ },
+ {
+  "id": "triet-c2-0262",
+  "textbook_answer": 2,
+  "explanation": "Theo nguyên văn định nghĩa của V.I. Lênin, các cụm từ điền lần lượt là \"một phạm trù\", \"được đem lại\", \"chép lại, chụp lại, phản ánh\" và \"không lệ thuộc\" (không phụ thuộc).",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tổn tại không lệ thuộc vào cảm giác"
+ },
+ {
+  "id": "triet-c2-0263",
+  "textbook_answer": 3,
+  "explanation": "Đứng im là trạng thái vận động trong thăng bằng, chỉ có tính tạm thời, tương đối và chỉ xảy ra đối với một hình thức vận động nào đó trong một mối quan hệ nhất định.",
+  "section": "Chương 2, I.1.d Vận động và đứng im",
+  "quote": "Hơn nữa, đứng im chỉ là sự biểu hiện của một trạng thái vận động - vận động trong thăng bằng, trong sự ổn định tương đối."
+ },
+ {
+  "id": "triet-c2-0264",
+  "textbook_answer": 3,
+  "explanation": "Trong định nghĩa của V.I. Lênin, đặc tính cơ bản, duy nhất của vật chất là tồn tại với tư cách thực tại khách quan bên ngoài và không lệ thuộc vào ý thức.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Thứ nhất, vật chất là thực tại khách quan - cái tôn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức."
+ },
+ {
+  "id": "triet-c2-0266",
+  "textbook_answer": 2,
+  "explanation": "Chủ nghĩa duy tâm khẳng định ý thức, tinh thần là tồn tại duy nhất, là tính thứ nhất có trước và sinh ra, quyết định thế giới vật chất.",
+  "section": "Chương 2, I.3.a Quan điểm của chủ nghĩa duy tâm và chủ nghĩa duy vật siêu hình",
+  "quote": "Họ coi ý thức là tồn tại duy nhất, tuyệt đối, là tính thứ nhất từ đó sinh ra tất cả; còn thế giới vật chất chỉ là bản sao, biểu hiện khác của ý thức tỉnh thần, là tính thứ hai, do ý thức tỉnh thần sinh ra."
+ },
+ {
+  "id": "triet-c2-0267",
+  "textbook_answer": 3,
+  "explanation": "Phản ánh là thuộc tính phổ biến của mọi dạng vật chất, là sự tái tạo đặc điểm của hệ thống vật chất này ở hệ thống vật chất khác khi tương tác, chứ không phải sản phẩm của \"ý niệm tuyệt đối\" như quan niệm duy tâm.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Phản ánh là thuộc tính phổ biến của mọi dạng vật chất, được biểu hiện trong sự liên hệ, tác động qua lại giữa các đối tượng vật chất với nhau. Đó là sự tái tạo những đặc điểm của một hệ thống vật chất này ở một hệ thống vật chất khác trong quá trình tác động qua lại của chúng."
+ },
+ {
+  "id": "triet-c2-0268",
+  "textbook_answer": 1,
+  "explanation": "Không gian là hình thức tồn tại của vật chất xét về mặt quảng tính, trật tự, kết cấu và sự cùng tồn tại của các sự vật, hiện tượng, chứ không phải \"khoảng trống\" thuần túy tách rời vật chất.",
+  "section": "Chương 2, I.1.d Không gian và thời gian",
+  "quote": "không gian là hình thức tồn tại của vật chất xét về mặt quảng tính, sự cùng tồn tại, trật tự, kết cấu và sự tác động lẫn nhau."
+ },
+ {
+  "id": "triet-c2-0269",
+  "textbook_answer": 2,
+  "explanation": "Các phát minh vật lý (tia X, điện tử, thuyết tương đối) chỉ đánh đổ quan niệm duy vật siêu hình coi vật chất là vật thể bất biến tách rời vận động, không gian, thời gian; chính quan niệm siêu hình đó là nguyên nhân khiến nhiều nhà khoa học rơi vào khủng hoảng.",
+  "section": "Chương 2, I.1.b Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX",
+  "quote": "Trước những phát hiện trên của khoa học tự nhiên, không ít nhà khoa học và triết học đứng trên lập trường duy vật tự phát, siêu hình đã hoang mang, dao động, hoài nghi tính đúng đắn của chủ nghĩa duy vật."
+ },
+ {
+  "id": "triet-c2-0270",
+  "textbook_answer": 2,
+  "explanation": "Vận động và đứng im thống nhất biện chứng với nhau, trong đó vận động gắn liền với vật chất nên là tuyệt đối, vĩnh viễn, còn đứng im chỉ xảy ra trong quan hệ và điều kiện xác định nên là tương đối, tạm thời.",
+  "section": "Chương 2, I.1.d Vận động và đứng im",
+  "quote": "Vận động và đứng im tạo nên sự thống nhất biện chứng của các mặt đối lập trong sự phát sinh, tổn tại và phát triển của mọi sự vật, hiện tượng, nhưng vận động là tuyệt đối, còn đứng im là tương đối."
+ },
+ {
+  "id": "triet-c2-0271",
+  "textbook_answer": 3,
+  "explanation": "Theo phép biện chứng duy vật, vận động là mọi sự biến đổi nói chung (bao gồm cả 5 hình thức cơ bản), không quy giản thành dịch chuyển vị trí cơ học hay có nguyên nhân từ bên ngoài.",
+  "section": "Chương 2, I.1.d Phương thức tồn tại của vật chất - Vận động",
+  "quote": "Với tư cách là một khái niệm triết học, vận động theo nghĩa chung nhất là mọi sự biến đối nói chung."
+ },
+ {
+  "id": "triet-c2-0272",
+  "textbook_answer": 0,
+  "explanation": "Ý thức là hình ảnh chủ quan của thế giới khách quan: hình thức phản ánh mang tính chủ quan của chủ thể, nhưng nội dung mà ý thức phản ánh là do thế giới khách quan quy định.",
+  "section": "Chương 2, I.2.b Bản chất của ý thức",
+  "quote": "Ý thức là hình ảnh chủ quan của thế giới khách quan. Về nội dung mà ý thức phản ánh là khách quan, còn hình thức phản ánh là chủ quan."
+ },
+ {
+  "id": "triet-c2-0273",
+  "textbook_answer": 2,
+  "explanation": "Trong triết học Hy Lạp cổ đại, Leucippus và Democritos (Đêmôcrít) đã đưa ra thuyết nguyên tử, quan niệm vật chất là những hạt nguyên tử nhỏ nhất không thể phân chia.",
+  "section": "Chương 2, I.1.a Chủ nghĩa duy vật thời cổ đại",
+  "quote": "Bước tiến quan trọng nhất của sự phát triển phạm trù vật chất là định nghĩa vật chất của hai nhà triết học Hy Lạp cổ đại là Leucippus (Løxíp, khoảng 500 - 440 trước Công nguyên) và Democritos (Đêmôcrít) (khoảng 460 - 370 trước Công nguyên). Cả hai ông đều cho rằng, vật chất là nguyên tử."
+ },
+ {
+  "id": "triet-c2-0274",
+  "textbook_answer": 3,
+  "explanation": "Không gian và thời gian là những hình thức tồn tại khách quan và vô tận của vật chất vận động; đồng thời thuyết tương đối của Einstein chứng minh chúng có tính khả biến, phụ thuộc vào tốc độ, khối lượng và trường hấp dẫn.",
+  "section": "Chương 2, I.1.d Không gian và thời gian",
+  "quote": "Đặc biệt, những hệ quả rút ra từ thuyết tương đối của Albert Binstein đã chứng minh rằng không gian, thời gian có tính khả biến, phụ thuộc vào tốc độ, khối lượng, trường hấp dẫn của các đối tượng vật chất và các quá trình vật chất khác nhau."
+ },
+ {
+  "id": "triet-c2-0275",
+  "textbook_answer": 0,
+  "explanation": "Mối quan hệ biện chứng giữa vật chất và ý thức thể hiện ở hai chiều: vật chất giữ vai trò quyết định ý thức, còn ý thức có tính độc lập tương đối và tác động tích cực trở lại vật chất thông qua hoạt động thực tiễn của con người.",
+  "section": "Chương 2, I.3.b Quan điểm của chủ nghĩa duy vật biện chứng",
+  "quote": "Theo quan điểm triết học Mác - Lênin, vật chất và ý thức có mối quan hệ biện chứng, trong đó vật chất quyết định ý thức, còn ý thức tác động tích cực trỏ lại vật chất."
+ },
+ {
+  "id": "triet-c2-0276",
+  "textbook_answer": 0,
+  "explanation": "Khác với chủ nghĩa duy vật cổ đại quy vật chất về nước, lửa hay vật thể cảm tính, chủ nghĩa duy vật biện chứng hiểu vật chất là phạm trù chỉ đặc tính chung nhất của mọi sự vật, hiện tượng là tồn tại khách quan độc lập với ý thức.",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Các sự vật, biện tượng của thế giới, dù rất phong phú, muôn vẻ nhưng chúng vẫn có một đặc tính chung, thống nhất đó là tính vật chất - tính tồn tại độc lập không lệ thuộc vào ý thức."
+ },
+ {
+  "id": "triet-c2-0277",
+  "textbook_answer": null,
+  "explanation": "Theo đáp án gốc là năm 1909 (năm xuất bản tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán), nhưng giáo trình Chương 1 chỉ ghi mốc năm 1908 cho tác phẩm này và không có phương án 1908 trong các lựa chọn nên không đủ căn cứ chọn."
+ },
+ {
+  "id": "triet-c2-0278",
+  "textbook_answer": 1,
+  "explanation": "Mối liên hệ phổ biến có ba tính chất cơ bản: tính khách quan, tính phổ biến và tính đa dạng, phong phú (các mối liên hệ giữ những vai trò, vị trí khác nhau, không ngang bằng nhau đối với sự vận động, phát triển); còn \"kế thừa\" và \"quanh co, phức tạp\" là tính chất của sự phát triển.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Tính phổ biến của các mối liên hệ thể hiện ở chỗ, bất kỳ ở đâu, trong tự nhiên, xã hội và tư duy đều có vô vàn các mối liên hệ đa dạng, chúng giữ những vai trò, vị trí khác nhau trong sự vận động, chuyển hóa của các sự vật, hiện tượng."
+ },
+ {
+  "id": "triet-c2-0279",
+  "textbook_answer": 1,
+  "explanation": "Quan điểm biện chứng duy vật khẳng định mọi sự vật, hiện tượng đều tồn tại trong mối liên hệ qua lại, tác động, quy định và chuyển hóa lẫn nhau, không cô lập tách biệt.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0281",
+  "textbook_answer": 0,
+  "explanation": "Hạn chế chung nhất của chủ nghĩa duy vật trước C. Mác (từ duy vật chất phác cổ đại đến duy vật siêu hình cận đại) là đồng nhất vật chất với các vật thể cụ thể, hữu hình, cảm tính (không chỉ riêng nguyên tử hay cái vô hạn).",
+  "section": "Chương 2, I.1.c Quan niệm của triết học Mác - Lênin về vật chất",
+  "quote": "Ngược lại, nếu tuyệt đối hóa tính hiện thực cụ thể của phạm trù này sẽ đồng nhất vật chất với vật thể, và đó là thực chất quan điểm của chủ nghĩa duy vật trước C. Mác về vấn đề này."
+ },
+ {
+  "id": "triet-c2-0282",
+  "textbook_answer": 3,
+  "explanation": "Mối liên hệ là sự tác động, ràng buộc và quy định lẫn nhau giữa các mặt trong sự vật hoặc giữa các sự vật, tạo nên sự chuyển hóa lẫn nhau và mang tính khách quan, phổ biến.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0283",
+  "textbook_answer": 3,
+  "explanation": "Nguyên tắc toàn diện bắt nguồn từ nguyên lý về mối liên hệ phổ biến, nguyên tắc phát triển từ nguyên lý về sự phát triển, và nguyên tắc lịch sử - cụ thể gắn liền với cả hai nguyên lý cùng tính thống nhất không tách rời của vật chất - vận động - không gian và thời gian.",
+  "section": "Chương 2, II.2.a Hai nguyên lý của phép biện chứng duy vật",
+  "quote": "Mỗi sự vật, hiện tượng tên tại trong nhiều mối liên hệ, tác động qua lại với nhau; do vậy, khi nghiên cứu đối tượng cụ thể cần tuân thủ nguyên tắc toàn diện."
+ },
+ {
+  "id": "triet-c2-0284",
+  "textbook_answer": 0,
+  "explanation": "Nội dung và hình thức thống nhất biện chứng với nhau, trong đó nội dung biến đổi nhanh hơn và quyết định hình thức, còn hình thức tương đối ổn định và có tính độc lập tương đối để tác động trở lại nội dung (một nội dung có thể có nhiều hình thức).",
+  "section": "Chương 2, II.2.b Nội dung và hình thức",
+  "quote": "Hình thức xuất hiện trong sự quy định của nội dung và sau khi xuất hiện, hình thức tồn tại tương đối độc lập và có ảnh hưởng tới nội dung, gây ra các hệ quả nhất định."
+ },
+ {
+  "id": "triet-c2-0285",
+  "textbook_answer": 3,
+  "explanation": "Cái chung là thuộc tính lặp lại ở nhiều sự vật khác; cái chung chỉ tồn tại trong cái riêng như một mặt của cái riêng; và trong những điều kiện nhất định, cái chung và cái đơn nhất có thể chuyển hóa lẫn nhau.",
+  "section": "Chương 2, II.2.b Cái riêng và cái chung",
+  "quote": "Còn cái chung và cái đơn nhất đều chỉ tổn tại trong cái riêng, như là các mặt của cái riêng."
+ },
+ {
+  "id": "triet-c2-0286",
+  "textbook_answer": 1,
+  "explanation": "Cái riêng là phạm trù dùng để chỉ một sự vật, hiện tượng hay một quá trình riêng lẻ nhất định; còn cái chung và cái đơn nhất chỉ các thuộc tính lặp lại hoặc không lặp lại trong cái riêng.",
+  "section": "Chương 2, II.2.b Cái riêng và cái chung",
+  "quote": "Cái riêng là phạm trù triết học dùng để chỉ một sự vật, hiện tượng nhất định."
+ },
+ {
+  "id": "triet-c2-0287",
+  "textbook_answer": 3,
+  "explanation": "Chủ nghĩa duy tâm khách quan (tiêu biểu là Hegel) thừa nhận các sự vật có liên hệ, chuyển hóa nhưng cho rằng nền tảng quyết định các mối liên hệ ấy là lực lượng tinh thần khách quan (\"ý niệm tuyệt đối\") bên ngoài con người.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trước đây, các nhà duy tâm rút các mối liên hệ giữa các sự vật ra từ ý thức, tinh thần (Hegel cho rằng, ý niệm tuyệt đối là nền tảng của các mối liên hệ; còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+ },
+ {
+  "id": "triet-c2-0288",
+  "textbook_answer": 3,
+  "explanation": "Phạm trù triết học là những khái niệm rộng nhất phản ánh thuộc tính, mối liên hệ chung nhất của thế giới; chúng luôn vận động, phát triển nội dung cùng thực tiễn và vừa là kết quả vừa là điểm tựa, công cụ của quá trình nhận thức.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+  "quote": "Như vậy, phạm trù triết học là hình thức hoạt động trí óc phổ biến của con người, là những mô hình tư tưởng phần ánh những thuộc tính và mối liên hệ vốn có ở tất cả các đối tượng hiện thực."
+ },
+ {
+  "id": "triet-c2-0289",
+  "textbook_answer": 0,
+  "explanation": "Tất nhiên là phạm trù chỉ mối liên hệ bản chất do nguyên nhân cơ bản bên trong sự vật quy định và trong những điều kiện nhất định phải xảy ra đúng như thế, không thể khác (trái với ngẫu nhiên do hoàn cảnh bên ngoài tạo nên).",
+  "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+  "quote": "Tất nhiên là phạm trù triết học dùng để chỉ mối liên hệ bản chất, do nguyên nhân cơ bản bên trong sự vật, hiện tượng quy định và trong điều kiện nhất định phải xảy ra đúng như thế chứ không thể khác."
+ },
+ {
+  "id": "triet-c2-0290",
+  "textbook_answer": 2,
+  "explanation": "Khẳng định sự vật vừa tồn tại khách quan (lập trường duy vật) vừa quy định, tác động và chuyển hóa lẫn nhau (lập trường biện chứng) chính là quan điểm của chủ nghĩa duy vật biện chứng.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0291",
+  "textbook_answer": 0,
+  "explanation": "Cái chung là phạm trù chỉ những mặt, thuộc tính không chỉ có ở một sự vật mà lặp lại trong nhiều sự vật, hiện tượng khác nhau (khác với cái đơn nhất không lặp lại và cái riêng là bản thân sự vật).",
+  "section": "Chương 2, II.2.b Cái riêng và cái chung",
+  "quote": "Cái chung là phạm trù triết học dùng để chỉ những mặt, những thuộc tính không những có ở một sự vật, hiện tượng nào đó, mà còn lặp lại trong nhiều sự vật, hiện tượng (nhiều cái riêng) khác."
+ },
+ {
+  "id": "triet-c2-0293",
+  "textbook_answer": 0,
+  "explanation": "Phép biện chứng của Hegel là phép biện chứng duy tâm khách quan, xem các phạm trù và sự vận động biện chứng của thế giới chỉ là các nấc thang phát triển của \"ý niệm tuyệt đối\".",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+  "quote": "Hegel cũng lấy các nguyên tắc biện chứng làm cơ sở cho hệ thống các phạm trù của mình, trình bày các phạm trù trong sự vận động, phát triển, chuyển hóa lẫn nhau, và xét chúng như là những nấc thang phát triển của ý niệm tuyệt đối."
+ },
+ {
+  "id": "triet-c2-0294",
+  "textbook_answer": 1,
+  "explanation": "Phát triển là sự vận động theo khuynh hướng đi lên từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn mà thực chất là cái cũ lỗi thời mất đi, cái mới tiến bộ ra đời thay thế (diễn ra khách quan theo đường xoáy ốc, không theo đường thẳng hay chu kỳ khép kín).",
+  "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+  "quote": "Từ quan niệm, phát triển là sự vận động theo chiều hướng đi lên, các nhà kinh điển của chủ nghĩa Mác - Lênin đã vạch rõ, thực chất của phát triển là sự phát sinh đối tượng mới phù hợp với quy luật tiến hóa và sự diệt vong của đối tượng cũ đã trở nên lỗi thời."
+ },
+ {
+  "id": "triet-c2-0296",
+  "textbook_answer": 1,
+  "explanation": "Hiện tượng là những biểu hiện ra bên ngoài của các mặt, các mối liên hệ tất nhiên tương đối ổn định (tức là hình thức thể hiện bên ngoài của bản chất đối tượng).",
+  "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+  "quote": "Hiện tượng là phạm trù triết học dùng để chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài; là mặt dễ biến đổi hơn và là hình thức thể hiện của bản chất đối tượng."
+ },
+ {
+  "id": "triet-c2-0297",
+  "textbook_answer": 1,
+  "explanation": "Chủ nghĩa duy vật biện chứng khẳng định mọi sự vật, hiện tượng tồn tại trong mối liên hệ phổ biến, tác động qua lại và chuyển hóa lẫn nhau một cách khách quan, đối lập với quan điểm siêu hình cô lập hoặc duy tâm chủ quan.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trái lại, quan điểm biện chứng duy vật cho rằng, các sự vật, hiện tượng của thế giới tổn tại trong mối liên hệ qua lại với nhau, quy định lẫn nhau, thâm nhập, chuyển hóa lẫn nhau, không tách biệt nhau."
+ },
+ {
+  "id": "triet-c2-0299",
+  "textbook_answer": null,
+  "explanation": "Theo đáp án gốc là cả ba phương án đều đúng; giáo trình xác nhận vận động và đứng im có quan hệ giữa cái tuyệt đối và cái tương đối và đều là thuộc tính cố hữu của đối tượng vật chất, nhưng không phát biểu trực tiếp rằng đây là \"quan hệ giữa vật chất và sự vật\" nên không đủ căn cứ kết luận phương án tổng hợp."
+ },
+ {
+  "id": "triet-c2-0300",
+  "textbook_answer": 3,
+  "explanation": "Theo chủ nghĩa duy vật biện chứng, cả tất nhiên và ngẫu nhiên đều có nguyên nhân: tất nhiên do nguyên nhân cơ bản bên trong quy định nên nhất định phải xảy ra như thế, còn ngẫu nhiên do nguyên nhân, hoàn cảnh bên ngoài quy định nên có thể xuất hiện hoặc không.",
+  "section": "Chương 2, II.2.b Tất nhiên và ngẫu nhiên",
+  "quote": "Ngẫu nhiên là phạm trù triết học dùng để chỉ mối liên hệ không bản chất, do nguyên nhân, hoàn cảnh bên ngoài quy định nên có thể xuất hiện, có thể không xuất hiện; có thể xuất hiện thế này hoặc có thể xuất hiện thế khác."
+ },
+ {
+  "id": "triet-c2-0301",
+  "textbook_answer": 0,
+  "explanation": "Phát triển là quá trình vận động đi lên từ kém hoàn thiện đến hoàn thiện hơn, mà đặc trưng thực chất là sự diệt vong của đối tượng cũ lỗi thời và sự ra đời của đối tượng mới tiến bộ.",
+  "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+  "quote": "Từ quan niệm, phát triển là sự vận động theo chiều hướng đi lên, các nhà kinh điển của chủ nghĩa Mác - Lênin đã vạch rõ, thực chất của phát triển là sự phát sinh đối tượng mới phù hợp với quy luật tiến hóa và sự diệt vong của đối tượng cũ đã trở nên lỗi thời."
+ },
+ {
+  "id": "triet-c2-0303",
+  "textbook_answer": 0,
+  "explanation": "Các phương án B, C, D đều là quan điểm duy vật biện chứng về nhân quả (nguyên nhân gây ra biến đổi, có tính khách quan và có trước kết quả); ngược lại, chủ nghĩa duy tâm chủ quan quy các mối liên hệ của sự vật về cảm giác chủ quan của con người.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trước đây, các nhà duy tâm rút các mối liên hệ giữa các sự vật ra từ ý thức, tinh thần (Hegel cho rằng, ý niệm tuyệt đối là nền tảng của các mối liên hệ; còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+ },
+ {
+  "id": "triet-c2-0304",
+  "textbook_answer": 1,
+  "explanation": "Quan điểm coi cảm giác là nền tảng của mối liên hệ giữa các đối tượng (tiêu biểu là Berkeley) thuộc lập trường chủ nghĩa duy tâm chủ quan.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Trước đây, các nhà duy tâm rút các mối liên hệ giữa các sự vật ra từ ý thức, tinh thần (Hegel cho rằng, ý niệm tuyệt đối là nền tảng của các mối liên hệ; còn Berkeley trên lập trường duy tâm chủ quan lại cho rằng, cảm giác là nền tảng của mối liên hệ giữa các đối tượng)."
+ },
+ {
+  "id": "triet-c2-0305",
+  "textbook_answer": 2,
+  "explanation": "Chủ nghĩa duy tâm khách quan cho rằng nguồn gốc, nguyên nhân tối hậu của mọi sự vật, hiện tượng nằm ở một thực thể tinh thần khách quan (\"ý niệm\", \"ý niệm tuyệt đối\") tồn tại bên ngoài con người; trong khi B, D là duy vật biện chứng và A là duy tâm chủ quan.",
+  "section": "Chương 2, I.2.a Nguồn gốc của ý thức",
+  "quote": "Chủ nghĩa duy tâm khách quan với những đại biểu tiêu biểu như Plato, Hegel đã tuyệt đối hóa vai trò của lý tính, khẳng định thế giới “ý niệm”, hay “ý niệm tuyệt đối” là bản thể, sinh ra toàn bộ thế giới hiện thực."
+ },
+ {
+  "id": "triet-c2-0306",
+  "textbook_answer": 0,
+  "explanation": "Hiện thực là phạm trù triết học chỉ cái đang có, đang tồn tại thực sự (bao gồm cả hiện thực khách quan và hiện thực chủ quan), phân biệt với khả năng là cái hiện chưa có nhưng sẽ xuất hiện khi đủ điều kiện.",
+  "section": "Chương 2, II.2.b Khả năng và hiện thực",
+  "quote": "Hiện thực là cái đang có, đang tồn tại, gồm tất cả các sự vật, hiện tượng vật chất đang tổn tại khách quan trong thực tế và các hiện tượng chủ quan đang tổn tại trong ý thức, là sự thống nhất biện chứng của bản chất và các hiện tượng thể hiện bản chất đó."
+ },
+ {
+  "id": "triet-c2-0307",
+  "textbook_answer": 0,
+  "explanation": "Sự phát triển có các tính chất: tính khách quan, tính phổ biến, tính kế thừa, tính đa dạng phong phú và diễn ra theo đường xoáy ốc quanh co, phức tạp (không ngang bằng nhau là tính chất của mối liên hệ).",
+  "section": "Chương 2, II.2.a Nguyên lý về sự phát triển",
+  "quote": "Phát triển có tính phổ biến, sự phát triển có mặt ở khắp mọi nơi trong các lĩnh vực tự nhiên, xã hội và tư duy. Phát triển có tính kế thừa, sự vật, hiện tượng mới ra đời không thể là sự phủ định tuyệt đối, phủ định sạch trơn, đoạn tuyệt một cách siêu hình đối với sự vật, hiện tượng cũ."
+ },
+ {
+  "id": "triet-c2-0308",
+  "textbook_answer": 1,
+  "explanation": "Chủ nghĩa duy vật biện chứng khẳng định cơ sở của sự tồn tại đa dạng các mối liên hệ giữa các sự vật, hiện tượng là tính thống nhất vật chất của thế giới.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Đó là nội dung của nguyên lý về mối liên hệ phổ biến. Cơ sở của sự tồn tại đa dạng các mối liên hệ là tính thống nhất vật chất của thế giới."
+ },
+ {
+  "id": "triet-c2-0309",
+  "textbook_answer": 1,
+  "explanation": "Chủ nghĩa duy vật biện chứng khẳng định biện chứng khách quan quy định biện chứng chủ quan (tư duy phản ánh thế giới vật chất); ngược lại, chủ nghĩa duy tâm coi tinh thần có trước nên cho rằng biện chứng chủ quan quy định biện chứng khách quan.",
+  "section": "Chương 2, II.1.a Hai loại hình biện chứng",
+  "quote": "Trong mối quan hệ này, biện chứng khách quan quy định biện chứng chủ quan, tức là bản thân sự vật, hiện tượng trong thế giới tồn tại biện chứng như thế nào thì tư duy, nhận thức của con người về chúng cũng phải phản ánh đúng như thế ấy."
+ },
+ {
+  "id": "triet-c2-0310",
+  "textbook_answer": 2,
+  "explanation": "Bản chất là tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định ở bên trong sự vật, quy định sự vận động và phát triển của sự vật đó (phân biệt với hiện tượng bên ngoài và nội dung là tổng thể các mặt, yếu tố tạo nên sự vật).",
+  "section": "Chương 2, II.2.b Bản chất và hiện tượng",
+  "quote": "Bản chất là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng và thể hiện mình qua các hiện tượng tương ứng của đối tượng."
+ },
+ {
+  "id": "triet-c2-0311",
+  "textbook_answer": 0,
+  "explanation": "Khả năng là phạm trù chỉ những tiền đề, xu hướng của sự biến đổi, tức cái hiện chưa xảy ra, chưa tới nhưng nhất định sẽ xảy ra khi có các điều kiện thích hợp.",
+  "section": "Chương 2, II.2.b Khả năng và hiện thực",
+  "quote": "Một cách đơn giản hơn, khả năng là cái hiện chưa xảy ra, nhưng nhất định sẽ xảy ra khi có điều kiện thích hợp."
+ },
+ {
+  "id": "triet-c2-0312",
+  "textbook_answer": 1,
+  "explanation": "Hình thức là phương thức tồn tại, biểu hiện và phát triển của sự vật, là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành nội dung (bao gồm cả cấu trúc bên trong chứ không chỉ vẻ bề ngoài).",
+  "section": "Chương 2, II.2.b Nội dung và hình thức",
+  "quote": "Hình thức là phạm trù triết học dùng để chỉ phương thức tổn tại, biểu hiện và phát triển của sự vật, hiện tượng ấy; là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành nội dung của sự vật, hiện tượng"
+ },
+ {
+  "id": "triet-c2-0313",
+  "textbook_answer": 1,
+  "explanation": "Phạm trù triết học là những khái niệm rộng nhất (mô hình tư tưởng phổ biến) phản ánh những thuộc tính bản chất, mối liên hệ chung nhất vốn có ở tất cả các sự vật, hiện tượng và luôn vận động, phát triển nội dung cùng thực tiễn.",
+  "section": "Chương 2, II.2.b Các cặp phạm trù cơ bản của phép biện chứng duy vật",
+  "quote": "Như vậy, phạm trù triết học là hình thức hoạt động trí óc phổ biến của con người, là những mô hình tư tưởng phần ánh những thuộc tính và mối liên hệ vốn có ở tất cả các đối tượng hiện thực."
+ },
+ {
+  "id": "triet-c2-0314",
+  "textbook_answer": 1,
+  "explanation": "Cái đơn nhất là phạm trù chỉ các mặt, các đặc điểm, thuộc tính chỉ vốn có ở một sự vật, hiện tượng (một cái riêng) nhất định mà không lặp lại ở sự vật, hiện tượng nào khác.",
+  "section": "Chương 2, II.2.b Cái riêng và cái chung",
+  "quote": "Cái đơn nhất là phạm trù triết học dùng để chỉ các mặt, các đặc điểm chỉ vốn có ở một sự vật, hiện tượng (một cái riêng) nào đó mà không lặp lại ở sự vật, hiện tượng nào khác."
+ },
+ {
+  "id": "triet-c2-0315",
+  "textbook_answer": 2,
+  "explanation": "Mối liên hệ phổ biến có ba đặc điểm/tính chất cơ bản là tính khách quan, tính phổ biến và tính đa dạng, phong phú (các mối liên hệ giữ những vai trò, vị trí khác nhau, không ngang bằng nhau); còn \"kế thừa, quanh co phức tạp\" thuộc về sự phát triển.",
+  "section": "Chương 2, II.2.a Nguyên lý về mối liên hệ phổ biến",
+  "quote": "Tính phổ biến của các mối liên hệ thể hiện ở chỗ, bất kỳ ở đâu, trong tự nhiên, xã hội và tư duy đều có vô vàn các mối liên hệ đa dạng, chúng giữ những vai trò, vị trí khác nhau trong sự vận động, chuyển hóa của các sự vật, hiện tượng."
+ }
+]

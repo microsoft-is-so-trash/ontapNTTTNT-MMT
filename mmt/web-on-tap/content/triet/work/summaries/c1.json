@@ -1,0 +1,1103 @@
+{
+ "chapter": 1,
+ "sections": [
+  {
+   "title": "I.1. Khái lược về triết học",
+   "points": [
+    {
+     "text": "Triết học ra đời ở cả phương Đông và phương Tây (khoảng thế kỷ VIII-VI TCN), có hai nguồn gốc: nguồn gốc nhận thức và nguồn gốc xã hội.",
+     "plain": "Triết học không tự nhiên mà có. Nó vừa cần con người biết suy nghĩ trừu tượng, vừa cần xã hội đủ phát triển.",
+     "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+     "quote": "Với tư cách là một hình thái ý thức xã hội, triết học có nguồn gốc nhận thức và nguồn gốc xã hội."
+    },
+    {
+     "text": "Nguồn gốc nhận thức: sự phát triển của tư duy trừu tượng và năng lực khái quát, khi con người cần hiểu những vấn đề chung nhất về thế giới.",
+     "plain": "Từ kinh nghiệm cụ thể, riêng lẻ, con người dần khái quát lên thành quan điểm chung về thế giới, đó là lúc triết học xuất hiện.",
+     "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+     "quote": "Sự phát triển của tư duy trừu tượng và năng lực khái quát trong quá trình nhận thức sẽ đến lúc làm cho các quan điểm, quan niệm chung nhất về thế giới và về vai trò của con người trong thế giới đó hình thành"
+    },
+    {
+     "text": "Nguồn gốc xã hội: sản xuất xã hội phát triển, phân công lao động, của cải dư thừa, tư hữu, giai cấp và nhà nước ra đời, xuất hiện tầng lớp trí thức.",
+     "plain": "Có người rảnh tay để chuyên suy nghĩ, khái quát tri thức thì triết học mới thành hình.",
+     "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+     "quote": "triết học chỉ ra đời khi xã hội loài người đã đạt đến một trình độ tương đối cao của sản xuất xã hội, phân công lao động xã hội hình thành, của cải tương đối dư thừa"
+    },
+    {
+     "text": "Triết học là hình thức tư duy lý luận đầu tiên thay thế tư duy huyền thoại và tôn giáo.",
+     "plain": "Thần thoại giải thích bằng tưởng tượng; triết học giải thích bằng lý luận, lôgích.",
+     "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+     "quote": "Triết học chính là hình thức tư duy lý luận đầu tiên trong lịch sử tư tưởng nhân loại thay thế được cho tư duy huyền thoại và tôn giáo."
+    },
+    {
+     "text": "Khái niệm triết học: hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó; khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy.",
+     "plain": "Đây là định nghĩa cần thuộc: triết học nghiên cứu cái chung nhất, không đi vào từng lĩnh vực riêng lẻ.",
+     "section": "Chương 1, I.1.b Khái niệm triết học",
+     "quote": "là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy"
+    },
+    {
+     "text": "Triết học là một hình thái ý thức xã hội, diễn tả thế giới quan bằng lý luận.",
+     "plain": "Triết học là một dạng ý thức xã hội, như chính trị, đạo đức, tôn giáo, nhưng mang tính hệ thống và khái quát cao nhất.",
+     "section": "Chương 1, I.1.b Khái niệm triết học",
+     "quote": "Triết học là hình thái đặc biệt của ý thức xã hội, được thể hiện thành hệ thống các quan điểm lý luận chung nhất về thế giới, về con người và về tư duy của con người trong thế giới ấy."
+    },
+    {
+     "text": "Triết học khác các khoa học khác ở tính đặc thù của hệ thống tri thức và phương pháp nghiên cứu: tri thức khái quát cao, xem thế giới như một chỉnh thể.",
+     "plain": "Khoa học cụ thể nghiên cứu một mảng; triết học nhìn toàn bộ thế giới như một chỉnh thể.",
+     "section": "Chương 1, I.1.b Khái niệm triết học",
+     "quote": "Triết học khác với các khoa học khác ở tính đặc thù của hệ thống tri thức khoa học và phương pháp nghiên cứu."
+    },
+    {
+     "text": "Đối tượng của triết học thay đổi theo lịch sử: từ chỗ là \"khoa học của các khoa học\" (cổ đại - trung cổ) đến khi các khoa học riêng tách ra.",
+     "plain": "Ngày xưa triết học bao trùm mọi tri thức; khi khoa học chuyên ngành ra đời, triết học phải xác định lại đối tượng của mình.",
+     "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+     "quote": "Từ buổi đầu lịch sử triết học và tới tận thời kỳ trung cổ, triết học vẫn là tri thức bao trùm, là “khoa học của các khoa học”."
+    },
+    {
+     "text": "Triết học Mác xác định đối tượng là tiếp tục giải quyết quan hệ giữa tồn tại và tư duy, giữa vật chất và ý thức trên lập trường duy vật triệt để, và nghiên cứu những quy luật chung nhất của tự nhiên, xã hội, tư duy.",
+     "plain": "Mác chấm dứt quan niệm triết học là \"khoa học của các khoa học\".",
+     "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+     "quote": "Đối tượng của triết học là các quan hệ phổ biến và các quy luật chung nhất của toàn bộ tự nhiên, xã hội và tư duy."
+    },
+    {
+     "text": "Thế giới quan là hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về thế giới và vị trí con người trong thế giới đó.",
+     "plain": "Thế giới quan là \"cặp kính\" mà mỗi người dùng để nhìn thế giới và quyết định cách hành động.",
+     "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+     "quote": "Thế giới quan là khái niệm triết học chỉ hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về thế giới và về vị trí của con người (bao hàm cả cá nhân, xã hội và nhân loại) trong thế giới đó."
+    },
+    {
+     "text": "Ba thành phần của thế giới quan: tri thức, niềm tin, lý tưởng; tri thức là cơ sở trực tiếp, lý tưởng là trình độ cao nhất.",
+     "plain": "Biết (tri thức), tin (niềm tin), hướng tới (lý tưởng).",
+     "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+     "quote": "Những thành phần chủ yếu của thế giới quan là tri thức, niềm tin và lý tưởng; trong đó tri thức là cơ sở trực tiếp hình thành thế giới quan"
+    },
+    {
+     "text": "Các hình thức thế giới quan chủ yếu: tôn giáo, khoa học, triết học (ngoài ra còn huyền thoại, kinh nghiệm, thông thường).",
+     "plain": "Nhớ ba loại chính: tôn giáo, khoa học, triết học.",
+     "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+     "quote": "thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học"
+    },
+    {
+     "text": "Triết học là hạt nhân lý luận của thế giới quan vì bản thân nó là thế giới quan, là nhân tố cốt lõi trong các thế giới quan khác và chi phối chúng.",
+     "plain": "Dù thừa nhận hay không, mỗi người vẫn bị một thứ triết học nào đó chi phối cách nghĩ.",
+     "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+     "quote": "Nói triết học là hạt nhân của thế giới quan, bởi: Thứ nhất, bản thân triết học chính là thế giới quan. Thứ hai, trong các thế giới quan khác như thế giới quan của các khoa học cụ thể"
+    },
+    {
+     "text": "Thế giới quan duy vật biện chứng là đỉnh cao của các loại thế giới quan trong lịch sử.",
+     "plain": "Vì nó xem xét thế giới dựa trên nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển.",
+     "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+     "quote": "Thế giới quan duy vật biện chứng được coi là đỉnh cao của các loại thế giới quan đã từng có trong lịch sử"
+    }
+   ]
+  },
+  {
+   "title": "I.2. Vấn đề cơ bản của triết học",
+   "points": [
+    {
+     "text": "Vấn đề cơ bản của triết học là quan hệ giữa vật chất và ý thức, giữa tồn tại và tư duy (Ph. Ăngghen).",
+     "plain": "Mọi trường phái triết học đều phải trả lời câu hỏi này trước tiên, rồi mới bàn các vấn đề khác.",
+     "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+     "quote": "Vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề quan hệ giữa tư duy với tồn tại"
+    },
+    {
+     "text": "Mặt thứ nhất (bản thể luận): giữa ý thức và vật chất cái nào có trước, cái nào quyết định cái nào?",
+     "plain": "Câu hỏi 'cái nào có trước' chia triết học thành duy vật và duy tâm.",
+     "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+     "quote": "Mặt thứ nhất: Giữa ý thức và vật chất thì cái nào có trước, cái nào có sau, cái nào quyết định cái nào?"
+    },
+    {
+     "text": "Mặt thứ hai (nhận thức luận): con người có khả năng nhận thức được thế giới hay không?",
+     "plain": "Câu hỏi 'có biết được không' chia triết học thành khả tri và bất khả tri.",
+     "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+     "quote": "Mặt thứ hai. Con người có khả năng nhận thức được thế giới hay không?"
+    },
+    {
+     "text": "Cách trả lời hai câu hỏi trên quy định lập trường của nhà triết học và hình thành các trường phái lớn của triết học.",
+     "plain": "Đáp án của mặt thứ nhất mới quyết định bạn duy vật hay duy tâm.",
+     "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+     "quote": "Cách trả lời hai câu hỏi trên quy định lập trường của nhà triết học và của trường phái triết học"
+    },
+    {
+     "text": "Chủ nghĩa duy vật: vật chất, giới tự nhiên có trước và quyết định ý thức.",
+     "plain": "Nguyên nhân tận cùng của mọi hiện tượng là nguyên nhân vật chất.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Những người cho rằng vật chất, giới tự nhiên là cái có trước và quyết định ý thức của con người được gọi là các nhà duy vật."
+    },
+    {
+     "text": "Chủ nghĩa duy vật có ba hình thức cơ bản: chất phác (cổ đại), siêu hình (thế kỷ XV-XVIII), biện chứng (Mác - Ăngghen - Lênin).",
+     "plain": "Nhớ thứ tự phát triển: chất phác, siêu hình, biện chứng. Biện chứng là đỉnh cao.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Cho đến nay, chủ nghĩa duy vật đã được thể hiện dưới ba hình thức cơ bản"
+    },
+    {
+     "text": "Duy vật chất phác là kết quả nhận thức của các nhà triết học duy vật thời cổ đại; duy vật siêu hình là hình thức thứ hai.",
+     "plain": "Cổ đại: trực quan, ngây thơ. Siêu hình: nhìn thế giới như cỗ máy tĩnh tại.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Chủ nghĩa duy vật chất phác là kết quả nhận thức của các nhà triết học duy vật thời cổ đại."
+    },
+    {
+     "text": "Chủ nghĩa duy vật biện chứng do C. Mác và Ph. Ăngghen xây dựng vào những năm 40 thế kỷ XIX, V.I. Lênin phát triển; là đỉnh cao của chủ nghĩa duy vật.",
+     "plain": "Nó khắc phục hạn chế của duy vật chất phác và duy vật siêu hình.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Chủ nghĩa duy vật biện chứng là hình thức cơ bản thứ ba của chủ nghĩa duy vật, do C. Mác và Ph. Ăngghen xây dựng vào những năm 40 của thế kỷ XIX, sau đó được V.I. Lênin phát triển."
+    },
+    {
+     "text": "Chủ nghĩa duy tâm có hai phái: chủ quan (ý thức con người có trước) và khách quan (tinh thần khách quan có trước, tồn tại độc lập với con người).",
+     "plain": "Chủ quan: mọi vật chỉ là phức hợp cảm giác của tôi. Khách quan: có 'ý niệm tuyệt đối' tồn tại độc lập.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Chủ nghĩa duy tâm gồm có hai phái: chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan."
+    },
+    {
+     "text": "Duy tâm chủ quan thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực.",
+     "plain": "Ví dụ: 'vật chỉ tồn tại khi tôi cảm thấy nó'.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Chủ nghĩa duy tâm chủ quan thừa nhận tính thứ nhất của ý thức con người."
+    },
+    {
+     "text": "Nhất nguyên luận chỉ thừa nhận một bản nguyên; nhị nguyên luận (điển hình Descartes) thừa nhận cả hai, nhưng xét đến cùng thuộc chủ nghĩa duy tâm.",
+     "plain": "Nhị nguyên 'đứng giữa' nhưng cuối cùng vẫn bị xếp vào duy tâm.",
+     "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+     "quote": "Song, xét đến cùng nhị nguyên luận thuộc về chủ nghĩa duy tâm."
+    },
+    {
+     "text": "Thuyết khả tri khẳng định con người có thể nhận thức được bản chất của sự vật.",
+     "plain": "Khả tri = có thể biết.",
+     "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+     "quote": "Thuyết khả trị khẳng định về nguyên tắc con người có thể hiểu được bản chất của sự vật."
+    },
+    {
+     "text": "Thuyết bất khả tri phủ nhận khả năng nhận thức của con người; đại biểu là Hume và Kant.",
+     "plain": "Bất khả tri = không thể biết (Kant có thuyết 'vật tự nó').",
+     "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+     "quote": "Học thuyết triết học phủ nhận khả năng nhận thức của con người được gọi là Thuyết bất khả tri (Agnosticism, Thuyết không thể biết)."
+    },
+    {
+     "text": "Ph. Ăngghen phê phán Kant: không có ranh giới nào của 'vật tự nó' mà nhận thức con người không thể vượt qua.",
+     "plain": "Thực tiễn (làm ra được hiện tượng) chứng minh con người biết được thế giới, 'vật tự nó' sẽ thành 'vật cho ta'.",
+     "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+     "quote": "Không có một ranh giới nào của vật tự nó mà nhận thức của con người không thể vượt qua được."
+    }
+   ]
+  },
+  {
+   "title": "I.3. Biện chứng và siêu hình",
+   "points": [
+    {
+     "text": "Phương pháp siêu hình nhận thức đối tượng ở trạng thái cô lập, tách rời, tĩnh tại, coi các mặt đối lập có ranh giới tuyệt đối.",
+     "plain": "Nhìn sự vật như bức ảnh tĩnh, không thấy liên hệ và vận động.",
+     "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+     "quote": "Phương pháp siêu hình nhận thức đối tượng ở trạng thái cô lập, tách rời đối tượng ra khỏi các quan hệ được xem xét và coi các mặt đối lập với nhau có một ranh giới tuyệt đối."
+    },
+    {
+     "text": "Phương pháp siêu hình coi nguyên nhân biến đổi nằm ở bên ngoài đối tượng và chỉ thừa nhận biến đổi về lượng.",
+     "plain": "Sự vật muốn đổi phải có lực tác động từ ngoài.",
+     "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+     "quote": "Nguyên nhân của sự biến đổi được coi là nằm ở bên ngoài đối tượng."
+    },
+    {
+     "text": "Ph. Ăngghen: nhà siêu hình 'chỉ nhìn thấy cây mà không thấy rừng', chỉ thấy sự vật riêng biệt mà không thấy mối liên hệ qua lại.",
+     "plain": "Câu so sánh này hay ra thi.",
+     "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+     "quote": "chỉ nhìn thấy những sự vật riêng biệt mà không nhìn thấy mối liên hệ qua lại giữa những sự vật ấy"
+    },
+    {
+     "text": "Phương pháp biện chứng nhận thức đối tượng trong các mối liên hệ phổ biến vốn có và trong trạng thái vận động, phát triển.",
+     "plain": "Biện chứng: thấy liên hệ, thấy vận động, thấy phát triển.",
+     "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+     "quote": "Phương pháp biện chứng nhận thức đối tượng trong các mối liên hệ phổ biến vốn có của nó."
+    },
+    {
+     "text": "Nguồn gốc của vận động, phát triển là sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật.",
+     "plain": "Khác siêu hình: nguyên nhân nằm bên trong sự vật, không phải từ bên ngoài.",
+     "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+     "quote": "Nguồn gốc của sự vận động, thay đổi đó là sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật, hiện tượng."
+    },
+    {
+     "text": "Phép biện chứng có ba hình thức lịch sử: tự phát (cổ đại), duy tâm (triết học cổ điển Đức), duy vật (Mác - Ăngghen).",
+     "plain": "Nhớ: tự phát, duy tâm, duy vật.",
+     "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+     "quote": "phương pháp biện chứng đã trải qua ba giai đoạn phát triển, được thể hiện trong triết học với ba hình thức lịch sử: phép biện chứng tự phát, phép biện chứng duy tâm và phép biện chứng duy vật."
+    },
+    {
+     "text": "Biện chứng duy tâm đạt đỉnh cao ở triết học cổ điển Đức: Kant khởi đầu, Hegel hoàn thiện.",
+     "plain": "Hegel có biện chứng nhưng đặt trên nền ý niệm tinh thần.",
+     "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+     "quote": "Đỉnh cao của hình thức này được thể hiện trong triết học cổ điển Đức, người khởi đầu là Kant và người hoàn thiện là Hegel."
+    },
+    {
+     "text": "Phép biện chứng duy vật do Mác - Ăngghen xây dựng, thống nhất chủ nghĩa duy vật với phép biện chứng.",
+     "plain": "Giữ 'hạt nhân hợp lý' của Hegel, bỏ vỏ duy tâm thần bí.",
+     "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+     "quote": "Công lao của C. Mác và Ph. Ăngghen còn ở chỗ tạo được sự thống nhất giữa chủ nghĩa duy vật với phép biện chứng"
+    }
+   ]
+  },
+  {
+   "title": "II.1. Sự ra đời và phát triển của triết học Mác - Lênin",
+   "points": [
+    {
+     "text": "Điều kiện kinh tế - xã hội: phương thức sản xuất tư bản chủ nghĩa được củng cố trong cách mạng công nghiệp; giai cấp vô sản xuất hiện trên vũ đài lịch sử; thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất.",
+     "plain": "Triết học Mác ra đời những năm 40 thế kỷ XIX, khi giai cấp vô sản cần có lý luận soi đường.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác."
+    },
+    {
+     "text": "Giai cấp vô sản xuất hiện không chỉ là kẻ phá hoại chủ nghĩa tư bản mà còn là lực lượng tiên phong đấu tranh cho dân chủ và tiến bộ xã hội.",
+     "plain": "Giai cấp tư sản đã mất vai trò cách mạng, vô sản thành lực lượng cách mạng.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "giai cấp vô sản xuất hiện trên vũ đài lịch sử không chỉ có sứ mệnh là “kẻ phá hoại” chủ nghĩa tư bản mà còn là lực lượng tiên phong trong cuộc đấu tranh cho nền dân chủ và tiến bộ xã hội."
+    },
+    {
+     "text": "Nguồn gốc lý luận: triết học cổ điển Đức (Hegel, Feuerbach), kinh tế chính trị cổ điển Anh, chủ nghĩa xã hội không tưởng Pháp.",
+     "plain": "Ba nguồn gốc lý luận: Đức - Anh - Pháp.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "Triết học cổ điển Đức, đặc biệt những “hạt nhân hợp lý” trong triết học của hai nhà triết học tiêu biểu là Hegel và"
+    },
+    {
+     "text": "Chủ nghĩa xã hội không tưởng Pháp (Saint Simon, Fourier) là một trong ba nguồn gốc lý luận của chủ nghĩa Mác.",
+     "plain": "Nguồn gốc trực tiếp của chủ nghĩa xã hội khoa học.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "Chủ nghĩa xã hội không tưởng Pháp với những đại biểu nổi tiếng như Saint Simon (Xanh Ximông) và Charles Fourier (Sáclơ Phuriê) là một trong ba nguồn gốc lý luận"
+    },
+    {
+     "text": "Tiền đề khoa học tự nhiên: ba phát minh lớn là định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa của Darwin.",
+     "plain": "Khoa học chứng minh tư duy biện chứng, đánh bại tư duy siêu hình.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "Ph. Ăngghen nêu bật ý nghĩa của ba phát minh lớn đối với sự hình thành triết học duy vật biện chứng: định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào và thuyết tiến hóa của Charles Darwin"
+    },
+    {
+     "text": "Nhân tố chủ quan: hoạt động thực tiễn không biết mệt mỏi của Mác - Ăngghen, lập trường giai cấp công nhân, tình cảm với nhân dân lao động, tình bạn vĩ đại.",
+     "plain": "Điều kiện khách quan chưa đủ, cần cả thiên tài và lập trường của hai ông.",
+     "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+     "quote": "Hoạt động thực tiễn không biết mệt mỏi của C. Mác và Ph. Ăngghen, lập trường giai cấp công nhân và tình cảm đặc biệt của hai ông đối với nhân dân lao động"
+    },
+    {
+     "text": "Thời kỳ 1841-1844: hình thành tư tưởng triết học, bước quá độ từ duy tâm và dân chủ cách mạng sang duy vật và chủ nghĩa cộng sản.",
+     "plain": "Giai đoạn chuyển lập trường của Mác - Ăngghen.",
+     "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+     "quote": "Thời kỳ hình thành tư tưởng triết học với bước quá độ từ chủ nghĩa duy tâm và dân chủ cách mạng sang chủ nghĩa duy vật và chủ nghĩa cộng sản"
+    },
+    {
+     "text": "Thời kỳ 1844-1848: đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử.",
+     "plain": "Giai đoạn đặt nền móng cho triết học mới.",
+     "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+     "quote": "Thời kỳ đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử"
+    },
+    {
+     "text": "Thời kỳ 1848-1895: Mác - Ăngghen bổ sung và phát triển toàn diện lý luận, gắn bó với thực tiễn cách mạng của giai cấp công nhân.",
+     "plain": "Giai đoạn hoàn thiện học thuyết.",
+     "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+     "quote": "Học thuyết Mác tiếp tục được bổ sung và phát triển trong sự gắn bó mật thiết hơn nữa với thực tiễn cách mạng của giai cấp công nhân"
+    },
+    {
+     "text": "Thực chất cuộc cách mạng trong triết học: sáng tạo chủ nghĩa duy vật triết học mới về chất, thống nhất chủ nghĩa duy vật với phép biện chứng.",
+     "plain": "Trước Mác, duy vật và biện chứng tách rời nhau; Mác nối chúng lại.",
+     "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+     "quote": "sáng tạo nên chủ nghĩa duy vật triết học mới về chất, hoàn bị nhất, triệt để nhất, trong đó có sự thống nhất giữa chủ nghĩa duy vật với phép biện chứng"
+    },
+    {
+     "text": "Mác - Ăngghen khắc phục tính trực quan, siêu hình của chủ nghĩa duy vật cũ và tính duy tâm, thần bí của phép biện chứng duy tâm, sáng tạo chủ nghĩa duy vật biện chứng.",
+     "plain": "Lấy cái đúng của duy vật, lấy cái đúng của biện chứng, bỏ phần sai của cả hai.",
+     "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+     "quote": "Với việc kết hợp một cách tài tình giữa giải phóng chủ nghĩa duy vật khỏi tính chất trực quan, máy móc siêu hình và giải phóng phép biện chứng khỏi tính chất duy tâm thần bí"
+    },
+    {
+     "text": "Vận dụng quan điểm duy vật biện chứng vào lịch sử xã hội, sáng tạo chủ nghĩa duy vật lịch sử là nội dung chủ yếu của bước ngoặt cách mạng trong triết học.",
+     "plain": "Duy vật không chỉ về tự nhiên mà cả về xã hội.",
+     "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+     "quote": "Sáng tạo ra chủ nghĩa duy vật lịch sử là một cuộc cách mạng thực sự trong triết học về xã hội - nội dung chủ yếu của bước ngoặt cách mạng"
+    },
+    {
+     "text": "Bổ sung đặc tính mới cho triết học: thống nhất lý luận và thực tiễn; triết học không chỉ giải thích mà còn cải tạo thế giới.",
+     "plain": "Câu nổi tiếng: các nhà triết học chỉ giải thích thế giới, vấn đề là cải tạo thế giới.",
+     "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+     "quote": "Thống nhất giữa lý luận và thực tiễn là động lực chính để C. Mác và Ph. Ăngghen sáng tạo ra một triết học chân chính khoa học"
+    },
+    {
+     "text": "Triết học Mác là hệ thống mở, không phải giáo điều mà là kim chỉ nam cho nhận thức và hành động; mang tính nhân đạo cộng sản.",
+     "plain": "Vận dụng sáng tạo theo hoàn cảnh cụ thể.",
+     "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+     "quote": "Không được coi những nguyên lý triết học Mác là những giáo điều, mà là kim chỉ nam cho nhận thức và hành động"
+    },
+    {
+     "text": "V.I. Lênin bảo vệ và phát triển sáng tạo cả ba bộ phận của chủ nghĩa Mác; ba thời kỳ: 1893-1907, 1907-1917, 1917-1924.",
+     "plain": "Triết học Mác - Lênin là tên gọi chung cho hai giai đoạn Mác và Lênin.",
+     "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+     "quote": "V.I. Lênin và những người cộng sản đã kế tục trung thành, bảo vệ và phát triển sáng tạo cả ba bộ phận của chủ nghĩa Mác"
+    },
+    {
+     "text": "1893-1907: Lênin bảo vệ, phát triển triết học Mác để thành lập đảng mácxít ở Nga, chuẩn bị cách mạng dân chủ tư sản lần thứ nhất.",
+     "plain": "Giai đoạn đầu: truyền bá và đấu tranh chống duy tâm, siêu hình.",
+     "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+     "quote": "chuẩn bị cho cuộc cách mạng dân chủ tư sản lần thứ nhất."
+    },
+    {
+     "text": "1907-1917: Lênin phát triển toàn diện triết học Mác, lãnh đạo phong trào công nhân Nga, chuẩn bị cách mạng xã hội chủ nghĩa.",
+     "plain": "Sau thất bại cách mạng 1905-1907, Lênin bảo vệ triết học Mác trước các trào lưu xét lại.",
+     "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+     "quote": "phát triển toàn diện triết học Mác và lãnh đạo phong trào công nhân Nga, chuẩn bị cho cách mạng xã hội chủ nghĩa."
+    },
+    {
+     "text": "1917-1924: Lênin tổng kết thực tiễn cách mạng, bổ sung, hoàn thiện triết học Mác, gắn với xây dựng chủ nghĩa xã hội.",
+     "plain": "Sau Cách mạng Tháng Mười.",
+     "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+     "quote": "tổng kết kinh nghiệm thực tiễn cách mạng, bổ sung, hoàn thiện triết học Mác, gắn liền với việc nghiên cứu các vấn đề xây dựng chủ nghĩa xã hội."
+    },
+    {
+     "text": "Từ 1924 đến nay, triết học Mác - Lênin tiếp tục được các đảng cộng sản và công nhân bổ sung, phát triển.",
+     "plain": "Sự phát triển vẫn tiếp diễn sau khi Lênin mất.",
+     "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+     "quote": "Từ sau khi V.I. Lênin mất đến nay, triết học Mác - Lênin tiếp tục được các đảng cộng sản và công nhân bổ sung, phát triển"
+    }
+   ]
+  },
+  {
+   "title": "II.2. Đối tượng và chức năng của triết học Mác - Lênin",
+   "points": [
+    {
+     "text": "Khái niệm: Triết học Mác - Lênin là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy - thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ.",
+     "plain": "Định nghĩa trọng tâm của chương, nên học thuộc.",
+     "section": "Chương 1, II.2.a Khái niệm triết học Mác - Lênin",
+     "quote": "Triết học Mác - Lênin là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy - thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ trong nhận thức và cải tạo thế giới."
+    },
+    {
+     "text": "Triết học Mác - Lênin là triết học duy vật biện chứng theo nghĩa rộng, thống nhất hữu cơ giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử.",
+     "plain": "Gồm cả duy vật biện chứng (tự nhiên) và duy vật lịch sử (xã hội).",
+     "section": "Chương 1, II.2.a Khái niệm triết học Mác - Lênin",
+     "quote": "Triết học Mác - Lênin là triết học duy vật biện chứng theo nghĩa rộng."
+    },
+    {
+     "text": "Đối tượng nghiên cứu: giải quyết quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng, và nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội, tư duy.",
+     "plain": "Hai vế: vấn đề cơ bản + quy luật chung nhất.",
+     "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+     "quote": "Đối tượng nghiên cứu của triết học Mác - Lênin là giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng và nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."
+    },
+    {
+     "text": "Đối tượng bao gồm cả quy luật phổ biến của tự nhiên và của lịch sử xã hội, do đó bao gồm cả vấn đề con người.",
+     "plain": "Vượt hạn chế của duy vật cũ, vốn chỉ duy vật về tự nhiên.",
+     "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+     "quote": "Vượt qua những hạn chế lịch sử của các hệ thống triết học khác, triết học Mác - Lênin xác định đối tượng nghiên cứu của mình bao gồm không chỉ những quy luật phổ biến của tự nhiên nói chung"
+    },
+    {
+     "text": "Biện chứng chủ quan là sự phản ánh của biện chứng khách quan.",
+     "plain": "Tư duy biện chứng của con người phản ánh biện chứng của thế giới.",
+     "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+     "quote": "Biện chứng chủ quan là sự phản ánh của biện chứng khách quan."
+    },
+    {
+     "text": "Triết học nghiên cứu quy luật chung nhất tác động trong cả ba lĩnh vực; khoa học cụ thể nghiên cứu quy luật trong lĩnh vực riêng biệt; quan hệ như cái chung và cái riêng.",
+     "plain": "Triết học và khoa học cụ thể bổ sung nhau, triết học là cơ sở thế giới quan, phương pháp luận cho khoa học cụ thể.",
+     "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+     "quote": "Các khoa học cụ thể nghiên cứu những quy luật trong các lĩnh vực riêng biệt về tự nhiên, xã hội hoặc tư duy. Triết học nghiên cứu những quy luật chung nhất, tác động trong cả ba lĩnh vực này."
+    },
+    {
+     "text": "Hai chức năng cơ bản của triết học Mác - Lênin: chức năng thế giới quan và chức năng phương pháp luận.",
+     "plain": "Ngoài ra còn nhận thức, giáo dục, dự báo, phê phán nhưng hai chức năng này là cơ bản.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "chức năng thế giới quan và chức năng phương pháp luận là hai chức năng cơ bản của triết học"
+    },
+    {
+     "text": "Chức năng thế giới quan: triết học Mác - Lênin đem lại thế giới quan duy vật biện chứng, định hướng nhận thức, hoạt động, nâng cao vai trò tích cực sáng tạo của con người.",
+     "plain": "Thế giới quan duy vật biện chứng là hạt nhân thế giới quan cộng sản.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "Triết học Mác - Lênin đem lại thế giới quan duy vật biện chứng, là hạt nhân thế giới quan cộng sản."
+    },
+    {
+     "text": "Thế giới quan duy vật biện chứng giúp con người nhận thức đúng đắn thế giới hiện thực và hình thành quan điểm khoa học định hướng mọi hoạt động.",
+     "plain": "Như một 'cặp kính' để nhìn thế giới đúng.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "Thế giới quan duy vật biện chứng còn giúp con người hình thành quan điểm khoa học định hướng mọi hoạt động"
+    },
+    {
+     "text": "Chức năng phương pháp luận: hệ thống quan điểm, nguyên tắc chỉ đạo việc sử dụng các phương pháp trong nhận thức và thực tiễn; triết học Mác - Lênin là phương pháp luận chung nhất, phổ biến nhất.",
+     "plain": "Phương pháp luận cho biết 'làm thế nào để làm' ở tầm chung nhất.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "Phương pháp luận là hệ thống những quan điểm, những nguyên tắc có vai trò chỉ đạo việc sử dụng các phương pháp trong hoạt động nhận thức và hoạt động thực tiễn nhằm đạt kết quả tối ưu."
+    },
+    {
+     "text": "Triết học Mác - Lênin trang bị hệ thống khái niệm, phạm trù, quy luật làm công cụ nhận thức khoa học, giúp phát triển tư duy ở cấp độ phạm trù, quy luật.",
+     "plain": "Công cụ tư duy khoa học.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "Triết học Mác - Lênin trang bị cho con người hệ thống các khái niệm, phạm trù, quy luật làm công cụ nhận thức khoa học"
+    },
+    {
+     "text": "Triết học Mác - Lênin không phải là 'đơn thuốc vạn năng'; không xem thường cũng không tuyệt đối hóa phương pháp luận triết học.",
+     "plain": "Xem thường: mò mẫm. Tuyệt đối hóa: giáo điều.",
+     "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+     "quote": "Tuy nhiên, triết học Mác - Lênin không phải là “đơn thuốc vạn năng” có thể giải quyết được mọi vấn đề."
+    }
+   ]
+  },
+  {
+   "title": "II.3. Vai trò của triết học Mác - Lênin trong đời sống xã hội và sự nghiệp đổi mới ở Việt Nam",
+   "points": [
+    {
+     "text": "Nguyên lý, quy luật của phép biện chứng duy vật và triết học Mác - Lênin phản ánh những mối liên hệ phổ biến nhất của hiện thực nên có giá trị định hướng trong mọi trường hợp.",
+     "plain": "Chúng không cho đáp án cụ thể mà cho hướng đi đúng.",
+     "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+     "quote": "Những nguyên lý và quy luật cơ bản của phép biện chứng duy vật, của chủ nghĩa duy vật lịch sử nói riêng và của triết học Mác - Lênin nói chung là sự phản ánh những mặt, những thuộc tính, những mối liên hệ phổ biến nhất của hiện thực khách quan."
+    },
+    {
+     "text": "Hiệu quả của nghiên cứu triết học là giá trị định hướng cho hoạt động thực tiễn, chứ không phải lời giải đáp cụ thể cho từng trường hợp.",
+     "plain": "Triết học cho cách nhìn, không thay thế kiến thức chuyên môn.",
+     "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+     "quote": "hiệu quả của nghiên cứu triết học chính là ở giá trị định hướng cho hoạt động thực tiễn vô cùng phong phú và đa dạng"
+    },
+    {
+     "text": "Ví dụ về tôn giáo: muốn hạn chế ảnh hưởng tiêu cực của tôn giáo phải xóa bỏ nguyên nhân vật chất, xã hội sinh ra nó, chứ không chỉ cấm đoán.",
+     "plain": "Lập trường duy vật dẫn đến cách giải quyết đúng.",
+     "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+     "quote": "muốn khắc phục những ảnh hưởng tiêu cực của tôn giáo thì phải nghiên cứu kỹ và xóa bỏ đấu tranh chống những nguyên nhân vật chất đã sản sinh ra tôn giáo"
+    },
+    {
+     "text": "Phải tránh hai thái cực: xem thường triết học (mò mẫm, tùy tiện) và tuyệt đối hóa triết học (giáo điều).",
+     "plain": "Cần kết hợp tri thức chung (triết học, khoa học) với tri thức thực tiễn.",
+     "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+     "quote": "xem thường triết học và do đó sẽ sa vào tình trạng mò mẫm, tùy tiện"
+    },
+    {
+     "text": "Bản chất cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng sản xuất trên cơ sở tri thức khoa học ngày càng trở thành lực lượng sản xuất trực tiếp.",
+     "plain": "Triết học Mác - Lênin là cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển của xã hội thời đại này.",
+     "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+     "quote": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng"
+    },
+    {
+     "text": "Dù tự giác hay tự phát, khoa học hiện đại phải dựa trên thế giới quan và phương pháp luận duy vật biện chứng.",
+     "plain": "Khoa học nào cũng cần một cơ sở triết học.",
+     "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+     "quote": "Dù tự giác hay tự phát, khoa học hiện đại phát triển phải dựa trên cơ sở thế giới quan và phương pháp luận duy vật biện chứng."
+    },
+    {
+     "text": "Thực chất toàn cầu hóa là quá trình tăng mạnh mẽ các mối liên hệ, ảnh hưởng, phụ thuộc lẫn nhau giữa các khu vực, quốc gia; vừa là thời cơ vừa là thách thức.",
+     "plain": "Triết học Mác - Lênin giúp phân tích mặt tích cực và tiêu cực của toàn cầu hóa.",
+     "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+     "quote": "Thực chất của toàn cầu hóa là quá trình tăng lên mạnh mẽ các mối liên hệ, sự ảnh hưởng"
+    },
+    {
+     "text": "Sự nghiệp đổi mới toàn diện ở Việt Nam phải dựa trên cơ sở lý luận khoa học, trong đó hạt nhân là phép biện chứng duy vật.",
+     "plain": "Đổi mới được mở đường bằng đổi mới tư duy lý luận.",
+     "section": "Chương 1, II.3.c Cơ sở lý luận của xây dựng chủ nghĩa xã hội và đổi mới ở Việt Nam",
+     "quote": "Sự nghiệp đổi mới toàn diện ở Việt Nam tất yếu phải dựa trên cơ sở lý luận khoa học, trong đó hạt nhân là phép biện chứng duy vật."
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Triết học ra đời khoảng thời gian nào?",
+   "back": "Khoảng thế kỷ VIII đến thế kỷ VI trước Công nguyên, ở cả phương Đông và phương Tây.",
+   "plain": "Ra đời gần như cùng thời tại các trung tâm văn minh cổ đại.",
+   "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+   "quote": "Với tư cách là một hình thái ý thức xã hội, triết học có nguồn gốc nhận thức và nguồn gốc xã hội."
+  },
+  {
+   "front": "Triết học có những nguồn gốc nào?",
+   "back": "Nguồn gốc nhận thức và nguồn gốc xã hội.",
+   "plain": "Hai nguồn gốc này chỉ phân chia tương đối.",
+   "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+   "quote": "Với tư cách là một hình thái ý thức xã hội, triết học có nguồn gốc nhận thức và nguồn gốc xã hội."
+  },
+  {
+   "front": "Nguồn gốc nhận thức của triết học là gì?",
+   "back": "Sự phát triển của tư duy trừu tượng và năng lực khái quát.",
+   "plain": "Con người khái quát tri thức riêng lẻ thành quan điểm chung nhất.",
+   "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+   "quote": "Sự phát triển của tư duy trừu tượng và năng lực khái quát trong quá trình nhận thức sẽ đến lúc làm cho các quan điểm, quan niệm chung nhất về thế giới và về vai trò của con người trong thế giới đó hình thành"
+  },
+  {
+   "front": "Nguồn gốc xã hội của triết học là gì?",
+   "back": "Sự phân công lao động xã hội, tư hữu, phân hóa giai cấp, nhà nước ra đời, xuất hiện tầng lớp trí thức.",
+   "plain": "Xã hội phát triển đến mức có người chuyên suy nghĩ.",
+   "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+   "quote": "triết học chỉ ra đời khi xã hội loài người đã đạt đến một trình độ tương đối cao của sản xuất xã hội, phân công lao động xã hội hình thành, của cải tương đối dư thừa"
+  },
+  {
+   "front": "Triết học thay thế loại hình tư duy nào?",
+   "back": "Tư duy huyền thoại và tôn giáo nguyên thủy.",
+   "plain": "Triết học là tư duy lý luận đầu tiên của nhân loại.",
+   "section": "Chương 1, I.1.a Nguồn gốc của triết học",
+   "quote": "Triết học chính là hình thức tư duy lý luận đầu tiên trong lịch sử tư tưởng nhân loại thay thế được cho tư duy huyền thoại và tôn giáo."
+  },
+  {
+   "front": "Định nghĩa triết học (theo triết học Mác - Lênin)?",
+   "back": "Hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy.",
+   "plain": "Cốt lõi: chung nhất, thế giới + con người, quy luật chung.",
+   "section": "Chương 1, I.1.b Khái niệm triết học",
+   "quote": "là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy"
+  },
+  {
+   "front": "Triết học là hình thái nào của ý thức?",
+   "back": "Hình thái đặc biệt của ý thức xã hội.",
+   "plain": "Cùng loại với chính trị, đạo đức, tôn giáo, nghệ thuật.",
+   "section": "Chương 1, I.1.b Khái niệm triết học",
+   "quote": "Triết học là hình thái đặc biệt của ý thức xã hội, được thể hiện thành hệ thống các quan điểm lý luận chung nhất về thế giới, về con người và về tư duy của con người trong thế giới ấy."
+  },
+  {
+   "front": "Triết học khác khoa học cụ thể ở điểm nào?",
+   "back": "Ở tính đặc thù của hệ thống tri thức và phương pháp nghiên cứu (khái quát cao, xem thế giới như chỉnh thể).",
+   "plain": "Triết học nhìn tổng thể, khoa học cụ thể nhìn từng mảng.",
+   "section": "Chương 1, I.1.b Khái niệm triết học",
+   "quote": "Triết học khác với các khoa học khác ở tính đặc thù của hệ thống tri thức khoa học và phương pháp nghiên cứu."
+  },
+  {
+   "front": "Đối tượng của triết học nói chung?",
+   "back": "Các quan hệ phổ biến và các quy luật chung nhất của toàn bộ tự nhiên, xã hội và tư duy.",
+   "plain": "Cái chung nhất của ba lĩnh vực.",
+   "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+   "quote": "Đối tượng của triết học là các quan hệ phổ biến và các quy luật chung nhất của toàn bộ tự nhiên, xã hội và tư duy."
+  },
+  {
+   "front": "Quan niệm 'triết học là khoa học của các khoa học' tồn tại đến thời kỳ nào?",
+   "back": "Từ buổi đầu lịch sử triết học đến tận thời kỳ trung cổ.",
+   "plain": "Hegel là người thể hiện tham vọng đó lần cuối.",
+   "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+   "quote": "Từ buổi đầu lịch sử triết học và tới tận thời kỳ trung cổ, triết học vẫn là tri thức bao trùm, là “khoa học của các khoa học”."
+  },
+  {
+   "front": "Triết học Mác xác định đối tượng nghiên cứu thế nào?",
+   "back": "Tiếp tục giải quyết quan hệ giữa vật chất và ý thức trên lập trường duy vật triệt để, và nghiên cứu quy luật chung nhất của tự nhiên, xã hội, tư duy.",
+   "plain": "Đoạn tuyệt với 'khoa học của các khoa học'.",
+   "section": "Chương 1, I.1.c Đối tượng của triết học trong lịch sử",
+   "quote": "Đối tượng của triết học là các quan hệ phổ biến và các quy luật chung nhất của toàn bộ tự nhiên, xã hội và tư duy."
+  },
+  {
+   "front": "Thế giới quan là gì?",
+   "back": "Hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về thế giới và vị trí con người trong thế giới đó.",
+   "plain": "Cách nhìn tổng thể về thế giới và về chính mình.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Thế giới quan là khái niệm triết học chỉ hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về thế giới và về vị trí của con người (bao hàm cả cá nhân, xã hội và nhân loại) trong thế giới đó."
+  },
+  {
+   "front": "Các thành phần chủ yếu của thế giới quan?",
+   "back": "Tri thức, niềm tin, lý tưởng.",
+   "plain": "Tri thức là cơ sở; lý tưởng là trình độ cao nhất.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Những thành phần chủ yếu của thế giới quan là tri thức, niềm tin và lý tưởng; trong đó tri thức là cơ sở trực tiếp hình thành thế giới quan"
+  },
+  {
+   "front": "Trình độ cao nhất của thế giới quan là gì?",
+   "back": "Lý tưởng.",
+   "plain": "Biết, tin rồi hướng tới lý tưởng.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Lý tưởng là trình độ phát triển cao nhất của thế giới quan."
+  },
+  {
+   "front": "Ba hình thức thế giới quan chủ yếu?",
+   "back": "Thế giới quan tôn giáo, thế giới quan khoa học, thế giới quan triết học.",
+   "plain": "Ngoài ra còn huyền thoại, kinh nghiệm, thông thường.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học"
+  },
+  {
+   "front": "Vì sao triết học là hạt nhân lý luận của thế giới quan?",
+   "back": "Vì bản thân triết học là thế giới quan, là nhân tố cốt lõi của mọi thế giới quan khác và chi phối chúng (dù không tự giác).",
+   "plain": "Mọi thế giới quan đều có triết học 'ngầm' bên trong.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Nói triết học là hạt nhân của thế giới quan, bởi: Thứ nhất, bản thân triết học chính là thế giới quan. Thứ hai, trong các thế giới quan khác như thế giới quan của các khoa học cụ thể"
+  },
+  {
+   "front": "Thế giới quan nào là đỉnh cao trong lịch sử?",
+   "back": "Thế giới quan duy vật biện chứng.",
+   "plain": "Dựa trên nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Thế giới quan duy vật biện chứng được coi là đỉnh cao của các loại thế giới quan đã từng có trong lịch sử"
+  },
+  {
+   "front": "Vì sao thế giới quan đóng vai trò đặc biệt quan trọng?",
+   "back": "Vì những vấn đề triết học đặt ra trước hết là vấn đề thế giới quan; thế giới quan đúng đắn là tiền đề cho tư duy hợp lý và nhân sinh quan tích cực.",
+   "plain": "Thiếu thế giới quan, con người không có phương hướng hành động.",
+   "section": "Chương 1, I.1.d Triết học - hạt nhân lý luận của thế giới quan",
+   "quote": "Thế giới quan đóng vai trò đặc biệt quan trọng trong cuộc sống của con người và xã hội loài người"
+  },
+  {
+   "front": "Vấn đề cơ bản của triết học là gì?",
+   "back": "Quan hệ giữa tư duy và tồn tại (vật chất và ý thức).",
+   "plain": "Ăngghen: vấn đề cơ bản lớn của mọi triết học.",
+   "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+   "quote": "Vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề quan hệ giữa tư duy với tồn tại"
+  },
+  {
+   "front": "Mặt thứ nhất của vấn đề cơ bản?",
+   "back": "Giữa ý thức và vật chất, cái nào có trước, cái nào quyết định cái nào?",
+   "plain": "Dùng để chia duy vật và duy tâm.",
+   "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+   "quote": "Mặt thứ nhất: Giữa ý thức và vật chất thì cái nào có trước, cái nào có sau, cái nào quyết định cái nào?"
+  },
+  {
+   "front": "Mặt thứ hai của vấn đề cơ bản?",
+   "back": "Con người có khả năng nhận thức được thế giới hay không?",
+   "plain": "Dùng để chia khả tri và bất khả tri.",
+   "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+   "quote": "Mặt thứ hai. Con người có khả năng nhận thức được thế giới hay không?"
+  },
+  {
+   "front": "Cách giải quyết mặt thứ nhất chia triết học thành hai trường phái nào?",
+   "back": "Chủ nghĩa duy vật và chủ nghĩa duy tâm.",
+   "plain": "Lịch sử triết học là lịch sử đấu tranh duy vật - duy tâm.",
+   "section": "Chương 1, I.2.a Nội dung vấn đề cơ bản của triết học",
+   "quote": "Cách trả lời hai câu hỏi trên quy định lập trường của nhà triết học và của trường phái triết học"
+  },
+  {
+   "front": "Định nghĩa chủ nghĩa duy vật?",
+   "back": "Vật chất, giới tự nhiên là cái có trước và quyết định ý thức của con người.",
+   "plain": "Giải thích thế giới bằng nguyên nhân vật chất.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Những người cho rằng vật chất, giới tự nhiên là cái có trước và quyết định ý thức của con người được gọi là các nhà duy vật."
+  },
+  {
+   "front": "Ba hình thức cơ bản của chủ nghĩa duy vật?",
+   "back": "Duy vật chất phác, duy vật siêu hình, duy vật biện chứng.",
+   "plain": "Nhớ theo thứ tự lịch sử.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Cho đến nay, chủ nghĩa duy vật đã được thể hiện dưới ba hình thức cơ bản"
+  },
+  {
+   "front": "Chủ nghĩa duy vật chất phác thuộc thời kỳ nào?",
+   "back": "Thời cổ đại.",
+   "plain": "Đúng cơ bản vì lấy giới tự nhiên giải thích tự nhiên, nhưng còn ngây thơ.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Chủ nghĩa duy vật chất phác là kết quả nhận thức của các nhà triết học duy vật thời cổ đại."
+  },
+  {
+   "front": "Chủ nghĩa duy vật siêu hình điển hình ở thế kỷ nào?",
+   "back": "Thế kỷ XV đến XVIII (điển hình thế kỷ XVII-XVIII).",
+   "plain": "Chịu ảnh hưởng cơ học cổ điển, nhìn thế giới như cỗ máy.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Chủ nghĩa duy vật siêu hình là hình thức cơ bản thứ hai trong lịch sử của chủ nghĩa duy vật"
+  },
+  {
+   "front": "Chủ nghĩa duy vật biện chứng do ai xây dựng, khi nào?",
+   "back": "C. Mác và Ph. Ăngghen, những năm 40 thế kỷ XIX; Lênin phát triển.",
+   "plain": "Đỉnh cao của chủ nghĩa duy vật.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Chủ nghĩa duy vật biện chứng là hình thức cơ bản thứ ba của chủ nghĩa duy vật, do C. Mác và Ph. Ăngghen xây dựng vào những năm 40 của thế kỷ XIX, sau đó được V.I. Lênin phát triển."
+  },
+  {
+   "front": "Chủ nghĩa duy tâm có mấy phái?",
+   "back": "Hai phái: duy tâm chủ quan và duy tâm khách quan.",
+   "plain": "Cả hai đều coi ý thức, tinh thần có trước.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Chủ nghĩa duy tâm gồm có hai phái: chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan."
+  },
+  {
+   "front": "Chủ nghĩa duy tâm chủ quan khẳng định gì?",
+   "back": "Thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực.",
+   "plain": "Mọi sự vật chỉ là phức hợp của cảm giác.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Chủ nghĩa duy tâm chủ quan thừa nhận tính thứ nhất của ý thức con người."
+  },
+  {
+   "front": "Nhị nguyên luận thuộc về chủ nghĩa nào xét đến cùng?",
+   "back": "Chủ nghĩa duy tâm.",
+   "plain": "Điển hình là Descartes.",
+   "section": "Chương 1, I.2.b Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+   "quote": "Song, xét đến cùng nhị nguyên luận thuộc về chủ nghĩa duy tâm."
+  },
+  {
+   "front": "Thuyết khả tri là gì?",
+   "back": "Khẳng định con người có thể hiểu được bản chất của sự vật.",
+   "plain": "Phần lớn nhà triết học (cả duy vật và duy tâm) theo thuyết này.",
+   "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+   "quote": "Thuyết khả trị khẳng định về nguyên tắc con người có thể hiểu được bản chất của sự vật."
+  },
+  {
+   "front": "Thuyết bất khả tri là gì?",
+   "back": "Phủ nhận khả năng nhận thức của con người về bản chất đối tượng.",
+   "plain": "Đại biểu: Hume và Kant.",
+   "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+   "quote": "Học thuyết triết học phủ nhận khả năng nhận thức của con người được gọi là Thuyết bất khả tri (Agnosticism, Thuyết không thể biết)."
+  },
+  {
+   "front": "Đại biểu điển hình của thuyết bất khả tri?",
+   "back": "Hume và Kant.",
+   "plain": "Kant có thuyết 'vật tự nó'.",
+   "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+   "quote": "Đại biểu điển hình cho những nhà triết học bất khả tri cũng chính là Hume và Kant."
+  },
+  {
+   "front": "Ăngghen phê phán 'vật tự nó' của Kant như thế nào?",
+   "back": "Không có ranh giới nào của vật tự nó mà nhận thức con người không vượt qua được.",
+   "plain": "Vật tự nó sẽ biến thành vật cho ta.",
+   "section": "Chương 1, I.2.c Thuyết khả tri và thuyết bất khả tri",
+   "quote": "Không có một ranh giới nào của vật tự nó mà nhận thức của con người không thể vượt qua được."
+  },
+  {
+   "front": "Phương pháp siêu hình là gì?",
+   "back": "Nhận thức đối tượng ở trạng thái cô lập, tách rời, tĩnh, coi các mặt đối lập có ranh giới tuyệt đối.",
+   "plain": "Không thấy liên hệ và vận động.",
+   "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+   "quote": "Phương pháp siêu hình nhận thức đối tượng ở trạng thái cô lập, tách rời đối tượng ra khỏi các quan hệ được xem xét và coi các mặt đối lập với nhau có một ranh giới tuyệt đối."
+  },
+  {
+   "front": "Phương pháp siêu hình cho nguyên nhân biến đổi nằm ở đâu?",
+   "back": "Ở bên ngoài đối tượng.",
+   "plain": "Biến đổi chỉ là biến đổi về lượng, bề ngoài.",
+   "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+   "quote": "Nguyên nhân của sự biến đổi được coi là nằm ở bên ngoài đối tượng."
+  },
+  {
+   "front": "Ăngghen nhận xét gì về nhà siêu hình?",
+   "back": "'Chỉ nhìn thấy cây mà không thấy rừng.'",
+   "plain": "Chỉ thấy sự vật riêng biệt, không thấy liên hệ.",
+   "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+   "quote": "chỉ nhìn thấy những sự vật riêng biệt mà không nhìn thấy mối liên hệ qua lại giữa những sự vật ấy"
+  },
+  {
+   "front": "Phương pháp biện chứng là gì?",
+   "back": "Nhận thức đối tượng trong các mối liên hệ phổ biến vốn có của nó và trong vận động, phát triển.",
+   "plain": "Thấy cả liên hệ lẫn vận động.",
+   "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+   "quote": "Phương pháp biện chứng nhận thức đối tượng trong các mối liên hệ phổ biến vốn có của nó."
+  },
+  {
+   "front": "Nguồn gốc vận động, phát triển theo phép biện chứng?",
+   "back": "Sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật.",
+   "plain": "Nguyên nhân bên trong.",
+   "section": "Chương 1, I.3.a Khái niệm biện chứng và siêu hình trong lịch sử",
+   "quote": "Nguồn gốc của sự vận động, thay đổi đó là sự đấu tranh giữa các mặt đối lập của mâu thuẫn nội tại trong bản thân sự vật, hiện tượng."
+  },
+  {
+   "front": "Ba hình thức lịch sử của phép biện chứng?",
+   "back": "Biện chứng tự phát, biện chứng duy tâm, biện chứng duy vật.",
+   "plain": "Cổ đại - cổ điển Đức - Mác.",
+   "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+   "quote": "phương pháp biện chứng đã trải qua ba giai đoạn phát triển, được thể hiện trong triết học với ba hình thức lịch sử: phép biện chứng tự phát, phép biện chứng duy tâm và phép biện chứng duy vật."
+  },
+  {
+   "front": "Phép biện chứng tự phát thuộc thời nào?",
+   "back": "Thời cổ đại.",
+   "plain": "Chỉ là trực kiến, chưa có thực nghiệm khoa học chứng minh.",
+   "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+   "quote": "Hình thức thứ nhất là phép biện chứng tự phát thời cổ đại."
+  },
+  {
+   "front": "Phép biện chứng duy tâm đạt đỉnh cao ở đâu?",
+   "back": "Triết học cổ điển Đức: Kant khởi đầu, Hegel hoàn thiện.",
+   "plain": "Biện chứng bắt đầu từ tinh thần và kết thúc ở tinh thần.",
+   "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+   "quote": "Đỉnh cao của hình thức này được thể hiện trong triết học cổ điển Đức, người khởi đầu là Kant và người hoàn thiện là Hegel."
+  },
+  {
+   "front": "Công lao của Mác - Ăngghen với phép biện chứng?",
+   "back": "Thống nhất chủ nghĩa duy vật với phép biện chứng, tạo ra phép biện chứng duy vật.",
+   "plain": "Bỏ vỏ duy tâm thần bí, giữ hạt nhân hợp lý.",
+   "section": "Chương 1, I.3.b Các hình thức của phép biện chứng trong lịch sử",
+   "quote": "Công lao của C. Mác và Ph. Ăngghen còn ở chỗ tạo được sự thống nhất giữa chủ nghĩa duy vật với phép biện chứng"
+  },
+  {
+   "front": "Cơ sở chủ yếu nhất cho sự ra đời triết học Mác?",
+   "back": "Thực tiễn cách mạng của giai cấp vô sản.",
+   "plain": "Điều kiện kinh tế - xã hội quan trọng nhất.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác."
+  },
+  {
+   "front": "Triết học Mác ra đời vào thời gian nào?",
+   "back": "Những năm 40 của thế kỷ XIX.",
+   "plain": "Thời kỳ cách mạng công nghiệp, tư bản chủ nghĩa củng cố.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Triết học Mác ra đời vào những năm 40 của thế kỷ XIX."
+  },
+  {
+   "front": "Vai trò lịch sử của giai cấp vô sản theo giáo trình?",
+   "back": "Là kẻ phá hoại chủ nghĩa tư bản và là lực lượng tiên phong đấu tranh cho dân chủ, tiến bộ xã hội.",
+   "plain": "Giai cấp tư sản đã mất vai trò cách mạng.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "giai cấp vô sản xuất hiện trên vũ đài lịch sử không chỉ có sứ mệnh là “kẻ phá hoại” chủ nghĩa tư bản mà còn là lực lượng tiên phong trong cuộc đấu tranh cho nền dân chủ và tiến bộ xã hội."
+  },
+  {
+   "front": "Ba nguồn gốc lý luận của triết học Mác?",
+   "back": "Triết học cổ điển Đức, kinh tế chính trị cổ điển Anh, chủ nghĩa xã hội không tưởng Pháp.",
+   "plain": "Triết học cổ điển Đức là nguồn gốc trực tiếp.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Triết học cổ điển Đức, đặc biệt những “hạt nhân hợp lý” trong triết học của hai nhà triết học tiêu biểu là Hegel và"
+  },
+  {
+   "front": "Đại biểu của chủ nghĩa xã hội không tưởng Pháp?",
+   "back": "Saint Simon và Charles Fourier.",
+   "plain": "Nguồn gốc trực tiếp của chủ nghĩa xã hội khoa học.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Chủ nghĩa xã hội không tưởng Pháp với những đại biểu nổi tiếng như Saint Simon (Xanh Ximông) và Charles Fourier (Sáclơ Phuriê) là một trong ba nguồn gốc lý luận"
+  },
+  {
+   "front": "Ba phát minh khoa học tự nhiên là tiền đề của triết học Mác?",
+   "back": "Định luật bảo toàn và chuyển hóa năng lượng; thuyết tế bào; thuyết tiến hóa của Darwin.",
+   "plain": "Ăngghen nêu bật ý nghĩa của ba phát minh này.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Ph. Ăngghen nêu bật ý nghĩa của ba phát minh lớn đối với sự hình thành triết học duy vật biện chứng: định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào và thuyết tiến hóa của Charles Darwin"
+  },
+  {
+   "front": "Nhân tố chủ quan trong sự ra đời triết học Mác?",
+   "back": "Hoạt động thực tiễn, lập trường giai cấp công nhân và tình cảm với nhân dân lao động của Mác - Ăngghen, cùng tình bạn vĩ đại.",
+   "plain": "Hòa quyện thiên tài và lập trường.",
+   "section": "Chương 1, II.1.a Những điều kiện lịch sử của sự ra đời triết học Mác",
+   "quote": "Hoạt động thực tiễn không biết mệt mỏi của C. Mác và Ph. Ăngghen, lập trường giai cấp công nhân và tình cảm đặc biệt của hai ông đối với nhân dân lao động"
+  },
+  {
+   "front": "Thời kỳ 1841-1844 của triết học Mác là gì?",
+   "back": "Hình thành tư tưởng triết học, quá độ từ duy tâm, dân chủ cách mạng sang duy vật và chủ nghĩa cộng sản.",
+   "plain": "Chuyển biến lập trường.",
+   "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+   "quote": "Thời kỳ hình thành tư tưởng triết học với bước quá độ từ chủ nghĩa duy tâm và dân chủ cách mạng sang chủ nghĩa duy vật và chủ nghĩa cộng sản"
+  },
+  {
+   "front": "Thời kỳ 1844-1848?",
+   "back": "Đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử.",
+   "plain": "Đặt nền tảng triết học mới.",
+   "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+   "quote": "Thời kỳ đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử"
+  },
+  {
+   "front": "Thời kỳ 1848-1895?",
+   "back": "Mác và Ăngghen bổ sung, phát triển toàn diện lý luận triết học.",
+   "plain": "Gắn chặt với thực tiễn cách mạng công nhân.",
+   "section": "Chương 1, II.1.b Những thời kỳ chủ yếu trong sự hình thành và phát triển của triết học Mác",
+   "quote": "Học thuyết Mác tiếp tục được bổ sung và phát triển trong sự gắn bó mật thiết hơn nữa với thực tiễn cách mạng của giai cấp công nhân"
+  },
+  {
+   "front": "Thực chất cuộc cách mạng trong triết học do Mác - Ăngghen thực hiện?",
+   "back": "Sáng tạo chủ nghĩa duy vật triết học mới về chất, thống nhất duy vật với biện chứng, duy vật tự nhiên với duy vật lịch sử, giải thích với cải tạo thế giới.",
+   "plain": "Triết học trở thành thế giới quan và phương pháp luận khoa học của giai cấp công nhân.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "sáng tạo nên chủ nghĩa duy vật triết học mới về chất, hoàn bị nhất, triệt để nhất, trong đó có sự thống nhất giữa chủ nghĩa duy vật với phép biện chứng"
+  },
+  {
+   "front": "Mác - Ăngghen đã khắc phục hạn chế nào để tạo ra chủ nghĩa duy vật biện chứng?",
+   "back": "Tính trực quan, siêu hình của duy vật cũ và tính duy tâm, thần bí của phép biện chứng duy tâm.",
+   "plain": "Hai việc làm cùng lúc.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Với việc kết hợp một cách tài tình giữa giải phóng chủ nghĩa duy vật khỏi tính chất trực quan, máy móc siêu hình và giải phóng phép biện chứng khỏi tính chất duy tâm thần bí"
+  },
+  {
+   "front": "Nội dung chủ yếu của bước ngoặt cách mạng trong triết học?",
+   "back": "Sáng tạo ra chủ nghĩa duy vật lịch sử.",
+   "plain": "Mở rộng duy vật biện chứng sang lĩnh vực xã hội.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Sáng tạo ra chủ nghĩa duy vật lịch sử là một cuộc cách mạng thực sự trong triết học về xã hội - nội dung chủ yếu của bước ngoặt cách mạng"
+  },
+  {
+   "front": "Đặc tính mới mà Mác - Ăngghen bổ sung cho triết học?",
+   "back": "Thống nhất giữa lý luận và thực tiễn; công khai tính giai cấp; tính khoa học và tính cách mạng; tính sáng tạo; tính nhân đạo cộng sản.",
+   "plain": "Nguyên tắc quan trọng nhất: thống nhất lý luận và thực tiễn.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Thống nhất giữa lý luận và thực tiễn là động lực chính để C. Mác và Ph. Ăngghen sáng tạo ra một triết học chân chính khoa học"
+  },
+  {
+   "front": "Luận điểm Mác về chức năng của triết học?",
+   "back": "Các nhà triết học chỉ giải thích thế giới, vấn đề là cải tạo thế giới.",
+   "plain": "Luận điểm Phoiơbắc thứ 11.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Các nhà triết học đã chỉ giải thích thế giới bằng nhiều cách khác nhau, song vấn đề là cải tạo thế giới"
+  },
+  {
+   "front": "Quan điểm đúng về các nguyên lý triết học Mác?",
+   "back": "Không phải giáo điều mà là kim chỉ nam cho nhận thức và hành động, cần vận dụng sáng tạo.",
+   "plain": "Triết học Mác là hệ thống mở.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Không được coi những nguyên lý triết học Mác là những giáo điều, mà là kim chỉ nam cho nhận thức và hành động"
+  },
+  {
+   "front": "Triết học Mác mang tính gì về mục tiêu?",
+   "back": "Tính nhân đạo cộng sản: giải phóng con người, trước hết là giai cấp công nhân và nhân dân lao động.",
+   "plain": "Xuất phát từ con người, vì con người.",
+   "section": "Chương 1, II.1.c Thực chất và ý nghĩa cuộc cách mạng trong triết học",
+   "quote": "Triết học Mác mang trong mình tính nhân đạo cộng sản."
+  },
+  {
+   "front": "Lênin đã làm gì với triết học Mác?",
+   "back": "Bảo vệ và phát triển sáng tạo cả ba bộ phận của chủ nghĩa Mác.",
+   "plain": "Triết học Mác - Lênin là tên chung cho hai giai đoạn.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "V.I. Lênin và những người cộng sản đã kế tục trung thành, bảo vệ và phát triển sáng tạo cả ba bộ phận của chủ nghĩa Mác"
+  },
+  {
+   "front": "Quan điểm của Lênin về lý luận của Mác?",
+   "back": "Không coi là cái đã xong xuôi, bất khả xâm phạm; chỉ đặt nền móng, phải phát triển hơn nữa.",
+   "plain": "Lý luận phải phát triển cùng cuộc sống.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "Chúng ta không hề coi lý luận của Mác như là một cái gì đã xong xuôi hẳn và bất khả xâm phạm"
+  },
+  {
+   "front": "Thời kỳ Lênin 1893-1907?",
+   "back": "Bảo vệ, phát triển triết học Mác để thành lập đảng mácxít ở Nga, chuẩn bị cách mạng dân chủ tư sản lần thứ nhất.",
+   "plain": "Giai đoạn đầu.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "chuẩn bị cho cuộc cách mạng dân chủ tư sản lần thứ nhất."
+  },
+  {
+   "front": "Thời kỳ Lênin 1907-1917?",
+   "back": "Phát triển toàn diện triết học Mác, lãnh đạo công nhân Nga, chuẩn bị cách mạng xã hội chủ nghĩa.",
+   "plain": "Giai đoạn giữa.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "phát triển toàn diện triết học Mác và lãnh đạo phong trào công nhân Nga, chuẩn bị cho cách mạng xã hội chủ nghĩa."
+  },
+  {
+   "front": "Thời kỳ Lênin 1917-1924?",
+   "back": "Tổng kết thực tiễn cách mạng, bổ sung, hoàn thiện triết học Mác, gắn xây dựng chủ nghĩa xã hội.",
+   "plain": "Giai đoạn sau Cách mạng Tháng Mười.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "tổng kết kinh nghiệm thực tiễn cách mạng, bổ sung, hoàn thiện triết học Mác, gắn liền với việc nghiên cứu các vấn đề xây dựng chủ nghĩa xã hội."
+  },
+  {
+   "front": "Triết học Mác - Lênin từ năm 1924 đến nay?",
+   "back": "Tiếp tục được các đảng cộng sản và công nhân bổ sung, phát triển.",
+   "plain": "Sự phát triển không dừng lại.",
+   "section": "Chương 1, II.1.d Giai đoạn V.I. Lênin trong sự phát triển triết học Mác",
+   "quote": "Từ sau khi V.I. Lênin mất đến nay, triết học Mác - Lênin tiếp tục được các đảng cộng sản và công nhân bổ sung, phát triển"
+  },
+  {
+   "front": "Khái niệm triết học Mác - Lênin?",
+   "back": "Hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy - thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ.",
+   "plain": "Định nghĩa phải thuộc.",
+   "section": "Chương 1, II.2.a Khái niệm triết học Mác - Lênin",
+   "quote": "Triết học Mác - Lênin là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy - thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ trong nhận thức và cải tạo thế giới."
+  },
+  {
+   "front": "Triết học Mác - Lênin là triết học duy vật biện chứng theo nghĩa nào?",
+   "back": "Theo nghĩa rộng: thống nhất hữu cơ giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử.",
+   "plain": "Gồm cả tự nhiên, xã hội và tư duy.",
+   "section": "Chương 1, II.2.a Khái niệm triết học Mác - Lênin",
+   "quote": "Triết học Mác - Lênin là triết học duy vật biện chứng theo nghĩa rộng."
+  },
+  {
+   "front": "Đối tượng nghiên cứu của triết học Mác - Lênin?",
+   "back": "Giải quyết quan hệ vật chất - ý thức trên lập trường duy vật biện chứng và nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội, tư duy.",
+   "plain": "Bao gồm cả quy luật lịch sử xã hội.",
+   "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+   "quote": "Đối tượng nghiên cứu của triết học Mác - Lênin là giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng và nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."
+  },
+  {
+   "front": "Đối tượng của triết học Mác - Lênin gồm những quy luật nào?",
+   "back": "Quy luật phổ biến của tự nhiên và quy luật phổ biến của lịch sử xã hội (kể cả vấn đề con người).",
+   "plain": "Vượt qua giới hạn của các triết học trước.",
+   "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+   "quote": "Vượt qua những hạn chế lịch sử của các hệ thống triết học khác, triết học Mác - Lênin xác định đối tượng nghiên cứu của mình bao gồm không chỉ những quy luật phổ biến của tự nhiên nói chung"
+  },
+  {
+   "front": "Quan hệ giữa biện chứng chủ quan và biện chứng khách quan?",
+   "back": "Biện chứng chủ quan là sự phản ánh của biện chứng khách quan.",
+   "plain": "Tư duy phản ánh thế giới.",
+   "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+   "quote": "Biện chứng chủ quan là sự phản ánh của biện chứng khách quan."
+  },
+  {
+   "front": "Quan hệ giữa triết học và các khoa học cụ thể?",
+   "back": "Quan hệ giữa cái chung và cái riêng; triết học là cơ sở thế giới quan, phương pháp luận cho khoa học cụ thể.",
+   "plain": "Khoa học cụ thể cung cấp dữ liệu cho triết học.",
+   "section": "Chương 1, II.2.b Đối tượng của triết học Mác - Lênin",
+   "quote": "Quan hệ giữa quy luật của triết học và quy luật của khoa học cụ thể là quan hệ giữa cái chung và cái riêng."
+  },
+  {
+   "front": "Hai chức năng cơ bản của triết học Mác - Lênin?",
+   "back": "Chức năng thế giới quan và chức năng phương pháp luận.",
+   "plain": "Có chức năng khác nhưng đây là cơ bản.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "chức năng thế giới quan và chức năng phương pháp luận là hai chức năng cơ bản của triết học"
+  },
+  {
+   "front": "Chức năng thế giới quan của triết học Mác - Lênin?",
+   "back": "Đem lại thế giới quan duy vật biện chứng, hạt nhân thế giới quan cộng sản.",
+   "plain": "Định hướng nhận thức và hoạt động.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Triết học Mác - Lênin đem lại thế giới quan duy vật biện chứng, là hạt nhân thế giới quan cộng sản."
+  },
+  {
+   "front": "Thế giới quan duy vật biện chứng giúp con người điều gì?",
+   "back": "Nhận thức đúng đắn thế giới; hình thành quan điểm khoa học định hướng hoạt động; nâng cao vai trò tích cực, sáng tạo.",
+   "plain": "Như cặp kính triết học.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Thế giới quan duy vật biện chứng nâng cao vai trò tích cực, sáng tạo của con người."
+  },
+  {
+   "front": "Phương pháp luận là gì?",
+   "back": "Hệ thống những quan điểm, nguyên tắc chỉ đạo việc sử dụng các phương pháp trong nhận thức và thực tiễn nhằm đạt kết quả tối ưu.",
+   "plain": "Lý luận về hệ thống phương pháp.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Phương pháp luận là hệ thống những quan điểm, những nguyên tắc có vai trò chỉ đạo việc sử dụng các phương pháp trong hoạt động nhận thức và hoạt động thực tiễn nhằm đạt kết quả tối ưu."
+  },
+  {
+   "front": "Triết học Mác - Lênin trang bị cho con người công cụ nhận thức nào?",
+   "back": "Hệ thống các khái niệm, phạm trù, quy luật.",
+   "plain": "Giúp tư duy ở cấp độ phạm trù, quy luật.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Triết học Mác - Lênin trang bị cho con người hệ thống các khái niệm, phạm trù, quy luật làm công cụ nhận thức khoa học"
+  },
+  {
+   "front": "Triết học Mác - Lênin có phải 'đơn thuốc vạn năng' không?",
+   "back": "Không; cần thêm tri thức khoa học cụ thể và kinh nghiệm thực tiễn.",
+   "plain": "Đừng tuyệt đối hóa triết học.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Tuy nhiên, triết học Mác - Lênin không phải là “đơn thuốc vạn năng” có thể giải quyết được mọi vấn đề."
+  },
+  {
+   "front": "Hậu quả của việc xem thường phương pháp luận triết học?",
+   "back": "Sa vào tình trạng mò mẫm, dễ mất phương hướng, thiếu chủ động, sáng tạo.",
+   "plain": "Thiếu định hướng.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Nếu xem thường phương pháp luận triết học sẽ sa vào tình trạng mò mẫm, dễ mất phương hướng, thiếu chủ động, sáng tạo trong công tác."
+  },
+  {
+   "front": "Hậu quả của việc tuyệt đối hóa phương pháp luận triết học?",
+   "back": "Sa vào chủ nghĩa giáo điều, dễ vấp váp, thất bại.",
+   "plain": "Áp dụng máy móc.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Ngược lại, nếu tuyệt đối hóa vai trò của phương pháp luận triết học sẽ sa vào chủ nghĩa giáo điều và dễ bị vấp vấp, thất bại."
+  },
+  {
+   "front": "Bồi dưỡng phương pháp luận duy vật biện chứng giúp tránh sai lầm nào?",
+   "back": "Sai lầm do chủ quan, duy ý chí và phương pháp tư duy siêu hình.",
+   "plain": "Ý nghĩa thực tiễn của phương pháp luận.",
+   "section": "Chương 1, II.2.c Chức năng của triết học Mác - Lênin",
+   "quote": "Bồi dưỡng phương pháp luận duy vật biện chứng giúp mỗi người tránh được những sai lầm do chủ quan, duy ý chí và phương pháp tư duy siêu hình gây ra."
+  },
+  {
+   "front": "Giá trị của nguyên lý, quy luật phép biện chứng duy vật với hoạt động thực tiễn?",
+   "back": "Có giá trị định hướng trong mọi trường hợp vì phản ánh những mối liên hệ phổ biến nhất của hiện thực.",
+   "plain": "Khác khoa học chuyên ngành chỉ định hướng trong phạm vi nhất định.",
+   "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+   "quote": "Những nguyên lý và quy luật cơ bản của phép biện chứng duy vật, của chủ nghĩa duy vật lịch sử nói riêng và của triết học Mác - Lênin nói chung là sự phản ánh những mặt, những thuộc tính, những mối liên hệ phổ biến nhất của hiện thực khách quan."
+  },
+  {
+   "front": "Hiệu quả của nghiên cứu triết học nằm ở đâu?",
+   "back": "Ở giá trị định hướng cho hoạt động thực tiễn, không phải lời giải đáp cụ thể từng trường hợp.",
+   "plain": "Cho hướng đi, không cho đáp án sẵn.",
+   "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+   "quote": "hiệu quả của nghiên cứu triết học chính là ở giá trị định hướng cho hoạt động thực tiễn vô cùng phong phú và đa dạng"
+  },
+  {
+   "front": "Hai thái cực sai lầm đối với triết học cần tránh?",
+   "back": "Xem thường triết học (mò mẫm, tùy tiện) và tuyệt đối hóa triết học (giáo điều).",
+   "plain": "Cần kết hợp tri thức chung và tri thức thực tiễn.",
+   "section": "Chương 1, II.3.a Triết học Mác - Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho con người",
+   "quote": "tuyệt đối hóa vai trò của triết học và do đó sẽ sa vào chủ nghĩa giáo điều"
+  },
+  {
+   "front": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại?",
+   "back": "Sự cải biến về chất các lực lượng sản xuất trên cơ sở tri thức khoa học ngày càng trở thành lực lượng sản xuất trực tiếp.",
+   "plain": "Tri thức là lực lượng sản xuất trực tiếp.",
+   "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+   "quote": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng"
+  },
+  {
+   "front": "Khoa học hiện đại phải dựa trên cơ sở nào?",
+   "back": "Thế giới quan và phương pháp luận duy vật biện chứng, dù tự giác hay tự phát.",
+   "plain": "Khoa học nào cũng cần cơ sở triết học.",
+   "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+   "quote": "Dù tự giác hay tự phát, khoa học hiện đại phát triển phải dựa trên cơ sở thế giới quan và phương pháp luận duy vật biện chứng."
+  },
+  {
+   "front": "Thực chất của toàn cầu hóa?",
+   "back": "Quá trình tăng mạnh mẽ các mối liên hệ, ảnh hưởng, phụ thuộc lẫn nhau giữa các khu vực, quốc gia, dân tộc.",
+   "plain": "Vừa thời cơ vừa thách thức.",
+   "section": "Chương 1, II.3.b Cơ sở thế giới quan, phương pháp luận để phân tích xu hướng phát triển xã hội",
+   "quote": "Thực chất của toàn cầu hóa là quá trình tăng lên mạnh mẽ các mối liên hệ, sự ảnh hưởng"
+  },
+  {
+   "front": "Hạt nhân lý luận của sự nghiệp đổi mới ở Việt Nam?",
+   "back": "Phép biện chứng duy vật.",
+   "plain": "Đổi mới phải dựa trên cơ sở lý luận khoa học.",
+   "section": "Chương 1, II.3.c Cơ sở lý luận của xây dựng chủ nghĩa xã hội và đổi mới ở Việt Nam",
+   "quote": "Sự nghiệp đổi mới toàn diện ở Việt Nam tất yếu phải dựa trên cơ sở lý luận khoa học, trong đó hạt nhân là phép biện chứng duy vật."
+  }
+ ]
+}

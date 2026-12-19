@@ -1,0 +1,496 @@
+[
+  {
+    "question": "Theo giáo trình, mối quan hệ giữa \"quy luật khoa học\" và \"quy luật khách quan\" được hiểu như thế nào?",
+    "options": [
+      "Quy luật khoa học và quy luật khách quan là hoàn toàn đồng nhất với nhau",
+      "Về nguyên tắc, các quy luật khoa học chỉ gần đúng với các quy luật khách quan",
+      "Quy luật khoa học quyết định sự tồn tại và tác động của quy luật khách quan",
+      "Quy luật khách quan chỉ xuất hiện sau khi con người phát hiện ra quy luật khoa học"
+    ],
+    "answer": 1,
+    "explanation": "Quy luật khách quan thuộc về sự tồn tại khách quan của thế giới, còn quy luật khoa học là sự khái quát các mối liên hệ khách quan trong các lý thuyết khoa học nên về nguyên tắc chỉ phản ánh gần đúng quy luật khách quan.",
+    "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật",
+    "quote": "về nguyên tắc, các quy luật khoa học chỉ gần đúng với các quy luật khách quan."
+  },
+  {
+    "question": "Khi đã nhận thức được các quy luật tự nhiên và xã hội, con người vận dụng chúng vào hoạt động thực tiễn như thế nào?",
+    "options": [
+      "Xóa bỏ hoặc thay đổi bản chất của quy luật khách quan theo ý muốn chủ quan",
+      "Thụ động tuân theo hoàn toàn vì quy luật khách quan không thể tác động",
+      "Không thể làm thay đổi quy luật, mà dựa trên chúng để làm thay đổi tự nhiên và xã hội",
+      "Chỉ vận dụng các quy luật riêng trong tự nhiên chứ không thể vận dụng trong xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Quy luật khách quan tồn tại và tác động độc lập với ý thức con người nên con người không thể tự ý xóa bỏ hay thay đổi chúng, nhưng khi nhận thức được, con người có thể dựa trên chúng (hoặc dùng quy luật này kiềm chế quy luật khác) để cải tạo tự nhiên và xã hội.",
+    "section": "Chương 2, II.2.c Các quy luật cơ bản của phép biện chứng duy vật",
+    "quote": "Khi nhận thức được các quy luật tự nhiên và xã hội, con người tích cực vận dụng chúng vào hoạt động thực tiễn, tức là nếu không thể “làm thay đổi” chúng, thì lại dựa trên chúng để làm thay đổi tự nhiên và xã hội."
+  },
+  {
+    "question": "Vì sao trong phép biện chứng duy vật, sự phân chia các thuộc tính của sự vật thành thuộc tính cơ bản và thuộc tính không cơ bản chỉ mang tính tương đối?",
+    "options": [
+      "Vì mỗi sự vật chỉ có duy nhất một thuộc tính cơ bản bất biến trong mọi hoàn cảnh",
+      "Vì thuộc tính của sự vật phụ thuộc vào đánh giá chủ quan của từng người quan sát",
+      "Vì thuộc tính chỉ bộc lộ qua các mối liên hệ cụ thể, đổi mối liên hệ thì thuộc tính cơ bản có thể thay đổi",
+      "Vì thuộc tính không cơ bản luôn tự động chuyển hóa thành chất mới khi lượng không đổi"
+    ],
+    "answer": 2,
+    "explanation": "Thuộc tính của sự vật chỉ bộc lộ trong những mối liên hệ cụ thể với các sự vật khác. Chẳng hạn, xét trong quan hệ với động vật thì tư duy và chế tạo công cụ là thuộc tính cơ bản của con người, nhưng giữa những con người với nhau thì nhân dạng, dấu vân tay lại trở thành thuộc tính cơ bản.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Trong mối liên hệ cụ thể này, thuộc tính này là thuộc tính cơ bản thể hiện chất của sự vật, trong mối liên hệ cụ thể khác sẽ có thêm thuộc tính khác hay thuộc tính khác là thuộc tính cơ bản."
+  },
+  {
+    "question": "Kim cương và than chì đều được tạo thành từ các nguyên tử cacbon nhưng kim cương rất cứng còn than chì lại mềm. Ví dụ trong giáo trình này minh họa cho luận điểm nào sau đây?",
+    "options": [
+      "Chất của sự vật chỉ phụ thuộc vào số lượng tuyệt đối các nguyên tử cấu thành",
+      "Chất của sự vật còn được quy định bởi phương thức liên kết giữa các yếu tố tạo thành",
+      "Lượng của sự vật là yếu tố bất biến còn chất luôn biến đổi nhanh chóng",
+      "Mỗi sự vật trong tự nhiên chỉ có một chất duy nhất trong suốt quá trình tồn tại"
+    ],
+    "answer": 1,
+    "explanation": "Dù có cùng thành phần hóa học (nguyên tố cacbon), kim cương và than chì có chất hoàn toàn khác nhau do phương thức liên kết (kết cấu) giữa các nguyên tử cacbon khác nhau.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Ví dụ: Kim cương và than chì đều có cùng thành phần hóa học do các nguyên tố cácbon tạo nên nhưng do phương thức liên kết giữa các nguyên tử cácbon là khác nhau, vì thế chất của chúng hoàn toàn khác nhau."
+  },
+  {
+    "question": "Nhận định nào sau đây là ĐÚNG về cách thức nhận biết \"lượng\" của các sự vật, hiện tượng theo giáo trình?",
+    "options": [
+      "Mọi loại lượng trong tự nhiên, xã hội và tư duy đều đo đếm được chính xác bằng số liệu cụ thể",
+      "Lượng là mặt hoàn toàn chủ quan nên không thể quan sát hay đo đếm trong tự nhiên",
+      "Trong một số trường hợp của xã hội và nhất là trong tư duy, lượng khó đo bằng số liệu cụ thể mà chỉ nhận biết bằng năng lực trừu tượng hóa",
+      "Sự phân biệt giữa chất và lượng luôn mang tính tuyệt đối, không phụ thuộc vào mối quan hệ"
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình chỉ rõ trong tự nhiên và phần nhiều trong xã hội, lượng có thể đo đếm được, nhưng ở một số lĩnh vực xã hội và nhất là trong tư duy (như trình độ nhận thức, ý thức), lượng khó đo bằng số liệu mà phải nhận biết bằng năng lực trừu tượng hóa.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Trong tự nhiên và phần nhiều trong xã hội, lượng có thể đo, đếm được nhưng trong một số trường hợp của xã hội và nhất là trong tư duy, lượng khó đo được bằng số liệu cụ thể mà chỉ có thể nhận biết được bằng năng lực trừu tượng hóa."
+  },
+  {
+    "question": "Chiều tác động ngược lại trong quy luật lượng - chất (từ chất sang lượng) được thể hiện như thế nào?",
+    "options": [
+      "Khi chất mới ra đời, nó tạo ra lượng mới phù hợp để có sự thống nhất mới giữa chất với lượng",
+      "Chất mới ra đời sẽ xóa bỏ hoàn toàn mọi biến đổi về lượng của sự vật mới",
+      "Chất là mặt dễ biến đổi hơn nên luôn tự thay đổi trước khi lượng biến đổi",
+      "Chất mới sau khi khẳng định mình sẽ giữ nguyên mãi độ và điểm nút của chất cũ"
+    ],
+    "answer": 0,
+    "explanation": "Quy luật không chỉ nói lượng đổi dẫn đến chất đổi mà còn thể hiện chiều ngược lại: khi chất mới hình thành, nó quy định và tạo ra lượng mới phù hợp (quy mô, tốc độ, nhịp điệu mới) tạo nên độ mới.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Quy luật lượng đổi - chất đổi còn nói lên chiều ngược lại, nghĩa là khi chất mới đã khẳng định mình, nó tạo ra lượng mới phù hợp để có sự thống nhất mới giữa chất với lượng."
+  },
+  {
+    "question": "Quá trình thay đổi về chất diễn ra bằng cách tích lũy dần những yếu tố của chất mới và loại bỏ dần các yếu tố của chất cũ khiến sự vật biến đổi chậm hơn được gọi là gì?",
+    "options": [
+      "Bước nhảy tức thời",
+      "Bước nhảy dần dần",
+      "Bước nhảy cục bộ",
+      "Bước nhảy toàn bộ"
+    ],
+    "answer": 1,
+    "explanation": "Căn cứ vào thời gian và cơ chế thay đổi về chất, bước nhảy gồm bước nhảy tức thời (biến đổi mau chóng ở tất cả bộ phận) và bước nhảy dần dần (tích lũy dần yếu tố mới, loại bỏ dần yếu tố cũ). Còn toàn bộ/cục bộ là phân chia theo quy mô và nhịp độ.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "Bước nhảy dần dần là quá trình thay đổi về chất diễn ra bằng cách tích lũy dần những yếu tố của chất mới và loại bỏ dần các yếu tố của chất cũ, trong trường hợp này sự vật, hiện tượng biến đổi chậm hơn."
+  },
+  {
+    "question": "Theo ý nghĩa phương pháp luận của quy luật lượng - chất, \"tư tưởng bảo thủ\" trong nhận thức và thực tiễn thường biểu hiện như thế nào?",
+    "options": [
+      "Chỉ chú ý thực hiện các bước nhảy liên tục mà bỏ qua quá trình tích lũy về lượng",
+      "Không dám thực hiện bước nhảy khi lượng đã đạt điểm nút, coi phát triển chỉ là thay đổi về lượng",
+      "Luôn chủ động nắm bắt thời cơ để chuyển biến đổi tiến hóa thành cách mạng",
+      "Quá chú trọng thay đổi phương thức liên kết giữa các yếu tố cấu thành sự vật"
+    ],
+    "answer": 1,
+    "explanation": "Trái với bệnh nôn nóng (tả khuynh, muốn đốt cháy giai đoạn không chịu tích lũy lượng), tư tưởng bảo thủ (hữu khuynh) ngại đổi mới, không dám thực hiện bước nhảy dù lượng đã tích lũy đủ đến điểm nút.",
+    "section": "Chương 2, II.2.c Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+    "quote": "tư tưởng bảo thủ thường biểu hiện ở chỗ không dám thực hiện bước nhảy, coi sự phát triển chỉ là những thay đổi về lượng."
+  },
+  {
+    "question": "Trong quy luật thống nhất và đấu tranh của các mặt đối lập, vì sao các mặt đối lập có thể chuyển hóa vào nhau khi mâu thuẫn tác động ở điều kiện phù hợp?",
+    "options": [
+      "Vì các mặt đối lập hoàn toàn biệt lập, không có bất kỳ mối liên hệ nào với nhau",
+      "Vì giữa các mặt đối lập có sự đồng nhất do còn tồn tại những yếu tố giống nhau",
+      "Vì sự đấu tranh giữa các mặt đối lập chỉ diễn ra tạm thời và có điều kiện",
+      "Vì mâu thuẫn chỉ tồn tại trong tư duy chủ quan của con người chứ không khách quan"
+    ],
+    "answer": 1,
+    "explanation": "Thống nhất của các mặt đối lập bao gồm sự tương đồng, đồng nhất do có những yếu tố giống nhau giữa chúng; chính nhờ sự đồng nhất này mà trong điều kiện phù hợp các mặt đối lập mới có thể chuyển hóa vào nhau.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Do sự đồng nhất này mà trong nhiều trường hợp, khi mâu thuẫn xuất hiện và tác động ở điều kiện phù hợp, các mặt đối lập chuyển hóa vào nhau."
+  },
+  {
+    "question": "Theo phép biện chứng duy vật, tính tuyệt đối của \"đấu tranh\" giữa các mặt đối lập gắn liền với đặc điểm nào của sự vật, hiện tượng?",
+    "options": [
+      "Trạng thái đứng im tương đối, ổn định tạm thời của sự vật, hiện tượng",
+      "Sự điều hòa các mặt đối lập để giữ nguyên chất cũ của sự vật",
+      "Sự tự thân vận động, phát triển diễn ra không ngừng của sự vật, hiện tượng",
+      "Sự tác động ngẫu nhiên từ các yếu tố bên ngoài sự vật, hiện tượng"
+    ],
+    "answer": 2,
+    "explanation": "Thống nhất gắn với trạng thái ổn định tương đối nên có tính tạm thời, có điều kiện; còn đấu tranh phá vỡ sự ổn định tương đối, dẫn đến chuyển hóa về chất nên có tính tuyệt đối, gắn với sự tự thân vận động không ngừng.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Tính tuyệt đối của đấu tranh gắn với sự tự thân vận động, phát triển diễn ra không ngừng của sự vật, hiện tượng."
+  },
+  {
+    "question": "Nhận định nào sau đây là ĐÚNG về ranh giới giữa mâu thuẫn bên trong và mâu thuẫn bên ngoài?",
+    "options": [
+      "Mâu thuẫn bên ngoài là nguyên nhân trực tiếp và quyết định sự phát triển của sự vật",
+      "Sự phân chia mâu thuẫn bên trong và bên ngoài mang tính tuyệt đối, không bao giờ thay đổi",
+      "Sự phân chia chỉ mang tính tương đối, tùy thuộc vào quan hệ và hệ đối tượng được xem xét",
+      "Mâu thuẫn cơ bản và chủ yếu đều thuộc loại mâu thuẫn bên ngoài sự vật"
+    ],
+    "answer": 2,
+    "explanation": "Một mâu thuẫn có thể là bên trong trong quan hệ này hoặc so với một tập hợp đối tượng này, nhưng lại là bên ngoài trong quan hệ khác hoặc so với đối tượng khác; vì vậy ranh giới này chỉ mang tính tương đối.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Tuy nhiên, sự phân chia này cũng chỉ mang tính tương đối, bởi trong quan hệ này hoặc so với một số đối tượng này, nó là bên trong; nhưng trong quan hệ khác, so với một số đối tượng khác, nó lại là bên ngoài."
+  },
+  {
+    "question": "Nhận định nào sau đây là KHÔNG đúng về \"mâu thuẫn không đối kháng\" trong xã hội theo phép biện chứng duy vật?",
+    "options": [
+      "Là mâu thuẫn giữa các giai cấp, tập đoàn người có lợi ích cơ bản không đối lập nhau",
+      "Là mâu thuẫn mang tính cục bộ và tạm thời trong một giai đoạn nhất định",
+      "Là mâu thuẫn giữa các lực lượng xã hội có lợi ích cơ bản đối lập nhau và không thể điều hòa được",
+      "Được phân biệt dựa trên căn cứ tính chất của lợi ích cơ bản giữa các giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Mâu thuẫn giữa các giai cấp, lực lượng có lợi ích cơ bản đối lập nhau và không thể điều hòa được (như giai cấp bóc lột và bị bóc lột) là mâu thuẫn đối kháng, không phải mâu thuẫn không đối kháng.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Mâu thuẫn không đối kháng là mâu thuẫn giữa các giai cấp, tập đoàn người, lực lượng, xu hướng xã hội... có lợi ích cơ bản không đối lập nhau nên là mâu thuẫn cục bộ, tạm thời."
+  },
+  {
+    "question": "Theo Ph. Ăngghen, giữa tác động bên ngoài (giữa các sự vật) và tác động bên trong (giữa các mặt đối lập trong cùng một sự vật), loại tác động nào làm cho sự vật, hiện tượng phát triển?",
+    "options": [
+      "Chỉ có tác động bên ngoài mới làm cho sự vật, hiện tượng phát triển",
+      "Chỉ có sự tác động lẫn nhau giữa các mặt đối lập bên trong mới làm cho sự vật, hiện tượng phát triển",
+      "Hai loại tác động có vai trò ngang nhau như nhau đối với sự phát triển tự thân",
+      "Cả hai loại tác động đều chỉ tạo ra đứng im tương đối chứ không gây phát triển"
+    ],
+    "answer": 1,
+    "explanation": "Tác động bên ngoài và tác động bên trong đều dẫn đến vận động, nhưng tác động bên ngoài chỉ ảnh hưởng thông qua mâu thuẫn bên trong; chỉ sự tác động lẫn nhau giữa các mặt đối lập bên trong mới làm sự vật phát triển.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Có hai loại tác động dẫn đến vận động là tác động lẫn nhau giữa các sự vật, hiện tượng (bên ngoài) và sự tác động lẫn nhau giữa các mặt đối lập của cùng một sự vật, hiện tượng (bên trong); nhưng chỉ có sự tác động lẫn nhau giữa các mặt đối lập (bên trong) mới làm cho sự vật, hiện tượng phát triển."
+  },
+  {
+    "question": "Khi phân tích mâu thuẫn trong hoạt động nhận thức và thực tiễn, ý nghĩa phương pháp luận thứ hai của quy luật mâu thuẫn yêu cầu điều gì?",
+    "options": [
+      "Tìm mọi cách điều hòa các mặt đối lập để tránh phát sinh đấu tranh",
+      "Áp dụng một phương pháp chung duy nhất cho mọi mâu thuẫn ở mọi giai đoạn",
+      "Xem xét quá trình phát sinh, phát triển, vị trí, mối quan hệ giữa các mâu thuẫn và điều kiện chuyển hóa giữa chúng",
+      "Chỉ cần tập trung giải quyết các mâu thuẫn thứ yếu, bỏ qua mâu thuẫn chủ yếu"
+    ],
+    "answer": 2,
+    "explanation": "Ý nghĩa phương pháp luận của quy luật mâu thuẫn đòi hỏi phải phân tích cụ thể một mâu thuẫn cụ thể: nắm quá trình phát sinh, phát triển, vai trò, vị trí, mối liên hệ và điều kiện chuyển hóa giữa các loại mâu thuẫn.",
+    "section": "Chương 2, II.2.c Quy luật thống nhất và đấu tranh của các mặt đối lập",
+    "quote": "Thứ hai, phân tích mâu thuẫn cần bắt đầu từ việc xem xét quá trình phát sinh, phát triển của từng loại mâu thuẫn; xem xét vai trò, vị trí và mối quan hệ giữa các mâu thuẫn và điều kiện chuyển hóa giữa chúng."
+  },
+  {
+    "question": "Điểm khác biệt cốt lõi giữa \"kế thừa biện chứng\" và \"kế thừa siêu hình\" là gì?",
+    "options": [
+      "Kế thừa biện chứng giữ nguyên si mọi yếu tố cũ, còn kế thừa siêu hình xóa bỏ sạch trơn cái cũ",
+      "Kế thừa biện chứng duy trì các yếu tố tích cực dưới dạng vượt bỏ, chọn lọc và cải tạo cho phù hợp với cái mới",
+      "Kế thừa biện chứng chỉ diễn ra trong lĩnh vực tư duy, còn kế thừa siêu hình diễn ra trong tự nhiên",
+      "Kế thừa siêu hình luôn tạo ra chất giàu có hơn và tiến bộ hơn cho sự vật mới"
+    ],
+    "answer": 1,
+    "explanation": "Kế thừa biện chứng không giữ nguyên si cái cũ như kế thừa siêu hình mà giữ lại có chọn lọc các yếu tố tích cực dưới dạng vượt bỏ, cải tạo chúng để phù hợp với sự vật mới.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "Đặc điểm của kế thừa biện chứng là duy trì các yếu tố tích cực của sự vật, hiện tượng bị phủ định dưới dạng vượt bỏ, các yếu tố chọn giữ lại sẽ được cải tạo, biến đổi để phù hợp với sự vật, hiện tượng mới."
+  },
+  {
+    "question": "Trong quy luật phủ định của phủ định, khái niệm \"cái trung giới\" (theo Hegel) phản ánh điều gì trong bước chuyển từ cái cũ sang cái mới?",
+    "options": [
+      "Trạng thái thuần túy chỉ toàn các yếu tố cũ không thể biến đổi",
+      "Trạng thái đã loại bỏ hoàn toàn quá khứ trước khi xuất hiện cái mới",
+      "Khâu trung gian chứa đựng cả những yếu tố cũ lỗi thời đang mất đi và yếu tố mới đang trưởng thành",
+      "Sự quay trở lại y nguyên trạng thái ban đầu sau hai lần phủ định"
+    ],
+    "answer": 2,
+    "explanation": "Kế thừa biện chứng diễn ra thông qua khâu trung gian (cái trung giới), là bước quá độ từ cũ sang mới, trong đó vừa có yếu tố cũ đang mất dần đi, vừa có yếu tố mới đang nảy sinh và dần được khẳng định.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "Trong cái trung giới chứa đựng cả những yếu tố cũ, lỗi thời đang dần mất đi, và những yếu tố mới đang xuất hiện, đang trưởng thành và sẽ dần được khẳng định."
+  },
+  {
+    "question": "Điền vào chỗ trống trong luận điểm của V.I. Lênin về quy luật phủ định của phủ định: \"Sự phát triển hình như diễn lại những giai đoạn đã qua, nhưng dưới một hình thức khác, ở một trình độ cao hơn ('phủ định của phủ định'); sự phát triển có thể nói là theo ... chứ không theo ...\"",
+    "options": [
+      "vòng tròn khép kín / đường gấp khúc",
+      "đường trôn ốc / đường thẳng",
+      "đường thẳng đứng / đường nằm ngang",
+      "quỹ đạo ngẫu nhiên / quy luật tất yếu"
+    ],
+    "answer": 1,
+    "explanation": "V.I. Lênin diễn đạt hình thức phát triển của phủ định của phủ định là theo đường trôn ốc (xoáy ốc) chứ không theo đường thẳng, thể hiện tính lặp lại trên cơ sở mới cao hơn và tính tiến lên vô tận.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "V.I. Lênin khẳng định: “Sự phát triển hình như diễn lại những giai đoạn đã qua, nhưng dưới một hình thức khác, ở một trình độ cao hơn (“phủ định của phủ định”); sự phát triển có thể nói là theo đường trôn ốc chứ không theo đường thẳng”"
+  },
+  {
+    "question": "Theo giáo trình, cần tối thiểu bao nhiêu lần phủ định biện chứng để hoàn thành một chu kỳ phát triển của sự vật, hiện tượng?",
+    "options": [
+      "Một lần phủ định là đã hoàn thành trọn vẹn một chu kỳ phát triển",
+      "Ít nhất phải qua hai lần phủ định mới hoàn thành một chu kỳ phát triển",
+      "Luôn luôn phải đúng ba lần phủ định trong mọi lĩnh vực tự nhiên và xã hội",
+      "Không giới hạn tối thiểu, có thể hoàn thành chu kỳ mà không cần lần phủ định nào"
+    ],
+    "answer": 1,
+    "explanation": "Tùy tính chất từng quá trình mà số lần phủ định trong một chu kỳ có thể nhiều hơn hai, nhưng ít nhất phải qua hai lần (phủ định của phủ định) mới xuất hiện sự vật mới dường như lặp lại cái ban đầu ở trình độ cao hơn, khép kín một chu kỳ và mở ra chu kỳ mới.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "Số lượng các lần phủ định trong một chu kỳ phát triển có thể nhiều hơn hai, tùy theo tính chất của quá trình phát triển cụ thể, nhưng ít nhất cũng phải qua hai lần mới dẫn đến sự ra đời của sự vật, hiện tượng mới, hoàn thành được một chu kỳ phát triển."
+  },
+  {
+    "question": "Theo ý nghĩa phương pháp luận của quy luật phủ định của phủ định, vì sao quan điểm cho rằng sự phát triển diễn ra đều đặn, thẳng tắp, không có bước thụt lùi là sai lầm?",
+    "options": [
+      "Vì quá trình phát triển thực tế diễn ra quanh co, phức tạp, có thể có va vấp và những bước thụt lùi",
+      "Vì sự phát triển thực chất luôn vận động theo vòng tròn khép kín quay về đúng điểm xuất phát",
+      "Vì cái cũ luôn mạnh hơn vĩnh viễn và không bao giờ bị cái mới thay thế",
+      "Vì phát triển chỉ xảy ra trong tự nhiên một cách tự phát, không có trong xã hội"
+    ],
+    "answer": 0,
+    "explanation": "V.I. Lênin chỉ rõ sự phát triển là quá trình quanh co, phức tạp, không hề đều đặn thẳng tắp hay thiếu bước thụt lùi; hiểu ngược lại là không biện chứng và không khoa học.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "Thứ hai, quy luật này giúp nhận thức đúng về xu hướng của sự phát triển, đó là quá trình diễn ra quanh co, phức tạp, không hề đều đặn thẳng tắp, không va vấp, không có những bước thụt lùi. Trái lại là không biện chứng, không khoa học, không đúng về mặt lý luận (V.I. Lênin)."
+  },
+  {
+    "question": "Khi cái mới mới ra đời nhưng trong một thời gian nào đó cái cũ vẫn còn mạnh hơn, ý nghĩa phương pháp luận của quy luật phủ định của phủ định đòi hỏi thái độ thực tiễn nào?",
+    "options": [
+      "Chờ đợi cái mới tự thắng một cách tự phát mà không cần tác động chủ quan",
+      "Phủ định sạch trơn mọi yếu tố của cái cũ để đẩy nhanh tốc độ phát triển",
+      "Ủng hộ cái mới, tạo điều kiện cho nó phát triển và kế thừa có chọn lọc yếu tố tích cực của cái cũ",
+      "Bảo vệ cái cũ đang chiếm ưu thế vì cái mới chưa đủ sức thay thế ngay lập tức"
+    ],
+    "answer": 2,
+    "explanation": "Trong xã hội, cái mới gắn với hành động có ý thức của con người; khi cái mới còn non yếu, cần tích cực ủng hộ, tạo điều kiện cho nó phát triển hợp quy luật đồng thời kế thừa có chọn lọc các yếu tố hợp lý của cái cũ.",
+    "section": "Chương 2, II.2.c Quy luật phủ định của phủ định",
+    "quote": "cần ủng hộ sự vật, hiện tượng mới, tạo điều kiện cho nó phát triển hợp quy luật; biết kế thừa có chọn lọc những yếu tố tích cực và hợp lý của sự vật, hiện tượng cũ làm cho nó phù hợp với xu thế vận động và phát triển của sự vật, hiện tượng mới."
+  },
+  {
+    "question": "Trong cấu trúc vấn đề cơ bản của triết học, lý luận nhận thức giải quyết trực tiếp khía cạnh nào?",
+    "options": [
+      "Khía cạnh thứ hai: quan hệ của tư duy với hiện thực và khả năng con người nhận thức thế giới",
+      "Khía cạnh thứ nhất: vật chất hay ý thức có trước và cái nào quyết định cái nào",
+      "Khía cạnh phương pháp: thế giới ở trạng thái tĩnh tại hay vận động không ngừng",
+      "Khía cạnh xã hội học: vai trò của đấu tranh giai cấp trong sự phát triển lịch sử"
+    ],
+    "answer": 0,
+    "explanation": "Lý luận nhận thức là khía cạnh thứ hai của vấn đề cơ bản của triết học, giải quyết mối quan hệ giữa tri thức, tư duy con người với hiện thực xung quanh để trả lời câu hỏi con người có thể nhận thức được thế giới hay không.",
+    "section": "Chương 2, III.1 Quan niệm về nhận thức trong lịch sử triết học",
+    "quote": "Lý luận nhận thức là khía cạnh thứ hai của vấn đề cơ bản của triết học; tức là, lý luận nhận thức phải giải quyết mối quan hệ của tri thức, của tư duy con người đối với hiện thực xung quanh, trả lời câu hỏi con người có thể nhận thức được thế giới hay không?"
+  },
+  {
+    "question": "Nhà triết học duy tâm chủ quan nào cho rằng \"nhận thức có nghĩa là nhận thức các cảm giác của con người\"?",
+    "options": [
+      "Plato",
+      "Hegel",
+      "Democritos",
+      "Fichte (Phichtơ)"
+    ],
+    "answer": 3,
+    "explanation": "Cùng với Berkeley và E. Mach (coi sự vật là phức hợp cảm giác), nhà duy tâm chủ quan Fichte (Phichtơ) phủ nhận nhận thức là phản ánh thế giới khách quan và cho rằng nhận thức chỉ là nhận thức các cảm giác của con người.",
+    "section": "Chương 2, III.1 Quan niệm về nhận thức trong lịch sử triết học",
+    "quote": "Cũng với lẽ đó mà Phichtơ đã cho rằng, nhận thức có nghĩa là nhận thức các cảm giác của con người."
+  },
+  {
+    "question": "Điểm chung giữa hai nhà triết học duy tâm khách quan Plato và Hegel trong quan niệm về nhận thức là gì?",
+    "options": [
+      "Không phủ nhận khả năng nhận thức của con người, nhưng giải thích khả năng đó một cách duy tâm, thần bí",
+      "Phủ nhận hoàn toàn khả năng nhận thức thế giới của con người, rơi vào thuyết không thể biết",
+      "Coi nhận thức là sự phức hợp các cảm giác chủ quan trong ý thức cá nhân",
+      "Coi hoạt động thực tiễn vật chất là tiêu chuẩn khách quan duy nhất của chân lý"
+    ],
+    "answer": 0,
+    "explanation": "Cả Plato (coi nhận thức là linh hồn hồi tưởng thế giới ý niệm) và Hegel (coi nhận thức là sự tự ý thức của tinh thần thế giới) đều thừa nhận khả năng nhận thức của con người nhưng giải thích theo lập trường duy tâm, thần bí.",
+    "section": "Chương 2, III.1 Quan niệm về nhận thức trong lịch sử triết học",
+    "quote": "Plato, Hegel không phủ nhận khả năng nhận thức của con người, nhưng lại giải thích một cách duy tâm, thần bí khả năng này của con người."
+  },
+  {
+    "question": "Theo giáo trình, tư tưởng \"nghi ngờ\" của Đềcáctơ được đánh giá như thế nào?",
+    "options": [
+      "Hoàn toàn tiêu cực vì phủ nhận sự tồn tại khách quan của mọi sự vật, hiện tượng như Hium",
+      "Hoàn toàn duy vật biện chứng vì đã giải quyết triệt để mối quan hệ giữa lý luận và thực tiễn",
+      "Là sự hoài nghi thuần túy bảo vệ giáo điều của triết học kinh viện thời Trung cổ",
+      "Góp phần tích cực chống tôn giáo, triết học kinh viện nhưng còn hạn chế, tạo kẽ hở cho chủ nghĩa duy tâm"
+    ],
+    "answer": 3,
+    "explanation": "Giáo trình xếp quan điểm của Đềcáctơ vào hoài nghi lành mạnh có yếu tố tích cực đối với nhận thức khoa học (chống tôn giáo, kinh viện), song nguyên tắc \"nghi ngờ\" làm xuất phát điểm nhận thức vẫn tạo kẽ hở cho chủ nghĩa duy tâm nảy sinh.",
+    "section": "Chương 2, III.1 Quan niệm về nhận thức trong lịch sử triết học",
+    "quote": "tư tưởng nghi ngờ của Đềcáctơ đã góp phần tích cực vào việc chống tôn giáo, triết học kinh viện, mặc dù nguyên tắc “nghi ngờ”, nguyên tắc xuất phát điểm trong nhận thức của ông, còn hạn chế, tạo kẽ hở cho chủ nghĩa duy tâm nảy sinh."
+  },
+  {
+    "question": "Khi bàn về thực tiễn làm tiêu chuẩn nhận thức trong các nguyên tắc lý luận nhận thức duy vật biện chứng, V.I. Lênin nhấn mạnh phạm trù thực tiễn phải bao gồm cả hoạt động nào sau đây?",
+    "options": [
+      "Sự tự chiêm nghiệm thuần túy trong thế giới ý niệm của triết học duy tâm",
+      "Sự hồi tưởng lại những tri thức có sẵn trước khi linh hồn nhập vào thể xác",
+      "Cả thực tiễn của những sự quan sát, những sự phát hiện về thiên văn học",
+      "Chỉ giới hạn ở lao động sản xuất nông nghiệp thủ công truyền thống"
+    ],
+    "answer": 2,
+    "explanation": "V.I. Lênin lưu ý không hiểu thực tiễn một cách hẹp hòi: thực tiễn làm tiêu chuẩn trong lý luận nhận thức bao gồm cả thực tiễn của những sự quan sát, phát hiện khoa học như thiên văn học.",
+    "section": "Chương 2, III.1 Các nguyên tắc xây dựng lý luận nhận thức của chủ nghĩa duy vật biện chứng",
+    "quote": "Tất nhiên, “... thực tiễn mà chúng ta dùng làm tiêu chuẩn trong lý luận về nhận thức, phải bao gồm cả thực tiễn của những sự quan sát, những sự phát hiện về thiên văn học...”."
+  },
+  {
+    "question": "Với luận điểm \"Dứt khoát là không có và không thể có bất kỳ sự khác nhau nào về nguyên tắc giữa hiện tượng và vật tự nó. Chỉ có sự khác nhau giữa cái đã được nhận thức và cái chưa được nhận thức\", V.I. Lênin đã bác bỏ trực tiếp quan điểm của ai?",
+    "options": [
+      "Thuyết không thể biết của I. Kant (Cantơ)",
+      "Phép biện chứng duy tâm của G.W.F. Hegel",
+      "Chủ nghĩa duy vật trực quan của Phoiơbắc",
+      "Chủ nghĩa duy vật cổ đại của Đêmôcrít"
+    ],
+    "answer": 0,
+    "explanation": "Kant cho rằng con người chỉ nhận thức được hiện tượng bên ngoài chứ không thể biết được \"vật tự nó\". Lênin bác bỏ ranh giới bất khả tri đó khi khẳng định chỉ có cái đã biết và cái chưa biết chứ không có cái không thể biết.",
+    "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+    "quote": "“Dứt khoát là không có và không thể có bất kỳ sự khác nhau nào về nguyên tắc giữa hiện tượng và vật tự nó. Chỉ có sự khác nhau giữa cái đã được nhận thức và cái chưa được nhận thức”"
+  },
+  {
+    "question": "Loại hình nhận thức nào phản ánh sự vật, hiện tượng một cách gián tiếp dựa trên khái niệm, phán đoán, suy luận để khái quát tính bản chất, quy luật và tính tất yếu?",
+    "options": [
+      "Nhận thức kinh nghiệm",
+      "Nhận thức thông thường",
+      "Nhận thức cảm tính trực quan",
+      "Nhận thức lý luận"
+    ],
+    "answer": 3,
+    "explanation": "Khác với nhận thức kinh nghiệm dựa trên quan sát trực tiếp hay thí nghiệm, nhận thức lý luận tiếp cận sự vật một cách gián tiếp bằng các hình thức tư duy trừu tượng (khái niệm, phán đoán, suy luận) để nắm bản chất, quy luật.",
+    "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+    "quote": "Nhận thức lý luận là nhận thức sự vật, hiện tượng một cách gián tiếp dựa trên các hình thức tư duy trừu tượng như khái niệm, phán đoán, suy luận để khái quát tính bản chất, quy luật, tính tất yếu của các sự vật, hiện tượng."
+  },
+  {
+    "question": "Theo triết học Mác - Lênin, mối quan hệ giữa \"khách thể nhận thức\" và \"đối tượng nhận thức\" là gì?",
+    "options": [
+      "Khách thể nhận thức không đồng nhất với đối tượng nhận thức mà rộng hơn đối tượng nhận thức",
+      "Khách thể nhận thức hoàn toàn đồng nhất với toàn bộ hiện thực khách quan và đối tượng nhận thức",
+      "Đối tượng nhận thức luôn rộng hơn khách thể nhận thức và bao trùm cả chủ thể nhận thức",
+      "Khách thể nhận thức chỉ bao gồm các sự vật vật chất hữu hình, không thể là tư duy hay tâm lý"
+    ],
+    "answer": 0,
+    "explanation": "Khách thể nhận thức là bộ phận của hiện thực khách quan (có thể là vật chất hoặc cả tư duy, tâm lý, tinh thần) nằm trong miền hoạt động nhận thức của chủ thể; nó rộng hơn và không đồng nhất với đối tượng nhận thức cụ thể.",
+    "section": "Chương 2, III.2.a Nguồn gốc, bản chất của nhận thức",
+    "quote": "Khách thể nhận thức cũng không đồng nhất với đối tượng nhận thức. Khách thể nhận thức rộng hơn đối tượng nhận thức."
+  },
+  {
+    "question": "Sự khác biệt căn bản giữa hoạt động thực tiễn của con người và hoạt động thích nghi của động vật thể hiện ở đặc trưng nào?",
+    "options": [
+      "Hoạt động thực tiễn của con người hoàn toàn diễn ra một cách bản năng, tự phát",
+      "Hoạt động thực tiễn của con người chỉ diễn ra trong lĩnh vực tinh thần thuần túy",
+      "Động vật có khả năng chế tạo công cụ vật chất có mục đích để cải tạo xã hội",
+      "Con người chủ động tác động cải tạo thế giới có mục đích, còn động vật thích nghi thụ động theo bản năng"
+    ],
+    "answer": 3,
+    "explanation": "Một trong ba đặc trưng cơ bản của thực tiễn là tính mục đích, tính tự giác cao nhằm cải tạo tự nhiên và xã hội phục vụ con người, khác hẳn hoạt động bản năng tự phát nhằm thích nghi thụ động của động vật.",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "Khác với hoạt động có tính bản năng, tự phát của động vật nhằm thích nghi thụ động với thế giới, con người bằng và thông qua hoạt động thực tiễn, chủ động tác động cải tạo thế giới để thỏa mãn nhu cầu của mình, thích nghi một cách chủ động, tích cực với thế giới."
+  },
+  {
+    "question": "Vì sao \"hoạt động thực nghiệm khoa học\" được giáo trình xem là hình thức đặc biệt của hoạt động thực tiễn?",
+    "options": [
+      "Vì con người chủ động tạo ra những điều kiện không có sẵn trong tự nhiên để thực nghiệm theo mục đích đề ra",
+      "Vì đây là hình thức thực tiễn xuất hiện sớm nhất và giữ vai trò quyết định sản xuất vật chất",
+      "Vì hoạt động này chỉ sử dụng suy luận lôgích thuần túy mà không cần công cụ vật chất",
+      "Vì hoạt động thực nghiệm khoa học hoàn toàn tách rời khỏi nhu cầu sản xuất và cải tạo xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Thực nghiệm khoa học là hình thức đặc biệt của thực tiễn do con người chủ động tạo lập môi trường, điều kiện nhân tạo không có sẵn trong tự nhiên để kiểm chứng giả thuyết, sau đó ứng dụng vào sản xuất và đời sống.",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "Hoạt động thực nghiệm khoa học là hình thức đặc biệt của hoạt động thực tiễn, vì trong hoạt động thực nghiệm khoa học, con người chủ động tạo ra những điều kiện không có sẵn trong tự nhiên để tiến hành thực nghiệm khoa học theo mục đích mà mình đã đề ra."
+  },
+  {
+    "question": "Việc chế tạo ra kính hiển vi, kính thiên văn, máy vi tính để mở rộng khả năng của các khí quan nhận thức chứng minh vai trò nào của thực tiễn đối với nhận thức?",
+    "options": [
+      "Thực tiễn thay thế hoàn toàn tư duy trừu tượng của con người",
+      "Thực tiễn chứng minh nhận thức cảm tính có thể nhận biết trực tiếp mọi quy luật phổ biến",
+      "Thực tiễn chứng tỏ chỉ có công cụ máy móc mới là chủ thể nhận thức chân chính",
+      "Thực tiễn là cơ sở, động lực cung cấp công cụ và phương tiện mới hỗ trợ nhận thức"
+    ],
+    "answer": 3,
+    "explanation": "Thực tiễn không chỉ đặt ra nhu cầu và rèn luyện giác quan mà còn là cơ sở để chế tạo công cụ, máy móc mới giúp mở rộng giới hạn sinh học của các khí quan nhận thức của con người.",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "Hoạt động thực tiễn còn là cơ sở chế tạo ra các công cụ, phương tiện, máy móc mới hỗ trợ con người trong quá trình nhận thức, chẳng hạn kính hiển vi, kính thiên văn, máy vi tính, v.v., đã mở rộng khả năng của các khí quan nhận thức của con người."
+  },
+  {
+    "question": "Tính tuyệt đối của thực tiễn với tư cách là tiêu chuẩn kiểm tra chân lý thể hiện ở điểm nào?",
+    "options": [
+      "Thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý",
+      "Thực tiễn có thể chứng minh hoặc bác bỏ vĩnh viễn mọi biểu tượng chỉ trong một lần kiểm nghiệm",
+      "Thực tiễn không bao giờ vận động, biến đổi qua các giai đoạn lịch sử",
+      "Thực tiễn trùng khớp với sự tán thành của số đông hoặc tính có ích chủ quan"
+    ],
+    "answer": 0,
+    "explanation": "Thực tiễn làm tiêu chuẩn chân lý vừa có tính tuyệt đối (là tiêu chuẩn khách quan duy nhất, có thể kiểm nghiệm chân lý trong mỗi giai đoạn lịch sử cụ thể), vừa có tính tương đối (bản thân thực tiễn luôn vận động, phát triển).",
+    "section": "Chương 2, III.2.b Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+    "quote": "Tính tuyệt đối của thực tiễn với tư cách là tiêu chuẩn chân lý thể hiện ở chỗ, thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra chân lý."
+  },
+  {
+    "question": "Trong quá trình nhận thức, hình thức nào đóng vai trò như \"khâu trung gian\" chuyển từ nhận thức cảm tính lên nhận thức lý tính?",
+    "options": [
+      "Cảm giác",
+      "Tri giác",
+      "Khái niệm",
+      "Biểu tượng"
+    ],
+    "answer": 3,
+    "explanation": "Biểu tượng tái hiện hình ảnh tương đối hoàn chỉnh của sự vật khi sự vật không còn tác động trực tiếp vào giác quan, nhưng vẫn mang tính cảm tính nên là hình thức cao nhất của nhận thức cảm tính và là khâu trung gian lên nhận thức lý tính.",
+    "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+    "quote": "Do đó, biểu tượng chưa phải là hình thức của nhận thức lý tính, mà như là khâu trung gian chuyển từ nhận thức cảm tính lên nhận thức lý tính."
+  },
+  {
+    "question": "Khi biểu hiện dưới hình thức ngôn ngữ thành một mệnh đề gồm chủ từ, vị từ và hệ từ, thành phần nào của phán đoán đóng vai trò quan trọng nhất?",
+    "options": [
+      "Hệ từ, vì nó biểu thị mối quan hệ của sự vật được phản ánh",
+      "Chủ từ, vì nó thay thế hoàn toàn chức năng của khái niệm và suy lý",
+      "Vị từ, vì nó quyết định mọi quy tắc lôgích của phép suy luận quy nạp",
+      "Cả ba thành phần có vai trò ngang nhau, không có thành phần nào nổi trội hơn"
+    ],
+    "answer": 0,
+    "explanation": "Phán đoán liên kết các khái niệm để khẳng định hoặc phủ định thuộc tính của sự vật; trong mệnh đề ngôn ngữ, hệ từ (như \"là\", \"không là\") giữ vai trò quan trọng nhất vì nó biểu thị mối quan hệ được phản ánh.",
+    "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+    "quote": "Phán đoán được biểu hiện dưới hình thức ngôn ngữ thành một mệnh đề, bao gồm chủ từ, vị từ và hệ từ; trong đó, hệ từ đóng vai trò quan trọng nhất vì nó biểu thị mối quan hệ của sự vật được phản ánh."
+  },
+  {
+    "question": "Nếu tuyệt đối hóa vai trò của nhận thức lý tính, hạ thấp hoặc phủ nhận vai trò của nhận thức cảm tính và cảm giác thì sẽ rơi vào khuynh hướng sai lầm nào?",
+    "options": [
+      "Chủ nghĩa duy cảm",
+      "Thuyết bất khả tri",
+      "Chủ nghĩa thực dụng",
+      "Chủ nghĩa duy lý"
+    ],
+    "answer": 3,
+    "explanation": "Nhận thức cảm tính và nhận thức lý tính thống nhất, bổ sung cho nhau. Cường điệu nhận thức cảm tính mà hạ thấp lý tính sẽ rơi vào chủ nghĩa duy cảm; ngược lại, cường điệu lý tính mà coi nhẹ cảm giác sẽ rơi vào chủ nghĩa duy lý.",
+    "section": "Chương 2, III.2.c Các giai đoạn của quá trình nhận thức",
+    "quote": "Đồng thời, cần phải tránh cường điệu thái quá vai trò của nhận thức lý tính, của trí tuệ dẫn đến hạ thấp hoặc phủ nhận vai trò của nhận thức cảm tính, của cảm giác, rơi vào chủ nghĩa duy lý."
+  },
+  {
+    "question": "Theo quan điểm của triết học Mác - Lênin, vì sao chân lý phải được hiểu như một quá trình?",
+    "options": [
+      "Vì bản thân sự vật vận động, biến đổi, phát triển nên nhận thức về nó cũng phải vận động, biến đổi, phát triển",
+      "Vì chân lý là sản phẩm thuần túy của cảm giác và quy ước chủ quan thay đổi theo từng cá nhân",
+      "Vì con người không bao giờ có thể đạt tới bất kỳ tri thức đúng đắn nào về hiện thực khách quan",
+      "Vì một mệnh đề chỉ cần chặt chẽ về mặt lôgích hình thức là tự động trở thành chân lý vĩnh viễn"
+    ],
+    "answer": 0,
+    "explanation": "Chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm; do thế giới vật chất luôn vận động, phát triển không ngừng nên quá trình nhận thức chân lý cũng luôn vận động, bổ sung và phát triển.",
+    "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+    "quote": "Vì vậy, nhận thức chân lý cũng phải là một quá trình."
+  },
+  {
+    "question": "Nhận định nào sau đây phản ánh ĐÚNG mối quan hệ giữa tính tương đối và tính tuyệt đối của chân lý theo V.I. Lênin?",
+    "options": [
+      "Chân lý tuyệt đối tách rời hoàn toàn khỏi mọi chân lý tương đối",
+      "Chân lý tương đối là tri thức sai lầm, còn chân lý tuyệt đối là tri thức hoàn toàn đúng",
+      "Chỉ tồn tại chân lý tương đối, con người không thể tiến gần tới chân lý tuyệt đối",
+      "Chân lý tuyệt đối chỉ là tổng số những chân lý tương đối được bổ sung qua các giai đoạn phát triển của khoa học"
+    ],
+    "answer": 3,
+    "explanation": "V.I. Lênin khẳng định con người nhận thức chân lý tuyệt đối thông qua một loạt chân lý tương đối; mỗi bước tiến của khoa học lại góp thêm những hạt mới vào tổng số chân lý tuyệt đối.",
+    "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+    "quote": "Nhận thức chân lý tuyệt đối phải thông qua một loạt các chân lý tương đối. V.I. Lênin nhấn mạnh: “... theo bản chất của nó, tư duy của con người có thể cung cấp và đang cung cấp cho chúng ta chân lý tuyệt đối mà chân lý này chỉ là tổng số những chân lý tương đối."
+  },
+  {
+    "question": "Tính cụ thể của chân lý đặt ra yêu cầu phương pháp luận nào đối với chủ thể nhận thức trong hoạt động thực tiễn?",
+    "options": [
+      "Áp dụng máy móc một chân lý chung chung cho mọi không gian, thời gian và hoàn cảnh",
+      "Tách rời chân lý khỏi các điều kiện lịch sử - xã hội để đảm bảo tính phổ quát trừu tượng",
+      "Chỉ thừa nhận chân lý dựa trên sự đồng thuận của số đông chứ không cần kiểm nghiệm thực tiễn",
+      "Phải gắn nhận thức sự vật với điều kiện, hoàn cảnh cụ thể và phải sáng tạo trong hoạt động thực tiễn"
+    ],
+    "answer": 3,
+    "explanation": "Không có chân lý trừu tượng, chung chung; chân lý luôn phản ánh sự vật trong điều kiện, không gian, thời gian xác định. Vì vậy, phải quán triệt quan điểm lịch sử - cụ thể và phát huy tính sáng tạo khi vận dụng chân lý.",
+    "section": "Chương 2, III.2.d Quan điểm của chủ nghĩa duy vật biện chứng về chân lý",
+    "quote": "Nhận thức sự vật phải gắn với điều kiện, hoàn cảnh cụ thể. Chân lý là cụ thể nên bắt chủ thể nhận thức phải sáng tạo trong hoạt động thực tiễn."
+  }
+]
