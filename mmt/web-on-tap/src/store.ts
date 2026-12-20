@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import type { Answer, Attempt, AttemptMode, SubjectId } from './lib/types';
-import { toggle } from './lib/answer';
+import { toggle, showsAnswerNow } from './lib/answer';
 import { loadState, saveState, STORAGE_KEY, type StoredState } from './lib/storage';
 import { shuffle } from './lib/exam-builder';
 
@@ -45,6 +45,8 @@ export interface NewAttempt {
   /** Câu không được xáo phương án (vd. có phương án "Cả A và B"). */
   keepOrder?: string[];
   shuffleOptions: boolean;
+  /** Thi thử: hiện đáp án ngay khi chọn */
+  instant?: boolean;
   durationSec: number | null;
   origin: Attempt['origin'];
 }
@@ -60,6 +62,7 @@ export function createAttempt(a: NewAttempt): string {
   const attempt: Attempt = {
     id, subject: a.subject, title: a.title, mode: a.mode, questionIds: a.questionIds, optionOrder,
     answers: {}, flagged: [], current: 0, startedAt: Date.now(), durationSec: a.durationSec, submittedAt: null, origin: a.origin,
+    ...(a.mode === 'exam' && a.instant ? { instant: true } : {}),
   };
   commit({ ...state, attempts: { ...state.attempts, [id]: attempt } });
   return id;
@@ -72,12 +75,12 @@ function update(id: string, fn: (a: Attempt) => Attempt): void {
 }
 
 export const answer = (id: string, qid: string, option: Answer): void =>
-  update(id, (a) => (a.mode === 'practice' && a.answers[qid] !== undefined ? a : { ...a, answers: { ...a.answers, [qid]: option } }));
+  update(id, (a) => (showsAnswerNow(a) && a.answers[qid] !== undefined ? a : { ...a, answers: { ...a.answers, [qid]: option } }));
 
 /** Câu nhiều đáp án khi thi: bật/tắt một phương án; bỏ hết thì coi như chưa làm. */
 export const toggleAnswer = (id: string, qid: string, option: number): void =>
   update(id, (a) => {
-    if (a.mode === 'practice') return a;
+    if (showsAnswerNow(a)) return a;
     const cur = a.answers[qid];
     const next = toggle(cur === undefined ? [] : Array.isArray(cur) ? cur : [cur], option);
     const { [qid]: _old, ...rest } = a.answers;

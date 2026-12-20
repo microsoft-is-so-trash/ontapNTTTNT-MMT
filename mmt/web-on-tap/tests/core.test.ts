@@ -120,3 +120,13 @@ describe('storage bị chặn', () => {
     expect(saveState(loadState(), broken)).toBe(false);
   });
 });
+
+import { showsAnswerNow } from '../src/lib/answer';
+describe('hiện đáp án ngay', () => {
+  test('luyện tập luôn chấm ngay; thi thử chỉ khi bật instant', () => {
+    expect(showsAnswerNow({ mode: 'practice' })).toBe(true);
+    expect(showsAnswerNow({ mode: 'exam' })).toBe(false);
+    expect(showsAnswerNow({ mode: 'exam', instant: true })).toBe(true);
+    expect(showsAnswerNow({ mode: 'exam', instant: false })).toBe(false);
+  });
+});

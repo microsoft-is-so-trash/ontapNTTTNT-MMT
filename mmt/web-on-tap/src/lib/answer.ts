@@ -24,3 +24,6 @@ export const toggle = (list: readonly number[], x: number): number[] =>
   list.includes(x) ? list.filter((y) => y !== x) : [...list, x].sort((a, b) => a - b);
 
 export const chosenList = (a: Answer | undefined): number[] => (a === undefined ? [] : Array.isArray(a) ? a : [a]);
+
+/** Chọn xong là chấm và khoá câu: luyện tập, hoặc thi thử bật "hiện đáp án ngay". */
+export const showsAnswerNow = (a: { mode: string; instant?: boolean }): boolean => a.mode === 'practice' || a.instant === true;

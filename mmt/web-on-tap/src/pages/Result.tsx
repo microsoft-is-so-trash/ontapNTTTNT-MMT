@@ -34,7 +34,7 @@ export function ResultPage({ id }: { id: string }) {
     const qs = ids.map((x) => data.byId.get(x)).filter((q) => q !== undefined);
     const nid = createAttempt({
       subject: attempt.subject, mode: attempt.mode, title, questionIds: qs.map((q) => q.id),
-      ...optionMeta(qs), shuffleOptions: true,
+      ...optionMeta(qs), shuffleOptions: true, instant: attempt.instant,
       durationSec: attempt.mode === 'exam' ? Math.max(60, Math.round((attempt.durationSec ?? 0) * ids.length / attempt.questionIds.length)) : null,
       origin,
     });

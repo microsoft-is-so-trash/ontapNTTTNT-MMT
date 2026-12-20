@@ -64,6 +64,8 @@ export interface Attempt {
   flagged: string[];
   current: number;
   startedAt: number;
+  /** Thi thử có hiện đáp án ngay khi chọn (chấm từng câu như luyện tập, vẫn tính giờ và nộp bài). */
+  instant?: boolean;
   /** Thời lượng thi (giây); null với luyện tập. */
   durationSec: number | null;
   submittedAt: number | null;

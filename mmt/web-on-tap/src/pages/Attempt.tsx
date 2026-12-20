@@ -4,7 +4,7 @@ import { href, navigate } from '../router';
 import { answer, getState, goTo, submit, toggleAnswer, toggleFlag, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
 import { QuestionView } from '../components/QuestionView';
-import { isCorrect, isMulti, toggle } from '../lib/answer';
+import { isCorrect, isMulti, showsAnswerNow, toggle } from '../lib/answer';
 import { unitOf, type SubjectData } from '../data';
 
 /** Giây còn lại của bài thi (âm = đã hết giờ). */
@@ -20,7 +20,7 @@ export function AttemptPage({ id }: { id: string }) {
   const { data, error, retry } = useSubjectData(attempt?.subject ?? null);
   const [now, setNow] = useState(Date.now());
 
-  // Câu nhiều đáp án khi luyện tập: chọn tạm rồi bấm "Kiểm tra" mới chấm.
+  // Câu nhiều đáp án khi luyện tập (hoặc thi có hiện đáp án ngay): chọn tạm rồi bấm "Kiểm tra" mới chấm.
   const [draft, setDraft] = useState<number[]>([]);
   const dataRef = useRef<SubjectData | null>(null);
   dataRef.current = data;
@@ -30,6 +30,8 @@ export function AttemptPage({ id }: { id: string }) {
   useEffect(() => setDraft([]), [qidNow]);
 
   const isExam = attempt?.mode === 'exam';
+  /** Chọn xong là chấm: luyện tập, hoặc thi thử bật "hiện đáp án ngay". */
+  const instant = attempt ? showsAnswerNow(attempt) : false;
   const left = attempt ? remainingSec(attempt, now) : Infinity;
 
   // Đồng hồ thi; hết giờ thì tự nộp (kể cả khi mở lại tab sau khi đã quá giờ).
@@ -46,7 +48,7 @@ export function AttemptPage({ id }: { id: string }) {
   const choose = (a: Attempt, qid: string, orig: number) => {
     const q = dataRef.current?.byId.get(qid);
     if (!q || !isMulti(q)) answer(id, qid, orig);
-    else if (a.mode === 'exam') toggleAnswer(id, qid, orig);
+    else if (!showsAnswerNow(a)) toggleAnswer(id, qid, orig);
     else if (a.answers[qid] === undefined) setDraft((d) => toggle(d, orig));
   };
 
@@ -66,7 +68,7 @@ export function AttemptPage({ id }: { id: string }) {
         // Enter trên một nút đang focus: để nút tự xử lý, không chuyển câu thêm lần nữa
         if (e.key === 'Enter' && e.target instanceof HTMLButtonElement) return;
         const q = dataRef.current?.byId.get(qid);
-        if (e.key === 'Enter' && q && isMulti(q) && a.mode === 'practice' && a.answers[qid] === undefined) {
+        if (e.key === 'Enter' && q && isMulti(q) && showsAnswerNow(a) && a.answers[qid] === undefined) {
           if (draftRef.current.length) answer(id, qid, draftRef.current);
           return;
         }
@@ -103,7 +105,7 @@ export function AttemptPage({ id }: { id: string }) {
     const c = ['qcell'];
     const a = attempt.answers[x];
     if (a !== undefined) {
-      if (isExam) c.push('answered');
+      if (!instant) c.push('answered');
       else c.push(isCorrect(data.byId.get(x), a) ? 'correct' : 'wrong');
     }
     if (i === attempt.current) c.push('current');
@@ -116,7 +118,7 @@ export function AttemptPage({ id }: { id: string }) {
       <div class="quiz-head">
         <div>
           <h1 style={{ fontSize: '1.2rem', margin: 0 }}>{attempt.title}</h1>
-          <span class="meta">{isExam ? 'Thi thử' : 'Luyện tập'} · đã làm {answered}/{total}</span>
+          <span class="meta">{isExam ? (instant ? 'Thi thử · hiện đáp án ngay' : 'Thi thử') : 'Luyện tập'} · đã làm {answered}/{total}{isExam && instant ? ` · đúng ${attempt.questionIds.filter((x) => attempt.answers[x] !== undefined && isCorrect(data?.byId.get(x), attempt.answers[x])).length}` : ''}</span>
         </div>
         {isExam && (
           <span class={`timer${left < 300 ? ' low' : ''}`} role="timer" aria-label={`Còn ${fmt(Math.max(0, left))}`}>
@@ -141,10 +143,10 @@ export function AttemptPage({ id }: { id: string }) {
               question={q}
               order={attempt.optionOrder[qid] ?? q.options.map((_, i) => i)}
               chosen={chosen}
-              reveal={!isExam && chosen !== undefined}
-              onChoose={!isExam && chosen !== undefined ? undefined : (o) => choose(attempt, qid, o)}
-              draft={!isExam && chosen === undefined && isMulti(q) ? draft : undefined}
-              onConfirm={!isExam && chosen === undefined && isMulti(q) ? () => answer(id, qid, draft) : undefined}
+              reveal={instant && chosen !== undefined}
+              onChoose={instant && chosen !== undefined ? undefined : (o) => choose(attempt, qid, o)}
+              draft={instant && chosen === undefined && isMulti(q) ? draft : undefined}
+              onConfirm={instant && chosen === undefined && isMulti(q) ? () => answer(id, qid, draft) : undefined}
             />
           ) : (
             <p class="error-box">Câu hỏi này không còn trong kho đề (kho đã được cập nhật). Hãy chuyển sang câu khác.</p>
@@ -160,7 +162,7 @@ export function AttemptPage({ id }: { id: string }) {
         <aside class="side card" aria-label="Danh sách câu">
           <div class="row" style={{ justifyContent: 'space-between' }}><b>Danh sách câu</b><span class="num">{answered}/{total}</span></div>
           <div class="legend-row">
-            {isExam
+            {!instant
               ? <span><i class="dot" style={{ background: 'var(--accent-soft)', borderColor: 'var(--accent)' }} />Đã làm</span>
               : <><span><i class="dot" style={{ background: 'var(--ok)' }} />Đúng</span><span><i class="dot" style={{ background: 'var(--bad)' }} />Sai</span></>}
             <span><i class="dot" />Chưa làm</span>
