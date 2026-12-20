@@ -1,8 +1,24 @@
 // Parser cho content/mmt/ngan-hang-cau-hoi.md. Quy ước định dạng ghi ở đầu file .md đó.
 
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+
 const LETTERS = 'ABCDE';
-const B_CHAPTER = 9;
-const B_TITLE = 'Bộ B: Đề tổng hợp PTIT (không chia phần)';
+
+/**
+ * Đọc content/mmt/giai-thich/*.json → Map id → { g: giải thích, p: phần (chỉ bộ B) }.
+ * Bộ A: "A-001": "giải thích"; bộ B: "B-001": { "p": 1, "g": "giải thích" } (bộ B gốc không chia phần).
+ */
+export function loadAnnotations(dir) {
+  const map = new Map();
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
+    for (const [id, v] of Object.entries(JSON.parse(readFileSync(join(dir, f), 'utf8')))) {
+      if (map.has(id)) throw new Error(`${f}: ${id} bị lặp`);
+      map.set(id, typeof v === 'string' ? { g: v, p: null } : v);
+    }
+  }
+  return map;
+}
 
 /** Bỏ escape Markdown (`\<` → `<`). */
 const unescape = (s) => s.replace(/\\([<>*_|`#[\]\\])/g, '$1');
@@ -87,9 +103,12 @@ const joinNotes = (a, b) => (a ? `${a} ${b}` : b);
 
 const LOW_CONFIDENCE = 'Đáp án gợi ý chưa chắc chắn: đề mơ hồ, có nhiều phương án cùng hợp lý hoặc kiến thức nằm ngoài giáo trình.';
 
-export function toQuestions({ parts, items }) {
+export function toQuestions({ parts, items }, annotations) {
   const chapters = [...parts].sort((a, b) => a[0] - b[0]).map(([number, title]) => ({ number, title }));
-  chapters.push({ number: B_CHAPTER, title: B_TITLE });
+  const missing = items.filter(({ meta }) => !annotations.get(meta.id)?.g?.trim()).map(({ meta }) => meta.id);
+  if (missing.length) throw new Error(`Thiếu giải thích: ${missing.join(', ')}`);
+  const unknown = [...annotations.keys()].filter((id) => !items.some(({ meta }) => meta.id === id));
+  if (unknown.length) throw new Error(`Giải thích cho câu không có trong ngân hàng: ${unknown.join(', ')}`);
 
   const questions = items.map(({ meta, stem, options, answerLine }) => {
     const keys = [].concat(meta.dap_an);
@@ -98,7 +117,10 @@ export function toQuestions({ parts, items }) {
     if (idx.some((i) => i < 0 || i >= options.length)) throw new Error(`${meta.id}: đáp án ngoài phạm vi`);
     const multi = meta.loai === 'nhieu-dap-an';
     if (multi !== idx.length > 1) throw new Error(`${meta.id}: loại câu không khớp số đáp án`);
-    const chapter = meta.bo === 'A' ? meta.phan : B_CHAPTER;
+    const ann = annotations.get(meta.id);
+    const chapter = meta.bo === 'A' ? meta.phan : ann.p;
+    if (!parts.has(chapter)) throw new Error(`${meta.id}: phần ${chapter} không tồn tại`);
+    if (meta.bo === 'A' && ann.p != null) throw new Error(`${meta.id}: bộ A đã có phần, không ghi p`);
     const q = {
       id: `mmt-${meta.bo.toLowerCase()}-${meta.id.slice(2)}`,
       subject: 'mmt',
@@ -106,7 +128,7 @@ export function toQuestions({ parts, items }) {
       question: stem,
       options,
       answer: multi ? idx : idx[0],
-      explanation: null,
+      explanation: ann.g.trim(),
       source: null,
       origin: [`bo-${meta.bo}#${meta.so_goc}`],
       answer_basis: 'suggested',

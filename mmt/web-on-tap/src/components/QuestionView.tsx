@@ -70,6 +70,7 @@ export function QuestionView({ question, order, chosen, reveal, onChoose, draft,
 function Explanation({ question }: { question: Question }) {
   const notes = [
     question.answer_basis === 'textbook' ? 'Đáp án xác định theo giáo trình.' : null,
+    question.answer_basis === 'suggested' ? 'Đề gốc không có đáp án; đáp án và giải thích là gợi ý.' : null,
     question.note,
   ].filter(Boolean);
   const fallback = question.answer_basis === 'suggested'

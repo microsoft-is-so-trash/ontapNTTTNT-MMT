@@ -2,7 +2,8 @@ import { describe, expect, test } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { isCorrect, isRightOption } from '../src/lib/answer';
 import { scoreAttempt } from '../src/lib/scoring';
-import { needsFixedOrder, parseMmtBank, toQuestions } from '../tools/mmt/parse-mmt.mjs';
+import { loadAnnotations, needsFixedOrder, parseMmtBank, toQuestions } from '../tools/mmt/parse-mmt.mjs';
+import { fileURLToPath } from 'node:url';
 import { validateBank } from '../tools/lib/validate-core.mjs';
 import type { Question } from '../src/lib/types';
 
@@ -39,14 +40,16 @@ describe('chấm câu MMT', () => {
 
 describe('ngân hàng câu hỏi MMT', () => {
   const md = readFileSync(new URL('../content/mmt/ngan-hang-cau-hoi.md', import.meta.url), 'utf8');
-  const { chapters, questions } = toQuestions(parseMmtBank(md)) as { chapters: { number: number }[]; questions: Question[] };
+  const ann = loadAnnotations(fileURLToPath(new URL('../content/mmt/giai-thich', import.meta.url)));
+  const { chapters, questions } = toQuestions(parseMmtBank(md), ann) as { chapters: { number: number }[]; questions: Question[] };
 
   test('đủ 610 câu, đúng số câu từng loại', () => {
     expect(questions).toHaveLength(610);
     expect(questions.filter((q) => q.id.startsWith('mmt-a-'))).toHaveLength(296);
     expect(questions.filter((q) => Array.isArray(q.answer))).toHaveLength(17);
     expect(questions.filter((q) => q.question.startsWith('Hãy so khớp'))).toHaveLength(60);
-    expect(chapters.map((c) => c.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    expect(chapters.map((c) => c.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(questions.every((q) => q.explanation && q.explanation.length > 20)).toBe(true);
   });
   test('content/mmt/questions.json khớp file .md (đã chạy npm run mmt)', () => {
     const saved = JSON.parse(readFileSync(new URL('../content/mmt/questions.json', import.meta.url), 'utf8'));

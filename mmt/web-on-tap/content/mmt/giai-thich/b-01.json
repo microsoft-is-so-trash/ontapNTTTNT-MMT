@@ -1,0 +1,342 @@
+{
+ "B-001": {
+  "p": 1,
+  "g": "Các thực thể trao đổi thông tin phải tuân theo một tập quy tắc, quy ước chung, chính là giao thức."
+ },
+ "B-002": {
+  "p": 1,
+  "g": "Mục đích nối mạng: chia sẻ tài nguyên, vượt khoảng cách địa lý và nâng cao độ tin cậy (có máy dự phòng khi một máy hỏng)."
+ },
+ "B-003": {
+  "p": 1,
+  "g": "Trong mạng hình sao, mỗi máy có đường riêng về thiết bị trung tâm, nên một máy hỏng thì chỉ máy đó ngừng hoạt động."
+ },
+ "B-004": {
+  "p": 1,
+  "g": "Mạng điểm–điểm còn gọi là mạng lưu và gửi tiếp (store-and-forward): các nút trung gian nhận, lưu tạm rồi chuyển tiếp thông tin."
+ },
+ "B-005": {
+  "p": 1,
+  "g": "Cáp xoắn đôi phổ biến nhất trong LAN là UTP (dùng trong chuẩn 10BaseT và các chuẩn sau). D chỉ là tên chuẩn, không phải loại cáp."
+ },
+ "B-006": {
+  "p": 2,
+  "g": "Thông tin điều khiển (thêm vào header khi đóng gói) gồm địa chỉ nguồn, địa chỉ đích, mã phát hiện lỗi và các thông tin điều khiển khác."
+ },
+ "B-007": {
+  "p": 6,
+  "g": "Repeater nhận tín hiệu đã yếu đi và khuếch đại (tái tạo) lại để truyền tiếp xa hơn. \"Chống suy hao\" cũng gần nghĩa nên câu có phần mơ hồ."
+ },
+ "B-008": {
+  "p": 1,
+  "g": "Mạng máy tính là tập các máy tính nối với nhau bằng đường truyền vật lý và hoạt động theo một kiến trúc mạng xác định (gồm cả giao thức). Các phương án khác chỉ nêu một phần."
+ },
+ "B-009": {
+  "p": 1,
+  "g": "A nêu đầy đủ nhất các mục tiêu: dịch vụ đa dạng, chia sẻ tài nguyên, tăng độ tin cậy, vượt khoảng cách và giảm chi phí đầu tư."
+ },
+ "B-010": {
+  "p": 1,
+  "g": "Xu hướng chung là cung cấp dịch vụ truy nhập vào các nguồn thông tin ở xa (web, dữ liệu, dịch vụ trực tuyến). Đề mơ hồ vì các phương án khác cũng là xu hướng có thật."
+ },
+ "B-011": {
+  "p": 2,
+  "g": "Chia dữ liệu thành các gói có kích thước quy định gọi là phân mảnh (phân đoạn)."
+ },
+ "B-012": {
+  "p": 2,
+  "g": "Thêm thông tin điều khiển (header) vào đầu gói tin gọi là đóng gói (encapsulation)."
+ },
+ "B-013": {
+  "p": 1,
+  "g": "Hai đầu cáp trục của mạng Bus phải có terminator (điện trở cuối) để hấp thụ tín hiệu, tránh phản xạ. T-connector cũng được dùng (với cáp đồng trục mỏng) nên câu có phần mơ hồ."
+ },
+ "B-014": {
+  "p": 2,
+  "g": "Mạng máy tính được thiết kế theo kiến trúc đa tầng (phân tầng), như OSI và TCP/IP."
+ },
+ "B-015": {
+  "p": 2,
+  "g": "Giữa hai tầng i cùng mức trên hai hệ thống, dữ liệu chỉ truyền gián tiếp (truyền logic): đi xuống các tầng dưới, qua tầng vật lý rồi đi lên ở bên nhận. Chỉ tầng vật lý truyền trực tiếp."
+ },
+ "B-016": {
+  "p": 2,
+  "g": "Tầng dưới cung cấp dịch vụ cho tầng trên qua các điểm truy cập dịch vụ SAP (Service Access Point) trên giao diện giữa hai tầng."
+ },
+ "B-017": {
+  "p": 2,
+  "g": "Tầng trình bày chuyển đổi dữ liệu từ dạng riêng của người dùng/ứng dụng sang dạng chung của mạng (cú pháp, mã ký tự, nén, mã hoá)."
+ },
+ "B-018": {
+  "p": 2,
+  "g": "Tầng vận chuyển lo truyền thông đầu cuối–đầu cuối (end-to-end) giữa hai máy."
+ },
+ "B-019": {
+  "p": 2,
+  "g": "Tầng mạng thực hiện chọn đường (định tuyến) cho gói tin."
+ },
+ "B-020": {
+  "p": 2,
+  "g": "Tầng liên kết dữ liệu tạo khung (frame) và kiểm soát truyền trên từng chặng."
+ },
+ "B-021": {
+  "p": 2,
+  "g": "Tầng vật lý đảm bảo truyền/nhận chuỗi bit qua môi trường vật lý."
+ },
+ "B-022": {
+  "p": 2,
+  "g": "Theo đáp án truyền thống của đề, kiểm soát lỗi và luồng là chức năng tiêu biểu của tầng liên kết dữ liệu (tầng vận chuyển cũng làm, nhưng ở mức đầu cuối)."
+ },
+ "B-023": {
+  "p": 2,
+  "g": "Giao thức ứng dụng (HTTP, FTP, SMTP…) hoạt động ở tầng ứng dụng."
+ },
+ "B-024": {
+  "p": 4,
+  "g": "UDP không xác nhận, không truyền lại nên dùng cho ứng dụng không đòi hỏi độ tin cậy cao."
+ },
+ "B-025": {
+  "p": 4,
+  "g": "Tầng vận chuyển (Host to Host) của TCP/IP dùng TCP (và UDP). IP, ICMP, ARP thuộc tầng dưới."
+ },
+ "B-026": {
+  "p": 4,
+  "g": "TCP là giao thức hướng liên kết: phải bắt tay thiết lập kết nối trước khi truyền. Nó cũng tin cậy cao, nhưng đặc trưng phân loại được hỏi ở đây là hướng liên kết."
+ },
+ "B-027": {
+  "p": 4,
+  "g": "UDP dùng cho ứng dụng không yêu cầu độ tin cậy cao (đổi lại nhanh, nhẹ)."
+ },
+ "B-028": {
+  "p": 5,
+  "g": "IP là giao thức không liên kết, chuyển gói theo kiểu best effort, không đảm bảo tin cậy."
+ },
+ "B-029": {
+  "p": 5,
+  "g": "Lớp A: bit 1 = 0, bit 2–8 là NetID, bit 9–32 là HostID."
+ },
+ "B-030": {
+  "p": 5,
+  "g": "Lớp B: bit 1–2 = 10, bit 3–16 là NetID, bit 17–32 là HostID. (Phương án B giống hệt A, chỉ khác khoảng trắng.)"
+ },
+ "B-031": {
+  "p": 5,
+  "g": "Lớp C: bit 1–3 = 110, bit 4–24 là NetID, bit 25–32 là HostID."
+ },
+ "B-032": {
+  "p": 5,
+  "g": "ICMP là giao thức điều khiển đi kèm IP, dùng để báo lỗi và các thông tin trạng thái (vd. đích không tới được, hết TTL)."
+ },
+ "B-033": {
+  "p": 6,
+  "g": "ARP tìm địa chỉ MAC của trạm đích để tầng liên kết dữ liệu điền vào khung (frame) trước khi gửi."
+ },
+ "B-034": {
+  "p": 1,
+  "g": "Internet là mạng máy tính toàn cầu, các mạng và máy tính nối với nhau theo bộ giao thức TCP/IP."
+ },
+ "B-035": {
+  "p": 1,
+  "g": "Mạng Bus: các trạm truy nhập ngẫu nhiên vào đường truyền chung (cáp trục)."
+ },
+ "B-036": {
+  "p": 6,
+  "g": "CSMA/CD dùng cho mạng hình Bus (Ethernet dùng chung đường truyền)."
+ },
+ "B-037": {
+  "p": 6,
+  "g": "Thẻ bài là khung điều khiển đặc biệt, kích thước và nội dung do từng phương pháp (Token Ring, Token Bus) quy định riêng."
+ },
+ "B-038": {
+  "p": 6,
+  "g": "Trong Token Ring, thẻ bài chạy vòng để cấp quyền truy nhập đường truyền: trạm nào giữ thẻ bài mới được gửi."
+ },
+ "B-039": {
+  "p": 6,
+  "g": "IEEE 802 chia tầng liên kết dữ liệu (đề ghi nhầm \"tầng ứng dụng\") thành hai tầng con LLC và MAC."
+ },
+ "B-040": {
+  "p": 6,
+  "g": "Fast Ethernet (100 Mbps) còn gọi là 100BaseT."
+ },
+ "B-041": {
+  "p": 6,
+  "g": "FDDI (vòng cáp quang kép) dùng cho mạng có chu vi vòng tối đa khoảng 100 km (kiến thức ngoài giáo trình)."
+ },
+ "B-042": {
+  "p": 6,
+  "g": "Trong Token Ring, mỗi trạm nhận tín hiệu rồi phát lại sang trạm kế tiếp, tức đóng vai trò repeater, khuếch đại tín hiệu đã suy hao (kiến thức ngoài giáo trình)."
+ },
+ "B-043": {
+  "p": 1,
+  "g": "Thiết bị trung tâm hỏng thì mọi trạm mất đường liên lạc, cả mạng hình sao ngừng hoạt động."
+ },
+ "B-044": {
+  "p": 6,
+  "g": "IEEE 802.5 (Token Ring) không quy định kích thước khung tối đa cố định; giới hạn phụ thuộc thời gian giữ thẻ bài (kiến thức ngoài giáo trình)."
+ },
+ "B-045": {
+  "p": 1,
+  "g": "Liên mạng gồm các kiểu nối LAN–LAN, LAN–WAN và WAN–WAN."
+ },
+ "B-046": {
+  "p": 6,
+  "g": "Các kênh ISDN phân biệt theo chức năng và tốc độ: kênh B (64 kbps) mang dữ liệu, kênh D báo hiệu, kênh H tốc độ cao."
+ },
+ "B-047": {
+  "p": 6,
+  "g": "X.25 có kiểm soát lỗi và luồng ở mỗi nút nên tin cậy nhưng chậm, tốc độ thường tới 64 kbps (kiến thức ngoài giáo trình)."
+ },
+ "B-048": {
+  "p": 6,
+  "g": "X.25 đặc tả giao tiếp giữa thiết bị đầu cuối DTE và thiết bị mạng DCE."
+ },
+ "B-049": {
+  "p": 6,
+  "g": "Gói X.25 mặc định chứa tối đa 128 byte dữ liệu."
+ },
+ "B-050": {
+  "p": 6,
+  "g": "Frame Relay bỏ bớt kiểm soát lỗi ở từng nút so với X.25, nên được gọi là chuyển mạch gói (khung) tốc độ cao."
+ },
+ "B-051": {
+  "p": 6,
+  "g": "Khung Frame Relay có độ dài thay đổi, không cố định như tế bào ATM."
+ },
+ "B-052": {
+  "p": 6,
+  "g": "SMDS (Switched Multimegabit Data Service) là một dịch vụ truyền số liệu chuyển mạch tốc độ cao."
+ },
+ "B-053": {
+  "p": 6,
+  "g": "ATM thường chạy ở các tốc độ chuẩn 155 Mbps và 622 Mbps."
+ },
+ "B-054": {
+  "p": 6,
+  "g": "ATM dùng tế bào (cell) độ dài cố định 53 byte."
+ },
+ "B-055": {
+  "p": 6,
+  "g": "Tế bào ATM dài 53 byte (5 byte header + 48 byte dữ liệu)."
+ },
+ "B-056": {
+  "p": 6,
+  "g": "DSL dùng dải tần cao (trên dải thoại) để truyền dữ liệu tốc độ cao trên đôi dây đồng điện thoại thông thường."
+ },
+ "B-057": {
+  "p": 6,
+  "g": "ADSL là DSL không đối xứng: tải xuống nhanh hơn tải lên."
+ },
+ "B-058": {
+  "p": 1,
+  "g": "VoPN (thoại qua mạng gói) truyền thoại thời gian thực trên hệ thống chuyển mạch gói."
+ },
+ "B-059": {
+  "p": 1,
+  "g": "Thoại qua mạng gói chịu được một ít mất gói; ngưỡng thường nêu trong tài liệu là dưới khoảng 5% (con số khác nhau tuỳ tài liệu, ngoài giáo trình)."
+ },
+ "B-060": {
+  "p": 3,
+  "g": "VoIP truyền tiếng nói qua RTP chạy trên UDP vì cần độ trễ thấp, mất ít gói vẫn chấp nhận được. Mọi thứ cuối cùng đều chạy trên IP nên A cũng có thể được coi là đúng; phương án B \"Sai\" là lỗi của đề gốc."
+ },
+ "B-061": {
+  "p": 3,
+  "g": "H.323 là bộ giao thức cho dịch vụ đa phương tiện thời gian thực qua mạng chuyển mạch gói (mạng IP). B cũng hợp lý vì H.323 chạy trên LAN, MAN, WAN."
+ },
+ "B-062": {
+  "p": 5,
+  "g": "MPLS kết hợp định tuyến IP với chuyển mạch nhãn tốc độ cao (như ATM switch), tạo đường đi kiểu kênh trên nền mạng gói. Câu diễn đạt khó hiểu và nằm ngoài giáo trình."
+ },
+ "B-063": {
+  "p": 5,
+  "g": "Gói MPLS chở nguyên gói IP (thường tới khoảng 1500 byte) nên lớn hơn nhiều so với tế bào ATM cố định 53 byte."
+ },
+ "B-064": {
+  "p": 1,
+  "g": "Chuyển mạch mềm (softswitch) tách điều khiển cuộc gọi khỏi phần cứng chuyển mạch, có cấu trúc phân tán và dựa trên các chuẩn mở."
+ },
+ "B-065": {
+  "p": 1,
+  "g": "Nhờ dùng chuẩn mở, softswitch tích hợp được thiết bị và ứng dụng của nhiều nhà sản xuất khác nhau. Câu nằm ngoài giáo trình."
+ },
+ "B-066": {
+  "p": 1,
+  "g": "Mạng hội tụ tích hợp hạ tầng của các mạng truyền thông hiện có (thoại, dữ liệu, video) vào một mạng chung."
+ },
+ "B-067": {
+  "p": 1,
+  "g": "Mạng hội tụ dùng IP làm giao thức chung để liên kết các mạng khác nhau. B (TCP/IP) cũng hợp lý nên câu mơ hồ."
+ },
+ "B-068": {
+  "p": 1,
+  "g": "NGN (mạng thế hệ sau) kết hợp ưu điểm của chuyển mạch kênh (chất lượng thoại) và chuyển mạch gói (hiệu quả, linh hoạt)."
+ },
+ "B-069": {
+  "p": 7,
+  "g": "Mạng có nhiều người dùng, phân tán về mặt vật lý nên khó kiểm soát; vì vậy bảo vệ tài nguyên thông tin là cấp bách."
+ },
+ "B-070": {
+  "p": 7,
+  "g": "An toàn mạng là bảo vệ tài nguyên của mạng nói chung (dữ liệu, phần mềm, phần cứng)."
+ },
+ "B-071": {
+  "p": 7,
+  "g": "Vi phạm an toàn thông tin là khi nội dung hoặc luồng thông tin bị thay đổi, lộ hoặc bị chặn trái phép."
+ },
+ "B-072": {
+  "p": 7,
+  "g": "Bảo mật (confidentiality) che giấu thông tin để thực thể không có quyền truy xuất không đọc được."
+ },
+ "B-073": {
+  "p": 7,
+  "g": "Mã hoá chuyển bản rõ sang dạng mã hoá (bản mã)."
+ },
+ "B-074": {
+  "p": 7,
+  "g": "Không chối cãi (non-repudiation): các bên không thể chối bỏ thao tác mình đã thực hiện (vd. nhờ chữ ký số)."
+ },
+ "B-075": {
+  "p": 7,
+  "g": "Firewall kiểm soát, ngăn chặn truy cập trái phép từ bên ngoài vào hệ thống."
+ },
+ "B-076": {
+  "p": 1,
+  "g": "Đáp án \"độ tin cậy thấp\" chỉ đúng với truyền không liên kết; có lẽ đề gốc thiếu chữ \"không\". Nếu đúng là \"hướng liên kết\" thì B, C, D mới đúng. Câu này đề gốc có lỗi."
+ },
+ "B-077": {
+  "p": 1,
+  "g": "Truyền hướng liên kết có thiết lập kết nối, có xác nhận, kiểm soát lỗi và luồng nên tin cậy cao, đảm bảo chất lượng dịch vụ."
+ },
+ "B-078": {
+  "p": 1,
+  "g": "Cấu trúc vật lý của mạng là cấu hình (topology), tức cách các nút được nối với nhau."
+ },
+ "B-079": {
+  "p": 1,
+  "g": "Mạng điểm–điểm nối từng cặp nút theo một hình học xác định. B, D là hệ quả của cách nối này."
+ },
+ "B-080": {
+  "p": 1,
+  "g": "Mỗi đường nối điểm–điểm chỉ phục vụ một cặp nút nên hiệu suất sử dụng đường truyền thấp, tốn tài nguyên. Độ trễ lớn (B) cũng là nhược điểm, nên câu mơ hồ."
+ },
+ "B-081": {
+  "p": 1,
+  "g": "Mạng quảng bá: mọi nút cùng truy nhập chung một đường truyền vật lý."
+ },
+ "B-082": {
+  "p": 2,
+  "g": "Chức năng của giao thức gồm điều khiển lưu lượng, điều khiển lỗi, đồng bộ hoá, địa chỉ hoá; đóng gói, phân đoạn/hợp lại, điều khiển liên kết (B) cũng đúng. Đề gốc là câu một đáp án nên chọn A."
+ },
+ "B-083": {
+  "p": 1,
+  "g": "Chuyển mạch kênh: thiết lập liên kết vật lý, truyền dữ liệu, rồi giải phóng liên kết."
+ },
+ "B-084": {
+  "p": 1,
+  "g": "Chuyển mạch gói kiểu datagram: mỗi gói đi độc lập về đích, có thể theo đường khác nhau. C mô tả kiểu kênh ảo, cũng là chuyển mạch gói, nên câu mơ hồ."
+ },
+ "B-085": {
+  "p": 1,
+  "g": "Datagram dùng trong mạng không liên kết (như IP). Mạng hướng liên kết, X.25 dùng kênh ảo."
+ }
+}

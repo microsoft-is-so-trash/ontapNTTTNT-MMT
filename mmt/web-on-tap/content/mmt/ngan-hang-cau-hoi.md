@@ -4,7 +4,7 @@ phien_ban_dinh_dang: 1
 tong_so_cau: 610
 bo_A: {ten: "Ngan hang cau hoi thi_Mang may tinh1.pdf", so_cau: 296}
 bo_B: {ten: "Ngân hàng đề thi môn học Mạng máy tính.pdf", so_cau: 314}
-dap_an: "Hai file gốc không có đáp án. Toàn bộ đáp án là gợi ý của Claude; 85 câu đánh dấu độ tin cậy thấp."
+dap_an: "Hai file gốc không có đáp án. Toàn bộ đáp án là gợi ý của Claude; 84 câu đánh dấu độ tin cậy thấp."
 ---
 
 # Ngân hàng câu hỏi thi Mạng máy tính
@@ -14,7 +14,7 @@ File này gộp nguyên văn hai ngân hàng đề trong dự án thành một n
 - **Bộ A** (296 câu): *Ngan hang cau hoi thi_Mang may tinh1.pdf*, chia 8 phần theo chủ đề, đánh số gốc 1.1 → 1.296.
 - **Bộ B** (314 câu): *Ngân hàng đề thi môn học Mạng máy tính.pdf* (PTIT, hệ ĐHTX), không chia phần, đánh số gốc 1 → 314. Câu 255–314 là câu **so khớp** (ghép Phần 1 với Phần 2); bảng so khớp vốn là ảnh trong PDF và đã được gõ lại thành bảng chữ.
 
-> **Lưu ý về đáp án:** cả hai file gốc **không có đáp án**. Mọi đáp án trong file này là **gợi ý của Claude** (dựa trên slide môn học và giáo trình Kurose & Ross), không phải đáp án chính thức. 85 câu được đánh dấu `_(chưa chắc chắn)_` và `"do_tin_cay":"thap"` vì đề mơ hồ, có nhiều lựa chọn cùng đúng, hoặc kiến thức nằm ngoài giáo trình (X.25, ISDN, FDDI, NGN…). 17 câu dạng "Những khẳng định nào…" có nhiều đáp án đúng.
+> **Lưu ý về đáp án:** cả hai file gốc **không có đáp án**. Mọi đáp án trong file này là **gợi ý của Claude** (dựa trên slide môn học và giáo trình Kurose & Ross), không phải đáp án chính thức. 84 câu được đánh dấu `_(chưa chắc chắn)_` và `"do_tin_cay":"thap"` vì đề mơ hồ, có nhiều lựa chọn cùng đúng, hoặc kiến thức nằm ngoài giáo trình (X.25, ISDN, FDDI, NGN…). 17 câu dạng "Những khẳng định nào…" có nhiều đáp án đúng.
 
 ## Quy ước định dạng (dùng để parse)
 
@@ -4048,7 +4048,7 @@ MPLS cung cấp dịch vụ thống nhất cho mạng chuyển mạch kênh dự
 **Đáp án:** C _(chưa chắc chắn)_
 
 ### B-063
-<!-- {"id":"B-063","bo":"B","so_goc":"63","phan":null,"loai":"mot-dap-an","dap_an":"B","nguon_dap_an":"goi-y-claude","do_tin_cay":"thap"} -->
+<!-- {"id":"B-063","bo":"B","so_goc":"63","phan":null,"loai":"mot-dap-an","dap_an":"A","nguon_dap_an":"goi-y-claude","do_tin_cay":"cao"} -->
 Kích thước gói tin MPLS như thế nào so với kích thước tế bào ATM.
 
 - A. Lớn hơn nhiều
@@ -4056,7 +4056,7 @@ Kích thước gói tin MPLS như thế nào so với kích thước tế bào A
 - C. Cố định
 - D. Bằng 53 byte
 
-**Đáp án:** B _(chưa chắc chắn)_
+**Đáp án:** A
 
 ### B-064
 <!-- {"id":"B-064","bo":"B","so_goc":"64","phan":null,"loai":"mot-dap-an","dap_an":"B","nguon_dap_an":"goi-y-claude","do_tin_cay":"cao"} -->
@@ -6263,7 +6263,7 @@ Hãy so khớp thông tin 2 phần dưới đây với nhau:
 **Đáp án:** A
 
 ### B-259
-<!-- {"id":"B-259","bo":"B","so_goc":"259","phan":null,"loai":"so-khop","dap_an":"C","nguon_dap_an":"goi-y-claude","do_tin_cay":"thap"} -->
+<!-- {"id":"B-259","bo":"B","so_goc":"259","phan":null,"loai":"so-khop","dap_an":"A","nguon_dap_an":"goi-y-claude","do_tin_cay":"thap"} -->
 Hãy so khớp thông tin 2 phần dưới đây với nhau:
 
 | Phần 1 | Nội dung |
@@ -6283,7 +6283,7 @@ Hãy so khớp thông tin 2 phần dưới đây với nhau:
 - C. 1-C; 2-B; 3-A
 - D. 1-C; 2-B; 3-A
 
-**Đáp án:** C _(chưa chắc chắn)_
+**Đáp án:** A _(chưa chắc chắn)_
 
 ### B-260
 <!-- {"id":"B-260","bo":"B","so_goc":"260","phan":null,"loai":"so-khop","dap_an":"A","nguon_dap_an":"goi-y-claude","do_tin_cay":"cao"} -->
