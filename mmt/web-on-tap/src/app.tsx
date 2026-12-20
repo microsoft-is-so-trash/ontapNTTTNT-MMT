@@ -61,13 +61,14 @@ function ThemeToggle() {
 function Layout({ route, children }: { route: Route; children: ComponentChildren }) {
   const { saveFailed } = useStore();
   const current = (n: Route['name'][]) => (n.includes(route.name) ? 'page' : undefined);
+  const subjectRoute = 'subject' in route ? route.subject : null;
   return (
     <>
       <header class="topbar">
         <a class="brand" href={href('')}>Ôn tập PTIT</a>
         <nav aria-label="Điều hướng chính">
-          <a href={href('triet')} aria-current={current(['subject', 'practice', 'exams', 'summary', 'flashcards'])}>Triết học</a>
-          <a href={href('mmt')} class="hide-sm">Mạng máy tính</a>
+          <a href={href('triet')} aria-current={subjectRoute === 'triet' ? 'page' : undefined}>Triết học</a>
+          <a href={href('mmt')} class="hide-sm" aria-current={subjectRoute === 'mmt' ? 'page' : undefined}>Mạng máy tính</a>
           <a href={href('lich-su')} aria-current={current(['history'])}>Lịch sử</a>
         </nav>
         <ThemeToggle />

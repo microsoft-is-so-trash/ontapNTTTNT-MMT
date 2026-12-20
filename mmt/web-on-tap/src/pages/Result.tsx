@@ -4,6 +4,9 @@ import { href, navigate } from '../router';
 import { createAttempt, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
 import { QuestionView } from '../components/QuestionView';
+import { optionMeta } from './Practice';
+import { isCorrect } from '../lib/answer';
+import { unitOf } from '../data';
 
 type Filter = 'all' | 'wrong' | 'right';
 
@@ -31,7 +34,7 @@ export function ResultPage({ id }: { id: string }) {
     const qs = ids.map((x) => data.byId.get(x)).filter((q) => q !== undefined);
     const nid = createAttempt({
       subject: attempt.subject, mode: attempt.mode, title, questionIds: qs.map((q) => q.id),
-      optionCounts: Object.fromEntries(qs.map((q) => [q.id, q.options.length])), shuffleOptions: true,
+      ...optionMeta(qs), shuffleOptions: true,
       durationSec: attempt.mode === 'exam' ? Math.max(60, Math.round((attempt.durationSec ?? 0) * ids.length / attempt.questionIds.length)) : null,
       origin,
     });
@@ -77,10 +80,10 @@ export function ResultPage({ id }: { id: string }) {
         const i = attempt.questionIds.indexOf(qid);
         const a = attempt.answers[qid];
         if (!q) return null;
-        const status = a === undefined ? ['blank', 'Bỏ trống'] : a === q.answer ? ['ok', 'Đúng'] : ['bad', 'Sai'];
+        const status = a === undefined ? ['blank', 'Bỏ trống'] : isCorrect(q, a) ? ['ok', 'Đúng'] : ['bad', 'Sai'];
         return (
           <div class="card review-item" key={qid}>
-            <div class="row"><b>Câu {i + 1}</b><span class={`badge ${status[0]}`}>{status[1]}</span><span class="tag">Chương {q.chapter}</span></div>
+            <div class="row"><b>Câu {i + 1}</b><span class={`badge ${status[0]}`}>{status[1]}</span><span class="tag">{unitOf(attempt.subject)} {q.chapter}</span></div>
             <QuestionView question={q} order={attempt.optionOrder[qid] ?? q.options.map((_, k) => k)} chosen={a} reveal />
           </div>
         );

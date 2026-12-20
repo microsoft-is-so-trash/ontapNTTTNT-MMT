@@ -4,11 +4,16 @@ import { shuffle } from '../lib/exam-builder';
 import { navigate } from '../router';
 import { createAttempt } from '../store';
 import { Loading, useSubjectData } from '../app';
+import { unitOf } from '../data';
 
 const SIZES = [20, 40, 60, 0]; // 0 = tất cả
 
-export function optionCounts(qs: Question[]): Record<string, number> {
-  return Object.fromEntries(qs.map((q) => [q.id, q.options.length]));
+/** Số phương án mỗi câu + các câu giữ nguyên thứ tự phương án, để tạo bài làm. */
+export function optionMeta(qs: Question[]): { optionCounts: Record<string, number>; keepOrder: string[] } {
+  return {
+    optionCounts: Object.fromEntries(qs.map((q) => [q.id, q.options.length])),
+    keepOrder: qs.filter((q) => q.keep_order).map((q) => q.id),
+  };
 }
 
 export function PracticePage({ subject }: { subject: SubjectId }) {
@@ -19,14 +24,15 @@ export function PracticePage({ subject }: { subject: SubjectId }) {
   const [shuffleOptions, setShuffleOptions] = useState(true);
   if (!data) return <Loading error={error} retry={retry} />;
 
+  const unit = unitOf(subject);
   const pool = data.questions.filter((q) => q.chapter === chapter);
   const start = () => {
     const ordered = mix ? shuffle(pool) : pool;
     const picked = size ? ordered.slice(0, size) : ordered;
     const ch = data.chapters.find((c) => c.number === chapter);
     const id = createAttempt({
-      subject, mode: 'practice', title: `Chương ${chapter}: ${ch?.title ?? ''}`,
-      questionIds: picked.map((q) => q.id), optionCounts: optionCounts(picked), shuffleOptions,
+      subject, mode: 'practice', title: `${unit} ${chapter}: ${ch?.title ?? ''}`,
+      questionIds: picked.map((q) => q.id), ...optionMeta(picked), shuffleOptions,
       durationSec: null, origin: { kind: 'chapter', chapter },
     });
     navigate(`lam-bai/${id}`);
@@ -34,15 +40,15 @@ export function PracticePage({ subject }: { subject: SubjectId }) {
 
   return (
     <section>
-      <h1>Luyện theo chương</h1>
+      <h1>Luyện theo {unit.toLowerCase()}</h1>
       <p class="lead">Chọn đáp án là thấy ngay đúng hay sai. Câu đã trả lời không đổi được.</p>
       <div class="card" style={{ maxWidth: '640px' }}>
         <div class="field">
-          <span class="legend" id="ch-label">Chương</span>
+          <span class="legend" id="ch-label">{unit}</span>
           <div class="chips" role="group" aria-labelledby="ch-label">
             {data.chapters.map((c) => (
               <button key={c.number} class="chip" aria-pressed={chapter === c.number} onClick={() => setChapter(c.number)}>
-                Chương {c.number} · {data.questions.filter((q) => q.chapter === c.number).length} câu
+                {unit} {c.number} · {data.questions.filter((q) => q.chapter === c.number).length} câu
               </button>
             ))}
           </div>

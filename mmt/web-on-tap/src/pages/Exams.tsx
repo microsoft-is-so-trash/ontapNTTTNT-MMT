@@ -4,7 +4,8 @@ import { scoreAttempt } from '../lib/scoring';
 import { navigate } from '../router';
 import { createAttempt, submitted, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
-import { optionCounts } from './Practice';
+import { optionMeta } from './Practice';
+import { unitOf } from '../data';
 
 export function ExamsPage({ subject }: { subject: SubjectId }) {
   useStore();
@@ -14,7 +15,7 @@ export function ExamsPage({ subject }: { subject: SubjectId }) {
   const start = (title: string, ids: string[], origin: { kind: 'fixed'; examId: number } | { kind: 'random' }) => {
     const qs = ids.map((id) => data.byId.get(id)).filter((q) => q !== undefined);
     const id = createAttempt({
-      subject, mode: 'exam', title, questionIds: qs.map((q) => q.id), optionCounts: optionCounts(qs),
+      subject, mode: 'exam', title, questionIds: qs.map((q) => q.id), ...optionMeta(qs),
       shuffleOptions: true, durationSec: EXAM_MINUTES * 60, origin,
     });
     navigate(`lam-bai/${id}`);
@@ -28,7 +29,7 @@ export function ExamsPage({ subject }: { subject: SubjectId }) {
     <section>
       <h1>Thi thử</h1>
       <p class="lead">
-        Mỗi đề {EXAM_SIZE} câu, {EXAM_MINUTES} phút. Không hiện đáp án khi đang làm; hết giờ tự nộp. Số câu mỗi chương theo tỉ lệ kho đề.
+        Mỗi đề {EXAM_SIZE} câu, {EXAM_MINUTES} phút. Không hiện đáp án khi đang làm; hết giờ tự nộp. Số câu mỗi {unitOf(subject).toLowerCase()} theo tỉ lệ kho đề.
       </p>
       <div class="banner">
         <div class="grow"><b>Đề ngẫu nhiên</b> · rút {EXAM_SIZE} câu mới từ toàn bộ {data.questions.length} câu</div>

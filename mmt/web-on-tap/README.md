@@ -1,4 +1,4 @@
-# Web ôn tập Triết học Mác - Lênin (+ Mạng máy tính sắp có)
+# Web ôn tập Triết học Mác - Lênin + Mạng máy tính
 
 Web tĩnh: Vite + Preact + TypeScript. Tiến độ lưu trong trình duyệt.
 

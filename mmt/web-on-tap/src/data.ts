@@ -3,6 +3,9 @@ import subjects from '../content/subjects.json';
 
 export const SUBJECTS = subjects as Subject[];
 
+/** "Chương" hoặc "Phần" tuỳ môn. */
+export const unitOf = (id: SubjectId): string => SUBJECTS.find((s) => s.id === id)?.unit ?? 'Chương';
+
 export interface SubjectData {
   chapters: Chapter[];
   questions: Question[];
@@ -37,7 +40,20 @@ const loaders: Record<SubjectId, () => Promise<Omit<SubjectData, 'byId'>>> = {
       flashcards: cards.default as Flashcard[],
     };
   },
-  mmt: async () => ({ chapters: [], questions: [], exams: [], summaries: [], flashcards: [] }),
+  mmt: async () => {
+    const [chapters, questions, exams] = await Promise.all([
+      import('../content/mmt/chapters.json'),
+      import('../content/mmt/questions.json'),
+      import('../content/mmt/exams.json'),
+    ]);
+    return {
+      chapters: chapters.default as Chapter[],
+      questions: questions.default as Question[],
+      exams: exams.default as FixedExam[],
+      summaries: [],
+      flashcards: [],
+    };
+  },
 };
 
 const cache = new Map<SubjectId, Promise<SubjectData>>();

@@ -2,7 +2,7 @@ import type { SubjectId } from '../lib/types';
 import { href } from '../router';
 import { discard, inProgress, submitted, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
-import { SUBJECTS } from '../data';
+import { SUBJECTS, unitOf } from '../data';
 import { scoreAttempt } from '../lib/scoring';
 
 export function SubjectPage({ subject }: { subject: SubjectId }) {
@@ -12,6 +12,7 @@ export function SubjectPage({ subject }: { subject: SubjectId }) {
   const doing = inProgress(subject);
   const recent = submitted(subject).slice(0, 5);
   const count = (c: number) => data.questions.filter((q) => q.chapter === c).length;
+  const unit = unitOf(subject);
 
   const subjectName = SUBJECTS.find((s) => s.id === subject)?.name ?? subject;
 
@@ -32,8 +33,8 @@ export function SubjectPage({ subject }: { subject: SubjectId }) {
 
       <div class="grid">
         <a class="card link" href={href(`${subject}/luyen-tap`)}>
-          <h3>Luyện theo chương</h3>
-          <p class="meta">Chương 1: {count(1)} · Chương 2: {count(2)} · Chương 3: {count(3)} câu. Xem đáp án ngay sau mỗi câu.</p>
+          <h3>Luyện theo {unit.toLowerCase()}</h3>
+          <p class="meta">{data.chapters.map((c) => `${unit} ${c.number}: ${count(c.number)}`).join(' · ')} câu. Xem đáp án ngay sau mỗi câu.</p>
           <span class="tag">Luyện tập</span>
         </a>
         <a class="card link" href={href(`${subject}/thi-thu`)}>

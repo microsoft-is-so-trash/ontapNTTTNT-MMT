@@ -1,16 +1,20 @@
 // Kiểm tra kho đề. Dùng chung cho tools/validate.mjs và test.
 
-const BASIS = new Set(['key', 'textbook', 'generated']);
+const BASIS = new Set(['key', 'textbook', 'generated', 'suggested']);
+
+const ID_PATTERN = { triet: /^triet-c[123]-\d{4,}$/, mmt: /^mmt-[ab]-\d{3}$/ };
 
 import { normalizeForQuote } from './quote.mjs';
 export { normalizeForQuote };
 
 /**
  * @param {Array<object>} questions
- * @param {{ textbook?: string, exams?: Array<{id:number, questionIds:string[]}> }} opts
+ * @param {{ textbook?: string, exams?: Array<{id:number, questionIds:string[]}>, subject?: 'triet'|'mmt',
+ *   chapters?: number[], verbatim?: boolean }} opts
+ *   verbatim: kho giữ nguyên văn đề gốc (MMT) → cho phép câu lặp lại và phương án trùng chữ như đề gốc.
  * @returns {string[]} danh sách lỗi (rỗng = hợp lệ)
  */
-export function validateBank(questions, { textbook, exams } = {}) {
+export function validateBank(questions, { textbook, exams, subject = 'triet', chapters = [1, 2, 3], verbatim = false } = {}) {
   const errors = [];
   const ids = new Set();
   const stems = new Map();
@@ -19,16 +23,19 @@ export function validateBank(questions, { textbook, exams } = {}) {
   for (const q of questions) {
     const at = q?.id ?? '(không id)';
     const err = (m) => errors.push(`${at}: ${m}`);
-    if (typeof q.id !== 'string' || !/^triet-c[123]-\d{4,}$/.test(q.id)) err('id sai định dạng');
+    if (typeof q.id !== 'string' || !ID_PATTERN[subject].test(q.id)) err('id sai định dạng');
+    if (q.subject !== subject) err(`subject phải là ${subject}`);
     if (ids.has(q.id)) err('trùng id');
     ids.add(q.id);
-    if (![1, 2, 3].includes(q.chapter)) err('chapter phải là 1, 2 hoặc 3');
-    if (q.id && q.chapter && !q.id.startsWith(`triet-c${q.chapter}-`)) err('id không khớp chương');
+    if (!chapters.includes(q.chapter)) err(`chapter phải thuộc ${chapters.join(', ')}`);
+    if (subject === 'triet' && q.id && q.chapter && !q.id.startsWith(`triet-c${q.chapter}-`)) err('id không khớp chương');
     if (typeof q.question !== 'string' || q.question.trim().length < 8) err('câu hỏi rỗng/quá ngắn');
     if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 5) err('số phương án phải từ 2 đến 5');
     else if (q.options.some((o) => typeof o !== 'string' || !o.trim())) err('có phương án rỗng');
-    else if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== q.options.length) err('phương án trùng nhau');
-    if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= (q.options?.length ?? 0)) err('answer ngoài phạm vi');
+    else if (!verbatim && new Set(q.options.map((o) => o.trim().toLowerCase())).size !== q.options.length) err('phương án trùng nhau');
+    const keys = Array.isArray(q.answer) ? q.answer : [q.answer];
+    if (!keys.length || keys.some((k) => !Number.isInteger(k) || k < 0 || k >= (q.options?.length ?? 0))) err('answer ngoài phạm vi');
+    if (Array.isArray(q.answer) && (q.answer.length < 2 || new Set(q.answer).size !== q.answer.length)) err('câu nhiều đáp án cần ≥ 2 đáp án khác nhau');
     if (!BASIS.has(q.answer_basis)) err('answer_basis không hợp lệ');
     if (!Array.isArray(q.origin) || !q.origin.length) err('thiếu origin');
 
@@ -43,7 +50,7 @@ export function validateBank(questions, { textbook, exams } = {}) {
     }
 
     const stem = `${q.question}|${(q.options ?? []).join('|')}`.toLowerCase().replace(/\s+/g, ' ');
-    if (stems.has(stem)) err(`trùng nội dung với ${stems.get(stem)}`);
+    if (stems.has(stem)) { if (!verbatim) err(`trùng nội dung với ${stems.get(stem)}`); }
     else stems.set(stem, q.id);
   }
 

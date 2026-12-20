@@ -15,6 +15,7 @@
 | 7. 10 đề thi thử | ✅ | `npm run gen:exams` (seed `20261218`, Node 24). 10 đề × 40 câu (`12` C1 + `16` C2 + `12` C3), dùng 371 câu khác nhau |
 | 8. Web | ✅ | Đầy đủ Tóm tắt, Flashcard, Luyện chương, Thi thử 40 câu/60 phút, Kết quả, Ôn lại câu sai, Lịch sử, Sáng/Tối, điện thoại, khung trống MMT |
 | 9. Chạy thử + kiểm thử | ✅ | 16/16 test Vitest pass, `tsc --noEmit` 0 lỗi, `npm run build` cập nhật `dist/` |
+| 11. MMT | ✅ | 610 câu từ `content/mmt/ngan-hang-cau-hoi.md` → JSON (`npm run mmt`); 9 phần, 10 đề thi thử; hỗ trợ câu nhiều đáp án, câu so khớp, khối kết quả lệnh. Chưa có tóm tắt/flashcard, chưa có giải thích |
 | 10. Deploy Vercel | 🟡 Sẵn sàng | `vercel.json` + `DEPLOY.md` xong; chờ bạn đăng nhập và chạy `vercel --prod` |
 
 ## Số câu trong kho (1.844 câu)

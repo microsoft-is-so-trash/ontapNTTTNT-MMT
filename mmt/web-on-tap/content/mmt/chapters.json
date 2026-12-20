@@ -1,0 +1,38 @@
+[
+ {
+  "number": 1,
+  "title": "Các khái niệm cơ bản"
+ },
+ {
+  "number": 2,
+  "title": "Mô hình OSI và mô hình TCP/IP"
+ },
+ {
+  "number": 3,
+  "title": "Tầng ứng dụng"
+ },
+ {
+  "number": 4,
+  "title": "Tầng giao vận"
+ },
+ {
+  "number": 5,
+  "title": "Tầng mạng"
+ },
+ {
+  "number": 6,
+  "title": "Tầng liên kết dữ liệu và tầng vật lý"
+ },
+ {
+  "number": 7,
+  "title": "An toàn và bảo mật mạng"
+ },
+ {
+  "number": 8,
+  "title": "Các công cụ mạng (liên quan đến phần thực hành môn học)"
+ },
+ {
+  "number": 9,
+  "title": "Bộ B: Đề tổng hợp PTIT (không chia phần)"
+ }
+]

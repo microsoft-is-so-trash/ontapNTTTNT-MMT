@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
-import type { Attempt, AttemptMode, SubjectId } from './lib/types';
+import type { Answer, Attempt, AttemptMode, SubjectId } from './lib/types';
+import { toggle } from './lib/answer';
 import { loadState, saveState, STORAGE_KEY, type StoredState } from './lib/storage';
 import { shuffle } from './lib/exam-builder';
 
@@ -41,6 +42,8 @@ export interface NewAttempt {
   mode: AttemptMode;
   questionIds: string[];
   optionCounts: Record<string, number>;
+  /** Câu không được xáo phương án (vd. có phương án "Cả A và B"). */
+  keepOrder?: string[];
   shuffleOptions: boolean;
   durationSec: number | null;
   origin: Attempt['origin'];
@@ -52,7 +55,7 @@ export function createAttempt(a: NewAttempt): string {
   for (const qid of a.questionIds) {
     const n = a.optionCounts[qid] ?? 4;
     const order = Array.from({ length: n }, (_, i) => i);
-    optionOrder[qid] = a.shuffleOptions ? shuffle(order) : order;
+    optionOrder[qid] = a.shuffleOptions && !a.keepOrder?.includes(qid) ? shuffle(order) : order;
   }
   const attempt: Attempt = {
     id, subject: a.subject, title: a.title, mode: a.mode, questionIds: a.questionIds, optionOrder,
@@ -68,8 +71,18 @@ function update(id: string, fn: (a: Attempt) => Attempt): void {
   commit({ ...state, attempts: { ...state.attempts, [id]: fn(a) } });
 }
 
-export const answer = (id: string, qid: string, option: number): void =>
+export const answer = (id: string, qid: string, option: Answer): void =>
   update(id, (a) => (a.mode === 'practice' && a.answers[qid] !== undefined ? a : { ...a, answers: { ...a.answers, [qid]: option } }));
+
+/** Câu nhiều đáp án khi thi: bật/tắt một phương án; bỏ hết thì coi như chưa làm. */
+export const toggleAnswer = (id: string, qid: string, option: number): void =>
+  update(id, (a) => {
+    if (a.mode === 'practice') return a;
+    const cur = a.answers[qid];
+    const next = toggle(cur === undefined ? [] : Array.isArray(cur) ? cur : [cur], option);
+    const { [qid]: _old, ...rest } = a.answers;
+    return { ...a, answers: next.length ? { ...rest, [qid]: next } : rest };
+  });
 
 export const toggleFlag = (id: string, qid: string): void =>
   update(id, (a) => ({ ...a, flagged: a.flagged.includes(qid) ? a.flagged.filter((x) => x !== qid) : [...a.flagged, qid] }));

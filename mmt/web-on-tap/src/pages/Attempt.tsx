@@ -1,9 +1,11 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Attempt } from '../lib/types';
 import { href, navigate } from '../router';
-import { answer, getState, goTo, submit, toggleFlag, useStore } from '../store';
+import { answer, getState, goTo, submit, toggleAnswer, toggleFlag, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
 import { QuestionView } from '../components/QuestionView';
+import { isCorrect, isMulti, toggle } from '../lib/answer';
+import { unitOf, type SubjectData } from '../data';
 
 /** Giây còn lại của bài thi (âm = đã hết giờ). */
 export function remainingSec(a: Pick<Attempt, 'durationSec' | 'startedAt'>, now: number): number {
@@ -18,6 +20,15 @@ export function AttemptPage({ id }: { id: string }) {
   const { data, error, retry } = useSubjectData(attempt?.subject ?? null);
   const [now, setNow] = useState(Date.now());
 
+  // Câu nhiều đáp án khi luyện tập: chọn tạm rồi bấm "Kiểm tra" mới chấm.
+  const [draft, setDraft] = useState<number[]>([]);
+  const dataRef = useRef<SubjectData | null>(null);
+  dataRef.current = data;
+  const draftRef = useRef(draft);
+  draftRef.current = draft;
+  const qidNow = attempt?.questionIds[attempt.current];
+  useEffect(() => setDraft([]), [qidNow]);
+
   const isExam = attempt?.mode === 'exam';
   const left = attempt ? remainingSec(attempt, now) : Infinity;
 
@@ -31,7 +42,15 @@ export function AttemptPage({ id }: { id: string }) {
     if (attempt && !attempt.submittedAt && left <= 0) { submit(id); navigate(`ket-qua/${id}`); }
   }, [left <= 0]);
 
-  // Phím tắt: 1–5 chọn, ←/→ đổi câu, Enter câu sau.
+  /** Chọn phương án `orig` của câu `qid`, theo loại câu và chế độ làm bài. */
+  const choose = (a: Attempt, qid: string, orig: number) => {
+    const q = dataRef.current?.byId.get(qid);
+    if (!q || !isMulti(q)) answer(id, qid, orig);
+    else if (a.mode === 'exam') toggleAnswer(id, qid, orig);
+    else if (a.answers[qid] === undefined) setDraft((d) => toggle(d, orig));
+  };
+
+  // Phím tắt: 1–5 chọn, ←/→ đổi câu, Enter câu sau (câu nhiều đáp án đang chọn dở: Enter = kiểm tra).
   // Đọc trạng thái mới nhất mỗi lần bấm (không dùng biến của lần render trước),
   // để bấm phím nhanh liên tiếp không ghi đáp án vào nhầm câu.
   useEffect(() => {
@@ -42,10 +61,15 @@ export function AttemptPage({ id }: { id: string }) {
       const qid = a.questionIds[a.current];
       const order = a.optionOrder[qid] ?? [];
       const n = Number(e.key);
-      if (n >= 1 && n <= order.length) answer(id, qid, order[n - 1]);
+      if (n >= 1 && n <= order.length) choose(a, qid, order[n - 1]);
       else if (e.key === 'ArrowRight' || e.key === 'Enter') {
         // Enter trên một nút đang focus: để nút tự xử lý, không chuyển câu thêm lần nữa
         if (e.key === 'Enter' && e.target instanceof HTMLButtonElement) return;
+        const q = dataRef.current?.byId.get(qid);
+        if (e.key === 'Enter' && q && isMulti(q) && a.mode === 'practice' && a.answers[qid] === undefined) {
+          if (draftRef.current.length) answer(id, qid, draftRef.current);
+          return;
+        }
         goTo(id, a.current + 1);
       }
       else if (e.key === 'ArrowLeft') goTo(id, a.current - 1);
@@ -80,7 +104,7 @@ export function AttemptPage({ id }: { id: string }) {
     const a = attempt.answers[x];
     if (a !== undefined) {
       if (isExam) c.push('answered');
-      else c.push(a === data.byId.get(x)?.answer ? 'correct' : 'wrong');
+      else c.push(isCorrect(data.byId.get(x), a) ? 'correct' : 'wrong');
     }
     if (i === attempt.current) c.push('current');
     if (attempt.flagged.includes(x)) c.push('flagged');
@@ -106,7 +130,7 @@ export function AttemptPage({ id }: { id: string }) {
           <div class="row" style={{ justifyContent: 'space-between' }}>
             <b>Câu {attempt.current + 1}/{total}</b>
             <div class="row">
-              <span class="tag">Chương {q?.chapter}</span>
+              <span class="tag">{unitOf(attempt.subject)} {q?.chapter}</span>
               <button class={`btn${flagged ? ' primary' : ''}`} aria-pressed={flagged} onClick={() => toggleFlag(id, qid)}>
                 {flagged ? 'Đã đánh dấu' : 'Đánh dấu'}
               </button>
@@ -118,7 +142,9 @@ export function AttemptPage({ id }: { id: string }) {
               order={attempt.optionOrder[qid] ?? q.options.map((_, i) => i)}
               chosen={chosen}
               reveal={!isExam && chosen !== undefined}
-              onChoose={!isExam && chosen !== undefined ? undefined : (o) => answer(id, qid, o)}
+              onChoose={!isExam && chosen !== undefined ? undefined : (o) => choose(attempt, qid, o)}
+              draft={!isExam && chosen === undefined && isMulti(q) ? draft : undefined}
+              onConfirm={!isExam && chosen === undefined && isMulti(q) ? () => answer(id, qid, draft) : undefined}
             />
           ) : (
             <p class="error-box">Câu hỏi này không còn trong kho đề (kho đã được cập nhật). Hãy chuyển sang câu khác.</p>

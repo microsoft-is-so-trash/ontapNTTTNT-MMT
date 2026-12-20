@@ -10,6 +10,7 @@
     "dev": "vite",
     "validate": "node tools/validate.mjs",
     "gen:exams": "node tools/gen-exams.ts",
+    "mmt": "node tools/mmt/build-mmt.mjs && node tools/gen-exams.ts mmt && node tools/validate.mjs",
     "build": "npm run validate && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",

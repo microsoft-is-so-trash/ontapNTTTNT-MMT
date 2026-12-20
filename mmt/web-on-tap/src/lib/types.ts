@@ -12,14 +12,19 @@ export interface Question {
   chapter: number;
   question: string;
   options: string[];
-  /** Index (0-based) của phương án đúng. */
-  answer: number;
+  /** Index (0-based) của phương án đúng; mảng khi câu có nhiều đáp án đúng (phải chọn đủ). */
+  answer: number | number[];
   explanation: string | null;
   source: Source | null;
   origin: string[];
-  /** "key": đáp án lấy từ file nguồn; "textbook": tự xác định từ giáo trình; "generated": câu mới soạn. */
-  answer_basis: 'key' | 'textbook' | 'generated';
+  /**
+   * "key": đáp án lấy từ file nguồn; "textbook": tự xác định từ giáo trình; "generated": câu mới soạn;
+   * "suggested": bộ đề gốc không có đáp án, đáp án là gợi ý.
+   */
+  answer_basis: 'key' | 'textbook' | 'generated' | 'suggested';
   note: string | null;
+  /** Phương án nhắc tới phương án khác ("Cả A và B") → không xáo thứ tự. */
+  keep_order?: boolean;
 }
 
 export interface Chapter {
@@ -32,6 +37,8 @@ export interface Subject {
   code: string;
   name: string;
   ready: boolean;
+  /** Tên đơn vị chia nhỏ môn: "Chương" (mặc định) hoặc "Phần". */
+  unit?: string;
 }
 
 export interface FixedExam {
@@ -39,6 +46,8 @@ export interface FixedExam {
   seed: number;
   questionIds: string[];
 }
+
+export type Answer = number | number[];
 
 export type AttemptMode = 'practice' | 'exam';
 
@@ -50,8 +59,8 @@ export interface Attempt {
   questionIds: string[];
   /** Thứ tự phương án hiển thị cho từng câu (index gốc), khi có xáo đáp án. */
   optionOrder: Record<string, number[]>;
-  /** Index phương án GỐC người dùng chọn. */
-  answers: Record<string, number>;
+  /** Index phương án GỐC người dùng chọn (mảng với câu nhiều đáp án). */
+  answers: Record<string, Answer>;
   flagged: string[];
   current: number;
   startedAt: number;

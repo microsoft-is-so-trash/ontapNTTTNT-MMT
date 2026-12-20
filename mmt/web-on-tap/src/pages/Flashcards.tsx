@@ -4,6 +4,7 @@ import { shuffle } from '../lib/exam-builder';
 import { getState, toggleKnown, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
 import { SourceLine } from './Summary';
+import { unitOf } from '../data';
 
 export function FlashcardsPage({ subject }: { subject: SubjectId }) {
   const { state } = useStore();
@@ -49,7 +50,7 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
       <div class="row" style={{ marginBottom: '16px' }}>
         <div class="chips" role="group" aria-label="Chọn chương">
           {[0, ...data.chapters.map((c) => c.number)].map((n) => (
-            <button key={n} class="chip" aria-pressed={chapter === n} onClick={() => setChapter(n)}>{n ? `Chương ${n}` : 'Tất cả'}</button>
+            <button key={n} class="chip" aria-pressed={chapter === n} onClick={() => setChapter(n)}>{n ? `${unitOf(subject)} ${n}` : 'Tất cả'}</button>
           ))}
         </div>
         <label class="switch"><input type="checkbox" checked={onlyUnknown} onChange={() => setOnlyUnknown(!onlyUnknown)} /> Chỉ thẻ chưa thuộc</label>
@@ -61,7 +62,7 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
       {card && (
         <>
           <button class={`flashcard${flipped ? ' flipped' : ''}`} onClick={() => setFlipped(!flipped)} aria-label={flipped ? 'Mặt sau, bấm để lật lại' : 'Mặt trước, bấm để lật'}>
-            <span class="fc-meta">Chương {card.chapter} · Thẻ {pos + 1}/{deck.length}{isKnown ? ' · Đã thuộc' : ''}</span>
+            <span class="fc-meta">{unitOf(subject)} {card.chapter} · Thẻ {pos + 1}/{deck.length}{isKnown ? ' · Đã thuộc' : ''}</span>
             {!flipped ? (
               <span class="fc-front">{card.front}</span>
             ) : (

@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks';
 import type { Source, SubjectId } from '../lib/types';
 import { href } from '../router';
 import { Loading, useSubjectData } from '../app';
+import { unitOf } from '../data';
 
 export function SourceLine({ source }: { source: Source | null }) {
   if (!source) return null;
@@ -27,13 +28,13 @@ export function SummaryPage({ subject }: { subject: SubjectId }) {
       <div class="row" style={{ justifyContent: 'space-between', marginBottom: '16px' }}>
         <div class="chips" role="group" aria-label="Chọn chương">
           {data.chapters.map((c) => (
-            <button key={c.number} class="chip" aria-pressed={chapter === c.number} onClick={() => setChapter(c.number)}>Chương {c.number}</button>
+            <button key={c.number} class="chip" aria-pressed={chapter === c.number} onClick={() => setChapter(c.number)}>{unitOf(subject)} {c.number}</button>
           ))}
         </div>
         <label class="switch"><input type="checkbox" checked={openAll} onChange={() => setOpenAll(!openAll)} /> Mở hết giải thích</label>
       </div>
-      <h2 style={{ marginTop: 0 }}>Chương {chapter}: {title}</h2>
-      {!summary?.sections.length && <p class="notice">Phần tóm tắt chương này đang được soạn.</p>}
+      <h2 style={{ marginTop: 0 }}>{unitOf(subject)} {chapter}: {title}</h2>
+      {!summary?.sections.length && <p class="notice">Phần tóm tắt này đang được soạn.</p>}
       {summary?.sections.map((sec) => (
         <div class="card summary-sec" key={sec.id}>
           <h3>{sec.title}</h3>
