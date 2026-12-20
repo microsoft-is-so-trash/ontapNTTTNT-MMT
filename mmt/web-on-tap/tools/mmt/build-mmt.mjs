@@ -5,12 +5,13 @@
 //   content/mmt/chapters.json   — Phần 1–8 theo bộ A; câu bộ B xếp vào phần theo content/mmt/giai-thich/b-*.json
 //   content/mmt/questions.json  — 610 câu, kèm giải thích từ content/mmt/giai-thich/*.json
 //   content/mmt/summary.json    — tóm tắt kiến thức (từ tom-tat-kien-thuc.md, Markdown đã đổi sang HTML)
+//                                 + cheat sheet tra cứu nhanh (từ cheat-sheet.md)
 //   content/mmt/flashcards.json — 426 thẻ (từ flashcards.md)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadAnnotations, parseMmtBank, toQuestions } from './parse-mmt.mjs';
-import { parseFlashcards, parseSummary } from './parse-notes.mjs';
+import { parseCheatSheet, parseFlashcards, parseSummary } from './parse-notes.mjs';
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'content', 'mmt');
 const md = readFileSync(join(DIR, 'ngan-hang-cau-hoi.md'), 'utf8');
@@ -30,7 +31,8 @@ for (const c of chapters) console.log(`  Phần ${c.number}: ${nb(c.number, 'a')
 
 const { anchors, notes } = parseSummary(readFileSync(join(DIR, 'tom-tat-kien-thuc.md'), 'utf8'));
 const cards = parseFlashcards(readFileSync(join(DIR, 'flashcards.md'), 'utf8'), anchors);
+notes.cheatsheet = parseCheatSheet(readFileSync(join(DIR, 'cheat-sheet.md'), 'utf8'));
 write('summary.json', notes);
 write('flashcards.json', cards);
 console.log(`Tóm tắt: ${notes.chapters.reduce((s, c) => s + c.sections.length, 0)} mục trong ${notes.chapters.length} phần + ${notes.extras.length} mục chung. `
-  + `Flashcard: ${cards.length} thẻ (${cards.filter((c) => c.priority === 3).length} thẻ ưu tiên 3).`);
+  + `Cheat sheet: ${notes.cheatsheet.sections.length} mục. Flashcard: ${cards.length} thẻ (${cards.filter((c) => c.priority === 3).length} thẻ ưu tiên 3).`);

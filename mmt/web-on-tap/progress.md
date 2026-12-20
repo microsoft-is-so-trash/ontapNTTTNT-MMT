@@ -15,7 +15,7 @@
 | 7. 10 đề thi thử | ✅ | `npm run gen:exams` (seed `20261218`, Node 24). 10 đề × 40 câu (`12` C1 + `16` C2 + `12` C3), dùng 371 câu khác nhau |
 | 8. Web | ✅ | Đầy đủ Tóm tắt, Flashcard, Luyện chương, Thi thử 40 câu/60 phút, Kết quả, Ôn lại câu sai, Lịch sử, Sáng/Tối, điện thoại, khung trống MMT |
 | 9. Chạy thử + kiểm thử | ✅ | 16/16 test Vitest pass, `tsc --noEmit` 0 lỗi, `npm run build` cập nhật `dist/` |
-| 11. MMT | ✅ | 610 câu từ `content/mmt/ngan-hang-cau-hoi.md` → JSON (`npm run mmt`); 8 phần (bộ B xếp theo nội dung), 10 đề thi thử; 610/610 câu có giải thích (`content/mmt/giai-thich/`); hỗ trợ câu nhiều đáp án, câu so khớp, khối kết quả lệnh. Tóm tắt 88 mục + bảng công thức + bẫy thi (`tom-tat-kien-thuc.md` → `summary.json`), 426 flashcard (`flashcards.md` → `flashcards.json`), lọc theo ưu tiên 3 |
+| 11. MMT | ✅ | 610 câu từ `content/mmt/ngan-hang-cau-hoi.md` → JSON (`npm run mmt`); 8 phần (bộ B xếp theo nội dung), 10 đề thi thử; 610/610 câu có giải thích (`content/mmt/giai-thich/`); hỗ trợ câu nhiều đáp án, câu so khớp, khối kết quả lệnh. Tóm tắt 88 mục + bảng công thức + bẫy thi (`tom-tat-kien-thuc.md` → `summary.json`), 426 flashcard (`flashcards.md` → `flashcards.json`), lọc theo ưu tiên 3; cheat sheet 9 mục (`cheat-sheet.md`) ở tab Tra cứu nhanh và dưới thẻ flashcard |
 | 10. Deploy Vercel | 🟡 Sẵn sàng | `vercel.json` + `DEPLOY.md` xong; chờ bạn đăng nhập và chạy `vercel --prod` |
 
 ## Số câu trong kho (1.844 câu)

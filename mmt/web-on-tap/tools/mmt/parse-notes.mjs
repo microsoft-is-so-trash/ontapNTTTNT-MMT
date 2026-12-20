@@ -166,3 +166,35 @@ export function parseFlashcards(md, anchors) {
   if (errors.length) throw new Error(`Flashcard MMT có ${errors.length} lỗi:\n- ${errors.join('\n- ')}`);
   return out;
 }
+
+/**
+ * Cheat sheet → { title, intro, sections: [{ id: "tra-cuu-1", title, short, html }] }.
+ * Mỗi mục là một heading "## N. Tên"; id cố định theo số thứ tự để liên kết được (#/mmt/tom-tat/tra-cuu-3).
+ */
+export function parseCheatSheet(md) {
+  const errors = [];
+  const html = renderer(new Set(), errors);
+  const lines = md.replace(/\r\n/g, '\n').split('\n');
+  const title = (/^# (.+)$/.exec(lines[0] ?? '') ?? [])[1];
+  if (!title) errors.push('cheat sheet: dòng đầu phải là tiêu đề "# …"');
+  const sections = [];
+  let intro = [];
+  let cur = null;
+  for (const l of lines.slice(1)) {
+    const h = /^## (\d+)\. (.+)$/.exec(l);
+    if (h) {
+      const n = Number(h[1]);
+      if (n !== sections.length + 1) errors.push(`cheat sheet: mục "${l}" không đúng thứ tự (mong đợi ${sections.length + 1})`);
+      cur = { id: `tra-cuu-${n}`, title: `${n}. ${h[2].trim()}`, short: h[2].replace(/\s*\([^)]*\)\s*$/, '').trim(), body: [] };
+      sections.push(cur);
+    } else if (/^#{1,3} /.test(l)) errors.push(`cheat sheet: heading không đúng dạng "## N. Tên": ${l}`);
+    else (cur ? cur.body : intro).push(l);
+  }
+  if (!sections.length) errors.push('cheat sheet: không có mục nào');
+  if (errors.length) throw new Error(`Cheat sheet MMT có ${errors.length} lỗi:\n- ${errors.join('\n- ')}`);
+  return {
+    title,
+    intro: html(intro.join('\n')),
+    sections: sections.map(({ body, ...s }) => ({ ...s, html: html(body.join('\n')) })),
+  };
+}

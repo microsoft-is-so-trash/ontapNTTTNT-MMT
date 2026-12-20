@@ -124,4 +124,13 @@ export interface Notes {
   intro: string;
   chapters: { chapter: number; intro: string; sections: NoteSection[] }[];
   extras: NoteSection[];
+  /** Cheat sheet tra cứu nhanh (content/mmt/cheat-sheet.md) */
+  cheatsheet?: CheatSheet;
+}
+
+export interface CheatSheet {
+  title: string;
+  intro: string;
+  /** id "tra-cuu-1" … ; short = tên ngắn cho nút chọn */
+  sections: { id: string; title: string; short: string; html: string }[];
 }

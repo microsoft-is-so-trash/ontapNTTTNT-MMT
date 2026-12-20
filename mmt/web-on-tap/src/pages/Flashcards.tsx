@@ -6,6 +6,7 @@ import { Loading, useSubjectData } from '../app';
 import { SourceLine } from './Summary';
 import { unitOf } from '../data';
 import { href } from '../router';
+import { CheatSheetView } from '../components/CheatSheetView';
 
 const KIND: Record<string, string> = {
   'dinh-nghia': 'Định nghĩa', 'so-sanh': 'So sánh', 'so-lieu': 'Số liệu', 'co-che': 'Cơ chế',
@@ -114,6 +115,13 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
             <button class="btn" disabled={pos >= deck.length - 1} onClick={() => go(1)}>Thẻ sau →</button>
           </div>
         </>
+      )}
+      {data.notes?.cheatsheet && (
+        <details class="card cs-panel">
+          <summary>Tra cứu nhanh: cổng, header, công thức, lớp địa chỉ, thiết bị, cáp, lệnh</summary>
+          <CheatSheetView sheet={data.notes.cheatsheet} initial={data.notes.cheatsheet.sections[0]?.id ?? null} showIntro={false} />
+          <p class="src"><a href={href(`${subject}/tom-tat/tra-cuu`)}>Mở bản đầy đủ trong Tóm tắt</a></p>
+        </details>
       )}
     </section>
   );

@@ -2,12 +2,15 @@ import { useEffect, useState } from 'preact/hooks';
 import type { Chapter, NoteSection, Notes, SubjectId } from '../lib/types';
 import { href } from '../router';
 import { unitOf } from '../data';
+import { CheatSheetView } from '../components/CheatSheetView';
 
 const EXTRA = 0; // tab "Công thức và bẫy"
+const CHEAT = -1; // tab "Tra cứu nhanh" (cheat sheet)
 
 /** Tab chứa mục `section` (id chương "c3", id mục "c3-http" hoặc mục chung "bay"). */
 function tabOf(notes: Notes, section?: string): number {
   if (!section) return 1;
+  if (section === 'tra-cuu' || notes.cheatsheet?.sections.some((s) => s.id === section)) return CHEAT;
   if (notes.extras.some((e) => e.id === section)) return EXTRA;
   const deck = /^c(\d)$/.exec(section);
   if (deck) return Number(deck[1]);
@@ -35,14 +38,15 @@ export function NotesView({ subject, notes, chapters, section }: { subject: Subj
   const [onlyTop, setOnlyTop] = useState(false);
 
   useEffect(() => {
-    if (!section || /^c\d$/.test(section)) return;
+    if (!section || /^c\d$/.test(section) || section === 'tra-cuu') return;
     document.getElementById(`muc-${section}`)?.scrollIntoView({ block: 'start' });
   }, [section]);
 
   const unit = unitOf(subject);
   const ch = notes.chapters.find((c) => c.chapter === tab);
-  const sections = tab === EXTRA ? notes.extras : (ch?.sections ?? []).filter((s) => !onlyTop || s.priority === 3);
-  const title = tab === EXTRA ? 'Công thức và bẫy thi' : `${unit} ${tab}: ${chapters.find((c) => c.number === tab)?.title ?? ''}`;
+  const cheat = tab === CHEAT && notes.cheatsheet;
+  const sections = cheat ? [] : tab === EXTRA ? notes.extras : (ch?.sections ?? []).filter((s) => !onlyTop || s.priority === 3);
+  const title = cheat ? 'Tra cứu nhanh' : tab === EXTRA ? 'Công thức và bẫy thi' : `${unit} ${tab}: ${chapters.find((c) => c.number === tab)?.title ?? ''}`;
 
   return (
     <section>
@@ -56,14 +60,18 @@ export function NotesView({ subject, notes, chapters, section }: { subject: Subj
           {notes.extras.length > 0 && (
             <button class="chip" aria-pressed={tab === EXTRA} onClick={() => setTab(EXTRA)}>Công thức · Bẫy</button>
           )}
+          {notes.cheatsheet && (
+            <button class="chip" aria-pressed={tab === CHEAT} onClick={() => setTab(CHEAT)}>Tra cứu nhanh</button>
+          )}
         </div>
-        {tab !== EXTRA && (
+        {tab > 0 && (
           <label class="switch"><input type="checkbox" checked={onlyTop} onChange={() => setOnlyTop(!onlyTop)} /> Chỉ mục ưu tiên 3</label>
         )}
       </div>
       <h2 style={{ marginTop: 0 }}>{title}</h2>
-      {ch?.intro && tab !== EXTRA && <div class="md" dangerouslySetInnerHTML={{ __html: ch.intro }} />}
-      {tab !== EXTRA && sections.length > 1 && (
+      {cheat && <CheatSheetView sheet={cheat} initial={section && section !== 'tra-cuu' && tabOf(notes, section) === CHEAT ? section : null} />}
+      {ch?.intro && tab > 0 && <div class="md" dangerouslySetInnerHTML={{ __html: ch.intro }} />}
+      {tab > 0 && sections.length > 1 && (
         <nav class="card toc" aria-label="Các mục trong phần này">
           <ol>
             {sections.map((s) => (

@@ -3,10 +3,10 @@ import { readFileSync } from 'node:fs';
 import { isCorrect, isRightOption } from '../src/lib/answer';
 import { scoreAttempt } from '../src/lib/scoring';
 import { loadAnnotations, needsFixedOrder, parseMmtBank, toQuestions } from '../tools/mmt/parse-mmt.mjs';
-import { parseFlashcards, parseSummary } from '../tools/mmt/parse-notes.mjs';
+import { parseCheatSheet, parseFlashcards, parseSummary } from '../tools/mmt/parse-notes.mjs';
 import { fileURLToPath } from 'node:url';
 import { validateBank } from '../tools/lib/validate-core.mjs';
-import type { Flashcard, Notes, Question } from '../src/lib/types';
+import type { CheatSheet, Flashcard, Notes, Question } from '../src/lib/types';
 
 const mq = (answer: number | number[], options = ['IP', 'ARP', 'UDP', 'TCP']): Question => ({
   id: 'mmt-b-111', subject: 'mmt', chapter: 9, question: 'Giao thức nào thuộc tầng vận chuyển?', options, answer,
@@ -72,6 +72,7 @@ describe('tóm tắt và flashcard MMT', () => {
   const read = (f: string) => readFileSync(new URL(`../content/mmt/${f}`, import.meta.url), 'utf8');
   const { anchors, notes } = parseSummary(read('tom-tat-kien-thuc.md')) as { anchors: Set<string>; notes: Notes };
   const cards = parseFlashcards(read('flashcards.md'), anchors) as Flashcard[];
+  const sheet = parseCheatSheet(read('cheat-sheet.md')) as CheatSheet;
 
   test('đủ 98 anchor, 8 phần, 426 thẻ (khớp kiem-tra.py)', () => {
     expect(anchors.size).toBe(98);
@@ -92,8 +93,15 @@ describe('tóm tắt và flashcard MMT', () => {
     expect(html).not.toContain('<script');
   });
   test('summary.json và flashcards.json khớp file .md (đã chạy npm run mmt)', () => {
-    expect(JSON.parse(read('summary.json'))).toEqual(notes);
+    expect(JSON.parse(read('summary.json'))).toEqual({ ...notes, cheatsheet: sheet });
     expect(JSON.parse(read('flashcards.json'))).toEqual(cards);
+  });
+  test('cheat sheet: 9 mục có id tra-cuu-1 … tra-cuu-9, bảng giữ dấu | trong công thức', () => {
+    expect(sheet.sections.map((s) => s.id)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `tra-cuu-${n}`));
+    expect(sheet.sections[3].short).toBe('Lớp địa chỉ IPv4');
+    expect(sheet.sections.every((s) => s.html.includes('<table>'))).toBe(true);
+    expect(sheet.sections[2].html).toContain('β·|SampleRTT − EstimatedRTT|');
+    expect(() => parseCheatSheet('# T\n\n## 2. Sai thứ tự\n')).toThrow(/không đúng thứ tự/);
   });
   test('thẻ sai định dạng thì báo lỗi', () => {
     const bad = '---\ntong_so_the: 1\n---\n::: card id=c1-001 deck=c1 type=sai priority=3 tags=x\nQ: a\nA: Đáp án\nSEE: khong-co\nSRC: s\n:::';

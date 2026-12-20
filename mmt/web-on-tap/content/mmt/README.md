@@ -31,6 +31,7 @@ Quy ước khi chuyển:
 
 - `tom-tat-kien-thuc.md`: 8 phần (anchor `c1` … `c8`), 88 mục; mỗi mục có `<a id>` ngay trên heading và dòng `*Priority: n · Slide … · Kurose …*`; cuối file có Bảng công thức (`cong-thuc`) và Tổng hợp bẫy (`bay`).
 - `flashcards.md`: 426 thẻ dạng khối `::: card id=… deck=… type=… priority=… tags=…` với các trường `Q`, `A`, `NOTE` (tuỳ chọn), `SEE` (anchor trong tóm tắt), `SRC`. Thẻ `type=bang` có mặt sau là bảng.
+- `cheat-sheet.md`: tra cứu nhanh 9 mục (`## N. Tên`), hiện ở tab **Tra cứu nhanh** của Tóm tắt (`#/mmt/tom-tat/tra-cuu`, từng mục `tra-cuu-1` … `tra-cuu-9`) và trong khung **Tra cứu nhanh** dưới thẻ ở trang Flashcard.
 - `kiem-tra.py`: script kiểm tra định dạng đi kèm (`python3 kiem-tra.py`).
 
 `npm run mmt` chuyển hai file sang `summary.json` (Markdown → HTML, liên kết `#c1-tre` → `#/mmt/tom-tat/c1-tre`) và `flashcards.json` (id `mmt-fc-c1-001`, `chapter` = số của deck). Bộ chuyển (`tools/mmt/parse-notes.mjs`) kiểm tra cùng các quy tắc như `kiem-tra.py` và dừng lại nếu có lỗi.

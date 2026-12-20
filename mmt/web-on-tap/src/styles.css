@@ -252,3 +252,9 @@ details p { margin: 8px 0 4px; }
 .fc-table { display: grid; text-align: left; font-size: 0.95rem; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .fc-th, .fc-td { padding: 6px 10px; border-bottom: 1px solid var(--line); }
 .fc-th { font-weight: 700; background: var(--surface-2); }
+.cheatsheet .chips { margin: 0 0 14px; }
+.cs-intro { margin-bottom: 12px; color: var(--muted); }
+.cs-panel { max-width: 860px; margin: 22px auto 0; padding: 12px 16px; background: var(--surface); }
+.cs-panel > summary { font-size: 1rem; padding: 4px 0; }
+.cs-panel[open] > summary { margin-bottom: 12px; }
+.cs-panel .note-sec { box-shadow: none; }
