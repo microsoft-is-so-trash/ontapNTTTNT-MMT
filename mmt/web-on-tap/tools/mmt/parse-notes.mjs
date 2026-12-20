@@ -171,9 +171,9 @@ export function parseFlashcards(md, anchors) {
  * Cheat sheet → { title, intro, sections: [{ id: "tra-cuu-1", title, short, html }] }.
  * Mỗi mục là một heading "## N. Tên"; id cố định theo số thứ tự để liên kết được (#/mmt/tom-tat/tra-cuu-3).
  */
-export function parseCheatSheet(md) {
+export function parseCheatSheet(md, anchors) {
   const errors = [];
-  const html = renderer(new Set(), errors);
+  const html = renderer(anchors, errors);
   const lines = md.replace(/\r\n/g, '\n').split('\n');
   const title = (/^# (.+)$/.exec(lines[0] ?? '') ?? [])[1];
   if (!title) errors.push('cheat sheet: dòng đầu phải là tiêu đề "# …"');
@@ -191,10 +191,12 @@ export function parseCheatSheet(md) {
     else (cur ? cur.body : intro).push(l);
   }
   if (!sections.length) errors.push('cheat sheet: không có mục nào');
-  if (errors.length) throw new Error(`Cheat sheet MMT có ${errors.length} lỗi:\n- ${errors.join('\n- ')}`);
-  return {
+  // Đổi sang HTML trước khi báo lỗi: bước này kiểm tra luôn các liên kết tới mục trong tóm tắt.
+  const sheet = {
     title,
     intro: html(intro.join('\n')),
     sections: sections.map(({ body, ...s }) => ({ ...s, html: html(body.join('\n')) })),
   };
+  if (errors.length) throw new Error(`Cheat sheet MMT có ${errors.length} lỗi:\n- ${errors.join('\n- ')}`);
+  return sheet;
 }

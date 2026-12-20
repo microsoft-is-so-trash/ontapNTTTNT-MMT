@@ -31,7 +31,7 @@ for (const c of chapters) console.log(`  Phần ${c.number}: ${nb(c.number, 'a')
 
 const { anchors, notes } = parseSummary(readFileSync(join(DIR, 'tom-tat-kien-thuc.md'), 'utf8'));
 const cards = parseFlashcards(readFileSync(join(DIR, 'flashcards.md'), 'utf8'), anchors);
-notes.cheatsheet = parseCheatSheet(readFileSync(join(DIR, 'cheat-sheet.md'), 'utf8'));
+notes.cheatsheet = parseCheatSheet(readFileSync(join(DIR, 'cheat-sheet.md'), 'utf8'), anchors);
 write('summary.json', notes);
 write('flashcards.json', cards);
 console.log(`Tóm tắt: ${notes.chapters.reduce((s, c) => s + c.sections.length, 0)} mục trong ${notes.chapters.length} phần + ${notes.extras.length} mục chung. `

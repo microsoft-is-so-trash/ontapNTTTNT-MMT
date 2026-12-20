@@ -1,6 +1,6 @@
 # Cheat sheet Mạng máy tính (khoảng 3 trang in)
 
-Đọc lúc 06:30–07:15 sáng thi. Mỗi dòng có nguồn để tra lại trong file 01–06. Khi slide của thầy khác Kurose, dòng có dấu ⚠️ và lấy theo slide.
+Đọc lúc 06:30–07:15 sáng thi. Mỗi dòng có nguồn (slide, Kurose) để tra lại; bấm link để mở mục lý thuyết trong Tóm tắt. Khi slide của thầy khác Kurose, dòng có dấu ⚠️ và lấy theo slide.
 
 ## 1. Cổng (port) hay gặp
 
@@ -14,20 +14,20 @@
 | DHCP server / client | 67 / 68 | UDP | RIP | 520 | UDP |
 | HTTP | 80 | TCP | Cổng phổ biến (well-known) | 0–1023 | |
 
-Nguồn: Ch.2 (file 02), Ch.3 tr. 8–15 (file 03), Ch.4 tr. 28, 61–67 (file 04).
+Nguồn: slide Ch.2, Ch.3 tr. 8–15, Ch.4 tr. 28, 61–67.
 
 ## 2. Kích thước header và địa chỉ
 
 | Thứ | Kích thước | Nguồn |
 |---|---|---|
-| Header UDP | 8 byte (4 trường × 16 bit) | Kurose §3.3, file 03 |
-| Header TCP | 20 byte tối thiểu (không tùy chọn) | Kurose §3.5.2, file 03 |
-| Header IPv4 | 20 byte tối thiểu; TTL 8 bit; offset theo đơn vị 8 byte | Kurose §4.3.1, file 04 |
-| Header IPv6 | 40 byte cố định; không phân mảnh ở router; không checksum | Kurose §4.3.4, file 04 |
-| Địa chỉ IPv4 / IPv6 / MAC | 32 / 128 / 48 bit | file 04, 05 |
-| Khung Ethernet | Preamble 8 byte; header 14 byte (đích 6, nguồn 6, type 2); dữ liệu 46–1500 byte; CRC 4 byte | Kurose §6.4.2, file 05 |
-| MTU Ethernet | 1500 byte | file 04 |
-| Số thứ tự TCP, ACK | 32 bit; đếm theo byte | file 03 |
+| Header UDP | 8 byte (4 trường × 16 bit) | Kurose §3.3 · [UDP](#c4-udp) |
+| Header TCP | 20 byte tối thiểu (không tùy chọn) | Kurose §3.5.2 · [Segment TCP](#c4-tcp-segment) |
+| Header IPv4 | 20 byte tối thiểu; TTL 8 bit; offset theo đơn vị 8 byte | Kurose §4.3.1 · [Header IPv4](#c5-ipv4-header) |
+| Header IPv6 | 40 byte cố định; không phân mảnh ở router; không checksum | Kurose §4.3.4 · [IPv6](#c5-ipv6) |
+| Địa chỉ IPv4 / IPv6 / MAC | 32 / 128 / 48 bit | [Địa chỉ IP](#c5-dia-chi-ip) · [IPv6](#c5-ipv6) · [MAC](#c6-mac) |
+| Khung Ethernet | Preamble 8 byte; header 14 byte (đích 6, nguồn 6, type 2); dữ liệu 46–1500 byte; CRC 4 byte | Kurose §6.4.2 · [Ethernet](#c6-ethernet) |
+| MTU Ethernet | 1500 byte | [Phân mảnh](#c5-phan-manh) |
+| Số thứ tự TCP, ACK | 32 bit; đếm theo byte | [Số thứ tự và ACK](#c4-seq-ack) |
 
 ## 3. Công thức
 
@@ -59,7 +59,7 @@ Nguồn: Ch.2 (file 02), Ch.3 tr. 8–15 (file 03), Ch.4 tr. 28, 61–67 (file 0
 | D | 1110 | 224–239 | multicast | — | — | — |
 | E | 11110 (1111) | 240–255 | dự phòng | — | — | — |
 
-⚠️ Bài 4 tr. 13 ghi số mạng lớp B là 2¹⁶ − 2 và lớp C là 2²⁴ − 3. Chọn theo slide 04. Chi tiết ở file 04.
+⚠️ Bài 4 tr. 13 ghi số mạng lớp B là 2¹⁶ − 2 và lớp C là 2²⁴ − 3. Chọn theo slide 04. Chi tiết ở mục [Các lớp địa chỉ IPv4](#c5-lop-dia-chi).
 
 ## 5. Địa chỉ đặc biệt và dải riêng
 
@@ -72,7 +72,7 @@ Nguồn: Ch.2 (file 02), Ch.3 tr. 8–15 (file 03), Ch.4 tr. 28, 61–67 (file 0
 | 0.0.0.0 | Nguồn của DHCP discover; tuyến mặc định | |
 | Dải riêng (RFC 1918) | 10.0.0.0/8 · 172.16.0.0–172.31.255.255 (/12) · 192.168.0.0/16 | Dùng với NAT. ⚠️ 172.200.x.x **không** phải dải riêng |
 
-## 6. Thiết bị, tầng, miền đụng độ và miền quảng bá (Bài 7, file 05)
+## 6. Thiết bị, tầng, miền đụng độ và miền quảng bá (Bài 7)
 
 | Thiết bị | Tầng (OSI) | Miền đụng độ (collision domain) | Miền quảng bá (broadcast domain) |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Nguồn: Ch.2 (file 02), Ch.3 tr. 8–15 (file 03), Ch.4 tr. 28, 61–67 (file 0
 | NIC | 1 và 2 | Có địa chỉ MAC | |
 | Modem | 1 | Điều chế số ↔ tương tự | |
 
-Mẹo đếm: router tách cả hai loại miền, switch chỉ tách miền đụng độ, hub không tách gì. Ví dụ: router 2 cổng, mỗi cổng nối 1 switch, mỗi switch nối 5 PC → 2 miền quảng bá; miền đụng độ = số cổng switch đang dùng = (5 PC + 1 router) × 2 = 12. Ví dụ có hub ở file 05, Bài 4 (domain).
+Mẹo đếm: router tách cả hai loại miền, switch chỉ tách miền đụng độ, hub không tách gì. Ví dụ: router 2 cổng, mỗi cổng nối 1 switch, mỗi switch nối 5 PC → 2 miền quảng bá; miền đụng độ = số cổng switch đang dùng = (5 PC + 1 router) × 2 = 12. Ví dụ có hub: Bài 4 (domain) và mục [Miền đụng độ và miền quảng bá](#c6-domain).
 
 ## 7. Cáp và bấm đầu RJ-45 (Bài 5 tr. 21–26)
 
@@ -108,7 +108,7 @@ Mẹo đếm: router tách cả hai loại miền, switch chỉ tách miền đ�
 
 ⚠️ Slide và ngân hàng dùng TCP/IP **4 tầng**; Kurose dùng **5 tầng**. ARP có tài liệu xếp ở tầng mạng, có tài liệu xếp ở tầng liên kết. Câu 1.234 (hỏi theo OSI) chọn tầng liên kết dữ liệu theo Kurose §6.4.1; khi đề hỏi giao thức tầng Internet của TCP/IP thì chọn IP trước.
 
-## 9. Lệnh công cụ (Phần 8 ngân hàng, file 06)
+## 9. Lệnh công cụ (Phần 8 ngân hàng)
 
 | Lệnh | Dùng để |
 |---|---|

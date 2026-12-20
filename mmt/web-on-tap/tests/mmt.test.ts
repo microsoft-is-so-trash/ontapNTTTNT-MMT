@@ -72,7 +72,7 @@ describe('tóm tắt và flashcard MMT', () => {
   const read = (f: string) => readFileSync(new URL(`../content/mmt/${f}`, import.meta.url), 'utf8');
   const { anchors, notes } = parseSummary(read('tom-tat-kien-thuc.md')) as { anchors: Set<string>; notes: Notes };
   const cards = parseFlashcards(read('flashcards.md'), anchors) as Flashcard[];
-  const sheet = parseCheatSheet(read('cheat-sheet.md')) as CheatSheet;
+  const sheet = parseCheatSheet(read('cheat-sheet.md'), anchors) as CheatSheet;
 
   test('đủ 98 anchor, 8 phần, 426 thẻ (khớp kiem-tra.py)', () => {
     expect(anchors.size).toBe(98);
@@ -101,7 +101,11 @@ describe('tóm tắt và flashcard MMT', () => {
     expect(sheet.sections[3].short).toBe('Lớp địa chỉ IPv4');
     expect(sheet.sections.every((s) => s.html.includes('<table>'))).toBe(true);
     expect(sheet.sections[2].html).toContain('β·|SampleRTT − EstimatedRTT|');
-    expect(() => parseCheatSheet('# T\n\n## 2. Sai thứ tự\n')).toThrow(/không đúng thứ tự/);
+    expect(() => parseCheatSheet('# T\n\n## 2. Sai thứ tự\n', anchors)).toThrow(/không đúng thứ tự/);
+    expect(() => parseCheatSheet('# T\n\n## 1. A\n[x](#khong-co)\n', anchors)).toThrow(/anchor không tồn tại/);
+    const all = sheet.intro + sheet.sections.map((s) => s.title + s.html).join('');
+    expect(all).not.toMatch(/file 0\d/);
+    expect(all).toContain('href="#/mmt/tom-tat/c6-domain"');
   });
   test('thẻ sai định dạng thì báo lỗi', () => {
     const bad = '---\ntong_so_the: 1\n---\n::: card id=c1-001 deck=c1 type=sai priority=3 tags=x\nQ: a\nA: Đáp án\nSEE: khong-co\nSRC: s\n:::';
