@@ -99,4 +99,29 @@ export interface Flashcard {
   back: string;
   plain: string;
   source: Source | null;
+  /** Các trường dưới chỉ có ở môn MMT (từ content/mmt/flashcards.md). 3 = chắc chắn ra thi. */
+  priority?: 1 | 2 | 3;
+  /** Loại thẻ: dinh-nghia, so-sanh, so-lieu, co-che, tinh, bay, bang, lenh */
+  kind?: string;
+  /** id mục lý thuyết trong tóm tắt */
+  see?: string;
+  /** Nguồn dạng chữ, vd. "chuong 1 tr. 3–5 · Kurose §1.1.3" */
+  src?: string;
+  /** Mặt sau dạng bảng (kind = bang) */
+  table?: { head: string[]; rows: string[][] };
+}
+
+/** Tóm tắt dạng bài viết (môn MMT): HTML sinh lúc build từ Markdown của chính dự án. */
+export interface NoteSection {
+  id: string;
+  title: string;
+  priority: 1 | 2 | 3 | null;
+  meta: string;
+  html: string;
+}
+
+export interface Notes {
+  intro: string;
+  chapters: { chapter: number; intro: string; sections: NoteSection[] }[];
+  extras: NoteSection[];
 }

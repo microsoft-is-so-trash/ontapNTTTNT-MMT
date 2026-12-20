@@ -102,7 +102,7 @@ export function App() {
       if (route.name === 'subject') page = <SubjectPage subject={subject.id} />;
       else if (route.name === 'practice') page = <PracticePage subject={subject.id} />;
       else if (route.name === 'exams') page = <ExamsPage subject={subject.id} />;
-      else if (route.name === 'summary') page = <SummaryPage subject={subject.id} />;
+      else if (route.name === 'summary') page = <SummaryPage subject={subject.id} section={route.section} />;
       else page = <FlashcardsPage subject={subject.id} />;
     }
   }

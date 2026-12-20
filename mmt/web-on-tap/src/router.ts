@@ -9,7 +9,7 @@ export type Route =
   | { name: 'subject'; subject: string }
   | { name: 'practice'; subject: string }
   | { name: 'exams'; subject: string }
-  | { name: 'summary'; subject: string }
+  | { name: 'summary'; subject: string; section?: string }
   | { name: 'flashcards'; subject: string }
   | { name: 'attempt'; id: string }
   | { name: 'result'; id: string }
@@ -28,6 +28,7 @@ export function parseHash(hash: string): Route {
     if (b === 'luyen-tap' && !c) return { name: 'practice', subject: a };
     if (b === 'thi-thu' && !c) return { name: 'exams', subject: a };
     if (b === 'tom-tat' && !c) return { name: 'summary', subject: a };
+    if (b === 'tom-tat' && c && parts.length === 3) return { name: 'summary', subject: a, section: c };
     if (b === 'flashcard' && !c) return { name: 'flashcards', subject: a };
   }
   return { name: 'notFound' };

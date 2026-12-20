@@ -3,9 +3,10 @@ import { readFileSync } from 'node:fs';
 import { isCorrect, isRightOption } from '../src/lib/answer';
 import { scoreAttempt } from '../src/lib/scoring';
 import { loadAnnotations, needsFixedOrder, parseMmtBank, toQuestions } from '../tools/mmt/parse-mmt.mjs';
+import { parseFlashcards, parseSummary } from '../tools/mmt/parse-notes.mjs';
 import { fileURLToPath } from 'node:url';
 import { validateBank } from '../tools/lib/validate-core.mjs';
-import type { Question } from '../src/lib/types';
+import type { Flashcard, Notes, Question } from '../src/lib/types';
 
 const mq = (answer: number | number[], options = ['IP', 'ARP', 'UDP', 'TCP']): Question => ({
   id: 'mmt-b-111', subject: 'mmt', chapter: 9, question: 'Giao thức nào thuộc tầng vận chuyển?', options, answer,
@@ -64,5 +65,38 @@ describe('ngân hàng câu hỏi MMT', () => {
     expect(match.question).toContain('Phần 2:\nA – Hoạt động như là một Client và Server');
     expect(questions.find((q) => q.id === 'mmt-a-165')!.question).toMatch(/```\nNetwork Destination/);
     expect(questions.some((q) => /\\</.test(q.question + q.options.join()))).toBe(false);
+  });
+});
+
+describe('tóm tắt và flashcard MMT', () => {
+  const read = (f: string) => readFileSync(new URL(`../content/mmt/${f}`, import.meta.url), 'utf8');
+  const { anchors, notes } = parseSummary(read('tom-tat-kien-thuc.md')) as { anchors: Set<string>; notes: Notes };
+  const cards = parseFlashcards(read('flashcards.md'), anchors) as Flashcard[];
+
+  test('đủ 98 anchor, 8 phần, 426 thẻ (khớp kiem-tra.py)', () => {
+    expect(anchors.size).toBe(98);
+    expect(notes.chapters.map((c) => c.chapter)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(notes.extras.map((e) => e.id)).toEqual(['cong-thuc', 'bay']);
+    expect(cards).toHaveLength(426);
+    expect(cards.filter((c) => c.priority === 3)).toHaveLength(285);
+    const perDeck = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => cards.filter((c) => c.chapter === n).length);
+    expect(perDeck).toEqual([54, 33, 57, 73, 91, 80, 14, 24]);
+    expect(cards.filter((c) => c.table)).toHaveLength(14);
+  });
+  test('mọi mục có độ ưu tiên; liên kết nội bộ đổi sang route của web', () => {
+    const secs = notes.chapters.flatMap((c) => c.sections);
+    expect(secs.every((s) => s.priority && s.html.length > 0)).toBe(true);
+    const html = [...secs, ...notes.extras].map((s) => s.html).join('');
+    expect(html).toContain('href="#/mmt/tom-tat/c1-tre"');
+    expect(html).not.toMatch(/href="#[a-z]/);
+    expect(html).not.toContain('<script');
+  });
+  test('summary.json và flashcards.json khớp file .md (đã chạy npm run mmt)', () => {
+    expect(JSON.parse(read('summary.json'))).toEqual(notes);
+    expect(JSON.parse(read('flashcards.json'))).toEqual(cards);
+  });
+  test('thẻ sai định dạng thì báo lỗi', () => {
+    const bad = '---\ntong_so_the: 1\n---\n::: card id=c1-001 deck=c1 type=sai priority=3 tags=x\nQ: a\nA: Đáp án\nSEE: khong-co\nSRC: s\n:::';
+    expect(() => parseFlashcards(bad, anchors)).toThrow(/type không hợp lệ[\s\S]*SEE trỏ tới anchor không có/);
   });
 });

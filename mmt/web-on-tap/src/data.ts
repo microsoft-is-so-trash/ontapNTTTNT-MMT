@@ -1,4 +1,4 @@
-import type { Chapter, FixedExam, Flashcard, Question, Subject, SubjectId, SummaryChapter } from './lib/types';
+import type { Chapter, FixedExam, Flashcard, Notes, Question, Subject, SubjectId, SummaryChapter } from './lib/types';
 import subjects from '../content/subjects.json';
 
 export const SUBJECTS = subjects as Subject[];
@@ -13,6 +13,8 @@ export interface SubjectData {
   exams: FixedExam[];
   summaries: SummaryChapter[];
   flashcards: Flashcard[];
+  /** Tóm tắt dạng bài viết (chỉ môn MMT); môn Triết dùng summaries. */
+  notes?: Notes;
 }
 
 /**
@@ -41,17 +43,20 @@ const loaders: Record<SubjectId, () => Promise<Omit<SubjectData, 'byId'>>> = {
     };
   },
   mmt: async () => {
-    const [chapters, questions, exams] = await Promise.all([
+    const [chapters, questions, exams, notes, cards] = await Promise.all([
       import('../content/mmt/chapters.json'),
       import('../content/mmt/questions.json'),
       import('../content/mmt/exams.json'),
+      import('../content/mmt/summary.json'),
+      import('../content/mmt/flashcards.json'),
     ]);
     return {
       chapters: chapters.default as Chapter[],
       questions: questions.default as Question[],
       exams: exams.default as FixedExam[],
       summaries: [],
-      flashcards: [],
+      flashcards: cards.default as Flashcard[],
+      notes: notes.default as Notes,
     };
   },
 };

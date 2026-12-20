@@ -1,0 +1,685 @@
+{
+ "intro": "<p>Bản này là &quot;bản đồ&quot; để đọc trước khi lật flashcard. Mỗi mục có độ ưu tiên (Priority 3 = chắc chắn ra thi), trang slide và mục Kurose 8e tương ứng. Khi slide và Kurose khác nhau, dòng có dấu ⚠️ và <strong>thi theo slide</strong>. Số trang PDF của sách Kurose = số trang in + 11.</p>",
+ "chapters": [
+  {
+   "chapter": 1,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c1-khai-niem",
+     "title": "Khái niệm mạng máy tính và giao thức",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 3–5, 10–11 · Kurose §1.1.3",
+     "html": "<p>Mạng máy tính là tập hợp các máy tính nối với nhau bằng <strong>đường truyền vật lý</strong> theo một <strong>kiến trúc mạng</strong>. Kiến trúc mạng gồm <strong>hình trạng (topology)</strong>, tức cấu trúc vật lý, và <strong>giao thức (protocol)</strong>, tức quy tắc truyền thông. Mạng được thiết kế theo quan điểm <strong>có cấu trúc đa tầng</strong>.</p>\n<p>Giao thức quy định <strong>định dạng, thứ tự</strong> thông điệp gửi/nhận giữa các thực thể mạng và <strong>hành động</strong> khi truyền/nhận. Hai máy khác loại truyền thông được với nhau nếu dùng <strong>cùng giao thức</strong> (ví dụ TCP/IP). Đơn vị đo tốc độ truyền là <strong>bps</strong> (bit per second).</p>"
+    },
+    {
+     "id": "c1-topology",
+     "title": "Hình trạng mạng (topology)",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 9 · Không có trong Kurose 8e",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Topology</th>\n<th>Đặc điểm</th>\n<th>Ưu / nhược</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Bus</td>\n<td>Mọi nút nối trên <strong>một đường truyền chung</strong>, truy nhập ngẫu nhiên (CSMA/CD)</td>\n<td>Ít cáp · đứt trục là sập, đụng độ</td>\n</tr>\n<tr>\n<td>Ring</td>\n<td>Mỗi nút nối 2 nút kề thành vòng kín</td>\n<td>Một nút hỏng ảnh hưởng vòng</td>\n</tr>\n<tr>\n<td>Star</td>\n<td>Có <strong>nút trung tâm</strong> (hub/switch), các nút khác nối vào</td>\n<td>Một trạm hỏng <strong>chỉ ảnh hưởng trạm đó</strong> · <strong>tốn cáp</strong> về trung tâm</td>\n</tr>\n<tr>\n<td>Mesh</td>\n<td><strong>Mọi cặp</strong> thiết bị có đường nối trực tiếp</td>\n<td>Tin cậy nhất, tốn cáp nhất</td>\n</tr>\n<tr>\n<td>Extended star, hierarchical</td>\n<td>Nhiều sao nối nhau / hình cây</td>\n<td>Mở rộng được</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c1-phan-loai",
+     "title": "Phân loại mạng",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 12–16 · Không có trong Kurose 8e",
+     "html": "<p>Theo quy mô: <strong>LAN</strong> (tòa nhà, công sở) → <strong>MAN</strong> (đô thị) → <strong>WAN</strong> (quốc gia, lục địa) → <strong>GAN</strong> (toàn cầu, ví dụ Internet). WAN có <strong>tỷ lệ lỗi cao hơn</strong> LAN. Theo kỹ thuật chuyển mạch: kênh, thông báo, gói.</p>\n<p><strong>Mạng điểm-điểm</strong>: nối từng cặp node theo một hình học xác định; node trung gian nhận, lưu tạm, gửi tiếp (lưu và chuyển tiếp). Nhược điểm: hiệu suất thấp, <strong>trễ lớn</strong>, tốn thời gian thiết lập và xử lý tại node. <strong>Mạng quảng bá</strong>: mọi node truy nhập chung một đường truyền.</p>"
+    },
+    {
+     "id": "c1-chuyen-mach",
+     "title": "Chuyển mạch kênh, thông báo, gói",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 17–19 · Kurose §1.3.1–1.3.2",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Chuyển mạch kênh</th>\n<th>Chuyển mạch thông báo</th>\n<th>Chuyển mạch gói</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Cách làm</td>\n<td>Dành riêng <strong>đường truyền vật lý</strong>, 3 giai đoạn: thiết lập → truyền → giải phóng</td>\n<td>Mỗi nút lưu trọn thông báo rồi chuyển</td>\n<td>Chia thành gói nhỏ, mỗi gói đi độc lập, lưu và chuyển tiếp</td>\n</tr>\n<tr>\n<td>Ví dụ</td>\n<td>Điện thoại truyền thống (FDM, TDM)</td>\n<td>Thư điện tử kiểu cũ</td>\n<td>Internet</td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ Kurose không nói &quot;chuyển mạch thông báo&quot;. ATM dùng <strong>tế bào (cell) độ dài cố định 53 byte</strong>, đó là điểm phân biệt cell với gói.</p>\n</blockquote>"
+    },
+    {
+     "id": "c1-internet",
+     "title": "Internet: biên, lõi, cấu trúc",
+     "priority": 2,
+     "meta": "Slide: chuong 1 tr. 29–51 · Kurose §1.1–1.3.3",
+     "html": "<p>Internet là <strong>&quot;mạng của các mạng&quot;</strong>. Chuẩn Internet là <strong>RFC</strong>, do <strong>IETF</strong> ban hành. Phần biên gồm host (client, server) và mạng truy nhập (DSL, cable, FTTx, Ethernet, WiFi, 4G/5G). Phần lõi là lưới router với hai chức năng: <strong>chuyển tiếp (forwarding)</strong> cục bộ theo bảng và <strong>định tuyến (routing)</strong> toàn cục.</p>\n<p>Cấu trúc: ISP truy nhập → ISP khu vực → <strong>ISP lớp 1</strong>; các ISP nối nhau qua <strong>IXP</strong> và peering; mạng nội dung (Google) đi tắt. Việt Nam chính thức kết nối Internet năm <strong>1997</strong>.</p>"
+    },
+    {
+     "id": "c1-tre",
+     "title": "Bốn loại trễ",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 52–55 · Kurose §1.4.1",
+     "html": "<p><strong>d_nodal = d_proc + d_queue + d_trans + d_prop</strong></p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Trễ</th>\n<th>Công thức / nguyên nhân</th>\n<th>Phụ thuộc</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Xử lý (processing)</td>\n<td>Kiểm tra lỗi bit, chọn liên kết ra; &lt; 1 ms</td>\n<td>Router</td>\n</tr>\n<tr>\n<td>Hàng đợi (queuing)</td>\n<td>Chờ ở đầu ra; tăng vọt khi cường độ L·a/R → 1</td>\n<td>Mức tắc nghẽn</td>\n</tr>\n<tr>\n<td>Truyền (transmission)</td>\n<td><strong>d_trans = L / R</strong></td>\n<td>Kích thước gói, băng thông; <strong>không</strong> phụ thuộc khoảng cách</td>\n</tr>\n<tr>\n<td>Lan truyền (propagation)</td>\n<td><strong>d_prop = d / s</strong>, s ≈ 2×10⁸ m/s</td>\n<td>Khoảng cách; <strong>không</strong> phụ thuộc kích thước gói</td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ Đổi byte sang bit trước khi chia: 1.000 byte qua 1 Mbps = 8.000 / 10⁶ = 8 ms.</p>\n</blockquote>"
+    },
+    {
+     "id": "c1-thong-luong",
+     "title": "Thông lượng và mất gói",
+     "priority": 2,
+     "meta": "Slide: chuong 1 tr. 42, 57–59 · Kurose §1.4.2–1.4.4",
+     "html": "<p><strong>Thông lượng (throughput)</strong>: tốc độ (bit/giây) truyền dữ liệu thực tế giữa gửi và nhận. Thông lượng đầu-cuối = <strong>min(R1, R2, …)</strong>; liên kết nhỏ nhất là <strong>nút cổ chai (bottleneck)</strong>. Bộ đệm router hữu hạn: khi đầy, gói đến bị <strong>mất</strong>. Store-and-forward: P gói qua N liên kết mất (N + P − 1)·L/R.</p>"
+    },
+    {
+     "id": "c1-duong-truyen",
+     "title": "Đặc tính đường truyền",
+     "priority": 3,
+     "meta": "Slide: Bai-5_Moi-truong-truyen-dan tr. 9–10 · Không có trong Kurose 8e",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Thuật ngữ</th>\n<th>Định nghĩa theo ngân hàng đề</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Giải thông (bandwidth)</td>\n<td>Độ đo <strong>phạm vi tần số</strong> mà đường truyền đáp ứng được</td>\n</tr>\n<tr>\n<td>Thông lượng (throughput)</td>\n<td><strong>Tốc độ truyền dữ liệu</strong> thực tế trên đường truyền</td>\n</tr>\n<tr>\n<td>Độ suy hao (attenuation)</td>\n<td>Độ đo sự <strong>yếu đi của tín hiệu</strong> trên đường truyền</td>\n</tr>\n<tr>\n<td>Nhiễu điện từ (EMI)</td>\n<td>Độ đo ảnh hưởng của <strong>tiếng ồn điện từ bên ngoài</strong></td>\n</tr>\n<tr>\n<td>Dải cơ sở (baseband)</td>\n<td><strong>Toàn bộ</strong> khả năng đường truyền dành cho <strong>một kênh</strong></td>\n</tr>\n<tr>\n<td>Dải rộng (broadband)</td>\n<td><strong>Nhiều kênh</strong> cùng chia sẻ giải thông</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c1-nhi-phan",
+     "title": "Đổi cơ số",
+     "priority": 2,
+     "meta": "Slide: Bai-4_Dia-chi-IP · Không có mục riêng trong Kurose",
+     "html": "<p>Trọng số 8 bit: 128, 64, 32, 16, 8, 4, 2, 1. Ví dụ: 125 = 01111101; 164 = 10100100; 111 = 01101111; 11101101₂ = ED₁₆ (mỗi 4 bit một chữ số hex).</p>"
+    },
+    {
+     "id": "c1-lich-su",
+     "title": "Lịch sử Internet",
+     "priority": 1,
+     "meta": "Slide: chuong 1 tr. 71–77 · Kurose §1.7",
+     "html": "<p>1969 ARPAnet nút đầu tiên · 1974 Cerf và Kahn (liên mạng) · 1976 Ethernet · 1983 triển khai TCP/IP, DNS · đầu 1990 Web (Berners-Lee) · 1997 Việt Nam kết nối Internet.</p>"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c2-osi-tang",
+     "title": "Bảy tầng OSI",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 20–23 · Kurose §1.5.1",
+     "html": "<p>OSI do <strong>ISO</strong> đưa ra, <strong>7 tầng</strong>, từ dưới lên: <strong>Vật lý – Liên kết dữ liệu – Mạng – Giao vận – Phiên – Trình diễn – Ứng dụng</strong> (Physical, Data Link, Network, Transport, Session, Presentation, Application). Tầng N <strong>cung cấp dịch vụ cho tầng N+1</strong> và dùng dịch vụ của tầng N−1. Dữ liệu đi qua các tầng được <strong>đóng gói (encapsulation)</strong>: mỗi tầng thêm header, tầng liên kết thêm cả trailer.</p>"
+    },
+    {
+     "id": "c2-osi-chuc-nang",
+     "title": "Chức năng từng tầng OSI",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 21–22 · Kurose §1.5.1",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Tầng</th>\n<th>Chức năng hay hỏi</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7 Ứng dụng</td>\n<td><strong>Giao diện giữa người dùng và môi trường OSI</strong>, cung cấp phương tiện truy nhập mạng</td>\n</tr>\n<tr>\n<td>6 Trình diễn</td>\n<td><strong>Chuyển đổi cú pháp</strong>: mã hóa, nén, định dạng (JPG, ASCII/Unicode)</td>\n</tr>\n<tr>\n<td>5 Phiên</td>\n<td><strong>Thiết lập, duy trì, hủy phiên</strong> (hội thoại, giao dịch) giữa các ứng dụng</td>\n</tr>\n<tr>\n<td>4 Giao vận</td>\n<td>Truyền <strong>end-to-end</strong> giữa các tiến trình, kiểm soát lỗi/luồng đầu-cuối</td>\n</tr>\n<tr>\n<td>3 Mạng</td>\n<td><strong>Chọn đường</strong> (định tuyến) và chuyển tiếp theo IP đích</td>\n</tr>\n<tr>\n<td>2 Liên kết dữ liệu</td>\n<td><strong>Tạo khung (frame)</strong>, địa chỉ vật lý, kiểm soát lỗi và luồng từng chặng</td>\n</tr>\n<tr>\n<td>1 Vật lý</td>\n<td>Truyền <strong>chuỗi bit</strong> qua môi trường, làm việc với <strong>tín hiệu điện</strong></td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c2-pdu",
+     "title": "Đơn vị dữ liệu (PDU)",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 22, 27 · Kurose §1.5.2, Fig 1.24",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Tầng</th>\n<th>PDU</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Ứng dụng, trình diễn, phiên</td>\n<td>Data / thông điệp (message)</td>\n</tr>\n<tr>\n<td>Giao vận</td>\n<td>Segment (đoạn)</td>\n</tr>\n<tr>\n<td>Mạng / Internet</td>\n<td>Packet, datagram (gói)</td>\n</tr>\n<tr>\n<td>Liên kết dữ liệu</td>\n<td>Frame (khung)</td>\n</tr>\n<tr>\n<td>Vật lý</td>\n<td>Bit</td>\n</tr>\n</tbody></table></div>\n<p>Thứ tự trong TCP/IP: <strong>Data → Segment → Packet → Frame → Bit</strong>. Switch xử lý tới tầng 2, router tới tầng 3, host xử lý đủ mọi tầng.</p>"
+    },
+    {
+     "id": "c2-tcpip",
+     "title": "Mô hình TCP/IP",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 24–28 · Kurose §1.5.1, Fig 1.23",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>TCP/IP (slide, 4 tầng)</th>\n<th>Tương ứng OSI</th>\n<th>Giao thức</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Ứng dụng (Application)</td>\n<td>5, 6, 7</td>\n<td>HTTP, FTP, SMTP, DNS</td>\n</tr>\n<tr>\n<td>Giao vận (Transport, host-to-host)</td>\n<td>4</td>\n<td>TCP, UDP</td>\n</tr>\n<tr>\n<td>Liên mạng (Internet)</td>\n<td>3</td>\n<td>IP, ICMP, ARP (theo ngân hàng)</td>\n</tr>\n<tr>\n<td>Truy nhập mạng (Network Access)</td>\n<td>1, 2</td>\n<td>Ethernet, LAN, WAN</td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ Slide và ngân hàng: TCP/IP có <strong>4 tầng</strong>. Kurose dùng mô hình <strong>5 tầng</strong> (tách liên kết và vật lý). Mô hình Internet không có tầng trình diễn nên mã hóa ký tự (Unicode) thuộc tầng <strong>ứng dụng</strong>.</p>\n</blockquote>"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c3-kien-truc",
+     "title": "Kiến trúc client-server và P2P",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 6–8 · Kurose §2.1.1",
+     "html": "<p><strong>Client-server</strong>: server luôn bật, <strong>IP cố định</strong>, thường ở trung tâm dữ liệu; client kết nối không liên tục, IP có thể đổi, không nói chuyện trực tiếp với nhau. Ví dụ: <strong>Web, Email</strong>, FTP, Telnet. <strong>P2P</strong>: không có server luôn bật, các peer nói chuyện trực tiếp, vừa yêu cầu vừa phục vụ, <strong>tự mở rộng</strong> nhưng <strong>quản lý phức tạp</strong>. Ví dụ: BitTorrent, <strong>Skype</strong>. Ứng dụng chỉ chạy ở <strong>hệ thống đầu cuối</strong>, không chạy trên router.</p>"
+    },
+    {
+     "id": "c3-socket",
+     "title": "Tiến trình, socket, định danh tiến trình",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 9–11 · Kurose §2.1.2",
+     "html": "<p>Tiến trình client khởi tạo truyền thông, tiến trình server chờ được liên hệ. <strong>Socket</strong> là &quot;cửa&quot; giữa tiến trình ứng dụng và tầng giao vận. Định danh tiến trình = <strong>địa chỉ IP + số hiệu cổng</strong>; chỉ IP thì không đủ vì một host chạy nhiều tiến trình.</p>"
+    },
+    {
+     "id": "c3-dich-vu-giao-van",
+     "title": "Ứng dụng nào dùng TCP, ứng dụng nào dùng UDP",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 13–17 · Kurose §2.1.3–2.1.4",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Dùng TCP</th>\n<th>Dùng UDP</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Web (HTTP), truyền file (FTP), Email (SMTP), Telnet</strong></td>\n<td><strong>DNS</strong>, SNMP, <strong>hội thảo từ xa, điện thoại Internet, streaming</strong></td>\n</tr>\n</tbody></table></div>\n<p>TCP và UDP đều <strong>không đảm bảo</strong> độ trễ, băng thông tối thiểu hay bảo mật. Bảo mật thêm bằng <strong>TLS/SSL</strong> ở tầng ứng dụng.</p>"
+    },
+    {
+     "id": "c3-cong",
+     "title": "Cổng dịch vụ hay gặp",
+     "priority": 3,
+     "meta": "Slide: chuong 2, chuong 3 tr. 8–15 · Kurose §2.2–2.4",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Dịch vụ</th>\n<th>Cổng</th>\n<th>Giao vận</th>\n<th>Dịch vụ</th>\n<th>Cổng</th>\n<th>Giao vận</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>FTP dữ liệu / điều khiển</td>\n<td>20 / 21</td>\n<td>TCP</td>\n<td>DNS</td>\n<td>53</td>\n<td>UDP</td>\n</tr>\n<tr>\n<td>SSH</td>\n<td>22</td>\n<td>TCP</td>\n<td>DHCP server / client</td>\n<td>67 / 68</td>\n<td>UDP</td>\n</tr>\n<tr>\n<td>Telnet</td>\n<td>23</td>\n<td>TCP</td>\n<td>HTTP</td>\n<td>80</td>\n<td>TCP</td>\n</tr>\n<tr>\n<td>SMTP</td>\n<td>25</td>\n<td>TCP</td>\n<td>POP3</td>\n<td>110</td>\n<td>TCP</td>\n</tr>\n<tr>\n<td>HTTPS</td>\n<td>443</td>\n<td>TCP</td>\n<td>IMAP</td>\n<td>143</td>\n<td>TCP</td>\n</tr>\n</tbody></table></div>\n<p>Cổng 0–1023 là cổng phổ biến (well-known). Gõ <code>:3000</code> sau tên web nghĩa là <strong>không dùng cổng mặc định</strong> 80.</p>"
+    },
+    {
+     "id": "c3-http",
+     "title": "HTTP và Web",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 19–26 · Kurose §2.2.1–2.2.2",
+     "html": "<p>Trang web = tệp <strong>HTML</strong> cơ bản + các <strong>đối tượng</strong> tham chiếu, mỗi đối tượng có một <strong>URL</strong> (tên host + đường dẫn, ví dụ <a href=\"http://www.someschool.edu/someDept/pic.gif\">www.someschool.edu/someDept/pic.gif</a>). <strong>HTTP</strong> (HyperText Transfer Protocol) là giao thức <strong>tầng ứng dụng</strong>, client-server (client là <strong>trình duyệt</strong>), chạy trên <strong>TCP cổng 80</strong>, <strong>không trạng thái (stateless)</strong>.</p>\n<p><strong>RTT</strong> = thời gian một gói nhỏ đi từ client tới server <strong>và quay lại</strong>. HTTP <strong>không liên tục</strong> (HTTP/1.0): mỗi đối tượng một kết nối TCP, mất <strong>2 RTT + thời gian truyền</strong>. HTTP <strong>liên tục</strong> (HTTP/1.1): giữ kết nối, khoảng 1 RTT mỗi đối tượng.</p>"
+    },
+    {
+     "id": "c3-http-thong-diep",
+     "title": "Thông điệp HTTP, phương thức, mã trạng thái",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 27–30 · Kurose §2.2.3",
+     "html": "<p>Thông điệp dạng ASCII, dòng đầu có phiên bản: <code>GET /index.html HTTP/1.1</code>. Phương thức: GET, POST, HEAD (HTTP/1.0); PUT, DELETE (thêm ở HTTP/1.1).</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Mã</th>\n<th>Ý nghĩa</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>200 OK</td>\n<td>Thành công</td>\n</tr>\n<tr>\n<td>301 Moved Permanently</td>\n<td>Đối tượng đã chuyển, URL mới ở <code>Location:</code></td>\n</tr>\n<tr>\n<td>304 Not Modified</td>\n<td>Bản trong cache còn mới (GET có điều kiện)</td>\n</tr>\n<tr>\n<td>400 Bad Request</td>\n<td>Server <strong>không hiểu</strong> yêu cầu</td>\n</tr>\n<tr>\n<td>404 Not Found</td>\n<td><strong>Đối tượng không có</strong> trên server</td>\n</tr>\n<tr>\n<td>505 HTTP Version Not Supported</td>\n<td>Không hỗ trợ phiên bản</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c3-cookie-cache",
+     "title": "Cookie và web cache",
+     "priority": 2,
+     "meta": "Slide: chuong 2 tr. 31–35 · Kurose §2.2.4–2.2.5",
+     "html": "<p><strong>Cookie</strong> giữ trạng thái người dùng, 4 thành phần: dòng <code>Set-cookie:</code> trong đáp ứng, dòng <code>Cookie:</code> trong yêu cầu, tệp cookie do trình duyệt quản lý, CSDL ở website. <strong>Web cache (proxy)</strong> trả lời thay server gốc: <strong>giảm thời gian đáp ứng</strong> và <strong>giảm lưu lượng</strong> liên kết truy nhập. Cache kiểm tra bản sao bằng <strong>GET có điều kiện</strong>: gửi <code>If-Modified-Since</code>, server trả <code>304 Not Modified</code> nếu chưa đổi (dựa trên <code>Last-Modified</code>).</p>"
+    },
+    {
+     "id": "c3-ftp",
+     "title": "FTP",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 37–39 · Không có trong Kurose 8e",
+     "html": "<p>FTP (File Transfer Protocol) dùng <strong>hai kết nối TCP</strong>: <strong>điều khiển cổng 21</strong> (&quot;ngoài băng&quot;, out-of-band) và <strong>dữ liệu cổng 20</strong> (mỗi file một kết nối). FTP server <strong>giữ trạng thái</strong> (thư mục hiện hành), khác HTTP. Lệnh: USER, PASS, LIST, RETR, STOR. Trong ftp dòng lệnh, dấu <strong><code>!</code></strong> chạy lệnh trên máy cục bộ (<code>!md test</code>).</p>\n<blockquote>\n<p>⚠️ FTP là TCP 20/21. &quot;FTP: UDP port 22&quot; là sai; 22 là SSH.</p>\n</blockquote>"
+    },
+    {
+     "id": "c3-email",
+     "title": "Thư điện tử: SMTP, POP3, IMAP",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 41–49 · Kurose §2.3",
+     "html": "<p>Ba thành phần: <strong>user agent</strong>, <strong>mail server</strong>, <strong>SMTP</strong>. <strong>SMTP</strong> dùng <strong>TCP cổng 25</strong>, chuyển thư <strong>giữa các mail server</strong> (và từ máy gửi lên server), thông điệp <strong>ASCII 7-bit</strong>, kết thúc bằng CRLF.CRLF. HTTP là <strong>kéo (pull)</strong>, SMTP là <strong>đẩy (push)</strong>. Lấy thư về dùng giao thức truy nhập: <strong>POP3 cổng 110</strong> (cấp phép → giao dịch → cập nhật, không giữ trạng thái giữa phiên), <strong>IMAP cổng 143</strong> (giữ thư và thư mục trên server, có trạng thái), hoặc HTTP (webmail).</p>"
+    },
+    {
+     "id": "c3-dns",
+     "title": "DNS: chức năng và phân cấp",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 51–59 · Kurose §2.4.1–2.4.2",
+     "html": "<p>DNS là <strong>CSDL phân tán, phân cấp</strong> và giao thức tầng ứng dụng để <strong>phân giải tên miền ↔ IP</strong>; chạy trên <strong>UDP cổng 53</strong>. Dịch vụ: dịch tên, bí danh host, bí danh mail server, phân tán tải. Không tập trung hóa vì: một điểm lỗi, lưu lượng lớn, CSDL ở xa, khó bảo trì. Phân cấp: <strong>root → TLD (.com, .vn) → server có thẩm quyền</strong>; <strong>server cục bộ</strong> của ISP làm proxy và cache (hết hạn theo TTL).</p>\n<p><strong>Truy vấn lặp</strong>: server được hỏi trả về &quot;hãy hỏi server kia&quot;. <strong>Truy vấn đệ quy</strong>: server được hỏi tự đi hỏi tiếp và trả kết quả cuối. Khách hàng của một ISP bị chuyển hướng sai → nghi <strong>DNS server của ISP</strong> (đầu độc cache).</p>"
+    },
+    {
+     "id": "c3-dns-rr",
+     "title": "Bản ghi tài nguyên DNS (RR)",
+     "priority": 3,
+     "meta": "Slide: chuong 2 tr. 60–63 · Kurose §2.4.3",
+     "html": "<p>Định dạng RR: <strong>(name, value, type, ttl)</strong>.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Type</th>\n<th>name</th>\n<th>value</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>A</td>\n<td>Tên host</td>\n<td>Địa chỉ IP</td>\n</tr>\n<tr>\n<td>NS</td>\n<td>Tên miền</td>\n<td><strong>Tên host</strong> của server có thẩm quyền</td>\n</tr>\n<tr>\n<td>CNAME</td>\n<td><strong>Bí danh</strong> (tên rút gọn)</td>\n<td><strong>Tên chuẩn</strong> (thật)</td>\n</tr>\n<tr>\n<td>MX</td>\n<td>Tên miền</td>\n<td>Tên mail server</td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ Bản ghi NS có value là <strong>tên</strong>, không phải IP. (cnn.com, r1.infor.cnn.com, CNAME): cnn.com là tên rút gọn của r1.infor.cnn.com.</p>\n</blockquote>"
+    },
+    {
+     "id": "c3-p2p",
+     "title": "P2P và BitTorrent",
+     "priority": 1,
+     "meta": "Slide: chuong 2 tr. 66–69 · Kurose §2.5",
+     "html": "<p>File chia thành <strong>chunk 256 KB</strong>; <strong>tracker</strong> theo dõi peer trong torrent. Xin chunk <strong>hiếm nhất trước</strong>; gửi theo <strong>tit-for-tat</strong> cho 4 peer gửi mình nhanh nhất (xét lại mỗi 10 s), mỗi 30 s mở thêm một peer ngẫu nhiên.</p>"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c4-dich-vu",
+     "title": "Dịch vụ tầng giao vận",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 4–6 · Kurose §3.1",
+     "html": "<p>Tầng giao vận cung cấp <strong>truyền thông logic giữa các tiến trình</strong> trên các host khác nhau; tầng mạng cung cấp truyền thông logic <strong>giữa các host</strong>. Giao thức giao vận chạy <strong>ở hệ thống đầu cuối</strong>, không chạy trên router. Hai giao thức: <strong>TCP</strong> và <strong>UDP</strong>, cùng ở <strong>tầng 4</strong> OSI.</p>"
+    },
+    {
+     "id": "c4-ghep-kenh",
+     "title": "Ghép kênh, phân kênh và socket",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 8–14 · Kurose §3.2",
+     "html": "<p>Ghép kênh (bên gửi): gom dữ liệu từ nhiều socket, thêm header. Phân kênh (bên nhận): dùng <strong>số cổng</strong> đưa segment tới đúng socket. Cổng nguồn và đích mỗi trường <strong>16 bit</strong>.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Socket</th>\n<th>Xác định bởi</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>UDP</td>\n<td><strong>(IP đích, cổng đích)</strong>: khác nguồn vẫn vào cùng socket</td>\n</tr>\n<tr>\n<td>TCP</td>\n<td><strong>Bộ 4 (IP nguồn, cổng nguồn, IP đích, cổng đích)</strong></td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c4-udp",
+     "title": "UDP",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 16–18 · Kurose §3.3",
+     "html": "<p>UDP <strong>không kết nối</strong>, &quot;best effort&quot;: segment có thể mất, sai thứ tự; không bắt tay, không điều khiển luồng hay tắc nghẽn. <strong>Header 8 byte, 4 trường 16 bit</strong>: cổng nguồn (byte 1–2), cổng đích (byte 3–4), <strong>length</strong> (độ dài <strong>cả segment gồm header</strong>), checksum. Dữ liệu bắt đầu từ <strong>byte thứ 9</strong>. Dùng cho DNS, SNMP, streaming. Ngân hàng mô tả: &quot;UDP = IP/ICMP + phân kênh theo cổng&quot;.</p>\n<blockquote>\n<p>⚠️ Length = 150 thì dữ liệu = 150 − 8 = 142 byte.</p>\n</blockquote>"
+    },
+    {
+     "id": "c4-checksum",
+     "title": "Internet checksum",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 18–19 · Kurose §3.3.2",
+     "html": "<p>Chia dữ liệu thành các số <strong>16 bit</strong>, cộng lại; <strong>bit nhớ tràn cộng vòng</strong> vào kết quả; lấy <strong>bù 1</strong> được checksum (16 bit). Bên nhận cộng tất cả kể cả checksum: được toàn 1 thì không phát hiện lỗi (vẫn có thể có lỗi chưa phát hiện).</p>"
+    },
+    {
+     "id": "c4-rdt",
+     "title": "Nguyên lý truyền tin cậy (rdt)",
+     "priority": 2,
+     "meta": "Slide: chuong 3 tr. 21–41 · Kurose §3.4.1",
+     "html": "<p>rdt cần thiết vì kênh bên dưới <strong>không tin cậy</strong>; độ phức tạp của rdt phụ thuộc <strong>đặc tính của kênh</strong>.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Phiên bản</th>\n<th>Kênh</th>\n<th>Cơ chế thêm</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>rdt1.0</td>\n<td>Tin cậy hoàn toàn</td>\n<td>Không cần gì</td>\n</tr>\n<tr>\n<td>rdt2.0</td>\n<td>Lỗi bit</td>\n<td>Checksum, ACK/NAK, truyền lại (dừng và chờ)</td>\n</tr>\n<tr>\n<td>rdt2.1</td>\n<td>ACK/NAK có thể hỏng</td>\n<td>Số thứ tự 0/1</td>\n</tr>\n<tr>\n<td>rdt2.2</td>\n<td>Như 2.1</td>\n<td>Không cần NAK (ACK trùng = NAK)</td>\n</tr>\n<tr>\n<td>rdt3.0</td>\n<td>Lỗi bit <strong>và mất gói</strong></td>\n<td><strong>Bộ định thời (timer)</strong>, giao thức bit luân phiên</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c4-hieu-suat",
+     "title": "Hiệu suất dừng-và-chờ và pipelining",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 42–46 · Kurose §3.4.2",
+     "html": "<p><strong>U_sender = (L/R) / (RTT + L/R)</strong>. Ví dụ: 1 Gbps, L = 8.000 bit, RTT = 30 ms → L/R = 0,008 ms, U ≈ 0,00027. <strong>Pipelining</strong> N gói nhân hiệu suất lên N lần: U = N·(L/R) / (RTT + L/R).</p>"
+    },
+    {
+     "id": "c4-gbn-sr",
+     "title": "Go-Back-N và Selective Repeat",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 47–55 · Kurose §3.4.3–3.4.4",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Go-Back-N</th>\n<th>Selective Repeat</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>ACK</td>\n<td><strong>Tích lũy</strong></td>\n<td>Riêng từng gói</td>\n</tr>\n<tr>\n<td>Timer</td>\n<td><strong>Một</strong> cho gói cũ nhất</td>\n<td><strong>Mỗi gói một</strong></td>\n</tr>\n<tr>\n<td>Khi timeout</td>\n<td>Gửi lại gói đó <strong>và mọi gói sau</strong></td>\n<td><strong>Chỉ gửi lại gói đó</strong></td>\n</tr>\n<tr>\n<td>Gói sai thứ tự ở bên nhận</td>\n<td><strong>Hủy</strong></td>\n<td><strong>Đệm lại</strong></td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ SR: kích thước cửa sổ ≤ <strong>một nửa</strong> không gian số thứ tự, nếu không bên nhận lẫn gói mới với gói cũ.</p>\n</blockquote>"
+    },
+    {
+     "id": "c4-tcp-segment",
+     "title": "Cấu trúc segment TCP",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 57–58 · Kurose §3.5.1–3.5.2",
+     "html": "<p>TCP: điểm-tới-điểm, <strong>hướng kết nối</strong>, dòng byte <strong>tin cậy, đúng thứ tự</strong>, song công, có điều khiển luồng và tắc nghẽn. Header <strong>tối thiểu 20 byte</strong>: cổng nguồn/đích 16 bit, <strong>sequence 32 bit</strong>, <strong>ACK 32 bit</strong>, header length 4 bit, 6 cờ <strong>URG, ACK, PSH, RST, SYN, FIN</strong>, <strong>receive window 16 bit</strong>, checksum 16 bit, urgent pointer, <strong>options (độ dài thay đổi)</strong>. Vì có options, vị trí bắt đầu dữ liệu <strong>không cố định</strong>.</p>"
+    },
+    {
+     "id": "c4-seq-ack",
+     "title": "Số thứ tự và số báo nhận",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 59–60 · Kurose §3.5.2",
+     "html": "<p><strong>Seq</strong> = số thứ tự của <strong>byte đầu tiên</strong> trong segment (đếm byte). <strong>ACK</strong> = số thứ tự của <strong>byte tiếp theo mong đợi</strong>, ACK tích lũy. Seq kế tiếp = Seq + số byte dữ liệu. Ví dụ: Seq 100, gửi 1.000 byte → segment sau Seq 1.100.</p>"
+    },
+    {
+     "id": "c4-rtt-timeout",
+     "title": "Ước lượng RTT và timeout",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 61–63 · Kurose §3.5.3",
+     "html": "<ul>\n<li>EstimatedRTT = (1 − α)·EstimatedRTT + α·SampleRTT, <strong>α = 0,125</strong></li>\n<li>DevRTT = (1 − β)·DevRTT + β·|SampleRTT − EstimatedRTT|, <strong>β = 0,25</strong></li>\n<li><strong>TimeoutInterval = EstimatedRTT + 4·DevRTT</strong></li>\n</ul>\n<p>Timeout quá ngắn: truyền lại thừa. Quá dài: phản ứng chậm khi mất gói. Không lấy SampleRTT từ segment truyền lại.</p>"
+    },
+    {
+     "id": "c4-truyen-tin-cay",
+     "title": "Truyền tin cậy của TCP",
+     "priority": 2,
+     "meta": "Slide: chuong 3 tr. 65–72 · Kurose §3.5.4",
+     "html": "<p>TCP dùng pipelining, ACK tích lũy, <strong>một bộ định thời</strong>. Truyền lại khi <strong>timeout</strong> hoặc <strong>ACK trùng</strong>. Bên nhận dùng <strong>ACK trễ</strong> (chờ tối đa 500 ms). <strong>Truyền lại nhanh (fast retransmit)</strong>: nhận <strong>3 ACK trùng</strong> thì gửi lại ngay segment chưa ACK nhỏ nhất, không chờ timeout.</p>"
+    },
+    {
+     "id": "c4-dieu-khien-luong",
+     "title": "Điều khiển luồng",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 74–75 · Kurose §3.5.5",
+     "html": "<p>Bên nhận báo chỗ trống bộ đệm qua trường <strong>receive window (rwnd)</strong> trong header để bên gửi <strong>không làm tràn bộ đệm bên nhận</strong>. Bên gửi giữ LastByteSent − LastByteAcked ≤ rwnd. Kỹ thuật dùng băng thông hiệu quả này là <strong>cửa sổ động (trượt)</strong>.</p>"
+    },
+    {
+     "id": "c4-bat-tay",
+     "title": "Bắt tay 3 bước và đóng kết nối",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 77–83 · Kurose §3.5.6",
+     "html": "<ol>\n<li>Client gửi <strong>SYN</strong>: SYN=1, ACK=0, Seq=x.</li>\n<li>Server gửi <strong>SYNACK</strong>: SYN=1, ACK=1, Seq=y, ACKnum=x+1.</li>\n<li>Client gửi <strong>ACK</strong>: ACK=1, ACKnum=y+1; segment này <strong>có thể mang dữ liệu</strong>.</li>\n</ol>\n<p>Bắt tay 2 bước không đủ vì trễ, truyền lại có thể tạo kết nối nửa mở. Đóng: mỗi bên gửi <strong>FIN</strong>, bên kia trả ACK; client chờ ở TIME_WAIT rồi mới CLOSED.</p>"
+    },
+    {
+     "id": "c4-tac-nghen",
+     "title": "Nguyên lý tắc nghẽn",
+     "priority": 2,
+     "meta": "Slide: chuong 3 tr. 85–95 · Kurose §3.6",
+     "html": "<p>Tắc nghẽn: quá nhiều nguồn gửi quá nhiều, quá nhanh tới <strong>mạng</strong>; biểu hiện là <strong>mất gói</strong> (tràn đệm router) và <strong>trễ lớn</strong>. Khác điều khiển luồng (bảo vệ <strong>bên nhận</strong>). Hai cách: <strong>end-to-end</strong> (TCP dùng, suy ra từ mất gói và trễ) và <strong>có hỗ trợ từ mạng</strong> (ECN, ATM).</p>"
+    },
+    {
+     "id": "c4-cwnd",
+     "title": "Điều khiển tắc nghẽn TCP: AIMD, slow start, Tahoe, Reno",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 97–105 · Kurose §3.7.1",
+     "html": "<p>Bên gửi giữ LastByteSent − LastByteAcked ≤ <strong>min(cwnd, rwnd)</strong>; tốc độ ≈ cwnd/RTT. <strong>Khởi động chậm</strong>: cwnd bắt đầu 1 MSS, <strong>gấp đôi mỗi RTT</strong> tới ssthresh. <strong>Tránh tắc nghẽn (AIMD)</strong>: +1 MSS mỗi RTT; mất gói thì giảm nhân.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Sự kiện</th>\n<th>Tahoe</th>\n<th>Reno</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Timeout</td>\n<td>ssthresh = cwnd/2, cwnd = 1 MSS</td>\n<td>Như Tahoe</td>\n</tr>\n<tr>\n<td>3 ACK trùng</td>\n<td>ssthresh = cwnd/2, cwnd = 1 MSS</td>\n<td>ssthresh = cwnd/2, <strong>cwnd = ssthresh (+3)</strong>, khôi phục nhanh</td>\n</tr>\n</tbody></table></div>\n<p>Thông lượng trung bình ≈ <strong>0,75·W/RTT</strong>. AIMD hội tụ về chia đều băng thông (công bằng); UDP không công bằng.</p>"
+    },
+    {
+     "id": "c4-tcp-vs-udp",
+     "title": "So sánh TCP và UDP",
+     "priority": 3,
+     "meta": "Slide: chuong 3 tr. 8, 16, 57 · Kurose §3.3, §3.5",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>TCP</th>\n<th>UDP</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Kết nối</td>\n<td>Có (bắt tay 3 bước)</td>\n<td>Không</td>\n</tr>\n<tr>\n<td>Tin cậy, đúng thứ tự</td>\n<td>Có</td>\n<td>Không</td>\n</tr>\n<tr>\n<td>Điều khiển luồng, tắc nghẽn</td>\n<td>Có</td>\n<td>Không</td>\n</tr>\n<tr>\n<td>Header</td>\n<td>≥ 20 byte</td>\n<td>8 byte</td>\n</tr>\n<tr>\n<td>Ứng dụng</td>\n<td>Web, FTP, Email, Telnet</td>\n<td>DNS, SNMP, streaming, VoIP</td>\n</tr>\n</tbody></table></div>"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c5-forwarding-routing",
+     "title": "Chuyển tiếp và định tuyến",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 4–9, 40–44 · Kurose §4.1, §5.1",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Chuyển tiếp (forwarding)</th>\n<th>Định tuyến (routing)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Phạm vi</td>\n<td><strong>Cục bộ</strong> trong một router</td>\n<td><strong>Toàn mạng</strong>, nguồn tới đích</td>\n</tr>\n<tr>\n<td>Mặt phẳng</td>\n<td>Dữ liệu (data plane), phần cứng, nano giây</td>\n<td>Điều khiển (control plane), phần mềm, mili giây</td>\n</tr>\n<tr>\n<td>Kết quả</td>\n<td>Chuyển gói từ cổng vào sang cổng ra theo bảng</td>\n<td>Tạo ra <strong>bảng chuyển tiếp</strong></td>\n</tr>\n</tbody></table></div>\n<p>Mô hình dịch vụ của Internet là <strong>best effort</strong>: không đảm bảo băng thông, mất mát, thứ tự hay thời gian. Router quyết định chuyển gói <strong>dựa trên địa chỉ IP đích</strong>.</p>"
+    },
+    {
+     "id": "c5-router",
+     "title": "Kiến trúc router",
+     "priority": 2,
+     "meta": "Slide: chuong 4 tr. 11–17 · Kurose §4.2",
+     "html": "<p>Router có hai chức năng: <strong>chạy giao thức định tuyến</strong> (RIP, OSPF, BGP) và <strong>chuyển tiếp datagram</strong>. Thành phần: cổng vào, trường chuyển mạch, cổng ra, bộ xử lý định tuyến. Ba loại trường chuyển mạch: <strong>qua bộ nhớ</strong>, <strong>qua bus</strong>, <strong>qua mạng crossbar</strong>. Mất gói khi bộ đệm cổng vào hoặc cổng ra đầy. <strong>Longest prefix match</strong>: khi nhiều mục khớp, chọn mục có <strong>tiền tố dài nhất</strong>.</p>"
+    },
+    {
+     "id": "c5-ipv4-header",
+     "title": "Datagram IPv4",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 19–20 · Kurose §4.3.1",
+     "html": "<p>IP là giao thức <strong>không liên kết (connectionless)</strong>, best effort. Header <strong>20 byte</strong> (không options), chứa <strong>cả địa chỉ nguồn và đích</strong> (32 bit mỗi địa chỉ).</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Trường</th>\n<th>Ghi nhớ</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>TTL (8 bit)</td>\n<td>Giảm 1 qua mỗi router; về 0 thì bỏ gói, gửi ICMP</td>\n</tr>\n<tr>\n<td>Protocol (8 bit)</td>\n<td>6 = TCP, 17 = UDP, 1 = ICMP</td>\n</tr>\n<tr>\n<td>Header checksum</td>\n<td>Chỉ kiểm header, tính lại ở mỗi router</td>\n</tr>\n<tr>\n<td>Identifier, flags, offset</td>\n<td>Dùng cho phân mảnh</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c5-phan-manh",
+     "title": "Phân mảnh IPv4",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 20 · Kurose §4.3.1",
+     "html": "<p><strong>MTU</strong> = kích thước datagram IP lớn nhất mà khung liên kết mang được (Ethernet 1.500 byte). Datagram lớn hơn MTU bị chia mảnh, chỉ <strong>ghép lại ở host đích</strong>. Các mảnh cùng identifier; cờ MF = 1 nếu còn mảnh sau; <strong>offset tính theo đơn vị 8 byte</strong>. Dữ liệu mỗi mảnh = MTU − 20, làm tròn xuống bội của 8. Phân mảnh <strong>làm chậm</strong> trao đổi dữ liệu.</p>"
+    },
+    {
+     "id": "c5-dia-chi-ip",
+     "title": "Địa chỉ IP, subnet, CIDR",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 21–27 · Kurose §4.3.2",
+     "html": "<p>Địa chỉ IPv4 32 bit (2³² địa chỉ) gắn với <strong>giao diện</strong>, không gắn với host. Router có nhiều giao diện nên có <strong>ít nhất 2 IP</strong>. <strong>Subnet</strong>: các giao diện cùng phần mạng, liên lạc với nhau không cần router. <strong>CIDR a.b.c.d/x</strong>: x là <strong>số bit phần mạng (subnet)</strong>. <strong>Địa chỉ mạng = IP AND mask</strong>. ICANN quản lý cấp phát địa chỉ.</p>"
+    },
+    {
+     "id": "c5-lop-dia-chi",
+     "title": "Các lớp địa chỉ IPv4",
+     "priority": 3,
+     "meta": "Slide: 04-Danh dia chi IP tr. 2–7; Bai-4_Dia-chi-IP tr. 7–13 · Không có trong Kurose 8e",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Lớp</th>\n<th>Bit đầu</th>\n<th>Octet đầu</th>\n<th>NetID/HostID</th>\n<th>Mask mặc định</th>\n<th>Số mạng</th>\n<th>Host/mạng</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>A</td>\n<td>0</td>\n<td>1–126</td>\n<td>8/24</td>\n<td>255.0.0.0</td>\n<td>2⁷ − 2 = 126</td>\n<td>2²⁴ − 2</td>\n</tr>\n<tr>\n<td>B</td>\n<td>10</td>\n<td>128–191</td>\n<td>16/16</td>\n<td>255.255.0.0</td>\n<td>2¹⁴</td>\n<td>2¹⁶ − 2</td>\n</tr>\n<tr>\n<td>C</td>\n<td>110</td>\n<td>192–223</td>\n<td>24/8</td>\n<td>255.255.255.0</td>\n<td>2²¹</td>\n<td>2⁸ − 2 = 254</td>\n</tr>\n<tr>\n<td>D</td>\n<td>1110</td>\n<td>224–239</td>\n<td>Multicast</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>E</td>\n<td>1111</td>\n<td>240–255</td>\n<td>Dự trữ</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</tbody></table></div>\n<p>Xác định lớp dựa vào <strong>giá trị octet đầu</strong>. Lớp A: bit 1 = 0, bit 2–8 NetID, bit 9–32 HostID. Lớp B: bit 1–2 = 10, bit 3–16 NetID, bit 17–32 HostID.</p>\n<blockquote>\n<p>⚠️ Bài 4 tr. 13 ghi số mạng lớp B là 2¹⁶ − 2, lớp C là 2²⁴ − 3. Ngân hàng (câu 1.174) theo slide 04: lớp B <strong>2¹⁴ / 2¹⁶ − 2</strong>.</p>\n</blockquote>"
+    },
+    {
+     "id": "c5-dia-chi-dac-biet",
+     "title": "Địa chỉ đặc biệt và dải riêng",
+     "priority": 3,
+     "meta": "Slide: 04-Danh dia chi IP tr. 8–13 · Kurose §4.3.2 (chỉ có 255.255.255.255)",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Loại</th>\n<th>Dạng</th>\n<th>Ghi nhớ</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Địa chỉ mạng</td>\n<td>HostID toàn 0</td>\n<td>Không gán cho máy</td>\n</tr>\n<tr>\n<td>Quảng bá trực tiếp</td>\n<td>NetID cụ thể, HostID toàn 1 (149.6.255.255)</td>\n<td>Router <strong>chuyển tiếp</strong></td>\n</tr>\n<tr>\n<td>Quảng bá giới hạn</td>\n<td>255.255.255.255</td>\n<td>Chỉ trong mạng hiện tại, router <strong>chặn</strong></td>\n</tr>\n<tr>\n<td>Loopback</td>\n<td>127.x.y.z</td>\n<td>Không ra mạng</td>\n</tr>\n<tr>\n<td>0.0.0.0</td>\n<td>Host chưa có IP</td>\n<td>Nguồn của DHCP discover</td>\n</tr>\n</tbody></table></div>\n<p>Dải riêng (RFC 1918): <strong>10.0.0.0/8</strong>, <strong>172.16.0.0–172.31.255.255</strong>, <strong>192.168.0.0/16</strong>; dùng với NAT.</p>\n<blockquote>\n<p>⚠️ 172.200.x.x <strong>không</strong> phải dải riêng (chỉ 172.16–172.31). Ngân hàng câu 1.209 lại chọn &quot;là địa chỉ riêng&quot;: đề có vấn đề.</p>\n</blockquote>"
+    },
+    {
+     "id": "c5-chia-subnet",
+     "title": "Chia mạng con (subnetting)",
+     "priority": 3,
+     "meta": "Slide: 05-Subnet%26Supernet tr. 2–15; Bai-4_Dia-chi-IP tr. 14–15 · Kurose §4.3.2",
+     "html": "<p>Mượn bit đầu của HostID làm SubnetID: NetID | SubnetID | HostID. Các bước: tính mask → bước nhảy = 256 − giá trị byte mask → địa chỉ mạng con → host hợp lệ từ mạng + 1 tới broadcast − 1. Số host = <strong>2^h − 2</strong>.</p>\n<p>Quy tắc slide 05: số mạng con dùng được = <strong>2^s − 2</strong>; chọn s nhỏ nhất với <strong>2^s ≥ yêu cầu + 2</strong>. Ví dụ lớp B cần 12 mạng con → 14 → 4 bit → 255.255.240.0; lớp C cần 5 → 7 → 3 bit → 255.255.255.224.</p>\n<blockquote>\n<p>⚠️ Bài 4 tr. 15 và Kurose/CIDR dùng 2^s (không trừ 2). Đề hỏi &quot;theo lớp, chia thành N mạng con&quot; thì dùng +2. Nếu đáp án không có số theo +2 (câu 1.203 lớp B /20 → 16), chọn theo 2^s.</p>\n</blockquote>"
+    },
+    {
+     "id": "c5-sieu-mang",
+     "title": "Siêu mạng (supernetting)",
+     "priority": 2,
+     "meta": "Slide: 05-Subnet%26Supernet tr. 16–18 · Kurose §4.3.2 (route aggregation)",
+     "html": "<p>Gộp nhiều mạng lớp C liền nhau bằng cách <strong>bớt bit 1 của mask</strong>. Ví dụ 4 mạng X.Y.32.0 → X.Y.35.0 gộp thành <strong>X.Y.32.0/22</strong> (255.255.252.0). Kurose gọi là <strong>tổng hợp tuyến (route aggregation)</strong>.</p>"
+    },
+    {
+     "id": "c5-dhcp",
+     "title": "DHCP",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 28 · Kurose §4.3.2",
+     "html": "<p>Host tự động lấy IP khi vào mạng (&quot;plug-and-play&quot;). 4 bước <strong>DORA</strong>: <strong>Discover</strong> (host broadcast, nguồn 0.0.0.0, UDP 68 → 67) → <strong>Offer</strong> → <strong>Request</strong> → <strong>ACK</strong>. DHCP còn trả mask, <strong>default gateway</strong> và <strong>DNS server</strong>.</p>"
+    },
+    {
+     "id": "c5-nat",
+     "title": "NAT",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 30 · Kurose §4.3.3",
+     "html": "<p>Cả mạng nội bộ (địa chỉ riêng, ví dụ 10.0.0.0/24) ra ngoài bằng <strong>một IP công cộng</strong>, phân biệt bằng <strong>số cổng nguồn</strong>. Router NAT giữ <strong>bảng chuyển đổi NAT</strong> (IP riêng, cổng) ↔ (IP công cộng, cổng mới). Giải quyết <strong>khan hiếm địa chỉ IPv4</strong> (cùng với CIDR, IPv6).</p>"
+    },
+    {
+     "id": "c5-icmp",
+     "title": "ICMP, ping, traceroute",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 31–32 · Kurose §5.6",
+     "html": "<p>ICMP dùng để host và router <strong>thông báo lỗi</strong> và thông tin tầng mạng; thông điệp ICMP <strong>nằm trong IP datagram</strong> (protocol = 1). Type 8/0: echo request/reply (<strong>ping</strong>). Type 11: <strong>TTL hết hạn</strong>. Type 3 code 3: <strong>cổng không tới được</strong>. <strong>Traceroute</strong> (Kurose) gửi <strong>UDP</strong> với TTL = 1, 2, 3…, router trả ICMP type 11, đích trả type 3 code 3 thì dừng → dùng <strong>UDP và ICMP</strong>.</p>"
+    },
+    {
+     "id": "c5-ipv6",
+     "title": "IPv6",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 33–38; Bai-4_Dia-chi-IP · Kurose §4.3.4",
+     "html": "<p>Địa chỉ <strong>128 bit</strong>, viết 8 nhóm hex 16 bit cách nhau &quot;:&quot;. <strong>Header cố định 40 byte</strong>; <strong>bỏ checksum</strong>; <strong>router không phân mảnh</strong>; có flow label, next header, hop limit. Chuyển đổi từ IPv4 bằng <strong>tunneling</strong> (IPv6 làm payload trong IPv4). Rút gọn: bỏ số 0 đầu mỗi nhóm; chuỗi nhóm 0 liên tiếp thay bằng <code>::</code> <strong>chỉ một lần</strong>.</p>"
+    },
+    {
+     "id": "c5-thuat-toan-dinh-tuyen",
+     "title": "Phân loại thuật toán định tuyến",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 45–47, 53 · Kurose §5.2",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Link state (LS)</th>\n<th>Distance vector (DV)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Thông tin</td>\n<td><strong>Toàn cục</strong>, mọi router biết cả mạng</td>\n<td><strong>Phân tán</strong>, chỉ biết hàng xóm</td>\n</tr>\n<tr>\n<td>Thuật toán</td>\n<td><strong>Dijkstra</strong></td>\n<td><strong>Bellman-Ford</strong></td>\n</tr>\n<tr>\n<td>Trao đổi</td>\n<td>Phát tràn (flooding) tới mọi nút</td>\n<td>Chỉ với hàng xóm, định kỳ</td>\n</tr>\n<tr>\n<td>Vấn đề</td>\n<td>Dao động</td>\n<td><strong>Count-to-infinity</strong>, chữa bằng poisoned reverse</td>\n</tr>\n<tr>\n<td>Giao thức</td>\n<td><strong>OSPF</strong>, IS-IS</td>\n<td><strong>RIP</strong></td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c5-dijkstra",
+     "title": "Thuật toán Dijkstra",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 49–51 · Kurose §5.2.1",
+     "html": "<p>Tính đường ngắn nhất từ một nguồn tới mọi nút. Mỗi bước thêm vào N&#39; nút có D nhỏ nhất chưa xét, rồi cập nhật <strong>D(v) = min(D(v), D(w) + c(w, v))</strong>; p(v) là nút trước. Sau k bước biết đường tới k đích; độ phức tạp O(n²). Ví dụ slide tr. 51: u→z chi phí 12 theo u-w-v-y-z.</p>"
+    },
+    {
+     "id": "c5-bellman-ford",
+     "title": "Bellman-Ford và vector khoảng cách",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 53–54 · Kurose §5.2.2",
+     "html": "<p><strong>d_x(y) = min_v { c(x, v) + d_v(y) }</strong> trên mọi hàng xóm v; v đạt min là hop kế tiếp. DV lặp, không đồng bộ, phân tán. &quot;Tin tốt đi nhanh, tin xấu đi chậm&quot; (<strong>đếm tới vô cùng</strong>); <strong>poisoned reverse</strong>: nếu z đi tới x qua y thì z báo y rằng D_z(x) = ∞.</p>"
+    },
+    {
+     "id": "c5-as",
+     "title": "Định tuyến phân cấp và AS",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 56–59 · Kurose §5.3",
+     "html": "<p>Lý do phân cấp: <strong>quy mô</strong> và <strong>tự quản</strong>. Router gom thành <strong>hệ thống tự trị (AS)</strong>; trong AS chạy giao thức <strong>intra-AS</strong> (IGP: RIP, OSPF, IGRP); giữa các AS chạy <strong>inter-AS</strong> (BGP). <strong>Gateway router</strong> ở biên AS chạy <strong>cả intra-AS và inter-AS</strong>.</p>"
+    },
+    {
+     "id": "c5-rip",
+     "title": "RIP",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 61–63 · Không có mục riêng trong Kurose 8e",
+     "html": "<p>Intra-AS, <strong>distance vector</strong> (Bellman-Ford). Độ đo <strong>số hop</strong>, tối đa <strong>15 hop</strong> (16 = vô hạn). Trao đổi vector với hàng xóm <strong>mỗi 30 s</strong>, mỗi thông báo tối đa 25 subnet. Không nghe thấy hàng xóm sau <strong>180 s</strong> thì coi là hỏng. Dùng poisoned reverse. RIP được triển khai trên <strong>router</strong>, chạy trên UDP (cổng 520).</p>"
+    },
+    {
+     "id": "c5-ospf",
+     "title": "OSPF",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 64–67 · Kurose §5.3",
+     "html": "<p>Intra-AS, <strong>link state</strong>, mỗi router có bản đồ mạng và chạy <strong>Dijkstra</strong>. Quảng bá trạng thái liên kết bằng <strong>phát tràn</strong>, <strong>chạy trực tiếp trên IP</strong>. Hơn RIP: xác thực (bảo mật), <strong>nhiều đường cùng chi phí</strong>, nhiều độ đo, hỗ trợ multicast, <strong>phân cấp 2 mức</strong> (vùng cục bộ và vùng xương sống).</p>"
+    },
+    {
+     "id": "c5-bgp",
+     "title": "BGP",
+     "priority": 2,
+     "meta": "Slide: chuong 4 tr. 68–74 · Kurose §5.4",
+     "html": "<p>Giao thức định tuyến <strong>liên miền (inter-AS)</strong> thực tế của Internet, kiểu <strong>path vector</strong>, trao đổi qua <strong>TCP</strong> (cổng 179). <strong>eBGP</strong>: học đường từ AS hàng xóm; <strong>iBGP</strong>: lan truyền trong AS. Thuộc tính AS-PATH, NEXT-HOP. Chọn đường: ưu tiên cục bộ (chính sách) → AS-PATH ngắn nhất → NEXT-HOP gần nhất (<strong>hot potato</strong>). Thông điệp: OPEN, UPDATE, KEEPALIVE, NOTIFICATION. Inter-AS đặt <strong>chính sách</strong> trên hiệu năng.</p>"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c6-dich-vu-lien-ket",
+     "title": "Dịch vụ tầng liên kết",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 3–7 · Kurose §6.1",
+     "html": "<p>Tầng liên kết truyền datagram <strong>giữa hai nút kề</strong> qua một liên kết; gói tầng 2 là <strong>frame (khung)</strong>. Dịch vụ: <strong>tạo khung</strong> (đặt gói tầng mạng vào frame, thêm header và trailer), truy nhập liên kết (MAC), truyền tin cậy giữa nút kề, <strong>điều khiển luồng</strong>, <strong>phát hiện và sửa lỗi</strong>, bán song công/song công. Cài đặt trong <strong>NIC (adapter)</strong>, gồm cả tầng liên kết và vật lý. IEEE 802 chia tầng liên kết thành hai tầng con <strong>LLC</strong> (802.2) và <strong>MAC</strong>.</p>"
+    },
+    {
+     "id": "c6-phat-hien-loi",
+     "title": "Phát hiện lỗi: parity, checksum, CRC",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 9–11 · Kurose §6.2",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Kỹ thuật</th>\n<th>Khả năng</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Parity đơn</td>\n<td>Thêm 1 bit cho tổng số bit 1 chẵn (hoặc lẻ); phát hiện <strong>số lẻ</strong> bit lỗi, <strong>không</strong> phát hiện số chẵn bit lỗi, không sửa</td>\n</tr>\n<tr>\n<td>Parity hai chiều</td>\n<td>Phát hiện <strong>và sửa</strong> lỗi 1 bit (giao hàng và cột sai)</td>\n</tr>\n<tr>\n<td>Internet checksum</td>\n<td>Tổng bù 1 các số 16 bit; dùng ở tầng giao vận và header IP</td>\n</tr>\n<tr>\n<td>CRC</td>\n<td>R = dư của D·2^r chia G (phép XOR); Ethernet dùng CRC-32</td>\n</tr>\n</tbody></table></div>\n<blockquote>\n<p>⚠️ Chuỗi nhận có 5 bit 1, dùng parity lẻ → khớp parity → <strong>không xác định được lỗi</strong> (nhưng không chắc là đúng).</p>\n</blockquote>"
+    },
+    {
+     "id": "c6-da-truy-nhap",
+     "title": "Giao thức đa truy nhập",
+     "priority": 2,
+     "meta": "Slide: chuong 5 tr. 13–26 · Kurose §6.3",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Loại</th>\n<th>Ví dụ</th>\n<th>Tốt khi</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Phân chia kênh</td>\n<td><strong>TDMA</strong> (khe thời gian), <strong>FDMA</strong> (dải tần), CDMA</td>\n<td>Tải cao</td>\n</tr>\n<tr>\n<td>Truy nhập ngẫu nhiên</td>\n<td>ALOHA, slotted ALOHA, <strong>CSMA, CSMA/CD, CSMA/CA</strong></td>\n<td>Tải thấp</td>\n</tr>\n<tr>\n<td>Xoay vòng</td>\n<td><strong>Mời tuần tự (polling)</strong>, <strong>chuyển thẻ bài (token passing)</strong></td>\n<td>Cả hai, có trễ</td>\n</tr>\n</tbody></table></div>\n<p>Slotted ALOHA hiệu suất tối đa ≈ 37%, ALOHA thuần ≈ 18%.</p>"
+    },
+    {
+     "id": "c6-csma",
+     "title": "CSMA/CD và CSMA/CA",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 18–22 · Kurose §6.3.2",
+     "html": "<p><strong>CSMA</strong>: <strong>nghe đường truyền trước khi truyền</strong>; rảnh thì truyền, bận thì hoãn. Vẫn đụng độ do trễ lan truyền. <strong>CSMA/CD</strong> (Carrier Sense Multiple Access / <strong>Collision Detection</strong>): phát hiện đụng độ thì hủy truyền ngay; là kiểu <strong>truy nhập ngẫu nhiên</strong>, dùng cho <strong>Ethernet</strong>, mạng <strong>BUS</strong>, có dây. Sau đụng độ chờ ngẫu nhiên theo binary exponential backoff. Khi đụng độ, dữ liệu <strong>bị phá hỏng</strong>. <strong>CSMA/CA</strong> (Collision <strong>Avoidance</strong>): dùng trong <strong>WiFi 802.11</strong>.</p>"
+    },
+    {
+     "id": "c6-mac",
+     "title": "Địa chỉ MAC",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 28–30 · Kurose §6.4.1",
+     "html": "<p>MAC <strong>48 bit = 6 byte</strong>, viết 6 nhóm hex (00-08-AC-41-5D-9F), <strong>ghi sẵn trong ROM của NIC</strong>. <strong>3 byte đầu (OUI)</strong> cho biết <strong>nhà sản xuất</strong> card, do IEEE cấp. MAC phẳng, mang theo khi đổi mạng (như số CMND); IP phân cấp, phụ thuộc subnet (như địa chỉ nhà). Broadcast MAC: FF-FF-FF-FF-FF-FF.</p>\n<blockquote>\n<p>⚠️ Chữ hex chỉ từ 0–9, A–F. &quot;00-4G-…&quot; là MAC sai.</p>\n</blockquote>"
+    },
+    {
+     "id": "c6-arp",
+     "title": "ARP",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 31–37 · Kurose §6.4.1",
+     "html": "<p>ARP chuyển <strong>IP → MAC</strong> trong cùng LAN. A <strong>broadcast</strong> ARP request chứa IP cần tìm; mọi máy trong LAN nhận, <strong>chỉ máy có IP đó</strong> trả lời bằng <strong>unicast</strong>. Bảng ARP &lt;IP, MAC, TTL&gt; (TTL thường 20 phút), plug-and-play. Gửi sang mạng khác: frame có <strong>MAC đích là MAC của router</strong>; <strong>IP giữ nguyên, MAC đổi theo từng chặng</strong>. Router không chuyển tiếp ARP broadcast, nên khi A hỏi máy ở subnet khác thì router trả lời bằng MAC của mình (proxy ARP).</p>"
+    },
+    {
+     "id": "c6-ethernet",
+     "title": "Ethernet và chuẩn 802.3",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 39–44 · Kurose §6.4.2",
+     "html": "<p>Khung Ethernet: <strong>preamble 8 byte</strong> | đích 6 byte | nguồn 6 byte | type 2 byte | dữ liệu <strong>46–1.500 byte</strong> | <strong>CRC 4 byte</strong>. Ethernet <strong>không hướng kết nối, không tin cậy</strong>, dùng <strong>CSMA/CD</strong>. Topology: bus (cũ) → star với switch ở giữa. <strong>IEEE 802.3</strong> là chuẩn Ethernet. Tên chuẩn: &quot;BASE&quot; = baseband, &quot;T&quot; = cáp xoắn đôi, &quot;F&quot; = quang.</p>"
+    },
+    {
+     "id": "c6-chuan-lan",
+     "title": "Chuẩn và công nghệ LAN/WAN hay hỏi",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 43–44; Bai-5_Moi-truong-truyen-dan · Kurose §6.4.2",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Công nghệ</th>\n<th>Con số</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Fast Ethernet</td>\n<td><strong>100BaseT</strong>, 100 Mbps</td>\n</tr>\n<tr>\n<td>1000Base-FX</td>\n<td>1.000 Mbps, cáp quang</td>\n</tr>\n<tr>\n<td>100Base-TX</td>\n<td>Đoạn tối đa <strong>100 m</strong></td>\n</tr>\n<tr>\n<td>802.11b / 802.11g</td>\n<td><strong>11 / 54 Mbps</strong>; 802.11g ở <strong>2,4 GHz</strong></td>\n</tr>\n<tr>\n<td>ATM</td>\n<td>Tế bào cố định <strong>53 byte</strong> (5 header + 48 dữ liệu), <strong>155–622 Mbps</strong></td>\n</tr>\n</tbody></table></div>\n<p>NetBEUI chỉ dùng trong LAN (không định tuyến được); WAN dùng TCP/IP.</p>"
+    },
+    {
+     "id": "c6-switch",
+     "title": "Switch Ethernet",
+     "priority": 3,
+     "meta": "Slide: chuong 5 tr. 46–51 · Kurose §6.4.3",
+     "html": "<p>Switch là thiết bị <strong>tầng liên kết</strong>, <strong>lưu và chuyển tiếp</strong> frame, trong suốt với host, plug-and-play. <strong>Tự học</strong>: ghi &lt;<strong>MAC nguồn</strong>, cổng vào, TTL&gt; vào bảng. <strong>Chuyển tiếp theo MAC đích</strong>: biết cổng thì gửi đúng cổng (cùng cổng vào thì lọc bỏ); chưa biết thì <strong>tràn (flood)</strong> ra mọi cổng trừ cổng vào. Switch vs router: cả hai lưu và chuyển tiếp; switch dùng MAC và tự học, router dùng IP và thuật toán định tuyến.</p>"
+    },
+    {
+     "id": "c6-vlan",
+     "title": "VLAN",
+     "priority": 1,
+     "meta": "Slide: chuong 5 tr. 52–55 · Kurose §6.4.4",
+     "html": "<p>VLAN dựa trên cổng chia một switch thành nhiều LAN ảo, <strong>cô lập lưu lượng broadcast</strong>. Lưu lượng giữa các VLAN phải <strong>qua router</strong>. <strong>Trunk port</strong> mang frame nhiều VLAN giữa các switch, gắn tag <strong>802.1Q</strong>.</p>"
+    },
+    {
+     "id": "c6-web-request",
+     "title": "Chu trình một yêu cầu web",
+     "priority": 2,
+     "meta": "Slide: chuong 5 tr. 68–74 · Kurose §6.7",
+     "html": "<p>Laptop cắm mạng → <strong>DHCP</strong> lấy IP, gateway, DNS → <strong>ARP</strong> tìm MAC của router → <strong>DNS</strong> hỏi IP của tên web → <strong>TCP</strong> bắt tay 3 bước → <strong>HTTP</strong> request/response. Mỗi bước đóng gói xuống UDP/TCP → IP → Ethernet.</p>"
+    },
+    {
+     "id": "c6-moi-truong",
+     "title": "Môi trường truyền dẫn và kiểu truyền",
+     "priority": 2,
+     "meta": "Slide: Bai-5_Moi-truong-truyen-dan tr. 3–10 · Kurose §1.2.2",
+     "html": "<p>Hai loại: <strong>hữu tuyến</strong> (cáp đồng trục, xoắn đôi, quang) và <strong>vô tuyến</strong> (radio, viba, vệ tinh, hồng ngoại). Kiểu truyền: <strong>đơn công (simplex)</strong> một chiều (truyền hình); <strong>bán song công (half-duplex)</strong> hai chiều luân phiên (bộ đàm); <strong>song công (full-duplex)</strong> hai chiều đồng thời (điện thoại).</p>"
+    },
+    {
+     "id": "c6-cap",
+     "title": "Cáp đồng trục, xoắn đôi, quang",
+     "priority": 3,
+     "meta": "Slide: Bai-5_Moi-truong-truyen-dan tr. 11–20 · Kurose §1.2.2",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Cáp</th>\n<th>Ghi nhớ</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Đồng trục</td>\n<td>Thinnet 10Base2 (đầu <strong>BNC</strong>, terminator), thicknet 10Base5; dùng cho bus</td>\n</tr>\n<tr>\n<td>Xoắn đôi UTP/STP</td>\n<td>STP có bọc chống nhiễu; <strong>UTP Cat 5 phổ biến nhất</strong>, <strong>4 đôi</strong>, đầu <strong>RJ-45</strong>, đoạn tối đa <strong>100 m</strong></td>\n</tr>\n<tr>\n<td>Cat 5 / 5e / 6</td>\n<td>100 Mbps half · 100 Mbps full (thực tế 1 Gbps) · 1.000 Mbps</td>\n</tr>\n<tr>\n<td>Quang</td>\n<td>Xung ánh sáng, miễn nhiễu điện từ; single-mode lõi 8,3 μm (xa), multi-mode 50 hoặc 62,5 μm</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c6-bam-cap",
+     "title": "Bấm cáp: thẳng, chéo, console",
+     "priority": 3,
+     "meta": "Slide: Bai-5_Moi-truong-truyen-dan tr. 21–26 · Không có trong Kurose 8e",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Loại</th>\n<th>Cách bấm</th>\n<th>Nối</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Thẳng (straight-through)</td>\n<td>Hai đầu <strong>cùng chuẩn</strong> (B–B)</td>\n<td><strong>Khác loại</strong>: PC–switch, PC/NIC–hub, router–switch</td>\n</tr>\n<tr>\n<td>Chéo (crossover)</td>\n<td>Một đầu <strong>T568A</strong>, đầu kia <strong>T568B</strong></td>\n<td><strong>Cùng loại</strong>: PC–PC, switch–switch, hub–hub, router–router, PC–router</td>\n</tr>\n<tr>\n<td>Console (roll-over)</td>\n<td>Đảo ngược 1↔8</td>\n<td>PC vào cổng console của router/switch</td>\n</tr>\n</tbody></table></div>\n<p>T568B: trắng-cam, cam, trắng-xanh lá, xanh dương, trắng-xanh dương, xanh lá, trắng-nâu, nâu. T568A đổi cặp cam với xanh lá. Chân 1, 2 truyền; 3, 6 nhận.</p>"
+    },
+    {
+     "id": "c6-thiet-bi-mang",
+     "title": "Thiết bị mạng và tầng hoạt động",
+     "priority": 3,
+     "meta": "Slide: Bai-7_Thiet-bi-mang tr. 3–22 · Kurose §4.2, §6.4 (rải rác)",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Thiết bị</th>\n<th>Tầng</th>\n<th>Chức năng chính</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Repeater</td>\n<td>1</td>\n<td>Khuếch đại tín hiệu, kéo dài đoạn mạng</td>\n</tr>\n<tr>\n<td>Hub</td>\n<td>1</td>\n<td>Repeater nhiều cổng, nối nhiều máy thành một nhánh; không cần IP</td>\n</tr>\n<tr>\n<td>Modem</td>\n<td>1</td>\n<td>Điều chế/giải điều chế, nối qua đường điện thoại</td>\n</tr>\n<tr>\n<td>NIC</td>\n<td>2 (Kurose: 1 và 2)</td>\n<td>Nối máy vào cáp, mang địa chỉ MAC</td>\n</tr>\n<tr>\n<td>Bridge</td>\n<td>2</td>\n<td>Nối 2 LAN, <strong>lọc</strong> frame theo MAC, giảm đụng độ</td>\n</tr>\n<tr>\n<td>Switch</td>\n<td>2</td>\n<td>Gửi frame đúng cổng theo MAC đích; trung tâm mạng sao</td>\n</tr>\n<tr>\n<td>Router</td>\n<td>3</td>\n<td><strong>Nối các mạng, định tuyến</strong>, chặn broadcast</td>\n</tr>\n<tr>\n<td>Gateway / proxy</td>\n<td>Nhiều tầng</td>\n<td>Nối mạng <strong>khác giao thức</strong>; proxy <strong>đại diện một nhóm máy</strong> truy cập dịch vụ</td>\n</tr>\n</tbody></table></div>\n<p>Switch chuyển frame theo 3 cách: <strong>store-and-forward</strong> (nhận hết, kiểm CRC), <strong>cut-through</strong> (đọc xong địa chỉ đích là gửi), <strong>fragment-free</strong> (đọc 64 byte đầu).</p>"
+    },
+    {
+     "id": "c6-domain",
+     "title": "Miền đụng độ và miền quảng bá",
+     "priority": 3,
+     "meta": "Slide: Bai-7_Thiet-bi-mang · Kurose §6.4.3",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Thiết bị</th>\n<th>Miền đụng độ (collision)</th>\n<th>Miền quảng bá (broadcast)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Hub, repeater</td>\n<td>Không tách (cả thiết bị là 1)</td>\n<td>Không tách</td>\n</tr>\n<tr>\n<td>Switch, bridge</td>\n<td><strong>Mỗi cổng 1 miền</strong></td>\n<td>Không tách (trừ VLAN)</td>\n</tr>\n<tr>\n<td>Router</td>\n<td>Mỗi cổng 1 miền</td>\n<td><strong>Mỗi cổng 1 miền</strong></td>\n</tr>\n</tbody></table></div>\n<p>Thiết bị <strong>giảm đụng độ</strong>: switch. Thiết bị <strong>kiểm soát broadcast</strong>, nối các mạng: router. 2 LAN nối qua router = 2 miền quảng bá.</p>"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c7-khai-niem",
+     "title": "Khái niệm an toàn mạng",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 65–69 · Kurose §1.6, §8.1",
+     "html": "<p>Cần bảo vệ vì mạng có <strong>nhiều người dùng, phân tán về mặt vật lý</strong>. An toàn mạng là bảo vệ <strong>tài nguyên của mạng</strong>. Vi phạm an toàn: làm thay đổi <strong>nội dung và luồng thông tin</strong>. Bốn thuộc tính: <strong>bảo mật</strong> (chỉ hai bên hiểu nội dung), <strong>toàn vẹn</strong> (thông điệp không bị thay đổi), <strong>chứng thực</strong> (hai bên nhận ra nhau), <strong>sẵn sàng</strong>.</p>"
+    },
+    {
+     "id": "c7-tan-cong",
+     "title": "Các kiểu tấn công",
+     "priority": 2,
+     "meta": "Slide: chuong 1 tr. 65–69; chuong 2 tr. 64 · Kurose §1.6",
+     "html": "<p><strong>Virus</strong>: lây khi người dùng thực thi tệp. <strong>Worm</strong>: tự lây. <strong>Botnet</strong>: máy nhiễm dùng để spam, DDoS. <strong>DoS/DDoS</strong>: làm cạn tài nguyên bằng lưu lượng giả. <strong>Packet sniffing</strong>: nghe lén trên đường truyền quảng bá. <strong>IP spoofing</strong>: giả địa chỉ nguồn. <strong>Đầu độc DNS</strong>: chèn trả lời giả vào cache.</p>"
+    },
+    {
+     "id": "c7-mat-ma",
+     "title": "Mật mã",
+     "priority": 3,
+     "meta": "Không có trong slide · Kurose §8.2",
+     "html": "<p>Mật mã biến <strong>bản rõ</strong> thành <strong>bản mã (dạng mã hóa)</strong>. <strong>Khóa đối xứng</strong>: hai bên dùng cùng khóa, ví dụ <strong>DES</strong> (khóa 56 bit), 3DES, AES. <strong>Khóa công khai</strong>: khóa công khai mã hóa, khóa riêng giải mã, ví dụ <strong>RSA</strong>.</p>"
+    },
+    {
+     "id": "c7-firewall",
+     "title": "Firewall và bộ lọc gói",
+     "priority": 3,
+     "meta": "Slide: Bai-7_Thiet-bi-mang (gateway) · Kurose §8.9.1",
+     "html": "<p>Firewall kiểm soát, <strong>ngăn đột nhập bất hợp pháp từ bên ngoài</strong>. Bộ lọc gói xét IP, cổng, cờ TCP. Chặn segment TCP từ ngoài vào có <strong>ACK = 0</strong> (tức SYN mở kết nối) → <strong>chỉ máy bên trong khởi tạo được kết nối</strong> ra ngoài.</p>"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "intro": "",
+   "sections": [
+    {
+     "id": "c8-ipconfig",
+     "title": "ipconfig",
+     "priority": 3,
+     "meta": "Ngân hàng Phần 8 · Không có trong slide",
+     "html": "<p>Xem <strong>cấu hình TCP/IP</strong> của máy: <strong>địa chỉ IP</strong>, subnet mask, default gateway, DNS, MAC (với /all). <code>/release</code>, <code>/renew</code>: trả và xin lại IP từ DHCP; <code>/flushdns</code>: xóa cache DNS.</p>"
+    },
+    {
+     "id": "c8-ping",
+     "title": "ping",
+     "priority": 3,
+     "meta": "Slide: chuong 4 tr. 31 · Kurose §5.6",
+     "html": "<p>Kiểm tra <strong>liên thông</strong> giữa hai máy bằng <strong>ICMP echo request/reply</strong> (type 8/0). Output: <code>Reply from 74.125.128.102: bytes=32 time=50ms TTL=45</code>, cuối có Sent/Received/Lost và thời gian min/max/average. TTL là giá trị còn lại; TTL ban đầu thường 64 (Linux), 128 (Windows), 255 (thiết bị mạng).</p>"
+    },
+    {
+     "id": "c8-tracert",
+     "title": "tracert / traceroute",
+     "priority": 3,
+     "meta": "Slide: chuong 1 tr. 56; chuong 4 tr. 32 · Kurose §1.4.3, §5.6",
+     "html": "<p>Xác định <strong>đường đi</strong> của gói từ nguồn tới đích qua các router. Output: các dòng đánh số 1, 2, 3…, mỗi dòng <strong>3 cột thời gian</strong> và tên/IP router. Gửi gói với TTL tăng dần; router trả ICMP TTL exceeded. Traceroute (Kurose) dùng <strong>UDP và ICMP</strong>; tracert Windows gửi ICMP echo.</p>"
+    },
+    {
+     "id": "c8-netstat",
+     "title": "netstat",
+     "priority": 3,
+     "meta": "Ngân hàng Phần 8 · Không có trong slide",
+     "html": "<p><strong>Liệt kê các kết nối vào/ra</strong> và cổng đang nghe. Output có cột <strong>Proto, Local Address, Foreign Address, State</strong> (LISTENING, ESTABLISHED).</p>"
+    },
+    {
+     "id": "c8-cong-cu-khac",
+     "title": "Các công cụ khác",
+     "priority": 2,
+     "meta": "Ngân hàng Phần 8 · Kurose §1.8 (Wireshark)",
+     "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Công cụ</th>\n<th>Dùng để</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>route print</code></td>\n<td>Xem <strong>bảng định tuyến</strong>; cột Interface là IP của máy</td>\n</tr>\n<tr>\n<td><code>arp -a</code></td>\n<td>Xem bảng ARP (IP ↔ MAC)</td>\n</tr>\n<tr>\n<td><code>nslookup</code></td>\n<td>Truy vấn DNS</td>\n</tr>\n<tr>\n<td><code>telnet ip/host port</code></td>\n<td>ip = IP <strong>thiết bị đầu cuối</strong>, host = tên thiết bị đầu cuối, port = cổng giao tiếp</td>\n</tr>\n<tr>\n<td>Wireshark</td>\n<td><strong>Bắt và phân tích gói tin</strong>; hiển thị cây Frame → Ethernet II → Internet Protocol → UDP/TCP</td>\n</tr>\n<tr>\n<td><code>ftp</code></td>\n<td><code>!lệnh</code> chạy trên máy cục bộ (<code>!md test</code>)</td>\n</tr>\n</tbody></table></div>"
+    },
+    {
+     "id": "c8-adsl",
+     "title": "ADSL và thiết bị truy nhập",
+     "priority": 2,
+     "meta": "Ngân hàng Phần 8 · Kurose §1.2.1",
+     "html": "<p>ADSL = Asymmetric DSL: <strong>không đối xứng</strong>, tải xuống nhanh hơn tải lên, dùng đường điện thoại. Mô hình kết nối: PPPoA, PPPoE, IP over ATM. Cấu hình ADSL router cần <strong>VPI/VCI</strong>, IP LAN, <strong>tài khoản ISP</strong>. Quên mật khẩu: cấp điện rồi <strong>giữ nút Reset</strong>. Đường âm thoại tương tự chuẩn dùng kiểu <strong>quay số (dial-up)</strong>. Driver là <strong>phần mềm</strong>.</p>"
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "cong-thuc",
+   "title": "Bảng công thức",
+   "priority": null,
+   "meta": "",
+   "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Công thức</th>\n<th>Mục</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>d_trans = L / R ; d_prop = d / s ; d_nodal = d_proc + d_queue + d_trans + d_prop</td>\n<td><a href=\"#/mmt/tom-tat/c1-tre\">Bốn loại trễ</a></td>\n</tr>\n<tr>\n<td>Thông lượng đầu-cuối = min(R1, R2, …)</td>\n<td><a href=\"#/mmt/tom-tat/c1-thong-luong\">Thông lượng</a></td>\n</tr>\n<tr>\n<td>HTTP không liên tục: 2 RTT + d_trans mỗi đối tượng</td>\n<td><a href=\"#/mmt/tom-tat/c3-http\">HTTP</a></td>\n</tr>\n<tr>\n<td>U_sender = (L/R) / (RTT + L/R); pipeline N gói nhân N</td>\n<td><a href=\"#/mmt/tom-tat/c4-hieu-suat\">Hiệu suất</a></td>\n</tr>\n<tr>\n<td>EstimatedRTT = 0,875·EstRTT + 0,125·SampleRTT</td>\n<td><a href=\"#/mmt/tom-tat/c4-rtt-timeout\">RTT và timeout</a></td>\n</tr>\n<tr>\n<td>DevRTT = 0,75·DevRTT + 0,25·|SampleRTT − EstRTT|; Timeout = EstRTT + 4·DevRTT</td>\n<td><a href=\"#/mmt/tom-tat/c4-rtt-timeout\">RTT và timeout</a></td>\n</tr>\n<tr>\n<td>UDP: dữ liệu = Length − 8</td>\n<td><a href=\"#/mmt/tom-tat/c4-udp\">UDP</a></td>\n</tr>\n<tr>\n<td>Thông lượng TCP trung bình ≈ 0,75·W/RTT</td>\n<td><a href=\"#/mmt/tom-tat/c4-cwnd\">Tắc nghẽn TCP</a></td>\n</tr>\n<tr>\n<td>Số host = 2^h − 2 ; số mạng con (slide) = 2^s − 2</td>\n<td><a href=\"#/mmt/tom-tat/c5-chia-subnet\">Chia mạng con</a></td>\n</tr>\n<tr>\n<td>Bước nhảy = 256 − byte mask ; broadcast = mạng + bước − 1</td>\n<td><a href=\"#/mmt/tom-tat/c5-chia-subnet\">Chia mạng con</a></td>\n</tr>\n<tr>\n<td>Phân mảnh: dữ liệu/mảnh = MTU − 20 (bội của 8); offset = byte đầu / 8</td>\n<td><a href=\"#/mmt/tom-tat/c5-phan-manh\">Phân mảnh</a></td>\n</tr>\n<tr>\n<td>D(v) = min(D(v), D(w) + c(w,v))</td>\n<td><a href=\"#/mmt/tom-tat/c5-dijkstra\">Dijkstra</a></td>\n</tr>\n<tr>\n<td>d_x(y) = min_v {c(x,v) + d_v(y)}</td>\n<td><a href=\"#/mmt/tom-tat/c5-bellman-ford\">Bellman-Ford</a></td>\n</tr>\n</tbody></table></div>"
+  },
+  {
+   "id": "bay",
+   "title": "Tổng hợp bẫy slide khác Kurose",
+   "priority": null,
+   "meta": "",
+   "html": "<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Bẫy</th>\n<th>Thi chọn</th>\n<th>Mục</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Số tầng TCP/IP</td>\n<td><strong>4 tầng</strong> (slide); Kurose 5 tầng</td>\n<td><a href=\"#/mmt/tom-tat/c2-tcpip\">TCP/IP</a></td>\n</tr>\n<tr>\n<td>Số mạng con khi chia theo lớp</td>\n<td><strong>2^s − 2</strong> (slide 05); Kurose/Bài 4 dùng 2^s</td>\n<td><a href=\"#/mmt/tom-tat/c5-chia-subnet\">Chia mạng con</a></td>\n</tr>\n<tr>\n<td>Số mạng lớp B, C</td>\n<td><strong>2¹⁴, 2²¹</strong> (slide 04); Bài 4 ghi khác</td>\n<td><a href=\"#/mmt/tom-tat/c5-lop-dia-chi\">Lớp địa chỉ</a></td>\n</tr>\n<tr>\n<td>FTP</td>\n<td>Slide có (TCP 20/21); Kurose 8e không còn</td>\n<td><a href=\"#/mmt/tom-tat/c3-ftp\">FTP</a></td>\n</tr>\n<tr>\n<td>Chuyển mạch thông báo, topology, LAN/MAN/WAN</td>\n<td>Chỉ có trong slide</td>\n<td><a href=\"#/mmt/tom-tat/c1-chuyen-mach\">Chuyển mạch</a></td>\n</tr>\n<tr>\n<td>Lớp địa chỉ A–E, quảng bá trực tiếp/giới hạn</td>\n<td>Chỉ có trong slide 04</td>\n<td><a href=\"#/mmt/tom-tat/c5-dia-chi-dac-biet\">Địa chỉ đặc biệt</a></td>\n</tr>\n<tr>\n<td>RIP</td>\n<td>Slide có mục riêng; Kurose 8e chỉ nhắc tên</td>\n<td><a href=\"#/mmt/tom-tat/c5-rip\">RIP</a></td>\n</tr>\n<tr>\n<td>NIC ở tầng nào</td>\n<td>Bài 7: tầng 2; Kurose: tầng 1 và 2</td>\n<td><a href=\"#/mmt/tom-tat/c6-thiet-bi-mang\">Thiết bị mạng</a></td>\n</tr>\n<tr>\n<td>ARP ở tầng nào</td>\n<td>Ngân hàng: tầng Internet (TCP/IP) hoặc liên kết (OSI)</td>\n<td><a href=\"#/mmt/tom-tat/c6-arp\">ARP</a></td>\n</tr>\n<tr>\n<td>Chương 4 slide = Kurose ch.4 + ch.5; chương 5 slide = Kurose ch.6</td>\n<td>Tra sách theo bảng ánh xạ</td>\n<td><a href=\"#/mmt/tom-tat/c5-forwarding-routing\">Chuyển tiếp và định tuyến</a></td>\n</tr>\n<tr>\n<td>Bấm cáp, Cat 1–6, thiết bị Bài 7</td>\n<td>Chỉ có trong slide</td>\n<td><a href=\"#/mmt/tom-tat/c6-bam-cap\">Bấm cáp</a></td>\n</tr>\n</tbody></table></div>"
+  }
+ ]
+}

@@ -5,12 +5,19 @@ import { getState, toggleKnown, useStore } from '../store';
 import { Loading, useSubjectData } from '../app';
 import { SourceLine } from './Summary';
 import { unitOf } from '../data';
+import { href } from '../router';
+
+const KIND: Record<string, string> = {
+  'dinh-nghia': 'Định nghĩa', 'so-sanh': 'So sánh', 'so-lieu': 'Số liệu', 'co-che': 'Cơ chế',
+  tinh: 'Tính toán', bay: 'Bẫy', bang: 'Bảng', lenh: 'Lệnh',
+};
 
 export function FlashcardsPage({ subject }: { subject: SubjectId }) {
   const { state } = useStore();
   const { data, error, retry } = useSubjectData(subject);
   const [chapter, setChapter] = useState(0); // 0 = tất cả
   const [onlyUnknown, setOnlyUnknown] = useState(false);
+  const [onlyTop, setOnlyTop] = useState(false); // chỉ thẻ ưu tiên 3 (MMT)
   const [seed, setSeed] = useState(0); // 0 = thứ tự gốc
   const [pos, setPos] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -19,9 +26,9 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
   const deck = useMemo(() => {
     if (!data) return [];
     const known = new Set(getState().knownCards);
-    const list = data.flashcards.filter((c) => (!chapter || c.chapter === chapter) && (!onlyUnknown || !known.has(c.id)));
+    const list = data.flashcards.filter((c) => (!chapter || c.chapter === chapter) && (!onlyUnknown || !known.has(c.id)) && (!onlyTop || c.priority === 3));
     return seed ? shuffle(list) : list;
-  }, [data, chapter, onlyUnknown, seed]);
+  }, [data, chapter, onlyUnknown, onlyTop, seed]);
 
   useEffect(() => { setPos(0); setFlipped(false); }, [deck]);
 
@@ -42,6 +49,7 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
   if (!data) return <Loading error={error} retry={retry} />;
   const knownCount = data.flashcards.filter((c) => state.knownCards.includes(c.id)).length;
   const isKnown = card ? state.knownCards.includes(card.id) : false;
+  const hasPriority = data.flashcards.some((c) => c.priority);
 
   return (
     <section>
@@ -54,6 +62,9 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
           ))}
         </div>
         <label class="switch"><input type="checkbox" checked={onlyUnknown} onChange={() => setOnlyUnknown(!onlyUnknown)} /> Chỉ thẻ chưa thuộc</label>
+        {hasPriority && (
+          <label class="switch"><input type="checkbox" checked={onlyTop} onChange={() => setOnlyTop(!onlyTop)} /> Chỉ thẻ ưu tiên 3</label>
+        )}
         <button class="btn" onClick={() => setSeed((s) => s + 1)}>Trộn thẻ</button>
       </div>
 
@@ -62,18 +73,39 @@ export function FlashcardsPage({ subject }: { subject: SubjectId }) {
       {card && (
         <>
           <button class={`flashcard${flipped ? ' flipped' : ''}`} onClick={() => setFlipped(!flipped)} aria-label={flipped ? 'Mặt sau, bấm để lật lại' : 'Mặt trước, bấm để lật'}>
-            <span class="fc-meta">{unitOf(subject)} {card.chapter} · Thẻ {pos + 1}/{deck.length}{isKnown ? ' · Đã thuộc' : ''}</span>
+            <span class="fc-meta">
+              {unitOf(subject)} {card.chapter} · Thẻ {pos + 1}/{deck.length}
+              {card.kind ? ` · ${KIND[card.kind] ?? card.kind}` : ''}{card.priority ? ` · Ưu tiên ${card.priority}` : ''}{isKnown ? ' · Đã thuộc' : ''}
+            </span>
             {!flipped ? (
               <span class="fc-front">{card.front}</span>
             ) : (
               <span class="fc-back">
-                <b>{card.back}</b>
+                {card.table ? (
+                  <span class="fc-table" role="table" style={{ gridTemplateColumns: `repeat(${card.table.head.length}, auto)` }}>
+                    {card.table.head.map((h, i) => <span key={`h${i}`} class="fc-th" role="columnheader">{h}</span>)}
+                    {card.table.rows.flatMap((r, ri) => r.map((c, ci) => <span key={`${ri}-${ci}`} class="fc-td" role="cell">{c}</span>))}
+                  </span>
+                ) : (
+                  <b>{card.back}</b>
+                )}
                 {card.plain && <span class="fc-plain">{card.plain}</span>}
               </span>
             )}
             <span class="fc-hint">{flipped ? 'Mặt sau' : 'Bấm để xem đáp án'}</span>
           </button>
-          {flipped && <div class="fc-source"><SourceLine source={card.source} /></div>}
+          {flipped && (
+            <div class="fc-source">
+              <SourceLine source={card.source} />
+              {(card.src || card.see) && (
+                <p class="src">
+                  {card.src && <>Nguồn: {card.src}</>}
+                  {card.src && card.see && ' · '}
+                  {card.see && <a href={href(`${subject}/tom-tat/${card.see}`)}>Xem lý thuyết</a>}
+                </p>
+              )}
+            </div>
+          )}
           <div class="qnav">
             <button class="btn" disabled={pos === 0} onClick={() => go(-1)}>← Thẻ trước</button>
             <button class={`btn${isKnown ? '' : ' primary'}`} onClick={() => toggleKnown(card.id)} aria-pressed={isKnown}>

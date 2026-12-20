@@ -3,6 +3,7 @@ import type { Source, SubjectId } from '../lib/types';
 import { href } from '../router';
 import { Loading, useSubjectData } from '../app';
 import { unitOf } from '../data';
+import { NotesView } from './Notes';
 
 export function SourceLine({ source }: { source: Source | null }) {
   if (!source) return null;
@@ -13,11 +14,12 @@ export function SourceLine({ source }: { source: Source | null }) {
   );
 }
 
-export function SummaryPage({ subject }: { subject: SubjectId }) {
+export function SummaryPage({ subject, section }: { subject: SubjectId; section?: string }) {
   const { data, error, retry } = useSubjectData(subject);
   const [chapter, setChapter] = useState(1);
   const [openAll, setOpenAll] = useState(false);
   if (!data) return <Loading error={error} retry={retry} />;
+  if (data.notes) return <NotesView subject={subject} notes={data.notes} chapters={data.chapters} section={section} />;
   const summary = data.summaries.find((s) => s.chapter === chapter);
   const title = data.chapters.find((c) => c.number === chapter)?.title;
 

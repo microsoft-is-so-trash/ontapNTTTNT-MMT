@@ -44,8 +44,10 @@ export function SubjectPage({ subject }: { subject: SubjectId }) {
         </a>
         <a class="card link" href={href(`${subject}/tom-tat`)}>
           <h3>Tóm tắt kiến thức</h3>
-          <p class="meta">Theo sơ đồ tư duy, kèm giải thích dễ hiểu và trích dẫn giáo trình.</p>
-          <span class="tag">{data.summaries.some((s) => s.sections.length) ? 'Đọc' : 'Đang soạn'}</span>
+          <p class="meta">{data.notes
+            ? `${data.notes.chapters.reduce((n, c) => n + c.sections.length, 0)} mục theo ${data.notes.chapters.length} phần, có độ ưu tiên, bảng công thức và các bẫy thi.`
+            : 'Theo sơ đồ tư duy, kèm giải thích dễ hiểu và trích dẫn giáo trình.'}</p>
+          <span class="tag">{data.notes || data.summaries.some((s) => s.sections.length) ? 'Đọc' : 'Đang soạn'}</span>
         </a>
         <a class="card link" href={href(`${subject}/flashcard`)}>
           <h3>Flashcard</h3>
